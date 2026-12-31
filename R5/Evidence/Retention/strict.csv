@@ -1,0 +1,106 @@
+﻿condition,scope,n,rk4,discrete,rk4_only,discrete_only,net
+added,all,783,716,683,64,31,33
+added,omit_three,624,590,583,23,16,7
+added,Cities of the Midwest,0,0,0,0,0,0
+added,Cities of the Northeast,0,0,0,0,0,0
+added,Cities of the Southeast,0,0,0,0,0,0
+added,Cities of the West,0,0,0,0,0,0
+added,Classical Athens: geography and society,1,1,1,0,0,0
+added,Compare ages of fossils in a rock sequence,4,4,4,0,0,0
+added,Compare properties of objects,14,8,7,4,3,1
+added,Describe and graph water on Earth,2,2,2,0,0,0
+added,"Describe populations, communities, and ecosystems",2,2,2,0,0,0
+added,Evaluate tests of engineering-design solutions,43,41,43,0,2,-2
+added,Explore air masses,1,1,1,0,0,0
+added,Explore chemical structure and properties: food flavors,1,1,1,0,0,0
+added,Explore energy transformations: roller coaster ride,1,1,1,0,0,0
+added,Identify and select countries of Oceania,49,34,37,4,7,-3
+added,Identify and select countries of the Caribbean,34,25,19,9,3,6
+added,Identify independent and dependent variables,7,7,7,0,0,0
+added,Identify magnets that attract or repel,10,8,9,0,1,-1
+added,"Identify mammals, birds, fish, reptiles, and amphibians",16,16,16,0,0,0
+added,Identify oceans and continents,37,34,30,5,1,4
+added,Identify state capitals of the Midwest,64,64,64,0,0,0
+added,Identify state capitals of the Northeast,59,59,58,1,0,1
+added,Identify state capitals of the Southeast,68,68,68,0,0,0
+added,Identify state capitals of the West,64,64,64,0,0,0
+added,Identify the 50 state capitals,57,57,57,0,0,0
+added,Identify the Thirteen Colonies,72,57,38,24,5,19
+added,Interpret food webs I,6,6,5,1,0,1
+added,Interpret food webs II,2,2,1,1,0,1
+added,Major U.S. cities,0,0,0,0,0,0
+added,Oceans and continents,50,35,32,12,9,3
+added,Read a map: cardinal directions,49,49,47,2,0,2
+added,Understanding cells,1,1,1,0,0,0
+added,Use lines of latitude and longitude,11,11,10,1,0,1
+added,Use scientific names to classify organisms,58,58,58,0,0,0
+rewrite,all,783,766,734,41,9,32
+rewrite,omit_three,624,615,612,11,8,3
+rewrite,Cities of the Midwest,0,0,0,0,0,0
+rewrite,Cities of the Northeast,0,0,0,0,0,0
+rewrite,Cities of the Southeast,0,0,0,0,0,0
+rewrite,Cities of the West,0,0,0,0,0,0
+rewrite,Classical Athens: geography and society,1,1,1,0,0,0
+rewrite,Compare ages of fossils in a rock sequence,4,4,4,0,0,0
+rewrite,Compare properties of objects,14,11,12,2,3,-1
+rewrite,Describe and graph water on Earth,2,2,2,0,0,0
+rewrite,"Describe populations, communities, and ecosystems",2,2,2,0,0,0
+rewrite,Evaluate tests of engineering-design solutions,43,42,43,0,1,-1
+rewrite,Explore air masses,1,1,1,0,0,0
+rewrite,Explore chemical structure and properties: food flavors,1,1,1,0,0,0
+rewrite,Explore energy transformations: roller coaster ride,1,1,1,0,0,0
+rewrite,Identify and select countries of Oceania,49,47,44,5,2,3
+rewrite,Identify and select countries of the Caribbean,34,33,33,1,1,0
+rewrite,Identify independent and dependent variables,7,7,7,0,0,0
+rewrite,Identify magnets that attract or repel,10,10,10,0,0,0
+rewrite,"Identify mammals, birds, fish, reptiles, and amphibians",16,16,15,1,0,1
+rewrite,Identify oceans and continents,37,37,30,7,0,7
+rewrite,Identify state capitals of the Midwest,64,63,63,0,0,0
+rewrite,Identify state capitals of the Northeast,59,59,59,0,0,0
+rewrite,Identify state capitals of the Southeast,68,68,68,0,0,0
+rewrite,Identify state capitals of the West,64,64,64,0,0,0
+rewrite,Identify the 50 state capitals,57,57,57,0,0,0
+rewrite,Identify the Thirteen Colonies,72,65,49,17,1,16
+rewrite,Interpret food webs I,6,6,6,0,0,0
+rewrite,Interpret food webs II,2,2,2,0,0,0
+rewrite,Major U.S. cities,0,0,0,0,0,0
+rewrite,Oceans and continents,50,49,43,6,0,6
+rewrite,Read a map: cardinal directions,49,48,47,2,1,1
+rewrite,Understanding cells,1,1,1,0,0,0
+rewrite,Use lines of latitude and longitude,11,11,11,0,0,0
+rewrite,Use scientific names to classify organisms,58,58,58,0,0,0
+both,all,783,703,654,79,30,49
+both,omit_three,624,584,580,24,20,4
+both,Cities of the Midwest,0,0,0,0,0,0
+both,Cities of the Northeast,0,0,0,0,0,0
+both,Cities of the Southeast,0,0,0,0,0,0
+both,Cities of the West,0,0,0,0,0,0
+both,Classical Athens: geography and society,1,1,1,0,0,0
+both,Compare ages of fossils in a rock sequence,4,4,4,0,0,0
+both,Compare properties of objects,14,8,7,4,3,1
+both,Describe and graph water on Earth,2,2,2,0,0,0
+both,"Describe populations, communities, and ecosystems",2,2,2,0,0,0
+both,Evaluate tests of engineering-design solutions,43,40,43,0,3,-3
+both,Explore air masses,1,1,1,0,0,0
+both,Explore chemical structure and properties: food flavors,1,1,1,0,0,0
+both,Explore energy transformations: roller coaster ride,1,1,1,0,0,0
+both,Identify and select countries of Oceania,49,32,37,3,8,-5
+both,Identify and select countries of the Caribbean,34,24,18,10,4,6
+both,Identify independent and dependent variables,7,7,7,0,0,0
+both,Identify magnets that attract or repel,10,8,9,0,1,-1
+both,"Identify mammals, birds, fish, reptiles, and amphibians",16,16,15,1,0,1
+both,Identify oceans and continents,37,34,23,12,1,11
+both,Identify state capitals of the Midwest,64,63,63,0,0,0
+both,Identify state capitals of the Northeast,59,59,58,1,0,1
+both,Identify state capitals of the Southeast,68,68,68,0,0,0
+both,Identify state capitals of the West,64,64,64,0,0,0
+both,Identify the 50 state capitals,57,57,57,0,0,0
+both,Identify the Thirteen Colonies,72,50,25,29,4,25
+both,Interpret food webs I,6,6,5,1,0,1
+both,Interpret food webs II,2,2,1,1,0,1
+both,Major U.S. cities,0,0,0,0,0,0
+both,Oceans and continents,50,35,26,14,5,9
+both,Read a map: cardinal directions,49,48,47,2,1,1
+both,Understanding cells,1,1,1,0,0,0
+both,Use lines of latitude and longitude,11,11,10,1,0,1
+both,Use scientific names to classify organisms,58,58,58,0,0,0

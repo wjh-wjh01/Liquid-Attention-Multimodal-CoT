@@ -1,0 +1,69 @@
+{
+  "utc": "2026-12-22T02:50:13.396230+00:00",
+  "origins": {
+    "github_commit": "2cbf8318e07b9ece895bb2ae605e71e38d623264",
+    "hf_commit": "f18b0a70359ebfb41f658fd564208d0355b013f4",
+    "official_ref": "inputs/bench-01/official-prefix.json",
+    "official_ref_sha256": "68a5367c22d0d01445c89d7a9ffd51605d35dc4e4827035488668c1341a65d40",
+    "official_split_sha256": "85c7820b9f136e572579a01dab2c77a7f8140b59211e421fa5182491d45ee3a7",
+    "conversion": "scripts/prepare_data.py convert(ScienceQA), training=True only for train. First eligible unique RGB stimuli in split order with exact question, choices, answer, hint and solution. No selection by model results.",
+    "method": "Only full official records for included IDs, matched to the first parquet row group."
+  },
+  "official_records": 21208,
+  "official_problems_sha256": "4d9b598da966d9736dd79e430a97da861a2216aeb7483a5092350e823ab20ce7",
+  "panels": {
+    "train": {
+      "full_file": "inputs/paired-sqa/data/train-00000-of-00001-1028f23e353fbe3e.parquet",
+      "bytes": 377460993,
+      "sha256": "62c90a28e3fb1bc0ad7bbcab1ac62b483ae6758291a655944d8f494bf6445745",
+      "hf_lfs_sha256_verified": true,
+      "records": 12726,
+      "first_group_rows": 1000,
+      "earlier_partial_group_equals_full": true,
+      "checked_rows": 256,
+      "images_identical": true,
+      "official_records_identical": true,
+      "converted_rows_identical": true
+    },
+    "dev": {
+      "full_file": "inputs/paired-sqa/data/validation-00000-of-00001-6c7328ff6c84284c.parquet",
+      "bytes": 126235086,
+      "sha256": "e66b5215ce71e748ade4ee629bc14fbf86762071d355a4fcd831581cc04d72d8",
+      "hf_lfs_sha256_verified": true,
+      "records": 4241,
+      "first_group_rows": 1000,
+      "earlier_partial_group_equals_full": true,
+      "checked_rows": 32,
+      "images_identical": true,
+      "official_records_identical": true,
+      "converted_rows_identical": true
+    },
+    "test": {
+      "full_file": "inputs/sqa/data/test-00000-of-00001-f0e719df791966ff.parquet",
+      "bytes": 122386007,
+      "sha256": "235e92d1f30155266df76bc9f28fc6e4fcb6bec2c6a8c7d67f9086ea6b392a84",
+      "hf_lfs_sha256_verified": true,
+      "records": 4241,
+      "first_group_rows": 1000,
+      "earlier_partial_group_equals_full": null,
+      "checked_rows": 8,
+      "images_identical": true,
+      "official_records_identical": true,
+      "converted_rows_identical": true
+    }
+  },
+  "unique_ids": 296,
+  "unique_pixels": 296,
+  "runs": {
+    "rk4_12": {
+      "real_training_row_hash_matches": 64,
+      "distinct_train_ids": 56,
+      "sample_order_equals_plan": true
+    },
+    "discrete_history_48": {
+      "real_training_row_hash_matches": 64,
+      "distinct_train_ids": 56,
+      "sample_order_equals_plan": true
+    }
+  }
+}

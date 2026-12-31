@@ -1,0 +1,59 @@
+{
+  "version": "orders-v1",
+  "models": {
+    "rk4-13": {
+      "step": 2750,
+      "weights": "54e6a5f3236728fa25c34910793d67e5b26bc247720cf5fa1add93bce514425c"
+    },
+    "discrete-13": {
+      "step": 2750,
+      "weights": "e0072fffc43e886e735d8d79758effc00e6c84168075be5a3b05927eaaafd310"
+    },
+    "rk4-21": {
+      "step": 2250,
+      "weights": "97eb67fd6d598d0197ea0eca5d595018f0b2c1c63389d310e9c05fa650b0c71d"
+    },
+    "discrete-21": {
+      "step": 3000,
+      "weights": "45dccc0a870b6f1fdf10beb8b436943dfd03b05ec0fe40fd263ecb81d5fc3895"
+    },
+    "rk4-42": {
+      "step": 2500,
+      "weights": "0ab950d2c775ce5942a1ddb5cf77fc9baa68677a45ff9c943aa4d14ffbd8e666"
+    },
+    "discrete-42": {
+      "step": 2250,
+      "weights": "d2fa6c787b14bcceba85fc627902f6c91cb506d0213f78c1329cff5ab475ca8d"
+    }
+  },
+  "scope": {
+    "test": 2017,
+    "dev_binary": 465,
+    "test_binary": 677,
+    "pairs": 14892
+  },
+  "conditions": [
+    "unaltered",
+    "full reversal"
+  ],
+  "order": "Present the reversed prompt first when the sum of the zero-based question index and zero-based seed rank (13,21,42) is odd. Use the same order for both methods. Store both in canonical condition order.",
+  "scores": "Choice log likelihoods in displayed order per condition. Indices start at zero. Remap using order[guess[1]] before comparison.",
+  "interpretation": "Post hoc within-device paired evaluation of six existing validation-selected weights. No selection or new fits. Keep validation and test separate.",
+  "calls": [
+    48,
+    48
+  ],
+  "device": "RTX 5090",
+  "frozen": "d1da38b41be833518a17a52b138f47d951066eeb4e78dcd11f60226253ac15b2",
+  "source": {
+    "design.py": "ece0f1c98c27d9735523624aad766f062499f708a60ccd429f1fa08adbd45075",
+    "worker42.py": "9f7e51bacfa9100bd74698f1b4add963b06bfb15ec9961c56494879fe96d9af5",
+    "supervise.py": "01c98bfdc36bf4c5f97a9eade64974d8a95dcb4ffcfc8368946f71592007f00b",
+    "run.sh": "b272d1decd22793562dea7053fe972023aa9b60428b8327abd78c1dc4a5d5ed6",
+    "preflight.py": "31062488c611139b61ab071bfb181154b699cf9c53a6cf4436721a2fa457a659"
+  },
+  "data": {
+    "dev": "3e73326a288052f582feca1387748852550db9c7202a005871541ca5cac79031",
+    "test": "502abb8f405293b565c835da4621884808fc1869fcdbeb3f88254d664d32efdd"
+  }
+}

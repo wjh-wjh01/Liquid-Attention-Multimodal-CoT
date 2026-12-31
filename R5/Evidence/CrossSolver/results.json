@@ -1,0 +1,596 @@
+{
+  "scores_sha256": "4a61f34d337d90980f6e1867afbe8b45ba1a6ef01aba528e21118be6d06ee033",
+  "sources_sha256": "fea4490d97ec53c578ca3fe10d82b73eddfa8836c246bd24fac31ac185a55c56",
+  "n": 48408,
+  "groups": 1799,
+  "draws": 10000,
+  "resampling_seed": 728,
+  "by_seed": [
+    {
+      "host": "48",
+      "trained": "rk4",
+      "seed": 13,
+      "solver": "rk4",
+      "step": 2750,
+      "correct": 1795,
+      "accuracy": 0.8899355478433317,
+      "mean_ms": 132.68852314228874
+    },
+    {
+      "host": "48",
+      "trained": "rk4",
+      "seed": 13,
+      "solver": "discrete",
+      "step": 2750,
+      "correct": 1796,
+      "accuracy": 0.8904313336638572,
+      "mean_ms": 132.1043450969775
+    },
+    {
+      "host": "48",
+      "trained": "rk4",
+      "seed": 21,
+      "solver": "rk4",
+      "step": 2250,
+      "correct": 1795,
+      "accuracy": 0.8899355478433317,
+      "mean_ms": 133.76281129731439
+    },
+    {
+      "host": "48",
+      "trained": "rk4",
+      "seed": 21,
+      "solver": "discrete",
+      "step": 2250,
+      "correct": 1796,
+      "accuracy": 0.8904313336638572,
+      "mean_ms": 132.7484164058693
+    },
+    {
+      "host": "48",
+      "trained": "rk4",
+      "seed": 42,
+      "solver": "rk4",
+      "step": 2500,
+      "correct": 1806,
+      "accuracy": 0.8953891918691126,
+      "mean_ms": 133.411277379438
+    },
+    {
+      "host": "48",
+      "trained": "rk4",
+      "seed": 42,
+      "solver": "discrete",
+      "step": 2500,
+      "correct": 1803,
+      "accuracy": 0.8939018344075359,
+      "mean_ms": 132.9807795147399
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "seed": 13,
+      "solver": "rk4",
+      "step": 2750,
+      "correct": 1792,
+      "accuracy": 0.888448190381755,
+      "mean_ms": 133.17001912127358
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "seed": 13,
+      "solver": "discrete",
+      "step": 2750,
+      "correct": 1795,
+      "accuracy": 0.8899355478433317,
+      "mean_ms": 132.54371281571494
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "seed": 21,
+      "solver": "rk4",
+      "step": 3000,
+      "correct": 1794,
+      "accuracy": 0.8894397620228062,
+      "mean_ms": 133.0514750027836
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "seed": 21,
+      "solver": "discrete",
+      "step": 3000,
+      "correct": 1794,
+      "accuracy": 0.8894397620228062,
+      "mean_ms": 132.7879955307809
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "seed": 42,
+      "solver": "rk4",
+      "step": 2250,
+      "correct": 1787,
+      "accuracy": 0.8859692612791275,
+      "mean_ms": 133.74369441791094
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "seed": 42,
+      "solver": "discrete",
+      "step": 2250,
+      "correct": 1785,
+      "accuracy": 0.8849776896380763,
+      "mean_ms": 132.75442763608473
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "seed": 13,
+      "solver": "rk4",
+      "step": 2750,
+      "correct": 1795,
+      "accuracy": 0.8899355478433317,
+      "mean_ms": 140.83375390941967
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "seed": 13,
+      "solver": "discrete",
+      "step": 2750,
+      "correct": 1796,
+      "accuracy": 0.8904313336638572,
+      "mean_ms": 140.289076490802
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "seed": 21,
+      "solver": "rk4",
+      "step": 2250,
+      "correct": 1795,
+      "accuracy": 0.8899355478433317,
+      "mean_ms": 141.41930514100966
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "seed": 21,
+      "solver": "discrete",
+      "step": 2250,
+      "correct": 1795,
+      "accuracy": 0.8899355478433317,
+      "mean_ms": 141.03593569909833
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "seed": 42,
+      "solver": "rk4",
+      "step": 2500,
+      "correct": 1805,
+      "accuracy": 0.894893406048587,
+      "mean_ms": 141.6401101431422
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "seed": 42,
+      "solver": "discrete",
+      "step": 2500,
+      "correct": 1804,
+      "accuracy": 0.8943976202280615,
+      "mean_ms": 140.9034885506977
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "seed": 13,
+      "solver": "rk4",
+      "step": 2750,
+      "correct": 1793,
+      "accuracy": 0.8889439762022806,
+      "mean_ms": 141.4095805879346
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "seed": 13,
+      "solver": "discrete",
+      "step": 2750,
+      "correct": 1794,
+      "accuracy": 0.8894397620228062,
+      "mean_ms": 140.93935474889074
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "seed": 21,
+      "solver": "rk4",
+      "step": 3000,
+      "correct": 1791,
+      "accuracy": 0.8879524045612296,
+      "mean_ms": 141.59777189590827
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "seed": 21,
+      "solver": "discrete",
+      "step": 3000,
+      "correct": 1791,
+      "accuracy": 0.8879524045612296,
+      "mean_ms": 140.6845680038753
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "seed": 42,
+      "solver": "rk4",
+      "step": 2250,
+      "correct": 1784,
+      "accuracy": 0.8844819038175508,
+      "mean_ms": 141.38864131076895
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "seed": 42,
+      "solver": "discrete",
+      "step": 2250,
+      "correct": 1783,
+      "accuracy": 0.8839861179970253,
+      "mean_ms": 141.10423417102044
+    }
+  ],
+  "paired": [
+    {
+      "host": "48",
+      "trained": "rk4",
+      "seed": 13,
+      "gained": 5,
+      "lost": 6,
+      "flips": 13,
+      "net": -1,
+      "delta": -0.0004957858205255329
+    },
+    {
+      "host": "48",
+      "trained": "rk4",
+      "seed": 21,
+      "gained": 2,
+      "lost": 3,
+      "flips": 6,
+      "net": -1,
+      "delta": -0.0004957858205255329
+    },
+    {
+      "host": "48",
+      "trained": "rk4",
+      "seed": 42,
+      "gained": 5,
+      "lost": 2,
+      "flips": 8,
+      "net": 3,
+      "delta": 0.001487357461576599
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "seed": 13,
+      "gained": 0,
+      "lost": 3,
+      "flips": 4,
+      "net": -3,
+      "delta": -0.001487357461576599
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "seed": 21,
+      "gained": 2,
+      "lost": 2,
+      "flips": 7,
+      "net": 0,
+      "delta": 0.0
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "seed": 42,
+      "gained": 4,
+      "lost": 2,
+      "flips": 7,
+      "net": 2,
+      "delta": 0.0009915716410510659
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "seed": 13,
+      "gained": 0,
+      "lost": 1,
+      "flips": 1,
+      "net": -1,
+      "delta": -0.0004957858205255329
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "seed": 21,
+      "gained": 4,
+      "lost": 4,
+      "flips": 11,
+      "net": 0,
+      "delta": 0.0
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "seed": 42,
+      "gained": 5,
+      "lost": 4,
+      "flips": 10,
+      "net": 1,
+      "delta": 0.0004957858205255329
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "seed": 13,
+      "gained": 1,
+      "lost": 2,
+      "flips": 4,
+      "net": -1,
+      "delta": -0.0004957858205255329
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "seed": 21,
+      "gained": 2,
+      "lost": 2,
+      "flips": 5,
+      "net": 0,
+      "delta": 0.0
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "seed": 42,
+      "gained": 5,
+      "lost": 4,
+      "flips": 10,
+      "net": 1,
+      "delta": 0.0004957858205255329
+    }
+  ],
+  "history": [
+    {
+      "host": "48",
+      "trained": "rk4",
+      "seed": 13,
+      "flips": 0,
+      "net": 0
+    },
+    {
+      "host": "48",
+      "trained": "rk4",
+      "seed": 21,
+      "flips": 0,
+      "net": 0
+    },
+    {
+      "host": "48",
+      "trained": "rk4",
+      "seed": 42,
+      "flips": 0,
+      "net": 0
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "seed": 13,
+      "flips": 0,
+      "net": 0
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "seed": 21,
+      "flips": 0,
+      "net": 0
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "seed": 42,
+      "flips": 0,
+      "net": 0
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "seed": 13,
+      "flips": 0,
+      "net": 0
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "seed": 21,
+      "flips": 0,
+      "net": 0
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "seed": 42,
+      "flips": 0,
+      "net": 0
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "seed": 13,
+      "flips": 0,
+      "net": 0
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "seed": 21,
+      "flips": 0,
+      "net": 0
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "seed": 42,
+      "flips": 0,
+      "net": 0
+    }
+  ],
+  "cells": [
+    {
+      "host": "48",
+      "trained": "rk4",
+      "solver": "rk4",
+      "accuracy": 0.8917534291852587,
+      "correct": 5396,
+      "responses": 6051
+    },
+    {
+      "host": "48",
+      "trained": "rk4",
+      "solver": "discrete",
+      "accuracy": 0.8915881672450835,
+      "correct": 5395,
+      "responses": 6051
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "solver": "rk4",
+      "accuracy": 0.8879524045612296,
+      "correct": 5373,
+      "responses": 6051
+    },
+    {
+      "host": "48",
+      "trained": "discrete",
+      "solver": "discrete",
+      "accuracy": 0.8881176665014048,
+      "correct": 5374,
+      "responses": 6051
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "solver": "rk4",
+      "accuracy": 0.8915881672450835,
+      "correct": 5395,
+      "responses": 6051
+    },
+    {
+      "host": "56",
+      "trained": "rk4",
+      "solver": "discrete",
+      "accuracy": 0.8915881672450835,
+      "correct": 5395,
+      "responses": 6051
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "solver": "rk4",
+      "accuracy": 0.8871260948603537,
+      "correct": 5368,
+      "responses": 6051
+    },
+    {
+      "host": "56",
+      "trained": "discrete",
+      "solver": "discrete",
+      "accuracy": 0.8871260948603537,
+      "correct": 5368,
+      "responses": 6051
+    }
+  ],
+  "contrasts": [
+    {
+      "host": "48",
+      "contrast": "rk4",
+      "delta": 0.0001652619401751775,
+      "low": -0.0013253810470510272,
+      "high": 0.0016633399866932805
+    },
+    {
+      "host": "48",
+      "contrast": "discrete",
+      "delta": -0.00016526194017517764,
+      "low": -0.001485902508920459,
+      "high": 0.001013184063889869
+    },
+    {
+      "host": "48",
+      "contrast": "interaction",
+      "delta": 0.0003305238803503556,
+      "low": -0.0016204829039053639,
+      "high": 0.0023194168323392977
+    },
+    {
+      "host": "48",
+      "contrast": "train_rk4",
+      "delta": 0.003801024624029085,
+      "low": -0.0035515282578292033,
+      "high": 0.010779582874303912
+    },
+    {
+      "host": "48",
+      "contrast": "train_discrete",
+      "delta": 0.00347050074367873,
+      "low": -0.0038969577382915324,
+      "high": 0.010489940071790596
+    },
+    {
+      "host": "56",
+      "contrast": "rk4",
+      "delta": 8.256492498451833e-20,
+      "low": -0.0013488450514247176,
+      "high": 0.0013550480113142939
+    },
+    {
+      "host": "56",
+      "contrast": "discrete",
+      "delta": -1.1008656664602444e-19,
+      "low": -0.0013155893301567375,
+      "high": 0.0013188425586730034
+    },
+    {
+      "host": "56",
+      "contrast": "interaction",
+      "delta": 5.504328332301222e-20,
+      "low": -0.001955058113272484,
+      "high": 0.0019608565075514735
+    },
+    {
+      "host": "56",
+      "contrast": "train_rk4",
+      "delta": 0.004462072384729796,
+      "low": -0.0029910269192422734,
+      "high": 0.011517740640369365
+    },
+    {
+      "host": "56",
+      "contrast": "train_discrete",
+      "delta": 0.004462072384729796,
+      "low": -0.002858590269857544,
+      "high": 0.01136939415319278
+    }
+  ]
+}

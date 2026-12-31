@@ -1,0 +1,7 @@
+# Paired text controls on the RTX 5090
+
+Run python3 -I -B analyze.py with NumPy. All study labels and sealed journal hashes appear in design.json. Each arm code gives the fitting rule first and the inference rule second. Letters r, d and i denote RK4, Discrete and instantaneous scoring. The original prompts in crossover supply the reference for expanded. Each arm uses its own baseline. Losses and corrections use the original answers, whereas retention conditions on initial success for both arms within a seed. Positive differences favour the left arm.
+
+The two original changes were tested separately. For expanded, each of two notes was inserted in either of two positions, and two additional rule sets were applied separately to the 930 eligible items. The rules did not use the labels. Meaning preservation was not independently rated. inputs.py is provided as a record of the transformations. Prompts and source images are represented by hashes or identifiers.
+
+For strict.csv, restrict to the eligible items answered correctly by both arms at all three seeds before any change. Count items answered correctly at all seeds under every change in the study. The exclusion uses the same three map skills identified on the RTX 4090. Draw 568 image or original-stem components with replacement 10,000 times with seed 728. Intervals are marginal and conditional on the fitted models. This follow-up reuses questions and does not supply independent training replicates.

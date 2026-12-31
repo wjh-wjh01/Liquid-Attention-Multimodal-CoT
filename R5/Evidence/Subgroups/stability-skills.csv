@@ -1,0 +1,262 @@
+﻿left,right,skill,n,net_13,net_21,net_42,net,profile,gap_pp,holm_pair,holm_all,in_85
+rk4,discrete,Analyze data to compare properties of planets,36,3,3,7,13,higher_all,12.037037037037036,1.0,1.0,0
+rk4,discrete,Angiosperm and conifer life cycles,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,"Animal adaptations: beaks, mouths, and necks",35,2,-1,-1,0,mixed,0.0,1.0,1.0,1
+rk4,discrete,Animal adaptations: feet and limbs,33,0,0,1,1,higher_tied,1.0101010101010102,1.0,1.0,1
+rk4,discrete,Animal adaptations: skins and body coverings,30,1,0,0,1,higher_tied,1.1111111111111112,1.0,1.0,1
+rk4,discrete,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Choose the sensory details that match the picture,3,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Cities of the Northeast,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Cities of the Southeast,3,0,-1,0,-1,lower_tied,-11.11111111111111,1.0,1.0,1
+rk4,discrete,Classify elementary substances and compounds using models,21,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Classify matter as solid or liquid,6,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,"Classify matter as solid, liquid, or gas",14,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,"Classify rocks as igneous, sedimentary, or metamorphic",5,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Classify symbiotic relationships,5,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Compare ages of fossils in a rock sequence,10,-1,1,0,0,mixed,0.0,1.0,1.0,1
+rk4,discrete,Compare concentrations of solutions,45,2,-1,2,3,mixed,2.2222222222222223,1.0,1.0,1
+rk4,discrete,Compare fossils to modern organisms,11,0,1,1,2,higher_tied,6.0606060606060606,1.0,1.0,1
+rk4,discrete,Compare magnitudes of magnetic forces,78,6,8,-1,13,mixed,5.555555555555555,0.224609375,0.669921875,1
+rk4,discrete,Compare properties of objects,84,7,0,1,8,higher_tied,3.1746031746031744,1.0,1.0,1
+rk4,discrete,Compare strengths of magnetic forces,42,4,-2,0,2,mixed,1.5873015873015872,1.0,1.0,1
+rk4,discrete,Compare thermal energy transfers,22,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Describe and construct conifer life cycles,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Describe and construct flowering plant life cycles,3,1,-1,-1,-1,mixed,-11.11111111111111,1.0,1.0,1
+rk4,discrete,Describe and graph water on Earth,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Describe ecosystems,49,0,-2,-3,-5,lower_tied,-3.401360544217687,1.0,1.0,1
+rk4,discrete,"Describe populations, communities, and ecosystems",4,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Describe tectonic plate boundaries around the world,3,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Describe the effects of gene mutations on organisms,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,"Describe, classify, and compare kingdoms",19,-1,-1,2,0,mixed,0.0,1.0,1.0,1
+rk4,discrete,Determine the meaning of domain-specific words with pictures,9,0,-2,-1,-3,lower_tied,-11.11111111111111,1.0,1.0,1
+rk4,discrete,Diffusion across membranes,9,-3,2,7,6,mixed,22.22222222222222,1.0,1.0,1
+rk4,discrete,Evaluate tests of engineering-design solutions,55,-2,-2,4,0,mixed,0.0,1.0,1.0,1
+rk4,discrete,Find evidence of changes to Earth's surface,4,0,-1,0,-1,lower_tied,-8.333333333333334,1.0,1.0,1
+rk4,discrete,Identify and compare air masses,5,-2,0,0,-2,lower_tied,-13.333333333333334,1.0,1.0,1
+rk4,discrete,Identify and select countries of Oceania,51,-1,2,0,1,mixed,0.6535947712418301,1.0,1.0,1
+rk4,discrete,Identify and select countries of the Caribbean,45,1,3,7,11,higher_all,8.148148148148149,0.4453125,1.0,0
+rk4,discrete,"Identify and sort solids, liquids, and gases",8,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",11,-1,0,3,2,mixed,6.0606060606060606,1.0,1.0,1
+rk4,discrete,Identify common and scientific names,14,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify control and experimental groups,7,-1,0,0,-1,lower_tied,-4.761904761904762,1.0,1.0,1
+rk4,discrete,Identify directions of forces,9,0,1,0,1,higher_tied,3.7037037037037037,1.0,1.0,1
+rk4,discrete,Identify elementary substances and compounds using models,14,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify how particle motion affects temperature and pressure,41,-3,-2,2,-3,mixed,-2.4390243902439024,1.0,1.0,1
+rk4,discrete,Identify independent and dependent variables,7,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify magnets that attract or repel,52,-3,0,2,-1,mixed,-0.6410256410256411,1.0,1.0,1
+rk4,discrete,"Identify mammals, birds, fish, reptiles, and amphibians",60,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify materials in objects,10,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify multiple materials in objects,16,1,0,1,2,higher_tied,4.166666666666667,1.0,1.0,1
+rk4,discrete,Identify oceans and continents,37,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify properties of an object,33,-2,0,-8,-10,lower_tied,-10.1010101010101,1.0,1.0,1
+rk4,discrete,Identify pushes and pulls,8,0,1,1,2,higher_tied,8.333333333333334,1.0,1.0,1
+rk4,discrete,Identify rocks and minerals,23,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify roles in food chains,6,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify state capitals of the Midwest,64,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify state capitals of the Northeast,59,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify state capitals of the Southeast,68,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify state capitals of the West,64,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify states of the Midwest,7,-1,0,1,0,mixed,0.0,1.0,1.0,1
+rk4,discrete,Identify states of the Northeast,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify states of the Southeast,3,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify the 50 state capitals,57,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Identify the 50 states,6,1,0,-1,0,mixed,0.0,1.0,1.0,1
+rk4,discrete,Identify the Thirteen Colonies,74,0,-2,0,-2,lower_tied,-0.9009009009009009,1.0,1.0,1
+rk4,discrete,Identify the experimental question,59,1,-1,0,0,mixed,0.0,1.0,1.0,1
+rk4,discrete,Interpret food webs,6,0,0,-1,-1,lower_tied,-5.555555555555555,1.0,1.0,1
+rk4,discrete,Interpret food webs I,9,-1,0,-1,-2,lower_tied,-7.407407407407407,1.0,1.0,1
+rk4,discrete,Interpret food webs II,17,0,-1,-1,-2,lower_tied,-3.9215686274509802,1.0,1.0,1
+rk4,discrete,Major U.S. cities,5,0,1,0,1,higher_tied,6.666666666666667,1.0,1.0,1
+rk4,discrete,Match chemical formulas to ball-and-stick models,4,0,0,1,1,higher_tied,8.333333333333334,1.0,1.0,1
+rk4,discrete,Mesopotamian empires,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Moss and fern life cycles,4,1,-1,0,0,mixed,0.0,1.0,1.0,1
+rk4,discrete,Oceans and continents,51,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Origins of scientific names,4,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Read a map: cardinal directions,57,-2,3,-4,-3,mixed,-1.7543859649122806,1.0,1.0,1
+rk4,discrete,Read and understand informational passages,5,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Read graphic organizers,9,-1,2,0,1,mixed,3.7037037037037037,1.0,1.0,1
+rk4,discrete,Read passages about animals,7,0,1,0,1,higher_tied,4.761904761904762,1.0,1.0,1
+rk4,discrete,State and local government,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,The Mongol Empire,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Trade and specialization,71,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Use Punnett squares to calculate probabilities of offspring types,18,0,-1,2,1,mixed,1.8518518518518519,1.0,1.0,1
+rk4,discrete,Use Punnett squares to calculate ratios of offspring types,17,-4,-2,1,-5,mixed,-9.803921568627452,1.0,1.0,1
+rk4,discrete,Use a letter-number grid,6,0,0,-2,-2,lower_tied,-11.11111111111111,1.0,1.0,1
+rk4,discrete,Use climate data to make predictions,25,1,0,-2,-1,mixed,-1.3333333333333333,1.0,1.0,1
+rk4,discrete,Use lines of latitude and longitude,11,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,discrete,Use scientific names to classify organisms,60,-1,-1,0,-2,lower_tied,-1.1111111111111112,1.0,1.0,1
+rk4,discrete,Weather and climate around the world,27,0,0,1,1,higher_tied,1.2345679012345678,1.0,1.0,1
+rk4,mcout_multi,Analyze data to compare properties of planets,36,4,4,1,9,higher_all,8.333333333333334,1.0,1.0,0
+rk4,mcout_multi,Angiosperm and conifer life cycles,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,"Animal adaptations: beaks, mouths, and necks",35,0,-1,1,0,mixed,0.0,1.0,1.0,1
+rk4,mcout_multi,Animal adaptations: feet and limbs,33,0,0,1,1,higher_tied,1.0101010101010102,1.0,1.0,1
+rk4,mcout_multi,Animal adaptations: skins and body coverings,30,-1,1,0,0,mixed,0.0,1.0,1.0,1
+rk4,mcout_multi,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Choose the sensory details that match the picture,3,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Cities of the Northeast,2,-1,0,0,-1,lower_tied,-16.666666666666668,1.0,1.0,1
+rk4,mcout_multi,Cities of the Southeast,3,0,-1,-1,-2,lower_tied,-22.22222222222222,1.0,1.0,1
+rk4,mcout_multi,Classify elementary substances and compounds using models,21,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Classify matter as solid or liquid,6,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,"Classify matter as solid, liquid, or gas",14,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",5,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Classify symbiotic relationships,5,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Compare ages of fossils in a rock sequence,10,0,-1,0,-1,lower_tied,-3.3333333333333335,1.0,1.0,1
+rk4,mcout_multi,Compare concentrations of solutions,45,5,-2,4,7,mixed,5.185185185185185,1.0,1.0,1
+rk4,mcout_multi,Compare fossils to modern organisms,11,0,1,1,2,higher_tied,6.0606060606060606,1.0,1.0,1
+rk4,mcout_multi,Compare magnitudes of magnetic forces,78,31,2,25,58,higher_all,24.786324786324787,1.7136335372924805e-06,5.140900611877441e-06,1
+rk4,mcout_multi,Compare properties of objects,84,-9,-1,-4,-14,lower_all,-5.555555555555555,1.0,1.0,1
+rk4,mcout_multi,Compare strengths of magnetic forces,42,1,-2,4,3,mixed,2.380952380952381,1.0,1.0,1
+rk4,mcout_multi,Compare thermal energy transfers,22,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Describe and construct conifer life cycles,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Describe and construct flowering plant life cycles,3,0,-2,0,-2,lower_tied,-22.22222222222222,1.0,1.0,1
+rk4,mcout_multi,Describe and graph water on Earth,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Describe ecosystems,49,-2,1,-3,-4,mixed,-2.7210884353741496,1.0,1.0,1
+rk4,mcout_multi,"Describe populations, communities, and ecosystems",4,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Describe tectonic plate boundaries around the world,3,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Describe the effects of gene mutations on organisms,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,"Describe, classify, and compare kingdoms",19,-1,-1,0,-2,lower_tied,-3.508771929824561,1.0,1.0,1
+rk4,mcout_multi,Determine the meaning of domain-specific words with pictures,9,0,-3,0,-3,lower_tied,-11.11111111111111,1.0,1.0,1
+rk4,mcout_multi,Diffusion across membranes,9,-1,1,2,2,mixed,7.407407407407407,1.0,1.0,1
+rk4,mcout_multi,Evaluate tests of engineering-design solutions,55,1,-2,-2,-3,mixed,-1.8181818181818181,1.0,1.0,1
+rk4,mcout_multi,Find evidence of changes to Earth's surface,4,0,-1,0,-1,lower_tied,-8.333333333333334,1.0,1.0,1
+rk4,mcout_multi,Identify and compare air masses,5,-1,0,0,-1,lower_tied,-6.666666666666667,1.0,1.0,1
+rk4,mcout_multi,Identify and select countries of Oceania,51,-1,0,0,-1,lower_tied,-0.6535947712418301,1.0,1.0,1
+rk4,mcout_multi,Identify and select countries of the Caribbean,45,0,-1,2,1,mixed,0.7407407407407407,1.0,1.0,0
+rk4,mcout_multi,"Identify and sort solids, liquids, and gases",8,0,0,1,1,higher_tied,4.166666666666667,1.0,1.0,1
+rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",11,3,2,2,7,higher_all,21.21212121212121,1.0,1.0,1
+rk4,mcout_multi,Identify common and scientific names,14,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify control and experimental groups,7,-1,0,0,-1,lower_tied,-4.761904761904762,1.0,1.0,1
+rk4,mcout_multi,Identify directions of forces,9,0,1,1,2,higher_tied,7.407407407407407,1.0,1.0,1
+rk4,mcout_multi,Identify elementary substances and compounds using models,14,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify how particle motion affects temperature and pressure,41,-3,-2,0,-5,lower_tied,-4.065040650406504,1.0,1.0,1
+rk4,mcout_multi,Identify independent and dependent variables,7,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify magnets that attract or repel,52,-11,0,1,-10,mixed,-6.410256410256411,1.0,1.0,1
+rk4,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",60,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify materials in objects,10,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify multiple materials in objects,16,-1,1,1,1,mixed,2.0833333333333335,1.0,1.0,1
+rk4,mcout_multi,Identify oceans and continents,37,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify properties of an object,33,-5,6,-5,-4,mixed,-4.040404040404041,1.0,1.0,1
+rk4,mcout_multi,Identify pushes and pulls,8,1,-1,0,0,mixed,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify rocks and minerals,23,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify roles in food chains,6,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify state capitals of the Midwest,64,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify state capitals of the Northeast,59,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify state capitals of the Southeast,68,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify state capitals of the West,64,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify states of the Midwest,7,0,-1,-1,-2,lower_tied,-9.523809523809524,1.0,1.0,1
+rk4,mcout_multi,Identify states of the Northeast,2,0,1,0,1,higher_tied,16.666666666666668,1.0,1.0,1
+rk4,mcout_multi,Identify states of the Southeast,3,-1,0,-2,-3,lower_tied,-33.333333333333336,1.0,1.0,1
+rk4,mcout_multi,Identify the 50 state capitals,57,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify the 50 states,6,0,1,-1,0,mixed,0.0,1.0,1.0,1
+rk4,mcout_multi,Identify the Thirteen Colonies,74,0,-2,-1,-3,lower_tied,-1.3513513513513513,1.0,1.0,1
+rk4,mcout_multi,Identify the experimental question,59,1,-1,0,0,mixed,0.0,1.0,1.0,1
+rk4,mcout_multi,Interpret food webs,6,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Interpret food webs I,9,-1,1,-1,-1,mixed,-3.7037037037037037,1.0,1.0,1
+rk4,mcout_multi,Interpret food webs II,17,4,6,2,12,higher_all,23.529411764705884,1.0,1.0,1
+rk4,mcout_multi,Major U.S. cities,5,0,-1,0,-1,lower_tied,-6.666666666666667,1.0,1.0,1
+rk4,mcout_multi,Match chemical formulas to ball-and-stick models,4,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Mesopotamian empires,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Moss and fern life cycles,4,1,-1,0,0,mixed,0.0,1.0,1.0,1
+rk4,mcout_multi,Oceans and continents,51,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Origins of scientific names,4,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Read a map: cardinal directions,57,-4,2,-3,-5,mixed,-2.9239766081871346,1.0,1.0,1
+rk4,mcout_multi,Read and understand informational passages,5,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Read graphic organizers,9,-1,-1,1,-1,mixed,-3.7037037037037037,1.0,1.0,1
+rk4,mcout_multi,Read passages about animals,7,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,State and local government,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,The Mongol Empire,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Trade and specialization,71,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,18,2,3,4,9,higher_all,16.666666666666668,1.0,1.0,1
+rk4,mcout_multi,Use Punnett squares to calculate ratios of offspring types,17,-2,-1,-1,-4,lower_all,-7.8431372549019605,1.0,1.0,1
+rk4,mcout_multi,Use a letter-number grid,6,1,0,-2,-1,mixed,-5.555555555555555,1.0,1.0,1
+rk4,mcout_multi,Use climate data to make predictions,25,2,1,-3,0,mixed,0.0,1.0,1.0,1
+rk4,mcout_multi,Use lines of latitude and longitude,11,0,0,0,0,all_tied,0.0,1.0,1.0,1
+rk4,mcout_multi,Use scientific names to classify organisms,60,-1,-1,0,-2,lower_tied,-1.1111111111111112,1.0,1.0,1
+rk4,mcout_multi,Weather and climate around the world,27,0,1,2,3,higher_tied,3.7037037037037037,1.0,1.0,1
+discrete,mcout_multi,Analyze data to compare properties of planets,36,1,1,-6,-4,mixed,-3.7037037037037037,1.0,1.0,0
+discrete,mcout_multi,Angiosperm and conifer life cycles,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,"Animal adaptations: beaks, mouths, and necks",35,-2,0,2,0,mixed,0.0,1.0,1.0,1
+discrete,mcout_multi,Animal adaptations: feet and limbs,33,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Animal adaptations: skins and body coverings,30,-2,1,0,-1,mixed,-1.1111111111111112,1.0,1.0,1
+discrete,mcout_multi,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Choose the sensory details that match the picture,3,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Cities of the Northeast,2,-1,0,0,-1,lower_tied,-16.666666666666668,1.0,1.0,1
+discrete,mcout_multi,Cities of the Southeast,3,0,0,-1,-1,lower_tied,-11.11111111111111,1.0,1.0,1
+discrete,mcout_multi,Classify elementary substances and compounds using models,21,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Classify matter as solid or liquid,6,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,"Classify matter as solid, liquid, or gas",14,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",5,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Classify symbiotic relationships,5,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Compare ages of fossils in a rock sequence,10,1,-2,0,-1,mixed,-3.3333333333333335,1.0,1.0,1
+discrete,mcout_multi,Compare concentrations of solutions,45,3,-1,2,4,mixed,2.962962962962963,1.0,1.0,1
+discrete,mcout_multi,Compare fossils to modern organisms,11,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Compare magnitudes of magnetic forces,78,25,-6,26,45,mixed,19.23076923076923,0.0005894899368286133,0.0017633438110351562,1
+discrete,mcout_multi,Compare properties of objects,84,-16,-1,-5,-22,lower_all,-8.73015873015873,1.0,1.0,1
+discrete,mcout_multi,Compare strengths of magnetic forces,42,-3,0,4,1,mixed,0.7936507936507936,1.0,1.0,1
+discrete,mcout_multi,Compare thermal energy transfers,22,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Describe and construct conifer life cycles,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Describe and construct flowering plant life cycles,3,-1,-1,1,-1,mixed,-11.11111111111111,1.0,1.0,1
+discrete,mcout_multi,Describe and graph water on Earth,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Describe ecosystems,49,-2,3,0,1,mixed,0.6802721088435374,1.0,1.0,1
+discrete,mcout_multi,"Describe populations, communities, and ecosystems",4,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Describe tectonic plate boundaries around the world,3,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Describe the effects of gene mutations on organisms,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,"Describe, classify, and compare kingdoms",19,0,0,-2,-2,lower_tied,-3.508771929824561,1.0,1.0,1
+discrete,mcout_multi,Determine the meaning of domain-specific words with pictures,9,0,-1,1,0,mixed,0.0,1.0,1.0,1
+discrete,mcout_multi,Diffusion across membranes,9,2,-1,-5,-4,mixed,-14.814814814814815,1.0,1.0,1
+discrete,mcout_multi,Evaluate tests of engineering-design solutions,55,3,0,-6,-3,mixed,-1.8181818181818181,1.0,1.0,1
+discrete,mcout_multi,Find evidence of changes to Earth's surface,4,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify and compare air masses,5,1,0,0,1,higher_tied,6.666666666666667,1.0,1.0,1
+discrete,mcout_multi,Identify and select countries of Oceania,51,0,-2,0,-2,lower_tied,-1.3071895424836601,1.0,1.0,1
+discrete,mcout_multi,Identify and select countries of the Caribbean,45,-1,-4,-5,-10,lower_all,-7.407407407407407,0.4453125,1.0,0
+discrete,mcout_multi,"Identify and sort solids, liquids, and gases",8,0,0,1,1,higher_tied,4.166666666666667,1.0,1.0,1
+discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",11,4,2,-1,5,mixed,15.151515151515152,1.0,1.0,1
+discrete,mcout_multi,Identify common and scientific names,14,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify control and experimental groups,7,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify directions of forces,9,0,0,1,1,higher_tied,3.7037037037037037,1.0,1.0,1
+discrete,mcout_multi,Identify elementary substances and compounds using models,14,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify how particle motion affects temperature and pressure,41,0,0,-2,-2,lower_tied,-1.6260162601626016,1.0,1.0,1
+discrete,mcout_multi,Identify independent and dependent variables,7,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify magnets that attract or repel,52,-8,0,-1,-9,lower_tied,-5.769230769230769,1.0,1.0,1
+discrete,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",60,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify materials in objects,10,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify multiple materials in objects,16,-2,1,0,-1,mixed,-2.0833333333333335,1.0,1.0,1
+discrete,mcout_multi,Identify oceans and continents,37,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify properties of an object,33,-3,6,3,6,mixed,6.0606060606060606,1.0,1.0,1
+discrete,mcout_multi,Identify pushes and pulls,8,1,-2,-1,-2,mixed,-8.333333333333334,1.0,1.0,1
+discrete,mcout_multi,Identify rocks and minerals,23,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify roles in food chains,6,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify state capitals of the Midwest,64,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify state capitals of the Northeast,59,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify state capitals of the Southeast,68,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify state capitals of the West,64,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify states of the Midwest,7,1,-1,-2,-2,mixed,-9.523809523809524,1.0,1.0,1
+discrete,mcout_multi,Identify states of the Northeast,2,0,1,0,1,higher_tied,16.666666666666668,1.0,1.0,1
+discrete,mcout_multi,Identify states of the Southeast,3,-1,0,-2,-3,lower_tied,-33.333333333333336,1.0,1.0,1
+discrete,mcout_multi,Identify the 50 state capitals,57,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify the 50 states,6,-1,1,0,0,mixed,0.0,1.0,1.0,1
+discrete,mcout_multi,Identify the Thirteen Colonies,74,0,0,-1,-1,lower_tied,-0.45045045045045046,1.0,1.0,1
+discrete,mcout_multi,Identify the experimental question,59,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Interpret food webs,6,0,0,1,1,higher_tied,5.555555555555555,1.0,1.0,1
+discrete,mcout_multi,Interpret food webs I,9,0,1,0,1,higher_tied,3.7037037037037037,1.0,1.0,1
+discrete,mcout_multi,Interpret food webs II,17,4,7,3,14,higher_all,27.45098039215686,1.0,1.0,1
+discrete,mcout_multi,Major U.S. cities,5,0,-2,0,-2,lower_tied,-13.333333333333334,1.0,1.0,1
+discrete,mcout_multi,Match chemical formulas to ball-and-stick models,4,0,0,-1,-1,lower_tied,-8.333333333333334,1.0,1.0,1
+discrete,mcout_multi,Mesopotamian empires,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Moss and fern life cycles,4,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Oceans and continents,51,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Origins of scientific names,4,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Read a map: cardinal directions,57,-2,-1,1,-2,mixed,-1.1695906432748537,1.0,1.0,1
+discrete,mcout_multi,Read and understand informational passages,5,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Read graphic organizers,9,0,-3,1,-2,mixed,-7.407407407407407,1.0,1.0,1
+discrete,mcout_multi,Read passages about animals,7,0,-1,0,-1,lower_tied,-4.761904761904762,1.0,1.0,1
+discrete,mcout_multi,State and local government,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,The Mongol Empire,2,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Trade and specialization,71,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,18,2,4,2,8,higher_all,14.814814814814815,1.0,1.0,1
+discrete,mcout_multi,Use Punnett squares to calculate ratios of offspring types,17,2,1,-2,1,mixed,1.9607843137254901,1.0,1.0,1
+discrete,mcout_multi,Use a letter-number grid,6,1,0,0,1,higher_tied,5.555555555555555,1.0,1.0,1
+discrete,mcout_multi,Use climate data to make predictions,25,1,1,-1,1,mixed,1.3333333333333333,1.0,1.0,1
+discrete,mcout_multi,Use lines of latitude and longitude,11,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Use scientific names to classify organisms,60,0,0,0,0,all_tied,0.0,1.0,1.0,1
+discrete,mcout_multi,Weather and climate around the world,27,0,1,1,2,higher_tied,2.4691358024691357,1.0,1.0,1

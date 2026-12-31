@@ -1,0 +1,53 @@
+{
+  "jobs": [
+    "crossover",
+    "expanded",
+    "instant"
+  ],
+  "models": {
+    "rk4-13": {
+      "step": 2750,
+      "weights": "54e6a5f3236728fa25c34910793d67e5b26bc247720cf5fa1add93bce514425c"
+    },
+    "discrete-13": {
+      "step": 2750,
+      "weights": "e0072fffc43e886e735d8d79758effc00e6c84168075be5a3b05927eaaafd310"
+    },
+    "rk4-21": {
+      "step": 2250,
+      "weights": "97eb67fd6d598d0197ea0eca5d595018f0b2c1c63389d310e9c05fa650b0c71d"
+    },
+    "discrete-21": {
+      "step": 3000,
+      "weights": "45dccc0a870b6f1fdf10beb8b436943dfd03b05ec0fe40fd263ecb81d5fc3895"
+    },
+    "rk4-42": {
+      "step": 2500,
+      "weights": "0ab950d2c775ce5942a1ddb5cf77fc9baa68677a45ff9c943aa4d14ffbd8e666"
+    },
+    "discrete-42": {
+      "step": 2250,
+      "weights": "d2fa6c787b14bcceba85fc627902f6c91cb506d0213f78c1329cff5ab475ca8d"
+    },
+    "instant-13": {
+      "weights": "d3e2888819015e702cfedab29b721c1dac08201c881c7ad1e2855e2a66c456a3",
+      "step": 3000
+    },
+    "instant-21": {
+      "weights": "00d13b3d197681b4a07841e4d69fb7b050479f4c45b97de72bc96f18a8b05cf1",
+      "step": 3000
+    },
+    "instant-42": {
+      "weights": "eea673b1ed0880f641c387b933541d974341bd47a3cd34ceaff0910d43e6bf92",
+      "step": 2750
+    }
+  },
+  "protocol": "8c90b97e2b776faef57a3e7577cafdde0b008266bbebd63697be378abb791b6f",
+  "inputs": "b8f9c3b17a2a0eee2d33a61fcb9791c8e3d2da0ba27160624cd09353e2124a8c",
+  "stems": "4e7ba66a042acfe916650b146243e69fa3cf5001a2ca112dd6ea53835e6f11c4",
+  "journals": {
+    "crossover": "95524a06dbe49ef1ddb56023d710e1fdd6bbc1885a12ac414f4cba21d90ae65f",
+    "expanded": "341666f899ce2c245173d42c267f033cdef0fe3f580b2215a549ba3f82ba4e37",
+    "instant": "a5069fb4040e06b0bbc2565d8dc1caa9eb28fca31d7ee15a327a918ba88967d3"
+  }
+}

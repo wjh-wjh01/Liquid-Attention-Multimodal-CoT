@@ -1,0 +1,181 @@
+{
+  "archives": {
+    "23": "db3cbfbb5a748ccfcb60b4e376ae578f8034327c6ee58959192385b21802d51b",
+    "48": "96cd7adc0a78903e54aa5d75b0f468cb9ae5ee0263b3ba8513bbc6a5ede7e5d9",
+    "56": "a1466c5217918bf17c8c4a05c3bdc9f0c733f885ef34c47c110f61a9592f0a2d"
+  },
+  "summary": {
+    "pp": 3.437448355643695,
+    "low": 2.5252206568460984,
+    "high": 4.36157548869824,
+    "pairs": [
+      {
+        "seed": 13,
+        "carry": 1798,
+        "reset": 1719,
+        "win": 146,
+        "loss": 67,
+        "changed": 238,
+        "net": 79
+      },
+      {
+        "seed": 21,
+        "carry": 1807,
+        "reset": 1729,
+        "win": 137,
+        "loss": 59,
+        "changed": 220,
+        "net": 78
+      },
+      {
+        "seed": 42,
+        "carry": 1797,
+        "reset": 1746,
+        "win": 115,
+        "loss": 64,
+        "changed": 199,
+        "net": 51
+      }
+    ],
+    "selected": {
+      "13-carry": 2750,
+      "13-reset": 3000,
+      "21-carry": 2750,
+      "21-reset": 3000,
+      "42-carry": 2500,
+      "42-reset": 2750
+    },
+    "draws": 10000,
+    "groups": 1799
+  },
+  "checks": {
+    "42-carry": {
+      "seed": 42,
+      "arm": "carry",
+      "initial": "2b0964435c131b5b41c3f142c97f8b6927a34564df7fe980b335d3b33df34007",
+      "weights": "83b7af66c431285e623bf4ed9c47ad848b535aefddb2e334dcf9d4820b307e9a",
+      "protocol": "22fc27721177da929a4bfc196cf1145a904df47d393f9396e59c0382db2b0252",
+      "updates": "df7e1113eba53db83aae6be9ae8ae6e7f5f1efe1dd432ef06399159a27ee812d",
+      "predictions": "538b1ad961cee4b40b2ae6eafbb2f2591e5d87886f53523384d21272403645fd",
+      "dev": {
+        "2250": 0.893542757417103,
+        "2500": 0.8987783595113438,
+        "2750": 0.8976148923792903,
+        "3000": 0.89586969168121
+      },
+      "selected": 2500,
+      "runtime": 44531.76059570268,
+      "gpu": "NVIDIA GeForce RTX 5090",
+      "reload_verified": true
+    },
+    "42-reset": {
+      "seed": 42,
+      "arm": "reset",
+      "initial": "2b0964435c131b5b41c3f142c97f8b6927a34564df7fe980b335d3b33df34007",
+      "weights": "a203d064cb67d7943dc1546690019f6cbc723472ee77a0536355e4be199f8653",
+      "protocol": "22fc27721177da929a4bfc196cf1145a904df47d393f9396e59c0382db2b0252",
+      "updates": "6701592087c80d00b3562c28e6b9b0da4dc189039a8c20a6bd6b7308d9d26828",
+      "predictions": "98258c132e860c2c8f6cd7a0747e1a29cbb70fbd787974efa492dc9dcd397a39",
+      "dev": {
+        "2250": 0.8609656777196044,
+        "2500": 0.8615474112856312,
+        "2750": 0.8726003490401396,
+        "3000": 0.8656195462478184
+      },
+      "selected": 2750,
+      "runtime": 43773.611795134384,
+      "gpu": "NVIDIA GeForce RTX 5090",
+      "reload_verified": true
+    },
+    "13-carry": {
+      "seed": 13,
+      "arm": "carry",
+      "initial": "66d9d185a96f9c71f97fc6b63c74efb1bf13bc2e1e7b8449541e07a2f90ae9b6",
+      "weights": "12ebb2f823743bdaddf08f070dac343410613ea19b64d28f4e6e119c29ca97b8",
+      "protocol": "eac05e8d100cfa9c9ef879216882bed9279b8d57b5974557ea84b0ac261e59d5",
+      "updates": "44b8e0ebebb9eaab0924957924c5d2f683d65860060b81cf3e9bcb99aa2ae6ad",
+      "predictions": "f5eb9a4c93450ce34a4f0f1d13879b24889eadafa84f5f723cdc039539584983",
+      "dev": {
+        "2250": 0.8871436881908086,
+        "2500": 0.900523560209424,
+        "2750": 0.9011052937754508,
+        "3000": 0.898196625945317
+      },
+      "selected": 2750,
+      "runtime": 55341.42955762637,
+      "gpu": "NVIDIA GeForce RTX 5090",
+      "reload_verified": true
+    },
+    "13-reset": {
+      "seed": 13,
+      "arm": "reset",
+      "initial": "66d9d185a96f9c71f97fc6b63c74efb1bf13bc2e1e7b8449541e07a2f90ae9b6",
+      "weights": "8a4169d8a8dff7ab2b4116c568184799fab5d661f81318918943f33b99ad05ba",
+      "protocol": "eac05e8d100cfa9c9ef879216882bed9279b8d57b5974557ea84b0ac261e59d5",
+      "updates": "e91a37adbef43294eb2d340c8dd0d2f5ffb1d83ce0cd193fda1a4dd91be7e349",
+      "predictions": "5f5da69c288ee68e306fa4d2413f9b393a08aa76e14b6f137fd372e48899f0b1",
+      "dev": {
+        "2250": 0.8237347294938918,
+        "2500": 0.8184991273996509,
+        "2750": 0.8336242001163467,
+        "3000": 0.8382780686445608
+      },
+      "selected": 3000,
+      "runtime": 45751.196597592374,
+      "gpu": "NVIDIA GeForce RTX 5090",
+      "reload_verified": true,
+      "handoff": {
+        "checkpoint": 1490,
+        "replayed": 7,
+        "weights": "9fc47f02fe4d36f80d4fda2c6fd396347721ece6330861243c636b4aa686a4e2",
+        "optimizer": "48fdc3580844bee2d1c136f02f45606f1cd193c0e207f284e55569216c967b72",
+        "tensors_equal": true,
+        "source_driver": "580.196.07",
+        "target_driver": "595.112.07",
+        "source_protocol": "eac05e8d100cfa9c9ef879216882bed9279b8d57b5974557ea84b0ac261e59d5",
+        "target_protocol": "22fc27721177da929a4bfc196cf1145a904df47d393f9396e59c0382db2b0252",
+        "handoff_sha256": "d292aa6d45a83bec93f70be178fbfba668e481a7db19384147ea340d3f8d1a52",
+        "source_journal_sha256": "ef28ec4eb80f69300784e424a2bda9f002986f26bf0aba990b37bf762e7a86a4",
+        "retained_prefix_sha256": "af7d0195a113f631b285bf545dcb65db4d68584e96b4389a61230d61596089cb"
+      }
+    },
+    "21-reset": {
+      "seed": 21,
+      "arm": "reset",
+      "initial": "c85227f36e917129bb7b38b1822ab72b468430b7fac992f04aebd0e24f381abd",
+      "weights": "6e25259126c37dc591a88d240353da02c93dc1eb7706105efa8d3baa9775e719",
+      "protocol": "c7bfe6475227b7c6c766abfe0d25d4df9406b761966d3b768473a31779b3fcdb",
+      "updates": "f33906a5463b888f3b671877b5997dbe4863f06a823091787617bbb23a933666",
+      "predictions": "a3dddf8f8b82cebc8baf55d42e8d450fc71a5849c993a2217f0af3ab37d98ca9",
+      "dev": {
+        "2250": 0.8307155322862129,
+        "2500": 0.8406050029086678,
+        "2750": 0.8435136707388017,
+        "3000": 0.8446771378708552
+      },
+      "selected": 3000,
+      "runtime": 53123.39760930187,
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "reload_verified": true
+    },
+    "21-carry": {
+      "seed": 21,
+      "arm": "carry",
+      "initial": "c85227f36e917129bb7b38b1822ab72b468430b7fac992f04aebd0e24f381abd",
+      "weights": "eb21b462db6cc208b2019b39dc68be89f0fb7a1e2b2762d214a83c3743f23b7f",
+      "protocol": "c7bfe6475227b7c6c766abfe0d25d4df9406b761966d3b768473a31779b3fcdb",
+      "updates": "1d07ff5a9e21785157c8bf87675c1b6fe13f88122eb804b72aacebe68a3228d3",
+      "predictions": "78bb19cf5483b036454ad9e00e94928805d4a38489af86770e093c073232c98d",
+      "dev": {
+        "2250": 0.8952879581151832,
+        "2500": 0.8929610238510762,
+        "2750": 0.9028504944735312,
+        "3000": 0.8976148923792903
+      },
+      "selected": 2750,
+      "runtime": 51704.769503306525,
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "reload_verified": true
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "multimodal_latent_attn.proj.weight": [
+    2048,
+    2048
+  ],
+  "multimodal_latent_attn.proj.bias": [
+    2048
+  ],
+  "multimodal_latent_attn.attn.in_proj_weight": [
+    6144,
+    2048
+  ],
+  "multimodal_latent_attn.attn.in_proj_bias": [
+    6144
+  ],
+  "multimodal_latent_attn.attn.out_proj.weight": [
+    2048,
+    2048
+  ],
+  "multimodal_latent_attn.attn.out_proj.bias": [
+    2048
+  ],
+  "multimodal_latent_attn.norm.weight": [
+    2048
+  ],
+  "multimodal_latent_attn.norm.bias": [
+    2048
+  ],
+  "multimodal_latent_attn.proj_back.weight": [
+    2048,
+    2048
+  ],
+  "multimodal_latent_attn.proj_back.bias": [
+    2048
+  ],
+  "multimodal_latent_attn.final_norm.weight": [
+    2048
+  ],
+  "multimodal_latent_attn.final_norm.bias": [
+    2048
+  ]
+}

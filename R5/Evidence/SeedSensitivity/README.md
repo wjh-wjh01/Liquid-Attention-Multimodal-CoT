@@ -1,0 +1,18 @@
+# Seed sensitivity of the original paired ScienceQA comparison
+
+Run `python3 -I -B audit.py` here to recompute the ten CSV files and compare them byte for byte, then check summary.json against the parent results.json. The verifier uses only the Python standard library. Verify the archive checksums first. The publication workflow uses the export option only when assembling a new package.
+
+## What the rows measure
+
+Table 3 compares six validation-selected fits on the same 2,017 questions in 1,799 image groups. The unit in Table S14o F is a question paired across methods at one seed. Across the three rotations the same question occurs three times. The seed held out here was excluded from the grouping rule only. There was no new test set, cross-validation of training or checkpoint selection. The analysis was devised after inspection of the primary comparison.
+
+For each question, compare the predictions from the other two seeds within RK4 and again within Discrete. A difference in either method places that question in the variable group. Otherwise each method repeated its own answer. The methods need not agree with each other. Only then compare the held-out predictions against the reference answer. A gain means RK4 alone was correct, a loss means Discrete alone was correct, and wrong denotes a switch between two wrong answers. Net gains equal gains minus losses. The gap in percentage points is 100 times net gains divided by all pairs in that row.
+
+- item_seed.csv gives question identifiers, all three seed roles, four grouping choices, both indicators of variation, the held-out choices, reference option and outcome, skill and template match. The suffixes _a and _b denote the two other seeds. The rk4 and discrete columns give the held-out predictions. All answer indices start at zero.
+- other_two_seeds.csv reports Table S14o F and the separate fixed-solver checks. In formal_breakdown.csv the two post hoc skills are planetary properties and Caribbean countries. The remaining 113 include singletons. The template split overlaps this skill split.
+- omit_seed.csv reproduces panel G by dropping both fits for each omitted seed and retaining all questions. The first row retains the full primary comparison. The overlapping subsets do not give three new replications or justify any exclusion.
+- seed_pairs.csv gives within-method, matched and mismatched comparisons. For within-method rows the sign follows left minus right seed order and has no intrinsic direction. permutations.csv lists the six one-to-one seed mappings. They preserve both method means by construction.
+- seed_vote_patterns.csv counts gains and losses on the same question across fits. seed_vote_counts.csv groups by the absolute difference in counts of correct answers. both_constant.csv instead requires each method to repeat its selected option across all three seeds.
+- within_margins.csv gives median gaps between the two largest option log likelihoods for same-method seed pairs on each device, with both scores in each pair represented. These margins do not measure calibrated confidence.
+
+The formal rows use the original tests. The device labels 48 and 56 identify RTX 5090 and RTX 4090 technical reruns on the same weights. Both in the inference field pools the two fixed solvers within a device. Never add the primary results to these checks or add pooled and component rows. Only the original RK4 and Discrete models enter this analysis, including in later releases. Paired initial-state and ordered-draw checks cover all 9,000 matched updates. Checkpoint selection and host allocation can still differ. Neither the grouping nor the omission exercise identifies a causal effect or estimates the share of an accuracy difference due to chance.

@@ -1,0 +1,613 @@
+﻿subset,stratum,questions,skills,trials,original_net,net,rk4_only,discrete_only,seed13,seed21,seed42,rk4_correct,discrete_correct
+Ancient Egypt: the Old Kingdom,all,1,1,3,0,0,0,0,0,0,0,0,0
+Ancient Egypt: the Old Kingdom,original,0,0,0,0,0,0,0,0,0,0,0,0
+Ancient Egypt: the Old Kingdom,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Ancient Egypt: the Old Kingdom,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Ancient Egypt: the Old Kingdom,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Ancient Egypt: the Old Kingdom,no_original,1,1,3,0,0,0,0,0,0,0,0,0
+Ancient Egypt: the Old Kingdom,no_presented,1,1,3,0,0,0,0,0,0,0,0,0
+Ancient Egypt: the Old Kingdom,no_unordered,1,1,3,0,0,0,0,0,0,0,0,0
+Ancient Egypt: the Old Kingdom,neither,1,1,3,0,0,0,0,0,0,0,0,0
+Antebellum Period: slavery and politics part II,all,1,1,3,-2,0,0,0,0,0,0,0,0
+Antebellum Period: slavery and politics part II,original,0,0,0,0,0,0,0,0,0,0,0,0
+Antebellum Period: slavery and politics part II,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Antebellum Period: slavery and politics part II,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Antebellum Period: slavery and politics part II,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Antebellum Period: slavery and politics part II,no_original,1,1,3,-2,0,0,0,0,0,0,0,0
+Antebellum Period: slavery and politics part II,no_presented,1,1,3,-2,0,0,0,0,0,0,0,0
+Antebellum Period: slavery and politics part II,no_unordered,1,1,3,-2,0,0,0,0,0,0,0,0
+Antebellum Period: slavery and politics part II,neither,1,1,3,-2,0,0,0,0,0,0,0,0
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,all,1,1,3,0,0,0,0,0,0,0,3,3
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,original,0,0,0,0,0,0,0,0,0,0,0,0
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,unordered,1,1,3,0,0,0,0,0,0,0,3,3
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,familiar_stem,1,1,3,0,0,0,0,0,0,0,3,3
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,no_original,1,1,3,0,0,0,0,0,0,0,3,3
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,no_presented,1,1,3,0,0,0,0,0,0,0,3,3
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,no_unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,neither,1,1,3,0,0,0,0,0,0,0,3,3
+Choose the sensory details that match the picture,all,3,1,9,0,0,0,0,0,0,0,9,9
+Choose the sensory details that match the picture,original,0,0,0,0,0,0,0,0,0,0,0,0
+Choose the sensory details that match the picture,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Choose the sensory details that match the picture,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Choose the sensory details that match the picture,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Choose the sensory details that match the picture,no_original,3,1,9,0,0,0,0,0,0,0,9,9
+Choose the sensory details that match the picture,no_presented,3,1,9,0,0,0,0,0,0,0,9,9
+Choose the sensory details that match the picture,no_unordered,3,1,9,0,0,0,0,0,0,0,9,9
+Choose the sensory details that match the picture,neither,3,1,9,0,0,0,0,0,0,0,9,9
+Cities of the Midwest,all,1,1,3,0,0,0,0,0,0,0,0,0
+Cities of the Midwest,original,0,0,0,0,0,0,0,0,0,0,0,0
+Cities of the Midwest,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Cities of the Midwest,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Cities of the Midwest,familiar_stem,1,1,3,0,0,0,0,0,0,0,0,0
+Cities of the Midwest,no_original,1,1,3,0,0,0,0,0,0,0,0,0
+Cities of the Midwest,no_presented,1,1,3,0,0,0,0,0,0,0,0,0
+Cities of the Midwest,no_unordered,1,1,3,0,0,0,0,0,0,0,0,0
+Cities of the Midwest,neither,1,1,3,0,0,0,0,0,0,0,0,0
+Cities of the Northeast,all,2,1,6,0,0,0,0,0,0,0,0,0
+Cities of the Northeast,original,0,0,0,0,0,0,0,0,0,0,0,0
+Cities of the Northeast,presented,1,1,3,0,0,0,0,0,0,0,0,0
+Cities of the Northeast,unordered,1,1,3,0,0,0,0,0,0,0,0,0
+Cities of the Northeast,familiar_stem,2,1,6,0,0,0,0,0,0,0,0,0
+Cities of the Northeast,no_original,2,1,6,0,0,0,0,0,0,0,0,0
+Cities of the Northeast,no_presented,1,1,3,0,0,0,0,0,0,0,0,0
+Cities of the Northeast,no_unordered,1,1,3,0,0,0,0,0,0,0,0,0
+Cities of the Northeast,neither,1,1,3,0,0,0,0,0,0,0,0,0
+Cities of the Southeast,all,3,1,9,-1,1,1,0,1,0,0,2,1
+Cities of the Southeast,original,0,0,0,0,0,0,0,0,0,0,0,0
+Cities of the Southeast,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Cities of the Southeast,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Cities of the Southeast,familiar_stem,3,1,9,-1,1,1,0,1,0,0,2,1
+Cities of the Southeast,no_original,3,1,9,-1,1,1,0,1,0,0,2,1
+Cities of the Southeast,no_presented,3,1,9,-1,1,1,0,1,0,0,2,1
+Cities of the Southeast,no_unordered,3,1,9,-1,1,1,0,1,0,0,2,1
+Cities of the Southeast,neither,3,1,9,-1,1,1,0,1,0,0,2,1
+Cities of the West,all,1,1,3,0,-1,0,1,-1,0,0,1,2
+Cities of the West,original,0,0,0,0,0,0,0,0,0,0,0,0
+Cities of the West,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Cities of the West,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Cities of the West,familiar_stem,1,1,3,0,-1,0,1,-1,0,0,1,2
+Cities of the West,no_original,1,1,3,0,-1,0,1,-1,0,0,1,2
+Cities of the West,no_presented,1,1,3,0,-1,0,1,-1,0,0,1,2
+Cities of the West,no_unordered,1,1,3,0,-1,0,1,-1,0,0,1,2
+Cities of the West,neither,1,1,3,0,-1,0,1,-1,0,0,1,2
+Classical Athens: geography and society,all,1,1,3,0,0,0,0,0,0,0,3,3
+Classical Athens: geography and society,original,0,0,0,0,0,0,0,0,0,0,0,0
+Classical Athens: geography and society,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Classical Athens: geography and society,unordered,1,1,3,0,0,0,0,0,0,0,3,3
+Classical Athens: geography and society,familiar_stem,1,1,3,0,0,0,0,0,0,0,3,3
+Classical Athens: geography and society,no_original,1,1,3,0,0,0,0,0,0,0,3,3
+Classical Athens: geography and society,no_presented,1,1,3,0,0,0,0,0,0,0,3,3
+Classical Athens: geography and society,no_unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Classical Athens: geography and society,neither,1,1,3,0,0,0,0,0,0,0,3,3
+Classify fruits and vegetables as plant parts,all,1,1,3,0,0,0,0,0,0,0,3,3
+Classify fruits and vegetables as plant parts,original,0,0,0,0,0,0,0,0,0,0,0,0
+Classify fruits and vegetables as plant parts,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Classify fruits and vegetables as plant parts,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Classify fruits and vegetables as plant parts,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Classify fruits and vegetables as plant parts,no_original,1,1,3,0,0,0,0,0,0,0,3,3
+Classify fruits and vegetables as plant parts,no_presented,1,1,3,0,0,0,0,0,0,0,3,3
+Classify fruits and vegetables as plant parts,no_unordered,1,1,3,0,0,0,0,0,0,0,3,3
+Classify fruits and vegetables as plant parts,neither,1,1,3,0,0,0,0,0,0,0,3,3
+"Classify matter as solid, liquid, or gas",all,14,1,42,0,0,0,0,0,0,0,42,42
+"Classify matter as solid, liquid, or gas",original,0,0,0,0,0,0,0,0,0,0,0,0
+"Classify matter as solid, liquid, or gas",presented,0,0,0,0,0,0,0,0,0,0,0,0
+"Classify matter as solid, liquid, or gas",unordered,0,0,0,0,0,0,0,0,0,0,0,0
+"Classify matter as solid, liquid, or gas",familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+"Classify matter as solid, liquid, or gas",no_original,14,1,42,0,0,0,0,0,0,0,42,42
+"Classify matter as solid, liquid, or gas",no_presented,14,1,42,0,0,0,0,0,0,0,42,42
+"Classify matter as solid, liquid, or gas",no_unordered,14,1,42,0,0,0,0,0,0,0,42,42
+"Classify matter as solid, liquid, or gas",neither,14,1,42,0,0,0,0,0,0,0,42,42
+"Classify rocks as igneous, sedimentary, or metamorphic",all,4,1,12,0,0,0,0,0,0,0,12,12
+"Classify rocks as igneous, sedimentary, or metamorphic",original,0,0,0,0,0,0,0,0,0,0,0,0
+"Classify rocks as igneous, sedimentary, or metamorphic",presented,0,0,0,0,0,0,0,0,0,0,0,0
+"Classify rocks as igneous, sedimentary, or metamorphic",unordered,0,0,0,0,0,0,0,0,0,0,0,0
+"Classify rocks as igneous, sedimentary, or metamorphic",familiar_stem,2,1,6,0,0,0,0,0,0,0,6,6
+"Classify rocks as igneous, sedimentary, or metamorphic",no_original,4,1,12,0,0,0,0,0,0,0,12,12
+"Classify rocks as igneous, sedimentary, or metamorphic",no_presented,4,1,12,0,0,0,0,0,0,0,12,12
+"Classify rocks as igneous, sedimentary, or metamorphic",no_unordered,4,1,12,0,0,0,0,0,0,0,12,12
+"Classify rocks as igneous, sedimentary, or metamorphic",neither,4,1,12,0,0,0,0,0,0,0,12,12
+Classify symbiotic relationships,all,5,1,15,0,0,0,0,0,0,0,12,12
+Classify symbiotic relationships,original,0,0,0,0,0,0,0,0,0,0,0,0
+Classify symbiotic relationships,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Classify symbiotic relationships,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Classify symbiotic relationships,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Classify symbiotic relationships,no_original,5,1,15,0,0,0,0,0,0,0,12,12
+Classify symbiotic relationships,no_presented,5,1,15,0,0,0,0,0,0,0,12,12
+Classify symbiotic relationships,no_unordered,5,1,15,0,0,0,0,0,0,0,12,12
+Classify symbiotic relationships,neither,5,1,15,0,0,0,0,0,0,0,12,12
+Compare concentrations of solutions,all,45,1,135,3,7,21,14,4,-1,4,104,97
+Compare concentrations of solutions,original,45,1,135,3,7,21,14,4,-1,4,104,97
+Compare concentrations of solutions,presented,45,1,135,3,7,21,14,4,-1,4,104,97
+Compare concentrations of solutions,unordered,45,1,135,3,7,21,14,4,-1,4,104,97
+Compare concentrations of solutions,familiar_stem,45,1,135,3,7,21,14,4,-1,4,104,97
+Compare concentrations of solutions,no_original,0,0,0,0,0,0,0,0,0,0,0,0
+Compare concentrations of solutions,no_presented,0,0,0,0,0,0,0,0,0,0,0,0
+Compare concentrations of solutions,no_unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Compare concentrations of solutions,neither,0,0,0,0,0,0,0,0,0,0,0,0
+Compare fossils to modern organisms,all,5,1,15,2,2,2,0,1,1,0,11,9
+Compare fossils to modern organisms,original,0,0,0,0,0,0,0,0,0,0,0,0
+Compare fossils to modern organisms,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Compare fossils to modern organisms,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Compare fossils to modern organisms,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Compare fossils to modern organisms,no_original,5,1,15,2,2,2,0,1,1,0,11,9
+Compare fossils to modern organisms,no_presented,5,1,15,2,2,2,0,1,1,0,11,9
+Compare fossils to modern organisms,no_unordered,5,1,15,2,2,2,0,1,1,0,11,9
+Compare fossils to modern organisms,neither,5,1,15,2,2,2,0,1,1,0,11,9
+Compare magnitudes of magnetic forces,all,78,1,234,13,15,16,1,5,10,0,229,214
+Compare magnitudes of magnetic forces,original,78,1,234,13,15,16,1,5,10,0,229,214
+Compare magnitudes of magnetic forces,presented,78,1,234,13,15,16,1,5,10,0,229,214
+Compare magnitudes of magnetic forces,unordered,78,1,234,13,15,16,1,5,10,0,229,214
+Compare magnitudes of magnetic forces,familiar_stem,78,1,234,13,15,16,1,5,10,0,229,214
+Compare magnitudes of magnetic forces,no_original,0,0,0,0,0,0,0,0,0,0,0,0
+Compare magnitudes of magnetic forces,no_presented,0,0,0,0,0,0,0,0,0,0,0,0
+Compare magnitudes of magnetic forces,no_unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Compare magnitudes of magnetic forces,neither,0,0,0,0,0,0,0,0,0,0,0,0
+Compare properties of objects,all,70,1,210,4,-11,21,32,2,-9,-4,119,130
+Compare properties of objects,original,2,1,6,3,0,0,0,0,0,0,3,3
+Compare properties of objects,presented,2,1,6,0,0,0,0,0,0,0,6,6
+Compare properties of objects,unordered,11,1,33,4,2,3,1,2,0,0,25,23
+Compare properties of objects,familiar_stem,70,1,210,4,-11,21,32,2,-9,-4,119,130
+Compare properties of objects,no_original,68,1,204,1,-11,21,32,2,-9,-4,116,127
+Compare properties of objects,no_presented,68,1,204,4,-11,21,32,2,-9,-4,113,124
+Compare properties of objects,no_unordered,59,1,177,0,-13,18,31,0,-9,-4,94,107
+Compare properties of objects,neither,66,1,198,1,-11,21,32,2,-9,-4,110,121
+Compare strengths of magnetic forces,all,42,1,126,2,0,2,2,2,-2,0,124,124
+Compare strengths of magnetic forces,original,42,1,126,2,0,2,2,2,-2,0,124,124
+Compare strengths of magnetic forces,presented,42,1,126,2,0,2,2,2,-2,0,124,124
+Compare strengths of magnetic forces,unordered,42,1,126,2,0,2,2,2,-2,0,124,124
+Compare strengths of magnetic forces,familiar_stem,42,1,126,2,0,2,2,2,-2,0,124,124
+Compare strengths of magnetic forces,no_original,0,0,0,0,0,0,0,0,0,0,0,0
+Compare strengths of magnetic forces,no_presented,0,0,0,0,0,0,0,0,0,0,0,0
+Compare strengths of magnetic forces,no_unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Compare strengths of magnetic forces,neither,0,0,0,0,0,0,0,0,0,0,0,0
+Describe and construct conifer life cycles,all,1,1,3,0,0,0,0,0,0,0,3,3
+Describe and construct conifer life cycles,original,0,0,0,0,0,0,0,0,0,0,0,0
+Describe and construct conifer life cycles,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Describe and construct conifer life cycles,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Describe and construct conifer life cycles,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Describe and construct conifer life cycles,no_original,1,1,3,0,0,0,0,0,0,0,3,3
+Describe and construct conifer life cycles,no_presented,1,1,3,0,0,0,0,0,0,0,3,3
+Describe and construct conifer life cycles,no_unordered,1,1,3,0,0,0,0,0,0,0,3,3
+Describe and construct conifer life cycles,neither,1,1,3,0,0,0,0,0,0,0,3,3
+Describe ecosystems,all,9,1,27,1,0,0,0,0,0,0,21,21
+Describe ecosystems,original,0,0,0,0,0,0,0,0,0,0,0,0
+Describe ecosystems,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Describe ecosystems,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Describe ecosystems,familiar_stem,1,1,3,0,0,0,0,0,0,0,3,3
+Describe ecosystems,no_original,9,1,27,1,0,0,0,0,0,0,21,21
+Describe ecosystems,no_presented,9,1,27,1,0,0,0,0,0,0,21,21
+Describe ecosystems,no_unordered,9,1,27,1,0,0,0,0,0,0,21,21
+Describe ecosystems,neither,9,1,27,1,0,0,0,0,0,0,21,21
+"Describe populations, communities, and ecosystems",all,4,1,12,0,1,1,0,0,0,1,7,6
+"Describe populations, communities, and ecosystems",original,0,0,0,0,0,0,0,0,0,0,0,0
+"Describe populations, communities, and ecosystems",presented,0,0,0,0,0,0,0,0,0,0,0,0
+"Describe populations, communities, and ecosystems",unordered,0,0,0,0,0,0,0,0,0,0,0,0
+"Describe populations, communities, and ecosystems",familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+"Describe populations, communities, and ecosystems",no_original,4,1,12,0,1,1,0,0,0,1,7,6
+"Describe populations, communities, and ecosystems",no_presented,4,1,12,0,1,1,0,0,0,1,7,6
+"Describe populations, communities, and ecosystems",no_unordered,4,1,12,0,1,1,0,0,0,1,7,6
+"Describe populations, communities, and ecosystems",neither,4,1,12,0,1,1,0,0,0,1,7,6
+Describe tectonic plate boundaries around the world,all,3,1,9,0,0,0,0,0,0,0,9,9
+Describe tectonic plate boundaries around the world,original,0,0,0,0,0,0,0,0,0,0,0,0
+Describe tectonic plate boundaries around the world,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Describe tectonic plate boundaries around the world,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Describe tectonic plate boundaries around the world,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Describe tectonic plate boundaries around the world,no_original,3,1,9,0,0,0,0,0,0,0,9,9
+Describe tectonic plate boundaries around the world,no_presented,3,1,9,0,0,0,0,0,0,0,9,9
+Describe tectonic plate boundaries around the world,no_unordered,3,1,9,0,0,0,0,0,0,0,9,9
+Describe tectonic plate boundaries around the world,neither,3,1,9,0,0,0,0,0,0,0,9,9
+Evaluate tests of engineering-design solutions,all,41,1,123,1,8,11,3,0,1,7,116,108
+Evaluate tests of engineering-design solutions,original,0,0,0,0,0,0,0,0,0,0,0,0
+Evaluate tests of engineering-design solutions,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Evaluate tests of engineering-design solutions,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Evaluate tests of engineering-design solutions,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Evaluate tests of engineering-design solutions,no_original,41,1,123,1,8,11,3,0,1,7,116,108
+Evaluate tests of engineering-design solutions,no_presented,41,1,123,1,8,11,3,0,1,7,116,108
+Evaluate tests of engineering-design solutions,no_unordered,41,1,123,1,8,11,3,0,1,7,116,108
+Evaluate tests of engineering-design solutions,neither,41,1,123,1,8,11,3,0,1,7,116,108
+Identify and compare air masses,all,5,1,15,-2,-2,0,2,0,-1,-1,6,8
+Identify and compare air masses,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify and compare air masses,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify and compare air masses,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Identify and compare air masses,familiar_stem,5,1,15,-2,-2,0,2,0,-1,-1,6,8
+Identify and compare air masses,no_original,5,1,15,-2,-2,0,2,0,-1,-1,6,8
+Identify and compare air masses,no_presented,5,1,15,-2,-2,0,2,0,-1,-1,6,8
+Identify and compare air masses,no_unordered,5,1,15,-2,-2,0,2,0,-1,-1,6,8
+Identify and compare air masses,neither,5,1,15,-2,-2,0,2,0,-1,-1,6,8
+Identify and select countries of Oceania,all,51,1,153,2,2,5,3,-1,0,3,150,148
+Identify and select countries of Oceania,original,2,1,6,0,0,0,0,0,0,0,6,6
+Identify and select countries of Oceania,presented,2,1,6,0,0,0,0,0,0,0,6,6
+Identify and select countries of Oceania,unordered,27,1,81,0,0,0,0,0,0,0,81,81
+Identify and select countries of Oceania,familiar_stem,51,1,153,2,2,5,3,-1,0,3,150,148
+Identify and select countries of Oceania,no_original,49,1,147,2,2,5,3,-1,0,3,144,142
+Identify and select countries of Oceania,no_presented,49,1,147,2,2,5,3,-1,0,3,144,142
+Identify and select countries of Oceania,no_unordered,24,1,72,2,2,5,3,-1,0,3,69,67
+Identify and select countries of Oceania,neither,47,1,141,2,2,5,3,-1,0,3,138,136
+Identify and select countries of the Caribbean,all,45,1,135,11,5,8,3,0,0,5,130,125
+Identify and select countries of the Caribbean,original,1,1,3,0,2,2,0,1,0,1,3,1
+Identify and select countries of the Caribbean,presented,1,1,3,0,0,0,0,0,0,0,3,3
+Identify and select countries of the Caribbean,unordered,24,1,72,7,3,3,0,1,0,2,72,69
+Identify and select countries of the Caribbean,familiar_stem,45,1,135,11,5,8,3,0,0,5,130,125
+Identify and select countries of the Caribbean,no_original,44,1,132,11,3,6,3,-1,0,4,127,124
+Identify and select countries of the Caribbean,no_presented,44,1,132,11,5,8,3,0,0,5,127,122
+Identify and select countries of the Caribbean,no_unordered,21,1,63,4,2,5,3,-1,0,3,58,56
+Identify and select countries of the Caribbean,neither,43,1,129,11,3,6,3,-1,0,4,124,121
+"Identify and sort solids, liquids, and gases",all,8,1,24,0,1,1,0,1,0,0,24,23
+"Identify and sort solids, liquids, and gases",original,0,0,0,0,0,0,0,0,0,0,0,0
+"Identify and sort solids, liquids, and gases",presented,0,0,0,0,0,0,0,0,0,0,0,0
+"Identify and sort solids, liquids, and gases",unordered,0,0,0,0,0,0,0,0,0,0,0,0
+"Identify and sort solids, liquids, and gases",familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+"Identify and sort solids, liquids, and gases",no_original,8,1,24,0,1,1,0,1,0,0,24,23
+"Identify and sort solids, liquids, and gases",no_presented,8,1,24,0,1,1,0,1,0,0,24,23
+"Identify and sort solids, liquids, and gases",no_unordered,8,1,24,0,1,1,0,1,0,0,24,23
+"Identify and sort solids, liquids, and gases",neither,8,1,24,0,1,1,0,1,0,0,24,23
+"Identify appeals to ethos, pathos, and logos in advertisements",all,11,1,33,2,0,8,8,-6,3,3,14,14
+"Identify appeals to ethos, pathos, and logos in advertisements",original,10,1,30,1,0,7,7,-5,3,2,13,13
+"Identify appeals to ethos, pathos, and logos in advertisements",presented,10,1,30,2,-1,7,8,-6,3,2,13,14
+"Identify appeals to ethos, pathos, and logos in advertisements",unordered,11,1,33,2,0,8,8,-6,3,3,14,14
+"Identify appeals to ethos, pathos, and logos in advertisements",familiar_stem,11,1,33,2,0,8,8,-6,3,3,14,14
+"Identify appeals to ethos, pathos, and logos in advertisements",no_original,1,1,3,1,0,1,1,-1,0,1,1,1
+"Identify appeals to ethos, pathos, and logos in advertisements",no_presented,1,1,3,0,1,1,0,0,0,1,1,0
+"Identify appeals to ethos, pathos, and logos in advertisements",no_unordered,0,0,0,0,0,0,0,0,0,0,0,0
+"Identify appeals to ethos, pathos, and logos in advertisements",neither,0,0,0,0,0,0,0,0,0,0,0,0
+Identify elementary substances and compounds using models,all,14,1,42,0,0,0,0,0,0,0,42,42
+Identify elementary substances and compounds using models,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify elementary substances and compounds using models,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify elementary substances and compounds using models,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Identify elementary substances and compounds using models,familiar_stem,14,1,42,0,0,0,0,0,0,0,42,42
+Identify elementary substances and compounds using models,no_original,14,1,42,0,0,0,0,0,0,0,42,42
+Identify elementary substances and compounds using models,no_presented,14,1,42,0,0,0,0,0,0,0,42,42
+Identify elementary substances and compounds using models,no_unordered,14,1,42,0,0,0,0,0,0,0,42,42
+Identify elementary substances and compounds using models,neither,14,1,42,0,0,0,0,0,0,0,42,42
+Identify how particle motion affects temperature and pressure,all,41,1,123,-3,-3,3,6,-3,-2,2,115,118
+Identify how particle motion affects temperature and pressure,original,41,1,123,-3,-3,3,6,-3,-2,2,115,118
+Identify how particle motion affects temperature and pressure,presented,41,1,123,-3,-3,3,6,-3,-2,2,115,118
+Identify how particle motion affects temperature and pressure,unordered,41,1,123,-3,-3,3,6,-3,-2,2,115,118
+Identify how particle motion affects temperature and pressure,familiar_stem,41,1,123,-3,-3,3,6,-3,-2,2,115,118
+Identify how particle motion affects temperature and pressure,no_original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify how particle motion affects temperature and pressure,no_presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify how particle motion affects temperature and pressure,no_unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Identify how particle motion affects temperature and pressure,neither,0,0,0,0,0,0,0,0,0,0,0,0
+"Identify mammals, birds, fish, reptiles, and amphibians",all,20,1,60,0,0,0,0,0,0,0,60,60
+"Identify mammals, birds, fish, reptiles, and amphibians",original,0,0,0,0,0,0,0,0,0,0,0,0
+"Identify mammals, birds, fish, reptiles, and amphibians",presented,0,0,0,0,0,0,0,0,0,0,0,0
+"Identify mammals, birds, fish, reptiles, and amphibians",unordered,0,0,0,0,0,0,0,0,0,0,0,0
+"Identify mammals, birds, fish, reptiles, and amphibians",familiar_stem,20,1,60,0,0,0,0,0,0,0,60,60
+"Identify mammals, birds, fish, reptiles, and amphibians",no_original,20,1,60,0,0,0,0,0,0,0,60,60
+"Identify mammals, birds, fish, reptiles, and amphibians",no_presented,20,1,60,0,0,0,0,0,0,0,60,60
+"Identify mammals, birds, fish, reptiles, and amphibians",no_unordered,20,1,60,0,0,0,0,0,0,0,60,60
+"Identify mammals, birds, fish, reptiles, and amphibians",neither,20,1,60,0,0,0,0,0,0,0,60,60
+Identify oceans and continents,all,37,1,111,0,0,0,0,0,0,0,111,111
+Identify oceans and continents,original,4,1,12,0,0,0,0,0,0,0,12,12
+Identify oceans and continents,presented,3,1,9,0,0,0,0,0,0,0,9,9
+Identify oceans and continents,unordered,33,1,99,0,0,0,0,0,0,0,99,99
+Identify oceans and continents,familiar_stem,37,1,111,0,0,0,0,0,0,0,111,111
+Identify oceans and continents,no_original,33,1,99,0,0,0,0,0,0,0,99,99
+Identify oceans and continents,no_presented,34,1,102,0,0,0,0,0,0,0,102,102
+Identify oceans and continents,no_unordered,4,1,12,0,0,0,0,0,0,0,12,12
+Identify oceans and continents,neither,30,1,90,0,0,0,0,0,0,0,90,90
+Identify roles in food chains,all,2,1,6,0,0,0,0,0,0,0,6,6
+Identify roles in food chains,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify roles in food chains,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify roles in food chains,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Identify roles in food chains,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Identify roles in food chains,no_original,2,1,6,0,0,0,0,0,0,0,6,6
+Identify roles in food chains,no_presented,2,1,6,0,0,0,0,0,0,0,6,6
+Identify roles in food chains,no_unordered,2,1,6,0,0,0,0,0,0,0,6,6
+Identify roles in food chains,neither,2,1,6,0,0,0,0,0,0,0,6,6
+Identify state capitals of the Midwest,all,64,1,192,0,0,0,0,0,0,0,192,192
+Identify state capitals of the Midwest,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify state capitals of the Midwest,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify state capitals of the Midwest,unordered,3,1,9,0,0,0,0,0,0,0,9,9
+Identify state capitals of the Midwest,familiar_stem,64,1,192,0,0,0,0,0,0,0,192,192
+Identify state capitals of the Midwest,no_original,64,1,192,0,0,0,0,0,0,0,192,192
+Identify state capitals of the Midwest,no_presented,64,1,192,0,0,0,0,0,0,0,192,192
+Identify state capitals of the Midwest,no_unordered,61,1,183,0,0,0,0,0,0,0,183,183
+Identify state capitals of the Midwest,neither,64,1,192,0,0,0,0,0,0,0,192,192
+Identify state capitals of the Northeast,all,59,1,177,0,0,0,0,0,0,0,177,177
+Identify state capitals of the Northeast,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify state capitals of the Northeast,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify state capitals of the Northeast,unordered,2,1,6,0,0,0,0,0,0,0,6,6
+Identify state capitals of the Northeast,familiar_stem,59,1,177,0,0,0,0,0,0,0,177,177
+Identify state capitals of the Northeast,no_original,59,1,177,0,0,0,0,0,0,0,177,177
+Identify state capitals of the Northeast,no_presented,59,1,177,0,0,0,0,0,0,0,177,177
+Identify state capitals of the Northeast,no_unordered,57,1,171,0,0,0,0,0,0,0,171,171
+Identify state capitals of the Northeast,neither,59,1,177,0,0,0,0,0,0,0,177,177
+Identify state capitals of the Southeast,all,68,1,204,0,0,0,0,0,0,0,204,204
+Identify state capitals of the Southeast,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify state capitals of the Southeast,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify state capitals of the Southeast,unordered,1,1,3,0,0,0,0,0,0,0,3,3
+Identify state capitals of the Southeast,familiar_stem,68,1,204,0,0,0,0,0,0,0,204,204
+Identify state capitals of the Southeast,no_original,68,1,204,0,0,0,0,0,0,0,204,204
+Identify state capitals of the Southeast,no_presented,68,1,204,0,0,0,0,0,0,0,204,204
+Identify state capitals of the Southeast,no_unordered,67,1,201,0,0,0,0,0,0,0,201,201
+Identify state capitals of the Southeast,neither,68,1,204,0,0,0,0,0,0,0,204,204
+Identify state capitals of the West,all,64,1,192,0,0,0,0,0,0,0,192,192
+Identify state capitals of the West,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify state capitals of the West,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify state capitals of the West,unordered,1,1,3,0,0,0,0,0,0,0,3,3
+Identify state capitals of the West,familiar_stem,64,1,192,0,0,0,0,0,0,0,192,192
+Identify state capitals of the West,no_original,64,1,192,0,0,0,0,0,0,0,192,192
+Identify state capitals of the West,no_presented,64,1,192,0,0,0,0,0,0,0,192,192
+Identify state capitals of the West,no_unordered,63,1,189,0,0,0,0,0,0,0,189,189
+Identify state capitals of the West,neither,64,1,192,0,0,0,0,0,0,0,192,192
+Identify states of the Midwest,all,7,1,21,0,0,1,1,0,-1,1,1,1
+Identify states of the Midwest,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify states of the Midwest,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify states of the Midwest,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Identify states of the Midwest,familiar_stem,7,1,21,0,0,1,1,0,-1,1,1,1
+Identify states of the Midwest,no_original,7,1,21,0,0,1,1,0,-1,1,1,1
+Identify states of the Midwest,no_presented,7,1,21,0,0,1,1,0,-1,1,1,1
+Identify states of the Midwest,no_unordered,7,1,21,0,0,1,1,0,-1,1,1,1
+Identify states of the Midwest,neither,7,1,21,0,0,1,1,0,-1,1,1,1
+Identify states of the Northeast,all,2,1,6,0,0,0,0,0,0,0,0,0
+Identify states of the Northeast,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify states of the Northeast,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify states of the Northeast,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Identify states of the Northeast,familiar_stem,2,1,6,0,0,0,0,0,0,0,0,0
+Identify states of the Northeast,no_original,2,1,6,0,0,0,0,0,0,0,0,0
+Identify states of the Northeast,no_presented,2,1,6,0,0,0,0,0,0,0,0,0
+Identify states of the Northeast,no_unordered,2,1,6,0,0,0,0,0,0,0,0,0
+Identify states of the Northeast,neither,2,1,6,0,0,0,0,0,0,0,0,0
+Identify states of the Southeast,all,3,1,9,0,-1,0,1,0,0,-1,0,1
+Identify states of the Southeast,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify states of the Southeast,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify states of the Southeast,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Identify states of the Southeast,familiar_stem,3,1,9,0,-1,0,1,0,0,-1,0,1
+Identify states of the Southeast,no_original,3,1,9,0,-1,0,1,0,0,-1,0,1
+Identify states of the Southeast,no_presented,3,1,9,0,-1,0,1,0,0,-1,0,1
+Identify states of the Southeast,no_unordered,3,1,9,0,-1,0,1,0,0,-1,0,1
+Identify states of the Southeast,neither,3,1,9,0,-1,0,1,0,0,-1,0,1
+Identify the 50 state capitals,all,57,1,171,0,0,0,0,0,0,0,171,171
+Identify the 50 state capitals,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify the 50 state capitals,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify the 50 state capitals,unordered,2,1,6,0,0,0,0,0,0,0,6,6
+Identify the 50 state capitals,familiar_stem,57,1,171,0,0,0,0,0,0,0,171,171
+Identify the 50 state capitals,no_original,57,1,171,0,0,0,0,0,0,0,171,171
+Identify the 50 state capitals,no_presented,57,1,171,0,0,0,0,0,0,0,171,171
+Identify the 50 state capitals,no_unordered,55,1,165,0,0,0,0,0,0,0,165,165
+Identify the 50 state capitals,neither,57,1,171,0,0,0,0,0,0,0,171,171
+Identify the 50 states,all,6,1,18,0,1,1,0,0,1,0,1,0
+Identify the 50 states,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify the 50 states,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify the 50 states,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Identify the 50 states,familiar_stem,6,1,18,0,1,1,0,0,1,0,1,0
+Identify the 50 states,no_original,6,1,18,0,1,1,0,0,1,0,1,0
+Identify the 50 states,no_presented,6,1,18,0,1,1,0,0,1,0,1,0
+Identify the 50 states,no_unordered,6,1,18,0,1,1,0,0,1,0,1,0
+Identify the 50 states,neither,6,1,18,0,1,1,0,0,1,0,1,0
+Identify the Thirteen Colonies,all,74,1,222,-2,-1,1,2,0,0,-1,220,221
+Identify the Thirteen Colonies,original,0,0,0,0,0,0,0,0,0,0,0,0
+Identify the Thirteen Colonies,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Identify the Thirteen Colonies,unordered,6,1,18,0,0,0,0,0,0,0,18,18
+Identify the Thirteen Colonies,familiar_stem,74,1,222,-2,-1,1,2,0,0,-1,220,221
+Identify the Thirteen Colonies,no_original,74,1,222,-2,-1,1,2,0,0,-1,220,221
+Identify the Thirteen Colonies,no_presented,74,1,222,-2,-1,1,2,0,0,-1,220,221
+Identify the Thirteen Colonies,no_unordered,68,1,204,-2,-1,1,2,0,0,-1,202,203
+Identify the Thirteen Colonies,neither,74,1,222,-2,-1,1,2,0,0,-1,220,221
+Interpret food webs I,all,9,1,27,-2,-1,4,5,1,-3,1,18,19
+Interpret food webs I,original,0,0,0,0,0,0,0,0,0,0,0,0
+Interpret food webs I,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Interpret food webs I,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Interpret food webs I,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Interpret food webs I,no_original,9,1,27,-2,-1,4,5,1,-3,1,18,19
+Interpret food webs I,no_presented,9,1,27,-2,-1,4,5,1,-3,1,18,19
+Interpret food webs I,no_unordered,9,1,27,-2,-1,4,5,1,-3,1,18,19
+Interpret food webs I,neither,9,1,27,-2,-1,4,5,1,-3,1,18,19
+Interpret food webs II,all,11,1,33,1,2,3,1,1,-1,2,15,13
+Interpret food webs II,original,0,0,0,0,0,0,0,0,0,0,0,0
+Interpret food webs II,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Interpret food webs II,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Interpret food webs II,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Interpret food webs II,no_original,11,1,33,1,2,3,1,1,-1,2,15,13
+Interpret food webs II,no_presented,11,1,33,1,2,3,1,1,-1,2,15,13
+Interpret food webs II,no_unordered,11,1,33,1,2,3,1,1,-1,2,15,13
+Interpret food webs II,neither,11,1,33,1,2,3,1,1,-1,2,15,13
+Investigate primary succession on a volcanic island,all,1,1,3,0,0,0,0,0,0,0,3,3
+Investigate primary succession on a volcanic island,original,0,0,0,0,0,0,0,0,0,0,0,0
+Investigate primary succession on a volcanic island,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Investigate primary succession on a volcanic island,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Investigate primary succession on a volcanic island,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Investigate primary succession on a volcanic island,no_original,1,1,3,0,0,0,0,0,0,0,3,3
+Investigate primary succession on a volcanic island,no_presented,1,1,3,0,0,0,0,0,0,0,3,3
+Investigate primary succession on a volcanic island,no_unordered,1,1,3,0,0,0,0,0,0,0,3,3
+Investigate primary succession on a volcanic island,neither,1,1,3,0,0,0,0,0,0,0,3,3
+Major U.S. cities,all,5,1,15,0,-2,0,2,0,-1,-1,0,2
+Major U.S. cities,original,0,0,0,0,0,0,0,0,0,0,0,0
+Major U.S. cities,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Major U.S. cities,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Major U.S. cities,familiar_stem,5,1,15,0,-2,0,2,0,-1,-1,0,2
+Major U.S. cities,no_original,5,1,15,0,-2,0,2,0,-1,-1,0,2
+Major U.S. cities,no_presented,5,1,15,0,-2,0,2,0,-1,-1,0,2
+Major U.S. cities,no_unordered,5,1,15,0,-2,0,2,0,-1,-1,0,2
+Major U.S. cities,neither,5,1,15,0,-2,0,2,0,-1,-1,0,2
+Match chemical formulas to ball-and-stick models,all,4,1,12,1,0,0,0,0,0,0,12,12
+Match chemical formulas to ball-and-stick models,original,0,0,0,0,0,0,0,0,0,0,0,0
+Match chemical formulas to ball-and-stick models,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Match chemical formulas to ball-and-stick models,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Match chemical formulas to ball-and-stick models,familiar_stem,4,1,12,1,0,0,0,0,0,0,12,12
+Match chemical formulas to ball-and-stick models,no_original,4,1,12,1,0,0,0,0,0,0,12,12
+Match chemical formulas to ball-and-stick models,no_presented,4,1,12,1,0,0,0,0,0,0,12,12
+Match chemical formulas to ball-and-stick models,no_unordered,4,1,12,1,0,0,0,0,0,0,12,12
+Match chemical formulas to ball-and-stick models,neither,4,1,12,1,0,0,0,0,0,0,12,12
+Mesopotamian empires,all,2,1,6,0,0,0,0,0,0,0,6,6
+Mesopotamian empires,original,0,0,0,0,0,0,0,0,0,0,0,0
+Mesopotamian empires,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Mesopotamian empires,unordered,2,1,6,0,0,0,0,0,0,0,6,6
+Mesopotamian empires,familiar_stem,2,1,6,0,0,0,0,0,0,0,6,6
+Mesopotamian empires,no_original,2,1,6,0,0,0,0,0,0,0,6,6
+Mesopotamian empires,no_presented,2,1,6,0,0,0,0,0,0,0,6,6
+Mesopotamian empires,no_unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Mesopotamian empires,neither,2,1,6,0,0,0,0,0,0,0,6,6
+Middle colonies: founding and government,all,1,1,3,0,-1,0,1,-1,0,0,2,3
+Middle colonies: founding and government,original,0,0,0,0,0,0,0,0,0,0,0,0
+Middle colonies: founding and government,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Middle colonies: founding and government,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Middle colonies: founding and government,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Middle colonies: founding and government,no_original,1,1,3,0,-1,0,1,-1,0,0,2,3
+Middle colonies: founding and government,no_presented,1,1,3,0,-1,0,1,-1,0,0,2,3
+Middle colonies: founding and government,no_unordered,1,1,3,0,-1,0,1,-1,0,0,2,3
+Middle colonies: founding and government,neither,1,1,3,0,-1,0,1,-1,0,0,2,3
+New England colonies: religion and government,all,1,1,3,0,-1,0,1,-1,0,0,0,1
+New England colonies: religion and government,original,0,0,0,0,0,0,0,0,0,0,0,0
+New England colonies: religion and government,presented,0,0,0,0,0,0,0,0,0,0,0,0
+New England colonies: religion and government,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+New England colonies: religion and government,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+New England colonies: religion and government,no_original,1,1,3,0,-1,0,1,-1,0,0,0,1
+New England colonies: religion and government,no_presented,1,1,3,0,-1,0,1,-1,0,0,0,1
+New England colonies: religion and government,no_unordered,1,1,3,0,-1,0,1,-1,0,0,0,1
+New England colonies: religion and government,neither,1,1,3,0,-1,0,1,-1,0,0,0,1
+Oceans and continents,all,51,1,153,0,-1,0,1,0,-1,0,152,153
+Oceans and continents,original,11,1,33,0,-1,0,1,0,-1,0,32,33
+Oceans and continents,presented,10,1,30,0,0,0,0,0,0,0,30,30
+Oceans and continents,unordered,51,1,153,0,-1,0,1,0,-1,0,152,153
+Oceans and continents,familiar_stem,51,1,153,0,-1,0,1,0,-1,0,152,153
+Oceans and continents,no_original,40,1,120,0,0,0,0,0,0,0,120,120
+Oceans and continents,no_presented,41,1,123,0,-1,0,1,0,-1,0,122,123
+Oceans and continents,no_unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Oceans and continents,neither,33,1,99,0,0,0,0,0,0,0,99,99
+Origins of Christianity,all,1,1,3,1,1,1,0,0,1,0,3,2
+Origins of Christianity,original,0,0,0,0,0,0,0,0,0,0,0,0
+Origins of Christianity,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Origins of Christianity,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Origins of Christianity,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Origins of Christianity,no_original,1,1,3,1,1,1,0,0,1,0,3,2
+Origins of Christianity,no_presented,1,1,3,1,1,1,0,0,1,0,3,2
+Origins of Christianity,no_unordered,1,1,3,1,1,1,0,0,1,0,3,2
+Origins of Christianity,neither,1,1,3,1,1,1,0,0,1,0,3,2
+Read a map: cardinal directions,all,57,1,171,-3,-2,3,5,-1,2,-3,163,165
+Read a map: cardinal directions,original,0,0,0,0,0,0,0,0,0,0,0,0
+Read a map: cardinal directions,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Read a map: cardinal directions,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Read a map: cardinal directions,familiar_stem,57,1,171,-3,-2,3,5,-1,2,-3,163,165
+Read a map: cardinal directions,no_original,57,1,171,-3,-2,3,5,-1,2,-3,163,165
+Read a map: cardinal directions,no_presented,57,1,171,-3,-2,3,5,-1,2,-3,163,165
+Read a map: cardinal directions,no_unordered,57,1,171,-3,-2,3,5,-1,2,-3,163,165
+Read a map: cardinal directions,neither,57,1,171,-3,-2,3,5,-1,2,-3,163,165
+Read a topographic map,all,1,1,3,0,0,0,0,0,0,0,3,3
+Read a topographic map,original,0,0,0,0,0,0,0,0,0,0,0,0
+Read a topographic map,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Read a topographic map,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Read a topographic map,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Read a topographic map,no_original,1,1,3,0,0,0,0,0,0,0,3,3
+Read a topographic map,no_presented,1,1,3,0,0,0,0,0,0,0,3,3
+Read a topographic map,no_unordered,1,1,3,0,0,0,0,0,0,0,3,3
+Read a topographic map,neither,1,1,3,0,0,0,0,0,0,0,3,3
+Read passages about animals,all,7,1,21,1,0,0,0,0,0,0,21,21
+Read passages about animals,original,0,0,0,0,0,0,0,0,0,0,0,0
+Read passages about animals,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Read passages about animals,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Read passages about animals,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Read passages about animals,no_original,7,1,21,1,0,0,0,0,0,0,21,21
+Read passages about animals,no_presented,7,1,21,1,0,0,0,0,0,0,21,21
+Read passages about animals,no_unordered,7,1,21,1,0,0,0,0,0,0,21,21
+Read passages about animals,neither,7,1,21,1,0,0,0,0,0,0,21,21
+State and local government,all,2,1,6,0,0,0,0,0,0,0,6,6
+State and local government,original,2,1,6,0,0,0,0,0,0,0,6,6
+State and local government,presented,1,1,3,0,0,0,0,0,0,0,3,3
+State and local government,unordered,2,1,6,0,0,0,0,0,0,0,6,6
+State and local government,familiar_stem,2,1,6,0,0,0,0,0,0,0,6,6
+State and local government,no_original,0,0,0,0,0,0,0,0,0,0,0,0
+State and local government,no_presented,1,1,3,0,0,0,0,0,0,0,3,3
+State and local government,no_unordered,0,0,0,0,0,0,0,0,0,0,0,0
+State and local government,neither,0,0,0,0,0,0,0,0,0,0,0,0
+The American Revolution: the Thirteen Colonies under British rule,all,1,1,3,-2,0,0,0,0,0,0,2,2
+The American Revolution: the Thirteen Colonies under British rule,original,0,0,0,0,0,0,0,0,0,0,0,0
+The American Revolution: the Thirteen Colonies under British rule,presented,0,0,0,0,0,0,0,0,0,0,0,0
+The American Revolution: the Thirteen Colonies under British rule,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+The American Revolution: the Thirteen Colonies under British rule,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+The American Revolution: the Thirteen Colonies under British rule,no_original,1,1,3,-2,0,0,0,0,0,0,2,2
+The American Revolution: the Thirteen Colonies under British rule,no_presented,1,1,3,-2,0,0,0,0,0,0,2,2
+The American Revolution: the Thirteen Colonies under British rule,no_unordered,1,1,3,-2,0,0,0,0,0,0,2,2
+The American Revolution: the Thirteen Colonies under British rule,neither,1,1,3,-2,0,0,0,0,0,0,2,2
+The Civil War: war tactics and the home front,all,1,1,3,0,0,0,0,0,0,0,3,3
+The Civil War: war tactics and the home front,original,0,0,0,0,0,0,0,0,0,0,0,0
+The Civil War: war tactics and the home front,presented,0,0,0,0,0,0,0,0,0,0,0,0
+The Civil War: war tactics and the home front,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+The Civil War: war tactics and the home front,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+The Civil War: war tactics and the home front,no_original,1,1,3,0,0,0,0,0,0,0,3,3
+The Civil War: war tactics and the home front,no_presented,1,1,3,0,0,0,0,0,0,0,3,3
+The Civil War: war tactics and the home front,no_unordered,1,1,3,0,0,0,0,0,0,0,3,3
+The Civil War: war tactics and the home front,neither,1,1,3,0,0,0,0,0,0,0,3,3
+The Mongol Empire,all,2,1,6,0,0,0,0,0,0,0,6,6
+The Mongol Empire,original,0,0,0,0,0,0,0,0,0,0,0,0
+The Mongol Empire,presented,0,0,0,0,0,0,0,0,0,0,0,0
+The Mongol Empire,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+The Mongol Empire,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+The Mongol Empire,no_original,2,1,6,0,0,0,0,0,0,0,6,6
+The Mongol Empire,no_presented,2,1,6,0,0,0,0,0,0,0,6,6
+The Mongol Empire,no_unordered,2,1,6,0,0,0,0,0,0,0,6,6
+The Mongol Empire,neither,2,1,6,0,0,0,0,0,0,0,6,6
+Trade and specialization,all,71,1,213,0,0,0,0,0,0,0,213,213
+Trade and specialization,original,0,0,0,0,0,0,0,0,0,0,0,0
+Trade and specialization,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Trade and specialization,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Trade and specialization,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Trade and specialization,no_original,71,1,213,0,0,0,0,0,0,0,213,213
+Trade and specialization,no_presented,71,1,213,0,0,0,0,0,0,0,213,213
+Trade and specialization,no_unordered,71,1,213,0,0,0,0,0,0,0,213,213
+Trade and specialization,neither,71,1,213,0,0,0,0,0,0,0,213,213
+Understanding cells,all,1,1,3,0,0,0,0,0,0,0,3,3
+Understanding cells,original,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding cells,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding cells,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Understanding cells,familiar_stem,1,1,3,0,0,0,0,0,0,0,3,3
+Understanding cells,no_original,1,1,3,0,0,0,0,0,0,0,3,3
+Understanding cells,no_presented,1,1,3,0,0,0,0,0,0,0,3,3
+Understanding cells,no_unordered,1,1,3,0,0,0,0,0,0,0,3,3
+Understanding cells,neither,1,1,3,0,0,0,0,0,0,0,3,3
+Use Punnett squares to calculate probabilities of offspring types,all,18,1,54,1,-4,6,10,1,-2,-3,17,21
+Use Punnett squares to calculate probabilities of offspring types,original,0,0,0,0,0,0,0,0,0,0,0,0
+Use Punnett squares to calculate probabilities of offspring types,presented,1,1,3,-1,0,0,0,0,0,0,3,3
+Use Punnett squares to calculate probabilities of offspring types,unordered,1,1,3,-1,0,0,0,0,0,0,3,3
+Use Punnett squares to calculate probabilities of offspring types,familiar_stem,2,1,6,-1,0,1,1,1,-1,0,5,5
+Use Punnett squares to calculate probabilities of offspring types,no_original,18,1,54,1,-4,6,10,1,-2,-3,17,21
+Use Punnett squares to calculate probabilities of offspring types,no_presented,17,1,51,2,-4,6,10,1,-2,-3,14,18
+Use Punnett squares to calculate probabilities of offspring types,no_unordered,17,1,51,2,-4,6,10,1,-2,-3,14,18
+Use Punnett squares to calculate probabilities of offspring types,neither,17,1,51,2,-4,6,10,1,-2,-3,14,18
+Use Punnett squares to calculate ratios of offspring types,all,17,1,51,-5,-3,1,4,-2,-1,0,11,14
+Use Punnett squares to calculate ratios of offspring types,original,0,0,0,0,0,0,0,0,0,0,0,0
+Use Punnett squares to calculate ratios of offspring types,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Use Punnett squares to calculate ratios of offspring types,unordered,1,1,3,0,0,0,0,0,0,0,0,0
+Use Punnett squares to calculate ratios of offspring types,familiar_stem,1,1,3,0,0,0,0,0,0,0,0,0
+Use Punnett squares to calculate ratios of offspring types,no_original,17,1,51,-5,-3,1,4,-2,-1,0,11,14
+Use Punnett squares to calculate ratios of offspring types,no_presented,17,1,51,-5,-3,1,4,-2,-1,0,11,14
+Use Punnett squares to calculate ratios of offspring types,no_unordered,16,1,48,-5,-3,1,4,-2,-1,0,11,14
+Use Punnett squares to calculate ratios of offspring types,neither,17,1,51,-5,-3,1,4,-2,-1,0,11,14
+Use a letter-number grid,all,6,1,18,-2,-3,1,4,0,-2,-1,3,6
+Use a letter-number grid,original,0,0,0,0,0,0,0,0,0,0,0,0
+Use a letter-number grid,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Use a letter-number grid,unordered,0,0,0,0,0,0,0,0,0,0,0,0
+Use a letter-number grid,familiar_stem,0,0,0,0,0,0,0,0,0,0,0,0
+Use a letter-number grid,no_original,6,1,18,-2,-3,1,4,0,-2,-1,3,6
+Use a letter-number grid,no_presented,6,1,18,-2,-3,1,4,0,-2,-1,3,6
+Use a letter-number grid,no_unordered,6,1,18,-2,-3,1,4,0,-2,-1,3,6
+Use a letter-number grid,neither,6,1,18,-2,-3,1,4,0,-2,-1,3,6
+Use climate data to make predictions,all,25,1,75,-1,-5,0,5,-1,-2,-2,66,71
+Use climate data to make predictions,original,2,1,6,0,0,0,0,0,0,0,6,6
+Use climate data to make predictions,presented,4,1,12,-1,0,0,0,0,0,0,12,12
+Use climate data to make predictions,unordered,14,1,42,-1,-2,0,2,-1,0,-1,39,41
+Use climate data to make predictions,familiar_stem,21,1,63,0,-2,0,2,-1,0,-1,60,62
+Use climate data to make predictions,no_original,23,1,69,-1,-5,0,5,-1,-2,-2,60,65
+Use climate data to make predictions,no_presented,21,1,63,0,-5,0,5,-1,-2,-2,54,59
+Use climate data to make predictions,no_unordered,11,1,33,0,-3,0,3,0,-2,-1,27,30
+Use climate data to make predictions,neither,19,1,57,0,-5,0,5,-1,-2,-2,48,53
+Use lines of latitude and longitude,all,11,1,33,0,0,0,0,0,0,0,33,33
+Use lines of latitude and longitude,original,5,1,15,0,0,0,0,0,0,0,15,15
+Use lines of latitude and longitude,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Use lines of latitude and longitude,unordered,9,1,27,0,0,0,0,0,0,0,27,27
+Use lines of latitude and longitude,familiar_stem,11,1,33,0,0,0,0,0,0,0,33,33
+Use lines of latitude and longitude,no_original,6,1,18,0,0,0,0,0,0,0,18,18
+Use lines of latitude and longitude,no_presented,11,1,33,0,0,0,0,0,0,0,33,33
+Use lines of latitude and longitude,no_unordered,2,1,6,0,0,0,0,0,0,0,6,6
+Use lines of latitude and longitude,neither,6,1,18,0,0,0,0,0,0,0,18,18
+Use scientific names to classify organisms,all,60,1,180,-2,0,1,1,1,-1,0,179,179
+Use scientific names to classify organisms,original,0,0,0,0,0,0,0,0,0,0,0,0
+Use scientific names to classify organisms,presented,0,0,0,0,0,0,0,0,0,0,0,0
+Use scientific names to classify organisms,unordered,2,1,6,0,0,0,0,0,0,0,6,6
+Use scientific names to classify organisms,familiar_stem,23,1,69,-1,0,1,1,1,-1,0,68,68
+Use scientific names to classify organisms,no_original,60,1,180,-2,0,1,1,1,-1,0,179,179
+Use scientific names to classify organisms,no_presented,60,1,180,-2,0,1,1,1,-1,0,179,179
+Use scientific names to classify organisms,no_unordered,58,1,174,-2,0,1,1,1,-1,0,173,173
+Use scientific names to classify organisms,neither,60,1,180,-2,0,1,1,1,-1,0,179,179

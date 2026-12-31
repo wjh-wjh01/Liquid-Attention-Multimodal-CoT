@@ -1,0 +1,85 @@
+﻿left,right,question_id,skill,left_13,left_21,left_42,right_13,right_21,right_42,net_13,net_21,net_42,net,q_contribution_pp,s_contribution_pp,change_pp
+rk4,discrete,541,How do sedimentary rocks form?,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,576,How do balanced and unbalanced forces affect motion?,1,0,0,1,1,1,0,-1,-1,-2,-0.03305238803503553,-0.5797101449275363,-0.5466577568925007
+rk4,discrete,1950,Origins of Christianity,1,1,1,1,0,1,0,1,0,1,0.016526194017517766,0.2898550724637681,0.27332887844625037
+rk4,discrete,2552,Explore air masses,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,3629,Investigate primary succession on a volcanic island,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,3752,The Civil War: war tactics and the home front,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,3882,Seed disperser: Eurasian red squirrel,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,4717,Interpret evidence from fossils in rock layers,1,0,1,1,0,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,6023,Benefits of group behavior: African wild dogs,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,6375,Read a topographic map,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,6940,Cities of the West,0,0,1,1,0,0,-1,0,1,0,0.0,0.0,0.0
+rk4,discrete,7349,The American Revolution: the Thirteen Colonies under British rule,0,0,1,1,1,1,-1,-1,0,-2,-0.03305238803503553,-0.5797101449275363,-0.5466577568925007
+rk4,discrete,7832,The greenhouse effect,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,9710,Explore chemical structure and properties: food flavors,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,11523,How do plants use and change energy?,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,11546,Classify fruits and vegetables as plant parts,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,12284,"Genes, proteins, and traits: understanding the genetic code",1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,12924,Antebellum Period: slavery and politics part II,0,1,0,1,1,1,-1,0,-1,-2,-0.03305238803503553,-0.5797101449275363,-0.5466577568925007
+rk4,discrete,13644,Life as a colonist,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,13837,Cities of the Midwest,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,13993,Middle colonies: founding and government,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,15983,New England colonies: religion and government,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,16027,Classical Athens: geography and society,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,16339,Explore energy transformations: roller coaster ride,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,16469,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,18294,Causes of the American Revolution: the French and Indian War,1,0,1,1,1,1,0,-1,0,-1,-0.016526194017517766,-0.2898550724637681,-0.27332887844625037
+rk4,discrete,20470,Ancient Egypt: the Old Kingdom,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+rk4,discrete,20506,Understanding cells,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,541,How do sedimentary rocks form?,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,576,How do balanced and unbalanced forces affect motion?,1,0,0,1,1,1,0,-1,-1,-2,-0.03305238803503553,-0.5797101449275363,-0.5466577568925007
+rk4,mcout_multi,1950,Origins of Christianity,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,2552,Explore air masses,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,3629,Investigate primary succession on a volcanic island,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,3752,The Civil War: war tactics and the home front,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,3882,Seed disperser: Eurasian red squirrel,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,4717,Interpret evidence from fossils in rock layers,1,0,1,0,0,0,1,0,1,2,0.03305238803503553,0.5797101449275363,0.5466577568925007
+rk4,mcout_multi,6023,Benefits of group behavior: African wild dogs,1,1,1,1,0,1,0,1,0,1,0.016526194017517766,0.2898550724637681,0.27332887844625037
+rk4,mcout_multi,6375,Read a topographic map,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,6940,Cities of the West,0,0,1,1,0,0,-1,0,1,0,0.0,0.0,0.0
+rk4,mcout_multi,7349,The American Revolution: the Thirteen Colonies under British rule,0,0,1,0,1,0,0,-1,1,0,0.0,0.0,0.0
+rk4,mcout_multi,7832,The greenhouse effect,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,9710,Explore chemical structure and properties: food flavors,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,11523,How do plants use and change energy?,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,11546,Classify fruits and vegetables as plant parts,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,12284,"Genes, proteins, and traits: understanding the genetic code",1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,12924,Antebellum Period: slavery and politics part II,0,1,0,1,0,1,-1,1,-1,-1,-0.016526194017517766,-0.2898550724637681,-0.27332887844625037
+rk4,mcout_multi,13644,Life as a colonist,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,13837,Cities of the Midwest,0,0,0,0,0,1,0,0,-1,-1,-0.016526194017517766,-0.2898550724637681,-0.27332887844625037
+rk4,mcout_multi,13993,Middle colonies: founding and government,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,15983,New England colonies: religion and government,0,0,0,0,1,1,0,-1,-1,-2,-0.03305238803503553,-0.5797101449275363,-0.5466577568925007
+rk4,mcout_multi,16027,Classical Athens: geography and society,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,16339,Explore energy transformations: roller coaster ride,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,16469,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,18294,Causes of the American Revolution: the French and Indian War,1,0,1,0,0,1,1,0,0,1,0.016526194017517766,0.2898550724637681,0.27332887844625037
+rk4,mcout_multi,20470,Ancient Egypt: the Old Kingdom,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+rk4,mcout_multi,20506,Understanding cells,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,541,How do sedimentary rocks form?,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,576,How do balanced and unbalanced forces affect motion?,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,1950,Origins of Christianity,1,0,1,1,1,1,0,-1,0,-1,-0.016526194017517766,-0.2898550724637681,-0.27332887844625037
+discrete,mcout_multi,2552,Explore air masses,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,3629,Investigate primary succession on a volcanic island,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,3752,The Civil War: war tactics and the home front,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,3882,Seed disperser: Eurasian red squirrel,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,4717,Interpret evidence from fossils in rock layers,1,0,1,0,0,0,1,0,1,2,0.03305238803503553,0.5797101449275363,0.5466577568925007
+discrete,mcout_multi,6023,Benefits of group behavior: African wild dogs,1,1,1,1,0,1,0,1,0,1,0.016526194017517766,0.2898550724637681,0.27332887844625037
+discrete,mcout_multi,6375,Read a topographic map,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,6940,Cities of the West,1,0,0,1,0,0,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,7349,The American Revolution: the Thirteen Colonies under British rule,1,1,1,0,1,0,1,0,1,2,0.03305238803503553,0.5797101449275363,0.5466577568925007
+discrete,mcout_multi,7832,The greenhouse effect,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,9710,Explore chemical structure and properties: food flavors,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,11523,How do plants use and change energy?,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,11546,Classify fruits and vegetables as plant parts,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,12284,"Genes, proteins, and traits: understanding the genetic code",1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,12924,Antebellum Period: slavery and politics part II,1,1,1,1,0,1,0,1,0,1,0.016526194017517766,0.2898550724637681,0.27332887844625037
+discrete,mcout_multi,13644,Life as a colonist,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,13837,Cities of the Midwest,0,0,0,0,0,1,0,0,-1,-1,-0.016526194017517766,-0.2898550724637681,-0.27332887844625037
+discrete,mcout_multi,13993,Middle colonies: founding and government,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,15983,New England colonies: religion and government,0,0,0,0,1,1,0,-1,-1,-2,-0.03305238803503553,-0.5797101449275363,-0.5466577568925007
+discrete,mcout_multi,16027,Classical Athens: geography and society,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,16339,Explore energy transformations: roller coaster ride,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,16469,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,18294,Causes of the American Revolution: the French and Indian War,1,1,1,0,0,1,1,1,0,2,0.03305238803503553,0.5797101449275363,0.5466577568925007
+discrete,mcout_multi,20470,Ancient Egypt: the Old Kingdom,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+discrete,mcout_multi,20506,Understanding cells,1,1,1,1,1,1,0,0,0,0,0.0,0.0,0.0

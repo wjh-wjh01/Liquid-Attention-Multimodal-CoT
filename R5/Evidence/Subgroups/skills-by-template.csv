@@ -1,0 +1,1360 @@
+﻿split,left,right,skill,scope,n,left_pct,right_pct,net,gap_pp,net_13,net_21,net_42,profile,left_only,right_only,left_only_all_seeds,right_only_all_seeds
+test,rk4,discrete,Analyze data to compare properties of planets,all,36,64.81481481481481,52.77777777777778,13,12.037037037037036,3,3,7,higher_all,19,6,0,0
+test,rk4,discrete,Analyze data to compare properties of planets,unmatched,36,64.81481481481481,52.77777777777778,13,12.037037037037036,3,3,7,higher_all,19,6,0,0
+test,rk4,discrete,Ancient Egypt: the Old Kingdom,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Ancient Egypt: the Old Kingdom,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Angiosperm and conifer life cycles,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Angiosperm and conifer life cycles,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,"Animal adaptations: beaks, mouths, and necks",all,35,96.19047619047619,96.19047619047619,0,0.0,2,-1,-1,mixed,4,4,0,0
+test,rk4,discrete,"Animal adaptations: beaks, mouths, and necks",unmatched,35,96.19047619047619,96.19047619047619,0,0.0,2,-1,-1,mixed,4,4,0,0
+test,rk4,discrete,Animal adaptations: feet and limbs,all,33,100.0,98.98989898989899,1,1.0101010101010102,0,0,1,higher_tied,1,0,0,0
+test,rk4,discrete,Animal adaptations: feet and limbs,unmatched,33,100.0,98.98989898989899,1,1.0101010101010102,0,0,1,higher_tied,1,0,0,0
+test,rk4,discrete,Animal adaptations: skins and body coverings,all,30,96.66666666666667,95.55555555555556,1,1.1111111111111112,1,0,0,higher_tied,1,0,0,0
+test,rk4,discrete,Animal adaptations: skins and body coverings,unmatched,30,96.66666666666667,95.55555555555556,1,1.1111111111111112,1,0,0,higher_tied,1,0,0,0
+test,rk4,discrete,Antebellum Period: slavery and politics part II,all,1,33.333333333333336,100.0,-2,-66.66666666666667,-1,0,-1,lower_tied,0,2,0,0
+test,rk4,discrete,Antebellum Period: slavery and politics part II,unmatched,1,33.333333333333336,100.0,-2,-66.66666666666667,-1,0,-1,lower_tied,0,2,0,0
+test,rk4,discrete,Benefits of group behavior: African wild dogs,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Benefits of group behavior: African wild dogs,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Causes of the American Revolution: the French and Indian War,all,1,66.66666666666667,100.0,-1,-33.333333333333336,0,-1,0,lower_tied,0,1,0,0
+test,rk4,discrete,Causes of the American Revolution: the French and Indian War,unmatched,1,66.66666666666667,100.0,-1,-33.333333333333336,0,-1,0,lower_tied,0,1,0,0
+test,rk4,discrete,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Choose the sensory details that match the picture,all,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Choose the sensory details that match the picture,unmatched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Cities of the Midwest,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Cities of the Midwest,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Cities of the Northeast,all,2,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Cities of the Northeast,unmatched,2,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Cities of the Southeast,all,3,0.0,11.11111111111111,-1,-11.11111111111111,0,-1,0,lower_tied,0,1,0,0
+test,rk4,discrete,Cities of the Southeast,unmatched,3,0.0,11.11111111111111,-1,-11.11111111111111,0,-1,0,lower_tied,0,1,0,0
+test,rk4,discrete,Cities of the West,all,1,33.333333333333336,33.333333333333336,0,0.0,-1,0,1,mixed,1,1,0,0
+test,rk4,discrete,Cities of the West,unmatched,1,33.333333333333336,33.333333333333336,0,0.0,-1,0,1,mixed,1,1,0,0
+test,rk4,discrete,Classical Athens: geography and society,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Classical Athens: geography and society,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Classify elementary substances and compounds using models,all,21,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Classify elementary substances and compounds using models,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Classify elementary substances and compounds using models,unmatched,20,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Classify fruits and vegetables as plant parts,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Classify fruits and vegetables as plant parts,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Classify matter as solid or liquid,all,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Classify matter as solid or liquid,unmatched,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,"Classify matter as solid, liquid, or gas",all,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,"Classify matter as solid, liquid, or gas",unmatched,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,"Classify rocks as igneous, sedimentary, or metamorphic",all,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,"Classify rocks as igneous, sedimentary, or metamorphic",unmatched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Classify symbiotic relationships,all,5,80.0,80.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Classify symbiotic relationships,unmatched,5,80.0,80.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Compare ages of fossils in a rock sequence,all,10,56.666666666666664,56.666666666666664,0,0.0,-1,1,0,mixed,3,3,0,0
+test,rk4,discrete,Compare ages of fossils in a rock sequence,unmatched,10,56.666666666666664,56.666666666666664,0,0.0,-1,1,0,mixed,3,3,0,0
+test,rk4,discrete,Compare concentrations of solutions,all,45,75.55555555555556,73.33333333333333,3,2.2222222222222223,2,-1,2,mixed,18,15,1,0
+test,rk4,discrete,Compare concentrations of solutions,matched,45,75.55555555555556,73.33333333333333,3,2.2222222222222223,2,-1,2,mixed,18,15,1,0
+test,rk4,discrete,Compare fossils to modern organisms,all,11,87.87878787878788,81.81818181818181,2,6.0606060606060606,0,1,1,higher_tied,2,0,0,0
+test,rk4,discrete,Compare fossils to modern organisms,unmatched,11,87.87878787878788,81.81818181818181,2,6.0606060606060606,0,1,1,higher_tied,2,0,0,0
+test,rk4,discrete,Compare magnitudes of magnetic forces,all,78,98.71794871794872,93.16239316239316,13,5.555555555555555,6,8,-1,mixed,14,1,0,0
+test,rk4,discrete,Compare magnitudes of magnetic forces,matched,78,98.71794871794872,93.16239316239316,13,5.555555555555555,6,8,-1,mixed,14,1,0,0
+test,rk4,discrete,Compare properties of objects,all,84,69.44444444444444,66.26984126984127,8,3.1746031746031744,7,0,1,higher_tied,33,25,0,0
+test,rk4,discrete,Compare properties of objects,matched,5,80.0,73.33333333333333,1,6.666666666666667,1,1,-1,mixed,4,3,0,0
+test,rk4,discrete,Compare properties of objects,unmatched,79,68.77637130801688,65.82278481012658,7,2.9535864978902953,6,-1,2,mixed,29,22,0,0
+test,rk4,discrete,Compare strengths of magnetic forces,all,42,98.41269841269842,96.82539682539682,2,1.5873015873015872,4,-2,0,mixed,4,2,0,0
+test,rk4,discrete,Compare strengths of magnetic forces,matched,42,98.41269841269842,96.82539682539682,2,1.5873015873015872,4,-2,0,mixed,4,2,0,0
+test,rk4,discrete,Compare thermal energy transfers,all,22,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Compare thermal energy transfers,matched,18,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Compare thermal energy transfers,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Describe and construct conifer life cycles,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Describe and construct conifer life cycles,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Describe and construct conifer life cycles,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Describe and construct flowering plant life cycles,all,3,44.44444444444444,55.55555555555556,-1,-11.11111111111111,1,-1,-1,mixed,1,2,0,0
+test,rk4,discrete,Describe and construct flowering plant life cycles,unmatched,3,44.44444444444444,55.55555555555556,-1,-11.11111111111111,1,-1,-1,mixed,1,2,0,0
+test,rk4,discrete,Describe and graph water on Earth,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Describe and graph water on Earth,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Describe ecosystems,all,49,85.03401360544218,88.43537414965986,-5,-3.401360544217687,0,-2,-3,lower_tied,3,8,0,0
+test,rk4,discrete,Describe ecosystems,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Describe ecosystems,unmatched,47,84.39716312056737,87.94326241134752,-5,-3.5460992907801416,0,-2,-3,lower_tied,3,8,0,0
+test,rk4,discrete,"Describe populations, communities, and ecosystems",all,4,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,"Describe populations, communities, and ecosystems",unmatched,4,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Describe tectonic plate boundaries around the world,all,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Describe tectonic plate boundaries around the world,unmatched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Describe the effects of gene mutations on organisms,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Describe the effects of gene mutations on organisms,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,"Describe, classify, and compare kingdoms",all,19,96.49122807017544,96.49122807017544,0,0.0,-1,-1,2,mixed,2,2,0,0
+test,rk4,discrete,"Describe, classify, and compare kingdoms",unmatched,19,96.49122807017544,96.49122807017544,0,0.0,-1,-1,2,mixed,2,2,0,0
+test,rk4,discrete,Determine the meaning of domain-specific words with pictures,all,9,44.44444444444444,55.55555555555556,-3,-11.11111111111111,0,-2,-1,lower_tied,1,4,0,0
+test,rk4,discrete,Determine the meaning of domain-specific words with pictures,unmatched,9,44.44444444444444,55.55555555555556,-3,-11.11111111111111,0,-2,-1,lower_tied,1,4,0,0
+test,rk4,discrete,Diffusion across membranes,all,9,85.18518518518519,62.96296296296296,6,22.22222222222222,-3,2,7,mixed,9,3,0,0
+test,rk4,discrete,Diffusion across membranes,matched,9,85.18518518518519,62.96296296296296,6,22.22222222222222,-3,2,7,mixed,9,3,0,0
+test,rk4,discrete,Evaluate tests of engineering-design solutions,all,55,95.15151515151516,95.15151515151516,0,0.0,-2,-2,4,mixed,6,6,0,0
+test,rk4,discrete,Evaluate tests of engineering-design solutions,unmatched,55,95.15151515151516,95.15151515151516,0,0.0,-2,-2,4,mixed,6,6,0,0
+test,rk4,discrete,Explore air masses,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Explore air masses,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Explore chemical structure and properties: food flavors,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Explore chemical structure and properties: food flavors,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Explore energy transformations: roller coaster ride,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Explore energy transformations: roller coaster ride,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Find evidence of changes to Earth's surface,all,4,91.66666666666667,100.0,-1,-8.333333333333334,0,-1,0,lower_tied,0,1,0,0
+test,rk4,discrete,Find evidence of changes to Earth's surface,unmatched,4,91.66666666666667,100.0,-1,-8.333333333333334,0,-1,0,lower_tied,0,1,0,0
+test,rk4,discrete,"Genes, proteins, and traits: understanding the genetic code",all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,"Genes, proteins, and traits: understanding the genetic code",unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,How do balanced and unbalanced forces affect motion?,all,1,33.333333333333336,100.0,-2,-66.66666666666667,0,-1,-1,lower_tied,0,2,0,0
+test,rk4,discrete,How do balanced and unbalanced forces affect motion?,unmatched,1,33.333333333333336,100.0,-2,-66.66666666666667,0,-1,-1,lower_tied,0,2,0,0
+test,rk4,discrete,How do plants use and change energy?,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,How do plants use and change energy?,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,How do sedimentary rocks form?,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,How do sedimentary rocks form?,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify and compare air masses,all,5,33.333333333333336,46.666666666666664,-2,-13.333333333333334,-2,0,0,lower_tied,1,3,0,0
+test,rk4,discrete,Identify and compare air masses,unmatched,5,33.333333333333336,46.666666666666664,-2,-13.333333333333334,-2,0,0,lower_tied,1,3,0,0
+test,rk4,discrete,Identify and select countries of Oceania,all,51,99.34640522875817,98.69281045751634,1,0.6535947712418301,-1,2,0,mixed,2,1,0,0
+test,rk4,discrete,Identify and select countries of Oceania,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify and select countries of Oceania,unmatched,49,99.31972789115646,98.63945578231292,1,0.6802721088435374,-1,2,0,mixed,2,1,0,0
+test,rk4,discrete,Identify and select countries of the Caribbean,all,45,99.25925925925925,91.11111111111111,11,8.148148148148149,1,3,7,higher_all,11,0,0,0
+test,rk4,discrete,Identify and select countries of the Caribbean,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify and select countries of the Caribbean,unmatched,44,99.24242424242425,90.9090909090909,11,8.333333333333334,1,3,7,higher_all,11,0,0,0
+test,rk4,discrete,"Identify and sort solids, liquids, and gases",all,8,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,"Identify and sort solids, liquids, and gases",unmatched,8,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",all,11,63.63636363636363,57.57575757575758,2,6.0606060606060606,-1,0,3,mixed,5,3,0,0
+test,rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",matched,10,60.0,56.666666666666664,1,3.3333333333333335,-1,0,2,mixed,4,3,0,0
+test,rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",unmatched,1,100.0,66.66666666666667,1,33.333333333333336,0,0,1,higher_tied,1,0,0,0
+test,rk4,discrete,Identify common and scientific names,all,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify common and scientific names,unmatched,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify control and experimental groups,all,7,95.23809523809524,100.0,-1,-4.761904761904762,-1,0,0,lower_tied,0,1,0,0
+test,rk4,discrete,Identify control and experimental groups,unmatched,7,95.23809523809524,100.0,-1,-4.761904761904762,-1,0,0,lower_tied,0,1,0,0
+test,rk4,discrete,Identify directions of forces,all,9,100.0,96.29629629629629,1,3.7037037037037037,0,1,0,higher_tied,1,0,0,0
+test,rk4,discrete,Identify directions of forces,unmatched,9,100.0,96.29629629629629,1,3.7037037037037037,0,1,0,higher_tied,1,0,0,0
+test,rk4,discrete,Identify elementary substances and compounds using models,all,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify elementary substances and compounds using models,unmatched,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify how particle motion affects temperature and pressure,all,41,92.6829268292683,95.1219512195122,-3,-2.4390243902439024,-3,-2,2,mixed,4,7,0,0
+test,rk4,discrete,Identify how particle motion affects temperature and pressure,matched,41,92.6829268292683,95.1219512195122,-3,-2.4390243902439024,-3,-2,2,mixed,4,7,0,0
+test,rk4,discrete,Identify independent and dependent variables,all,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify independent and dependent variables,unmatched,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify magnets that attract or repel,all,52,58.97435897435897,59.61538461538461,-1,-0.6410256410256411,-3,0,2,mixed,29,30,0,0
+test,rk4,discrete,Identify magnets that attract or repel,matched,52,58.97435897435897,59.61538461538461,-1,-0.6410256410256411,-3,0,2,mixed,29,30,0,0
+test,rk4,discrete,"Identify mammals, birds, fish, reptiles, and amphibians",all,60,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,"Identify mammals, birds, fish, reptiles, and amphibians",unmatched,60,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify materials in objects,all,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify materials in objects,unmatched,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify multiple materials in objects,all,16,97.91666666666667,93.75,2,4.166666666666667,1,0,1,higher_tied,2,0,0,0
+test,rk4,discrete,Identify multiple materials in objects,unmatched,16,97.91666666666667,93.75,2,4.166666666666667,1,0,1,higher_tied,2,0,0,0
+test,rk4,discrete,Identify oceans and continents,all,37,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify oceans and continents,matched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify oceans and continents,unmatched,33,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify properties of an object,all,33,62.62626262626262,72.72727272727273,-10,-10.1010101010101,-2,0,-8,lower_tied,12,22,0,3
+test,rk4,discrete,Identify properties of an object,matched,10,76.66666666666667,76.66666666666667,0,0.0,-1,1,0,mixed,4,4,0,0
+test,rk4,discrete,Identify properties of an object,unmatched,23,56.52173913043478,71.01449275362319,-10,-14.492753623188406,-1,-1,-8,lower_all,8,18,0,3
+test,rk4,discrete,Identify pushes and pulls,all,8,83.33333333333333,75.0,2,8.333333333333334,0,1,1,higher_tied,2,0,0,0
+test,rk4,discrete,Identify pushes and pulls,unmatched,8,83.33333333333333,75.0,2,8.333333333333334,0,1,1,higher_tied,2,0,0,0
+test,rk4,discrete,Identify rocks and minerals,all,23,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify rocks and minerals,unmatched,23,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify roles in food chains,all,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify roles in food chains,unmatched,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify state capitals of the Midwest,all,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify state capitals of the Midwest,unmatched,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify state capitals of the Northeast,all,59,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify state capitals of the Northeast,unmatched,59,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify state capitals of the Southeast,all,68,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify state capitals of the Southeast,unmatched,68,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify state capitals of the West,all,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify state capitals of the West,unmatched,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify states of the Midwest,all,7,4.761904761904762,4.761904761904762,0,0.0,-1,0,1,mixed,1,1,0,0
+test,rk4,discrete,Identify states of the Midwest,unmatched,7,4.761904761904762,4.761904761904762,0,0.0,-1,0,1,mixed,1,1,0,0
+test,rk4,discrete,Identify states of the Northeast,all,2,16.666666666666668,16.666666666666668,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify states of the Northeast,unmatched,2,16.666666666666668,16.666666666666668,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify states of the Southeast,all,3,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify states of the Southeast,unmatched,3,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify the 50 state capitals,all,57,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify the 50 state capitals,unmatched,57,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Identify the 50 states,all,6,11.11111111111111,11.11111111111111,0,0.0,1,0,-1,mixed,1,1,0,0
+test,rk4,discrete,Identify the 50 states,unmatched,6,11.11111111111111,11.11111111111111,0,0.0,1,0,-1,mixed,1,1,0,0
+test,rk4,discrete,Identify the Thirteen Colonies,all,74,98.64864864864865,99.54954954954955,-2,-0.9009009009009009,0,-2,0,lower_tied,0,2,0,0
+test,rk4,discrete,Identify the Thirteen Colonies,unmatched,74,98.64864864864865,99.54954954954955,-2,-0.9009009009009009,0,-2,0,lower_tied,0,2,0,0
+test,rk4,discrete,Identify the experimental question,all,59,96.045197740113,96.045197740113,0,0.0,1,-1,0,mixed,4,4,0,0
+test,rk4,discrete,Identify the experimental question,unmatched,59,96.045197740113,96.045197740113,0,0.0,1,-1,0,mixed,4,4,0,0
+test,rk4,discrete,Interpret evidence from fossils in rock layers,all,1,66.66666666666667,66.66666666666667,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Interpret evidence from fossils in rock layers,unmatched,1,66.66666666666667,66.66666666666667,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Interpret food webs,all,6,94.44444444444444,100.0,-1,-5.555555555555555,0,0,-1,lower_tied,0,1,0,0
+test,rk4,discrete,Interpret food webs,unmatched,6,94.44444444444444,100.0,-1,-5.555555555555555,0,0,-1,lower_tied,0,1,0,0
+test,rk4,discrete,Interpret food webs I,all,9,74.07407407407408,81.48148148148148,-2,-7.407407407407407,-1,0,-1,lower_tied,0,2,0,0
+test,rk4,discrete,Interpret food webs I,unmatched,9,74.07407407407408,81.48148148148148,-2,-7.407407407407407,-1,0,-1,lower_tied,0,2,0,0
+test,rk4,discrete,Interpret food webs II,all,17,60.78431372549019,64.70588235294117,-2,-3.9215686274509802,0,-1,-1,lower_tied,2,4,0,0
+test,rk4,discrete,Interpret food webs II,unmatched,17,60.78431372549019,64.70588235294117,-2,-3.9215686274509802,0,-1,-1,lower_tied,2,4,0,0
+test,rk4,discrete,Investigate primary succession on a volcanic island,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Investigate primary succession on a volcanic island,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Life as a colonist,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Life as a colonist,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Major U.S. cities,all,5,13.333333333333334,6.666666666666667,1,6.666666666666667,0,1,0,higher_tied,2,1,0,0
+test,rk4,discrete,Major U.S. cities,unmatched,5,13.333333333333334,6.666666666666667,1,6.666666666666667,0,1,0,higher_tied,2,1,0,0
+test,rk4,discrete,Match chemical formulas to ball-and-stick models,all,4,100.0,91.66666666666667,1,8.333333333333334,0,0,1,higher_tied,1,0,0,0
+test,rk4,discrete,Match chemical formulas to ball-and-stick models,unmatched,4,100.0,91.66666666666667,1,8.333333333333334,0,0,1,higher_tied,1,0,0,0
+test,rk4,discrete,Mesopotamian empires,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Mesopotamian empires,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Middle colonies: founding and government,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Middle colonies: founding and government,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Moss and fern life cycles,all,4,66.66666666666667,66.66666666666667,0,0.0,1,-1,0,mixed,1,1,0,0
+test,rk4,discrete,Moss and fern life cycles,unmatched,4,66.66666666666667,66.66666666666667,0,0.0,1,-1,0,mixed,1,1,0,0
+test,rk4,discrete,New England colonies: religion and government,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,New England colonies: religion and government,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Oceans and continents,all,51,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Oceans and continents,matched,11,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Oceans and continents,unmatched,40,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Origins of Christianity,all,1,100.0,66.66666666666667,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+test,rk4,discrete,Origins of Christianity,unmatched,1,100.0,66.66666666666667,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+test,rk4,discrete,Origins of scientific names,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Origins of scientific names,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Read a map: cardinal directions,all,57,90.64327485380117,92.39766081871345,-3,-1.7543859649122806,-2,3,-4,mixed,4,7,0,0
+test,rk4,discrete,Read a map: cardinal directions,unmatched,57,90.64327485380117,92.39766081871345,-3,-1.7543859649122806,-2,3,-4,mixed,4,7,0,0
+test,rk4,discrete,Read a topographic map,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Read a topographic map,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Read and understand informational passages,all,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Read and understand informational passages,unmatched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Read graphic organizers,all,9,77.77777777777777,74.07407407407408,1,3.7037037037037037,-1,2,0,mixed,2,1,0,0
+test,rk4,discrete,Read graphic organizers,unmatched,9,77.77777777777777,74.07407407407408,1,3.7037037037037037,-1,2,0,mixed,2,1,0,0
+test,rk4,discrete,Read passages about animals,all,7,100.0,95.23809523809524,1,4.761904761904762,0,1,0,higher_tied,1,0,0,0
+test,rk4,discrete,Read passages about animals,unmatched,7,100.0,95.23809523809524,1,4.761904761904762,0,1,0,higher_tied,1,0,0,0
+test,rk4,discrete,Seed disperser: Eurasian red squirrel,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Seed disperser: Eurasian red squirrel,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,State and local government,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,State and local government,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,The American Revolution: the Thirteen Colonies under British rule,all,1,33.333333333333336,100.0,-2,-66.66666666666667,-1,-1,0,lower_tied,0,2,0,0
+test,rk4,discrete,The American Revolution: the Thirteen Colonies under British rule,unmatched,1,33.333333333333336,100.0,-2,-66.66666666666667,-1,-1,0,lower_tied,0,2,0,0
+test,rk4,discrete,The Civil War: war tactics and the home front,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,The Civil War: war tactics and the home front,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,The Mongol Empire,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,The Mongol Empire,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,The greenhouse effect,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,The greenhouse effect,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Trade and specialization,all,71,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Trade and specialization,unmatched,71,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Understanding cells,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Understanding cells,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Use Punnett squares to calculate probabilities of offspring types,all,18,42.592592592592595,40.74074074074074,1,1.8518518518518519,0,-1,2,mixed,8,7,0,0
+test,rk4,discrete,Use Punnett squares to calculate probabilities of offspring types,unmatched,18,42.592592592592595,40.74074074074074,1,1.8518518518518519,0,-1,2,mixed,8,7,0,0
+test,rk4,discrete,Use Punnett squares to calculate ratios of offspring types,all,17,17.647058823529413,27.45098039215686,-5,-9.803921568627452,-4,-2,1,mixed,2,7,0,0
+test,rk4,discrete,Use Punnett squares to calculate ratios of offspring types,unmatched,17,17.647058823529413,27.45098039215686,-5,-9.803921568627452,-4,-2,1,mixed,2,7,0,0
+test,rk4,discrete,Use a letter-number grid,all,6,27.77777777777778,38.888888888888886,-2,-11.11111111111111,0,0,-2,lower_tied,3,5,0,0
+test,rk4,discrete,Use a letter-number grid,unmatched,6,27.77777777777778,38.888888888888886,-2,-11.11111111111111,0,0,-2,lower_tied,3,5,0,0
+test,rk4,discrete,Use climate data to make predictions,all,25,82.66666666666667,84.0,-1,-1.3333333333333333,1,0,-2,mixed,3,4,0,0
+test,rk4,discrete,Use climate data to make predictions,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Use climate data to make predictions,unmatched,23,81.15942028985508,82.6086956521739,-1,-1.4492753623188406,1,0,-2,mixed,3,4,0,0
+test,rk4,discrete,Use lines of latitude and longitude,all,11,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Use lines of latitude and longitude,matched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Use lines of latitude and longitude,unmatched,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,discrete,Use scientific names to classify organisms,all,60,98.88888888888889,100.0,-2,-1.1111111111111112,-1,-1,0,lower_tied,0,2,0,0
+test,rk4,discrete,Use scientific names to classify organisms,unmatched,60,98.88888888888889,100.0,-2,-1.1111111111111112,-1,-1,0,lower_tied,0,2,0,0
+test,rk4,discrete,Weather and climate around the world,all,27,91.35802469135803,90.12345679012346,1,1.2345679012345678,0,0,1,higher_tied,2,1,0,0
+test,rk4,discrete,Weather and climate around the world,unmatched,27,91.35802469135803,90.12345679012346,1,1.2345679012345678,0,0,1,higher_tied,2,1,0,0
+test,rk4,mcout_multi,Analyze data to compare properties of planets,all,36,64.81481481481481,56.48148148148148,9,8.333333333333334,4,4,1,higher_all,15,6,0,0
+test,rk4,mcout_multi,Analyze data to compare properties of planets,unmatched,36,64.81481481481481,56.48148148148148,9,8.333333333333334,4,4,1,higher_all,15,6,0,0
+test,rk4,mcout_multi,Ancient Egypt: the Old Kingdom,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Ancient Egypt: the Old Kingdom,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Angiosperm and conifer life cycles,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Angiosperm and conifer life cycles,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,"Animal adaptations: beaks, mouths, and necks",all,35,96.19047619047619,96.19047619047619,0,0.0,0,-1,1,mixed,3,3,0,0
+test,rk4,mcout_multi,"Animal adaptations: beaks, mouths, and necks",unmatched,35,96.19047619047619,96.19047619047619,0,0.0,0,-1,1,mixed,3,3,0,0
+test,rk4,mcout_multi,Animal adaptations: feet and limbs,all,33,100.0,98.98989898989899,1,1.0101010101010102,0,0,1,higher_tied,1,0,0,0
+test,rk4,mcout_multi,Animal adaptations: feet and limbs,unmatched,33,100.0,98.98989898989899,1,1.0101010101010102,0,0,1,higher_tied,1,0,0,0
+test,rk4,mcout_multi,Animal adaptations: skins and body coverings,all,30,96.66666666666667,96.66666666666667,0,0.0,-1,1,0,mixed,1,1,0,0
+test,rk4,mcout_multi,Animal adaptations: skins and body coverings,unmatched,30,96.66666666666667,96.66666666666667,0,0.0,-1,1,0,mixed,1,1,0,0
+test,rk4,mcout_multi,Antebellum Period: slavery and politics part II,all,1,33.333333333333336,66.66666666666667,-1,-33.333333333333336,-1,1,-1,mixed,1,2,0,0
+test,rk4,mcout_multi,Antebellum Period: slavery and politics part II,unmatched,1,33.333333333333336,66.66666666666667,-1,-33.333333333333336,-1,1,-1,mixed,1,2,0,0
+test,rk4,mcout_multi,Benefits of group behavior: African wild dogs,all,1,100.0,66.66666666666667,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+test,rk4,mcout_multi,Benefits of group behavior: African wild dogs,unmatched,1,100.0,66.66666666666667,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+test,rk4,mcout_multi,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Causes of the American Revolution: the French and Indian War,all,1,66.66666666666667,33.333333333333336,1,33.333333333333336,1,0,0,higher_tied,1,0,0,0
+test,rk4,mcout_multi,Causes of the American Revolution: the French and Indian War,unmatched,1,66.66666666666667,33.333333333333336,1,33.333333333333336,1,0,0,higher_tied,1,0,0,0
+test,rk4,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Choose the sensory details that match the picture,all,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Choose the sensory details that match the picture,unmatched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Cities of the Midwest,all,1,0.0,33.333333333333336,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+test,rk4,mcout_multi,Cities of the Midwest,unmatched,1,0.0,33.333333333333336,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+test,rk4,mcout_multi,Cities of the Northeast,all,2,0.0,16.666666666666668,-1,-16.666666666666668,-1,0,0,lower_tied,0,1,0,0
+test,rk4,mcout_multi,Cities of the Northeast,unmatched,2,0.0,16.666666666666668,-1,-16.666666666666668,-1,0,0,lower_tied,0,1,0,0
+test,rk4,mcout_multi,Cities of the Southeast,all,3,0.0,22.22222222222222,-2,-22.22222222222222,0,-1,-1,lower_tied,0,2,0,0
+test,rk4,mcout_multi,Cities of the Southeast,unmatched,3,0.0,22.22222222222222,-2,-22.22222222222222,0,-1,-1,lower_tied,0,2,0,0
+test,rk4,mcout_multi,Cities of the West,all,1,33.333333333333336,33.333333333333336,0,0.0,-1,0,1,mixed,1,1,0,0
+test,rk4,mcout_multi,Cities of the West,unmatched,1,33.333333333333336,33.333333333333336,0,0.0,-1,0,1,mixed,1,1,0,0
+test,rk4,mcout_multi,Classical Athens: geography and society,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Classical Athens: geography and society,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Classify elementary substances and compounds using models,all,21,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Classify elementary substances and compounds using models,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Classify elementary substances and compounds using models,unmatched,20,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Classify fruits and vegetables as plant parts,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Classify fruits and vegetables as plant parts,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Classify matter as solid or liquid,all,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Classify matter as solid or liquid,unmatched,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,"Classify matter as solid, liquid, or gas",all,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,"Classify matter as solid, liquid, or gas",unmatched,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",all,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",unmatched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Classify symbiotic relationships,all,5,80.0,80.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Classify symbiotic relationships,unmatched,5,80.0,80.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Compare ages of fossils in a rock sequence,all,10,56.666666666666664,60.0,-1,-3.3333333333333335,0,-1,0,lower_tied,3,4,0,0
+test,rk4,mcout_multi,Compare ages of fossils in a rock sequence,unmatched,10,56.666666666666664,60.0,-1,-3.3333333333333335,0,-1,0,lower_tied,3,4,0,0
+test,rk4,mcout_multi,Compare concentrations of solutions,all,45,75.55555555555556,70.37037037037037,7,5.185185185185185,5,-2,4,mixed,21,14,0,0
+test,rk4,mcout_multi,Compare concentrations of solutions,matched,45,75.55555555555556,70.37037037037037,7,5.185185185185185,5,-2,4,mixed,21,14,0,0
+test,rk4,mcout_multi,Compare fossils to modern organisms,all,11,87.87878787878788,81.81818181818181,2,6.0606060606060606,0,1,1,higher_tied,2,0,0,0
+test,rk4,mcout_multi,Compare fossils to modern organisms,unmatched,11,87.87878787878788,81.81818181818181,2,6.0606060606060606,0,1,1,higher_tied,2,0,0,0
+test,rk4,mcout_multi,Compare magnitudes of magnetic forces,all,78,98.71794871794872,73.93162393162393,58,24.786324786324787,31,2,25,higher_all,60,2,0,0
+test,rk4,mcout_multi,Compare magnitudes of magnetic forces,matched,78,98.71794871794872,73.93162393162393,58,24.786324786324787,31,2,25,higher_all,60,2,0,0
+test,rk4,mcout_multi,Compare properties of objects,all,84,69.44444444444444,75.0,-14,-5.555555555555555,-9,-1,-4,lower_all,33,47,0,2
+test,rk4,mcout_multi,Compare properties of objects,matched,5,80.0,86.66666666666667,-1,-6.666666666666667,-1,0,0,lower_tied,2,3,0,0
+test,rk4,mcout_multi,Compare properties of objects,unmatched,79,68.77637130801688,74.26160337552743,-13,-5.485232067510548,-8,-1,-4,lower_all,31,44,0,2
+test,rk4,mcout_multi,Compare strengths of magnetic forces,all,42,98.41269841269842,96.03174603174604,3,2.380952380952381,1,-2,4,mixed,5,2,0,0
+test,rk4,mcout_multi,Compare strengths of magnetic forces,matched,42,98.41269841269842,96.03174603174604,3,2.380952380952381,1,-2,4,mixed,5,2,0,0
+test,rk4,mcout_multi,Compare thermal energy transfers,all,22,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Compare thermal energy transfers,matched,18,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Compare thermal energy transfers,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Describe and construct conifer life cycles,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Describe and construct conifer life cycles,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Describe and construct conifer life cycles,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Describe and construct flowering plant life cycles,all,3,44.44444444444444,66.66666666666667,-2,-22.22222222222222,0,-2,0,lower_tied,2,4,0,0
+test,rk4,mcout_multi,Describe and construct flowering plant life cycles,unmatched,3,44.44444444444444,66.66666666666667,-2,-22.22222222222222,0,-2,0,lower_tied,2,4,0,0
+test,rk4,mcout_multi,Describe and graph water on Earth,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Describe and graph water on Earth,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Describe ecosystems,all,49,85.03401360544218,87.75510204081633,-4,-2.7210884353741496,-2,1,-3,mixed,4,8,0,0
+test,rk4,mcout_multi,Describe ecosystems,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Describe ecosystems,unmatched,47,84.39716312056737,87.23404255319149,-4,-2.8368794326241136,-2,1,-3,mixed,4,8,0,0
+test,rk4,mcout_multi,"Describe populations, communities, and ecosystems",all,4,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,"Describe populations, communities, and ecosystems",unmatched,4,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Describe tectonic plate boundaries around the world,all,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Describe tectonic plate boundaries around the world,unmatched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Describe the effects of gene mutations on organisms,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Describe the effects of gene mutations on organisms,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,"Describe, classify, and compare kingdoms",all,19,96.49122807017544,100.0,-2,-3.508771929824561,-1,-1,0,lower_tied,0,2,0,0
+test,rk4,mcout_multi,"Describe, classify, and compare kingdoms",unmatched,19,96.49122807017544,100.0,-2,-3.508771929824561,-1,-1,0,lower_tied,0,2,0,0
+test,rk4,mcout_multi,Determine the meaning of domain-specific words with pictures,all,9,44.44444444444444,55.55555555555556,-3,-11.11111111111111,0,-3,0,lower_tied,2,5,0,0
+test,rk4,mcout_multi,Determine the meaning of domain-specific words with pictures,unmatched,9,44.44444444444444,55.55555555555556,-3,-11.11111111111111,0,-3,0,lower_tied,2,5,0,0
+test,rk4,mcout_multi,Diffusion across membranes,all,9,85.18518518518519,77.77777777777777,2,7.407407407407407,-1,1,2,mixed,4,2,0,0
+test,rk4,mcout_multi,Diffusion across membranes,matched,9,85.18518518518519,77.77777777777777,2,7.407407407407407,-1,1,2,mixed,4,2,0,0
+test,rk4,mcout_multi,Evaluate tests of engineering-design solutions,all,55,95.15151515151516,96.96969696969697,-3,-1.8181818181818181,1,-2,-2,mixed,5,8,0,0
+test,rk4,mcout_multi,Evaluate tests of engineering-design solutions,unmatched,55,95.15151515151516,96.96969696969697,-3,-1.8181818181818181,1,-2,-2,mixed,5,8,0,0
+test,rk4,mcout_multi,Explore air masses,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Explore air masses,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Explore chemical structure and properties: food flavors,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Explore chemical structure and properties: food flavors,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Explore energy transformations: roller coaster ride,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Explore energy transformations: roller coaster ride,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Find evidence of changes to Earth's surface,all,4,91.66666666666667,100.0,-1,-8.333333333333334,0,-1,0,lower_tied,0,1,0,0
+test,rk4,mcout_multi,Find evidence of changes to Earth's surface,unmatched,4,91.66666666666667,100.0,-1,-8.333333333333334,0,-1,0,lower_tied,0,1,0,0
+test,rk4,mcout_multi,"Genes, proteins, and traits: understanding the genetic code",all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,"Genes, proteins, and traits: understanding the genetic code",unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,How do balanced and unbalanced forces affect motion?,all,1,33.333333333333336,100.0,-2,-66.66666666666667,0,-1,-1,lower_tied,0,2,0,0
+test,rk4,mcout_multi,How do balanced and unbalanced forces affect motion?,unmatched,1,33.333333333333336,100.0,-2,-66.66666666666667,0,-1,-1,lower_tied,0,2,0,0
+test,rk4,mcout_multi,How do plants use and change energy?,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,How do plants use and change energy?,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,How do sedimentary rocks form?,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,How do sedimentary rocks form?,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify and compare air masses,all,5,33.333333333333336,40.0,-1,-6.666666666666667,-1,0,0,lower_tied,1,2,0,0
+test,rk4,mcout_multi,Identify and compare air masses,unmatched,5,33.333333333333336,40.0,-1,-6.666666666666667,-1,0,0,lower_tied,1,2,0,0
+test,rk4,mcout_multi,Identify and select countries of Oceania,all,51,99.34640522875817,100.0,-1,-0.6535947712418301,-1,0,0,lower_tied,0,1,0,0
+test,rk4,mcout_multi,Identify and select countries of Oceania,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify and select countries of Oceania,unmatched,49,99.31972789115646,100.0,-1,-0.6802721088435374,-1,0,0,lower_tied,0,1,0,0
+test,rk4,mcout_multi,Identify and select countries of the Caribbean,all,45,99.25925925925925,98.51851851851852,1,0.7407407407407407,0,-1,2,mixed,2,1,0,0
+test,rk4,mcout_multi,Identify and select countries of the Caribbean,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify and select countries of the Caribbean,unmatched,44,99.24242424242425,98.48484848484848,1,0.7575757575757576,0,-1,2,mixed,2,1,0,0
+test,rk4,mcout_multi,"Identify and sort solids, liquids, and gases",all,8,100.0,95.83333333333333,1,4.166666666666667,0,0,1,higher_tied,1,0,0,0
+test,rk4,mcout_multi,"Identify and sort solids, liquids, and gases",unmatched,8,100.0,95.83333333333333,1,4.166666666666667,0,0,1,higher_tied,1,0,0,0
+test,rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",all,11,63.63636363636363,42.42424242424242,7,21.21212121212121,3,2,2,higher_all,12,5,2,0
+test,rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",matched,10,60.0,43.333333333333336,5,16.666666666666668,3,1,1,higher_all,10,5,2,0
+test,rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",unmatched,1,100.0,33.333333333333336,2,66.66666666666667,0,1,1,higher_tied,2,0,0,0
+test,rk4,mcout_multi,Identify common and scientific names,all,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify common and scientific names,unmatched,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify control and experimental groups,all,7,95.23809523809524,100.0,-1,-4.761904761904762,-1,0,0,lower_tied,0,1,0,0
+test,rk4,mcout_multi,Identify control and experimental groups,unmatched,7,95.23809523809524,100.0,-1,-4.761904761904762,-1,0,0,lower_tied,0,1,0,0
+test,rk4,mcout_multi,Identify directions of forces,all,9,100.0,92.5925925925926,2,7.407407407407407,0,1,1,higher_tied,2,0,0,0
+test,rk4,mcout_multi,Identify directions of forces,unmatched,9,100.0,92.5925925925926,2,7.407407407407407,0,1,1,higher_tied,2,0,0,0
+test,rk4,mcout_multi,Identify elementary substances and compounds using models,all,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify elementary substances and compounds using models,unmatched,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify how particle motion affects temperature and pressure,all,41,92.6829268292683,96.7479674796748,-5,-4.065040650406504,-3,-2,0,lower_tied,1,6,0,0
+test,rk4,mcout_multi,Identify how particle motion affects temperature and pressure,matched,41,92.6829268292683,96.7479674796748,-5,-4.065040650406504,-3,-2,0,lower_tied,1,6,0,0
+test,rk4,mcout_multi,Identify independent and dependent variables,all,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify independent and dependent variables,unmatched,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify magnets that attract or repel,all,52,58.97435897435897,65.38461538461539,-10,-6.410256410256411,-11,0,1,mixed,23,33,0,0
+test,rk4,mcout_multi,Identify magnets that attract or repel,matched,52,58.97435897435897,65.38461538461539,-10,-6.410256410256411,-11,0,1,mixed,23,33,0,0
+test,rk4,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",all,60,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",unmatched,60,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify materials in objects,all,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify materials in objects,unmatched,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify multiple materials in objects,all,16,97.91666666666667,95.83333333333333,1,2.0833333333333335,-1,1,1,mixed,2,1,0,0
+test,rk4,mcout_multi,Identify multiple materials in objects,unmatched,16,97.91666666666667,95.83333333333333,1,2.0833333333333335,-1,1,1,mixed,2,1,0,0
+test,rk4,mcout_multi,Identify oceans and continents,all,37,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify oceans and continents,matched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify oceans and continents,unmatched,33,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify properties of an object,all,33,62.62626262626262,66.66666666666667,-4,-4.040404040404041,-5,6,-5,mixed,15,19,0,0
+test,rk4,mcout_multi,Identify properties of an object,matched,10,76.66666666666667,66.66666666666667,3,10.0,-1,3,1,mixed,7,4,0,0
+test,rk4,mcout_multi,Identify properties of an object,unmatched,23,56.52173913043478,66.66666666666667,-7,-10.144927536231885,-4,3,-6,mixed,8,15,0,0
+test,rk4,mcout_multi,Identify pushes and pulls,all,8,83.33333333333333,83.33333333333333,0,0.0,1,-1,0,mixed,1,1,0,0
+test,rk4,mcout_multi,Identify pushes and pulls,unmatched,8,83.33333333333333,83.33333333333333,0,0.0,1,-1,0,mixed,1,1,0,0
+test,rk4,mcout_multi,Identify rocks and minerals,all,23,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify rocks and minerals,unmatched,23,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify roles in food chains,all,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify roles in food chains,unmatched,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify state capitals of the Midwest,all,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify state capitals of the Midwest,unmatched,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify state capitals of the Northeast,all,59,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify state capitals of the Northeast,unmatched,59,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify state capitals of the Southeast,all,68,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify state capitals of the Southeast,unmatched,68,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify state capitals of the West,all,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify state capitals of the West,unmatched,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify states of the Midwest,all,7,4.761904761904762,14.285714285714286,-2,-9.523809523809524,0,-1,-1,lower_tied,1,3,0,0
+test,rk4,mcout_multi,Identify states of the Midwest,unmatched,7,4.761904761904762,14.285714285714286,-2,-9.523809523809524,0,-1,-1,lower_tied,1,3,0,0
+test,rk4,mcout_multi,Identify states of the Northeast,all,2,16.666666666666668,0.0,1,16.666666666666668,0,1,0,higher_tied,1,0,0,0
+test,rk4,mcout_multi,Identify states of the Northeast,unmatched,2,16.666666666666668,0.0,1,16.666666666666668,0,1,0,higher_tied,1,0,0,0
+test,rk4,mcout_multi,Identify states of the Southeast,all,3,0.0,33.333333333333336,-3,-33.333333333333336,-1,0,-2,lower_tied,0,3,0,0
+test,rk4,mcout_multi,Identify states of the Southeast,unmatched,3,0.0,33.333333333333336,-3,-33.333333333333336,-1,0,-2,lower_tied,0,3,0,0
+test,rk4,mcout_multi,Identify the 50 state capitals,all,57,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify the 50 state capitals,unmatched,57,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Identify the 50 states,all,6,11.11111111111111,11.11111111111111,0,0.0,0,1,-1,mixed,1,1,0,0
+test,rk4,mcout_multi,Identify the 50 states,unmatched,6,11.11111111111111,11.11111111111111,0,0.0,0,1,-1,mixed,1,1,0,0
+test,rk4,mcout_multi,Identify the Thirteen Colonies,all,74,98.64864864864865,100.0,-3,-1.3513513513513513,0,-2,-1,lower_tied,0,3,0,0
+test,rk4,mcout_multi,Identify the Thirteen Colonies,unmatched,74,98.64864864864865,100.0,-3,-1.3513513513513513,0,-2,-1,lower_tied,0,3,0,0
+test,rk4,mcout_multi,Identify the experimental question,all,59,96.045197740113,96.045197740113,0,0.0,1,-1,0,mixed,4,4,0,0
+test,rk4,mcout_multi,Identify the experimental question,unmatched,59,96.045197740113,96.045197740113,0,0.0,1,-1,0,mixed,4,4,0,0
+test,rk4,mcout_multi,Interpret evidence from fossils in rock layers,all,1,66.66666666666667,0.0,2,66.66666666666667,1,0,1,higher_tied,2,0,0,0
+test,rk4,mcout_multi,Interpret evidence from fossils in rock layers,unmatched,1,66.66666666666667,0.0,2,66.66666666666667,1,0,1,higher_tied,2,0,0,0
+test,rk4,mcout_multi,Interpret food webs,all,6,94.44444444444444,94.44444444444444,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Interpret food webs,unmatched,6,94.44444444444444,94.44444444444444,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Interpret food webs I,all,9,74.07407407407408,77.77777777777777,-1,-3.7037037037037037,-1,1,-1,mixed,2,3,0,0
+test,rk4,mcout_multi,Interpret food webs I,unmatched,9,74.07407407407408,77.77777777777777,-1,-3.7037037037037037,-1,1,-1,mixed,2,3,0,0
+test,rk4,mcout_multi,Interpret food webs II,all,17,60.78431372549019,37.254901960784316,12,23.529411764705884,4,6,2,higher_all,16,4,1,0
+test,rk4,mcout_multi,Interpret food webs II,unmatched,17,60.78431372549019,37.254901960784316,12,23.529411764705884,4,6,2,higher_all,16,4,1,0
+test,rk4,mcout_multi,Investigate primary succession on a volcanic island,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Investigate primary succession on a volcanic island,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Life as a colonist,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Life as a colonist,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Major U.S. cities,all,5,13.333333333333334,20.0,-1,-6.666666666666667,0,-1,0,lower_tied,1,2,0,0
+test,rk4,mcout_multi,Major U.S. cities,unmatched,5,13.333333333333334,20.0,-1,-6.666666666666667,0,-1,0,lower_tied,1,2,0,0
+test,rk4,mcout_multi,Match chemical formulas to ball-and-stick models,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Match chemical formulas to ball-and-stick models,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Mesopotamian empires,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Mesopotamian empires,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Middle colonies: founding and government,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Middle colonies: founding and government,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Moss and fern life cycles,all,4,66.66666666666667,66.66666666666667,0,0.0,1,-1,0,mixed,1,1,0,0
+test,rk4,mcout_multi,Moss and fern life cycles,unmatched,4,66.66666666666667,66.66666666666667,0,0.0,1,-1,0,mixed,1,1,0,0
+test,rk4,mcout_multi,New England colonies: religion and government,all,1,0.0,66.66666666666667,-2,-66.66666666666667,0,-1,-1,lower_tied,0,2,0,0
+test,rk4,mcout_multi,New England colonies: religion and government,unmatched,1,0.0,66.66666666666667,-2,-66.66666666666667,0,-1,-1,lower_tied,0,2,0,0
+test,rk4,mcout_multi,Oceans and continents,all,51,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Oceans and continents,matched,11,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Oceans and continents,unmatched,40,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Origins of Christianity,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Origins of Christianity,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Origins of scientific names,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Origins of scientific names,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Read a map: cardinal directions,all,57,90.64327485380117,93.5672514619883,-5,-2.9239766081871346,-4,2,-3,mixed,6,11,0,1
+test,rk4,mcout_multi,Read a map: cardinal directions,unmatched,57,90.64327485380117,93.5672514619883,-5,-2.9239766081871346,-4,2,-3,mixed,6,11,0,1
+test,rk4,mcout_multi,Read a topographic map,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Read a topographic map,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Read and understand informational passages,all,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Read and understand informational passages,unmatched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Read graphic organizers,all,9,77.77777777777777,81.48148148148148,-1,-3.7037037037037037,-1,-1,1,mixed,1,2,0,0
+test,rk4,mcout_multi,Read graphic organizers,unmatched,9,77.77777777777777,81.48148148148148,-1,-3.7037037037037037,-1,-1,1,mixed,1,2,0,0
+test,rk4,mcout_multi,Read passages about animals,all,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Read passages about animals,unmatched,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Seed disperser: Eurasian red squirrel,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Seed disperser: Eurasian red squirrel,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,State and local government,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,State and local government,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,The American Revolution: the Thirteen Colonies under British rule,all,1,33.333333333333336,33.333333333333336,0,0.0,0,-1,1,mixed,1,1,0,0
+test,rk4,mcout_multi,The American Revolution: the Thirteen Colonies under British rule,unmatched,1,33.333333333333336,33.333333333333336,0,0.0,0,-1,1,mixed,1,1,0,0
+test,rk4,mcout_multi,The Civil War: war tactics and the home front,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,The Civil War: war tactics and the home front,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,The Mongol Empire,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,The Mongol Empire,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,The greenhouse effect,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,The greenhouse effect,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Trade and specialization,all,71,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Trade and specialization,unmatched,71,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Understanding cells,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Understanding cells,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,all,18,42.592592592592595,25.925925925925927,9,16.666666666666668,2,3,4,higher_all,15,6,0,0
+test,rk4,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,unmatched,18,42.592592592592595,25.925925925925927,9,16.666666666666668,2,3,4,higher_all,15,6,0,0
+test,rk4,mcout_multi,Use Punnett squares to calculate ratios of offspring types,all,17,17.647058823529413,25.49019607843137,-4,-7.8431372549019605,-2,-1,-1,lower_all,4,8,0,0
+test,rk4,mcout_multi,Use Punnett squares to calculate ratios of offspring types,unmatched,17,17.647058823529413,25.49019607843137,-4,-7.8431372549019605,-2,-1,-1,lower_all,4,8,0,0
+test,rk4,mcout_multi,Use a letter-number grid,all,6,27.77777777777778,33.333333333333336,-1,-5.555555555555555,1,0,-2,mixed,1,2,0,0
+test,rk4,mcout_multi,Use a letter-number grid,unmatched,6,27.77777777777778,33.333333333333336,-1,-5.555555555555555,1,0,-2,mixed,1,2,0,0
+test,rk4,mcout_multi,Use climate data to make predictions,all,25,82.66666666666667,82.66666666666667,0,0.0,2,1,-3,mixed,5,5,0,0
+test,rk4,mcout_multi,Use climate data to make predictions,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Use climate data to make predictions,unmatched,23,81.15942028985508,81.15942028985508,0,0.0,2,1,-3,mixed,5,5,0,0
+test,rk4,mcout_multi,Use lines of latitude and longitude,all,11,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Use lines of latitude and longitude,matched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Use lines of latitude and longitude,unmatched,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,rk4,mcout_multi,Use scientific names to classify organisms,all,60,98.88888888888889,100.0,-2,-1.1111111111111112,-1,-1,0,lower_tied,0,2,0,0
+test,rk4,mcout_multi,Use scientific names to classify organisms,unmatched,60,98.88888888888889,100.0,-2,-1.1111111111111112,-1,-1,0,lower_tied,0,2,0,0
+test,rk4,mcout_multi,Weather and climate around the world,all,27,91.35802469135803,87.65432098765432,3,3.7037037037037037,0,1,2,higher_tied,3,0,0,0
+test,rk4,mcout_multi,Weather and climate around the world,unmatched,27,91.35802469135803,87.65432098765432,3,3.7037037037037037,0,1,2,higher_tied,3,0,0,0
+test,discrete,mcout_multi,Analyze data to compare properties of planets,all,36,52.77777777777778,56.48148148148148,-4,-3.7037037037037037,1,1,-6,mixed,6,10,0,0
+test,discrete,mcout_multi,Analyze data to compare properties of planets,unmatched,36,52.77777777777778,56.48148148148148,-4,-3.7037037037037037,1,1,-6,mixed,6,10,0,0
+test,discrete,mcout_multi,Ancient Egypt: the Old Kingdom,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Ancient Egypt: the Old Kingdom,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Angiosperm and conifer life cycles,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Angiosperm and conifer life cycles,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,"Animal adaptations: beaks, mouths, and necks",all,35,96.19047619047619,96.19047619047619,0,0.0,-2,0,2,mixed,2,2,0,0
+test,discrete,mcout_multi,"Animal adaptations: beaks, mouths, and necks",unmatched,35,96.19047619047619,96.19047619047619,0,0.0,-2,0,2,mixed,2,2,0,0
+test,discrete,mcout_multi,Animal adaptations: feet and limbs,all,33,98.98989898989899,98.98989898989899,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Animal adaptations: feet and limbs,unmatched,33,98.98989898989899,98.98989898989899,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Animal adaptations: skins and body coverings,all,30,95.55555555555556,96.66666666666667,-1,-1.1111111111111112,-2,1,0,mixed,1,2,0,0
+test,discrete,mcout_multi,Animal adaptations: skins and body coverings,unmatched,30,95.55555555555556,96.66666666666667,-1,-1.1111111111111112,-2,1,0,mixed,1,2,0,0
+test,discrete,mcout_multi,Antebellum Period: slavery and politics part II,all,1,100.0,66.66666666666667,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Antebellum Period: slavery and politics part II,unmatched,1,100.0,66.66666666666667,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Benefits of group behavior: African wild dogs,all,1,100.0,66.66666666666667,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Benefits of group behavior: African wild dogs,unmatched,1,100.0,66.66666666666667,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Causes of the American Revolution: the French and Indian War,all,1,100.0,33.333333333333336,2,66.66666666666667,1,1,0,higher_tied,2,0,0,0
+test,discrete,mcout_multi,Causes of the American Revolution: the French and Indian War,unmatched,1,100.0,33.333333333333336,2,66.66666666666667,1,1,0,higher_tied,2,0,0,0
+test,discrete,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Choose the sensory details that match the picture,all,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Choose the sensory details that match the picture,unmatched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Cities of the Midwest,all,1,0.0,33.333333333333336,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+test,discrete,mcout_multi,Cities of the Midwest,unmatched,1,0.0,33.333333333333336,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+test,discrete,mcout_multi,Cities of the Northeast,all,2,0.0,16.666666666666668,-1,-16.666666666666668,-1,0,0,lower_tied,0,1,0,0
+test,discrete,mcout_multi,Cities of the Northeast,unmatched,2,0.0,16.666666666666668,-1,-16.666666666666668,-1,0,0,lower_tied,0,1,0,0
+test,discrete,mcout_multi,Cities of the Southeast,all,3,11.11111111111111,22.22222222222222,-1,-11.11111111111111,0,0,-1,lower_tied,1,2,0,0
+test,discrete,mcout_multi,Cities of the Southeast,unmatched,3,11.11111111111111,22.22222222222222,-1,-11.11111111111111,0,0,-1,lower_tied,1,2,0,0
+test,discrete,mcout_multi,Cities of the West,all,1,33.333333333333336,33.333333333333336,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Cities of the West,unmatched,1,33.333333333333336,33.333333333333336,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Classical Athens: geography and society,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Classical Athens: geography and society,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Classify elementary substances and compounds using models,all,21,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Classify elementary substances and compounds using models,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Classify elementary substances and compounds using models,unmatched,20,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Classify fruits and vegetables as plant parts,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Classify fruits and vegetables as plant parts,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Classify matter as solid or liquid,all,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Classify matter as solid or liquid,unmatched,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,"Classify matter as solid, liquid, or gas",all,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,"Classify matter as solid, liquid, or gas",unmatched,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",all,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",unmatched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Classify symbiotic relationships,all,5,80.0,80.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Classify symbiotic relationships,unmatched,5,80.0,80.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Compare ages of fossils in a rock sequence,all,10,56.666666666666664,60.0,-1,-3.3333333333333335,1,-2,0,mixed,2,3,0,0
+test,discrete,mcout_multi,Compare ages of fossils in a rock sequence,unmatched,10,56.666666666666664,60.0,-1,-3.3333333333333335,1,-2,0,mixed,2,3,0,0
+test,discrete,mcout_multi,Compare concentrations of solutions,all,45,73.33333333333333,70.37037037037037,4,2.962962962962963,3,-1,2,mixed,23,19,1,0
+test,discrete,mcout_multi,Compare concentrations of solutions,matched,45,73.33333333333333,70.37037037037037,4,2.962962962962963,3,-1,2,mixed,23,19,1,0
+test,discrete,mcout_multi,Compare fossils to modern organisms,all,11,81.81818181818181,81.81818181818181,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Compare fossils to modern organisms,unmatched,11,81.81818181818181,81.81818181818181,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Compare magnitudes of magnetic forces,all,78,93.16239316239316,73.93162393162393,45,19.23076923076923,25,-6,26,mixed,54,9,0,0
+test,discrete,mcout_multi,Compare magnitudes of magnetic forces,matched,78,93.16239316239316,73.93162393162393,45,19.23076923076923,25,-6,26,mixed,54,9,0,0
+test,discrete,mcout_multi,Compare properties of objects,all,84,66.26984126984127,75.0,-22,-8.73015873015873,-16,-1,-5,lower_all,24,46,0,1
+test,discrete,mcout_multi,Compare properties of objects,matched,5,73.33333333333333,86.66666666666667,-2,-13.333333333333334,-2,-1,1,mixed,1,3,0,0
+test,discrete,mcout_multi,Compare properties of objects,unmatched,79,65.82278481012658,74.26160337552743,-20,-8.438818565400844,-14,0,-6,lower_tied,23,43,0,1
+test,discrete,mcout_multi,Compare strengths of magnetic forces,all,42,96.82539682539682,96.03174603174604,1,0.7936507936507936,-3,0,4,mixed,5,4,0,0
+test,discrete,mcout_multi,Compare strengths of magnetic forces,matched,42,96.82539682539682,96.03174603174604,1,0.7936507936507936,-3,0,4,mixed,5,4,0,0
+test,discrete,mcout_multi,Compare thermal energy transfers,all,22,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Compare thermal energy transfers,matched,18,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Compare thermal energy transfers,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Describe and construct conifer life cycles,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Describe and construct conifer life cycles,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Describe and construct conifer life cycles,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Describe and construct flowering plant life cycles,all,3,55.55555555555556,66.66666666666667,-1,-11.11111111111111,-1,-1,1,mixed,1,2,0,0
+test,discrete,mcout_multi,Describe and construct flowering plant life cycles,unmatched,3,55.55555555555556,66.66666666666667,-1,-11.11111111111111,-1,-1,1,mixed,1,2,0,0
+test,discrete,mcout_multi,Describe and graph water on Earth,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Describe and graph water on Earth,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Describe ecosystems,all,49,88.43537414965986,87.75510204081633,1,0.6802721088435374,-2,3,0,mixed,5,4,0,0
+test,discrete,mcout_multi,Describe ecosystems,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Describe ecosystems,unmatched,47,87.94326241134752,87.23404255319149,1,0.7092198581560284,-2,3,0,mixed,5,4,0,0
+test,discrete,mcout_multi,"Describe populations, communities, and ecosystems",all,4,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,"Describe populations, communities, and ecosystems",unmatched,4,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Describe tectonic plate boundaries around the world,all,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Describe tectonic plate boundaries around the world,unmatched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Describe the effects of gene mutations on organisms,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Describe the effects of gene mutations on organisms,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,"Describe, classify, and compare kingdoms",all,19,96.49122807017544,100.0,-2,-3.508771929824561,0,0,-2,lower_tied,0,2,0,0
+test,discrete,mcout_multi,"Describe, classify, and compare kingdoms",unmatched,19,96.49122807017544,100.0,-2,-3.508771929824561,0,0,-2,lower_tied,0,2,0,0
+test,discrete,mcout_multi,Determine the meaning of domain-specific words with pictures,all,9,55.55555555555556,55.55555555555556,0,0.0,0,-1,1,mixed,1,1,0,0
+test,discrete,mcout_multi,Determine the meaning of domain-specific words with pictures,unmatched,9,55.55555555555556,55.55555555555556,0,0.0,0,-1,1,mixed,1,1,0,0
+test,discrete,mcout_multi,Diffusion across membranes,all,9,62.96296296296296,77.77777777777777,-4,-14.814814814814815,2,-1,-5,mixed,3,7,0,0
+test,discrete,mcout_multi,Diffusion across membranes,matched,9,62.96296296296296,77.77777777777777,-4,-14.814814814814815,2,-1,-5,mixed,3,7,0,0
+test,discrete,mcout_multi,Evaluate tests of engineering-design solutions,all,55,95.15151515151516,96.96969696969697,-3,-1.8181818181818181,3,0,-6,mixed,3,6,0,0
+test,discrete,mcout_multi,Evaluate tests of engineering-design solutions,unmatched,55,95.15151515151516,96.96969696969697,-3,-1.8181818181818181,3,0,-6,mixed,3,6,0,0
+test,discrete,mcout_multi,Explore air masses,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Explore air masses,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Explore chemical structure and properties: food flavors,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Explore chemical structure and properties: food flavors,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Explore energy transformations: roller coaster ride,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Explore energy transformations: roller coaster ride,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Find evidence of changes to Earth's surface,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Find evidence of changes to Earth's surface,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,"Genes, proteins, and traits: understanding the genetic code",all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,"Genes, proteins, and traits: understanding the genetic code",unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,How do balanced and unbalanced forces affect motion?,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,How do balanced and unbalanced forces affect motion?,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,How do plants use and change energy?,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,How do plants use and change energy?,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,How do sedimentary rocks form?,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,How do sedimentary rocks form?,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify and compare air masses,all,5,46.666666666666664,40.0,1,6.666666666666667,1,0,0,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Identify and compare air masses,unmatched,5,46.666666666666664,40.0,1,6.666666666666667,1,0,0,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Identify and select countries of Oceania,all,51,98.69281045751634,100.0,-2,-1.3071895424836601,0,-2,0,lower_tied,0,2,0,0
+test,discrete,mcout_multi,Identify and select countries of Oceania,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify and select countries of Oceania,unmatched,49,98.63945578231292,100.0,-2,-1.3605442176870748,0,-2,0,lower_tied,0,2,0,0
+test,discrete,mcout_multi,Identify and select countries of the Caribbean,all,45,91.11111111111111,98.51851851851852,-10,-7.407407407407407,-1,-4,-5,lower_all,1,11,0,0
+test,discrete,mcout_multi,Identify and select countries of the Caribbean,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify and select countries of the Caribbean,unmatched,44,90.9090909090909,98.48484848484848,-10,-7.575757575757576,-1,-4,-5,lower_all,1,11,0,0
+test,discrete,mcout_multi,"Identify and sort solids, liquids, and gases",all,8,100.0,95.83333333333333,1,4.166666666666667,0,0,1,higher_tied,1,0,0,0
+test,discrete,mcout_multi,"Identify and sort solids, liquids, and gases",unmatched,8,100.0,95.83333333333333,1,4.166666666666667,0,0,1,higher_tied,1,0,0,0
+test,discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",all,11,57.57575757575758,42.42424242424242,5,15.151515151515152,4,2,-1,mixed,8,3,0,0
+test,discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",matched,10,56.666666666666664,43.333333333333336,4,13.333333333333334,4,1,-1,mixed,7,3,0,0
+test,discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",unmatched,1,66.66666666666667,33.333333333333336,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Identify common and scientific names,all,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify common and scientific names,unmatched,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify control and experimental groups,all,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify control and experimental groups,unmatched,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify directions of forces,all,9,96.29629629629629,92.5925925925926,1,3.7037037037037037,0,0,1,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Identify directions of forces,unmatched,9,96.29629629629629,92.5925925925926,1,3.7037037037037037,0,0,1,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Identify elementary substances and compounds using models,all,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify elementary substances and compounds using models,unmatched,14,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify how particle motion affects temperature and pressure,all,41,95.1219512195122,96.7479674796748,-2,-1.6260162601626016,0,0,-2,lower_tied,3,5,0,0
+test,discrete,mcout_multi,Identify how particle motion affects temperature and pressure,matched,41,95.1219512195122,96.7479674796748,-2,-1.6260162601626016,0,0,-2,lower_tied,3,5,0,0
+test,discrete,mcout_multi,Identify independent and dependent variables,all,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify independent and dependent variables,unmatched,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify magnets that attract or repel,all,52,59.61538461538461,65.38461538461539,-9,-5.769230769230769,-8,0,-1,lower_tied,21,30,0,1
+test,discrete,mcout_multi,Identify magnets that attract or repel,matched,52,59.61538461538461,65.38461538461539,-9,-5.769230769230769,-8,0,-1,lower_tied,21,30,0,1
+test,discrete,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",all,60,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",unmatched,60,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify materials in objects,all,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify materials in objects,unmatched,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify multiple materials in objects,all,16,93.75,95.83333333333333,-1,-2.0833333333333335,-2,1,0,mixed,1,2,0,0
+test,discrete,mcout_multi,Identify multiple materials in objects,unmatched,16,93.75,95.83333333333333,-1,-2.0833333333333335,-2,1,0,mixed,1,2,0,0
+test,discrete,mcout_multi,Identify oceans and continents,all,37,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify oceans and continents,matched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify oceans and continents,unmatched,33,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify properties of an object,all,33,72.72727272727273,66.66666666666667,6,6.0606060606060606,-3,6,3,mixed,21,15,1,0
+test,discrete,mcout_multi,Identify properties of an object,matched,10,76.66666666666667,66.66666666666667,3,10.0,0,2,1,higher_tied,8,5,0,0
+test,discrete,mcout_multi,Identify properties of an object,unmatched,23,71.01449275362319,66.66666666666667,3,4.3478260869565215,-3,4,2,mixed,13,10,1,0
+test,discrete,mcout_multi,Identify pushes and pulls,all,8,75.0,83.33333333333333,-2,-8.333333333333334,1,-2,-1,mixed,1,3,0,0
+test,discrete,mcout_multi,Identify pushes and pulls,unmatched,8,75.0,83.33333333333333,-2,-8.333333333333334,1,-2,-1,mixed,1,3,0,0
+test,discrete,mcout_multi,Identify rocks and minerals,all,23,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify rocks and minerals,unmatched,23,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify roles in food chains,all,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify roles in food chains,unmatched,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify state capitals of the Midwest,all,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify state capitals of the Midwest,unmatched,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify state capitals of the Northeast,all,59,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify state capitals of the Northeast,unmatched,59,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify state capitals of the Southeast,all,68,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify state capitals of the Southeast,unmatched,68,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify state capitals of the West,all,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify state capitals of the West,unmatched,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify states of the Midwest,all,7,4.761904761904762,14.285714285714286,-2,-9.523809523809524,1,-1,-2,mixed,1,3,0,0
+test,discrete,mcout_multi,Identify states of the Midwest,unmatched,7,4.761904761904762,14.285714285714286,-2,-9.523809523809524,1,-1,-2,mixed,1,3,0,0
+test,discrete,mcout_multi,Identify states of the Northeast,all,2,16.666666666666668,0.0,1,16.666666666666668,0,1,0,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Identify states of the Northeast,unmatched,2,16.666666666666668,0.0,1,16.666666666666668,0,1,0,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Identify states of the Southeast,all,3,0.0,33.333333333333336,-3,-33.333333333333336,-1,0,-2,lower_tied,0,3,0,0
+test,discrete,mcout_multi,Identify states of the Southeast,unmatched,3,0.0,33.333333333333336,-3,-33.333333333333336,-1,0,-2,lower_tied,0,3,0,0
+test,discrete,mcout_multi,Identify the 50 state capitals,all,57,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify the 50 state capitals,unmatched,57,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Identify the 50 states,all,6,11.11111111111111,11.11111111111111,0,0.0,-1,1,0,mixed,2,2,0,0
+test,discrete,mcout_multi,Identify the 50 states,unmatched,6,11.11111111111111,11.11111111111111,0,0.0,-1,1,0,mixed,2,2,0,0
+test,discrete,mcout_multi,Identify the Thirteen Colonies,all,74,99.54954954954955,100.0,-1,-0.45045045045045046,0,0,-1,lower_tied,0,1,0,0
+test,discrete,mcout_multi,Identify the Thirteen Colonies,unmatched,74,99.54954954954955,100.0,-1,-0.45045045045045046,0,0,-1,lower_tied,0,1,0,0
+test,discrete,mcout_multi,Identify the experimental question,all,59,96.045197740113,96.045197740113,0,0.0,0,0,0,all_tied,1,1,0,0
+test,discrete,mcout_multi,Identify the experimental question,unmatched,59,96.045197740113,96.045197740113,0,0.0,0,0,0,all_tied,1,1,0,0
+test,discrete,mcout_multi,Interpret evidence from fossils in rock layers,all,1,66.66666666666667,0.0,2,66.66666666666667,1,0,1,higher_tied,2,0,0,0
+test,discrete,mcout_multi,Interpret evidence from fossils in rock layers,unmatched,1,66.66666666666667,0.0,2,66.66666666666667,1,0,1,higher_tied,2,0,0,0
+test,discrete,mcout_multi,Interpret food webs,all,6,100.0,94.44444444444444,1,5.555555555555555,0,0,1,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Interpret food webs,unmatched,6,100.0,94.44444444444444,1,5.555555555555555,0,0,1,higher_tied,1,0,0,0
+test,discrete,mcout_multi,Interpret food webs I,all,9,81.48148148148148,77.77777777777777,1,3.7037037037037037,0,1,0,higher_tied,3,2,0,0
+test,discrete,mcout_multi,Interpret food webs I,unmatched,9,81.48148148148148,77.77777777777777,1,3.7037037037037037,0,1,0,higher_tied,3,2,0,0
+test,discrete,mcout_multi,Interpret food webs II,all,17,64.70588235294117,37.254901960784316,14,27.45098039215686,4,7,3,higher_all,18,4,2,0
+test,discrete,mcout_multi,Interpret food webs II,unmatched,17,64.70588235294117,37.254901960784316,14,27.45098039215686,4,7,3,higher_all,18,4,2,0
+test,discrete,mcout_multi,Investigate primary succession on a volcanic island,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Investigate primary succession on a volcanic island,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Life as a colonist,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Life as a colonist,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Major U.S. cities,all,5,6.666666666666667,20.0,-2,-13.333333333333334,0,-2,0,lower_tied,1,3,0,0
+test,discrete,mcout_multi,Major U.S. cities,unmatched,5,6.666666666666667,20.0,-2,-13.333333333333334,0,-2,0,lower_tied,1,3,0,0
+test,discrete,mcout_multi,Match chemical formulas to ball-and-stick models,all,4,91.66666666666667,100.0,-1,-8.333333333333334,0,0,-1,lower_tied,0,1,0,0
+test,discrete,mcout_multi,Match chemical formulas to ball-and-stick models,unmatched,4,91.66666666666667,100.0,-1,-8.333333333333334,0,0,-1,lower_tied,0,1,0,0
+test,discrete,mcout_multi,Mesopotamian empires,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Mesopotamian empires,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Middle colonies: founding and government,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Middle colonies: founding and government,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Moss and fern life cycles,all,4,66.66666666666667,66.66666666666667,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Moss and fern life cycles,unmatched,4,66.66666666666667,66.66666666666667,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,New England colonies: religion and government,all,1,0.0,66.66666666666667,-2,-66.66666666666667,0,-1,-1,lower_tied,0,2,0,0
+test,discrete,mcout_multi,New England colonies: religion and government,unmatched,1,0.0,66.66666666666667,-2,-66.66666666666667,0,-1,-1,lower_tied,0,2,0,0
+test,discrete,mcout_multi,Oceans and continents,all,51,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Oceans and continents,matched,11,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Oceans and continents,unmatched,40,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Origins of Christianity,all,1,66.66666666666667,100.0,-1,-33.333333333333336,0,-1,0,lower_tied,0,1,0,0
+test,discrete,mcout_multi,Origins of Christianity,unmatched,1,66.66666666666667,100.0,-1,-33.333333333333336,0,-1,0,lower_tied,0,1,0,0
+test,discrete,mcout_multi,Origins of scientific names,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Origins of scientific names,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Read a map: cardinal directions,all,57,92.39766081871345,93.5672514619883,-2,-1.1695906432748537,-2,-1,1,mixed,6,8,0,0
+test,discrete,mcout_multi,Read a map: cardinal directions,unmatched,57,92.39766081871345,93.5672514619883,-2,-1.1695906432748537,-2,-1,1,mixed,6,8,0,0
+test,discrete,mcout_multi,Read a topographic map,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Read a topographic map,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Read and understand informational passages,all,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Read and understand informational passages,unmatched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Read graphic organizers,all,9,74.07407407407408,81.48148148148148,-2,-7.407407407407407,0,-3,1,mixed,1,3,0,0
+test,discrete,mcout_multi,Read graphic organizers,unmatched,9,74.07407407407408,81.48148148148148,-2,-7.407407407407407,0,-3,1,mixed,1,3,0,0
+test,discrete,mcout_multi,Read passages about animals,all,7,95.23809523809524,100.0,-1,-4.761904761904762,0,-1,0,lower_tied,0,1,0,0
+test,discrete,mcout_multi,Read passages about animals,unmatched,7,95.23809523809524,100.0,-1,-4.761904761904762,0,-1,0,lower_tied,0,1,0,0
+test,discrete,mcout_multi,Seed disperser: Eurasian red squirrel,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Seed disperser: Eurasian red squirrel,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,State and local government,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,State and local government,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,The American Revolution: the Thirteen Colonies under British rule,all,1,100.0,33.333333333333336,2,66.66666666666667,1,0,1,higher_tied,2,0,0,0
+test,discrete,mcout_multi,The American Revolution: the Thirteen Colonies under British rule,unmatched,1,100.0,33.333333333333336,2,66.66666666666667,1,0,1,higher_tied,2,0,0,0
+test,discrete,mcout_multi,The Civil War: war tactics and the home front,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,The Civil War: war tactics and the home front,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,The Mongol Empire,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,The Mongol Empire,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,The greenhouse effect,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,The greenhouse effect,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Trade and specialization,all,71,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Trade and specialization,unmatched,71,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Understanding cells,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Understanding cells,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,all,18,40.74074074074074,25.925925925925927,8,14.814814814814815,2,4,2,higher_all,12,4,1,0
+test,discrete,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,unmatched,18,40.74074074074074,25.925925925925927,8,14.814814814814815,2,4,2,higher_all,12,4,1,0
+test,discrete,mcout_multi,Use Punnett squares to calculate ratios of offspring types,all,17,27.45098039215686,25.49019607843137,1,1.9607843137254901,2,1,-2,mixed,5,4,0,0
+test,discrete,mcout_multi,Use Punnett squares to calculate ratios of offspring types,unmatched,17,27.45098039215686,25.49019607843137,1,1.9607843137254901,2,1,-2,mixed,5,4,0,0
+test,discrete,mcout_multi,Use a letter-number grid,all,6,38.888888888888886,33.333333333333336,1,5.555555555555555,1,0,0,higher_tied,5,4,0,0
+test,discrete,mcout_multi,Use a letter-number grid,unmatched,6,38.888888888888886,33.333333333333336,1,5.555555555555555,1,0,0,higher_tied,5,4,0,0
+test,discrete,mcout_multi,Use climate data to make predictions,all,25,84.0,82.66666666666667,1,1.3333333333333333,1,1,-1,mixed,7,6,0,0
+test,discrete,mcout_multi,Use climate data to make predictions,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Use climate data to make predictions,unmatched,23,82.6086956521739,81.15942028985508,1,1.4492753623188406,1,1,-1,mixed,7,6,0,0
+test,discrete,mcout_multi,Use lines of latitude and longitude,all,11,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Use lines of latitude and longitude,matched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Use lines of latitude and longitude,unmatched,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Use scientific names to classify organisms,all,60,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Use scientific names to classify organisms,unmatched,60,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+test,discrete,mcout_multi,Weather and climate around the world,all,27,90.12345679012346,87.65432098765432,2,2.4691358024691357,0,1,1,higher_tied,3,1,0,0
+test,discrete,mcout_multi,Weather and climate around the world,unmatched,27,90.12345679012346,87.65432098765432,2,2.4691358024691357,0,1,1,higher_tied,3,1,0,0
+dev,rk4,discrete,Analyze data to compare properties of planets,all,4,83.33333333333333,75.0,1,8.333333333333334,1,0,0,higher_tied,3,2,0,0
+dev,rk4,discrete,Analyze data to compare properties of planets,unmatched,4,83.33333333333333,75.0,1,8.333333333333334,1,0,0,higher_tied,3,2,0,0
+dev,rk4,discrete,Ancient Egyptian religion,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Ancient Egyptian religion,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,"Animal adaptations: beaks, mouths, and necks",all,25,92.0,90.66666666666667,1,1.3333333333333333,0,1,0,higher_tied,2,1,0,0
+dev,rk4,discrete,"Animal adaptations: beaks, mouths, and necks",unmatched,25,92.0,90.66666666666667,1,1.3333333333333333,0,1,0,higher_tied,2,1,0,0
+dev,rk4,discrete,Animal adaptations: feet and limbs,all,20,96.66666666666667,91.66666666666667,3,5.0,2,0,1,higher_tied,3,0,0,0
+dev,rk4,discrete,Animal adaptations: feet and limbs,unmatched,20,96.66666666666667,91.66666666666667,3,5.0,2,0,1,higher_tied,3,0,0,0
+dev,rk4,discrete,Animal adaptations: skins and body coverings,all,19,91.2280701754386,92.98245614035088,-1,-1.7543859649122806,0,-1,0,lower_tied,0,1,0,0
+dev,rk4,discrete,Animal adaptations: skins and body coverings,unmatched,19,91.2280701754386,92.98245614035088,-1,-1.7543859649122806,0,-1,0,lower_tied,0,1,0,0
+dev,rk4,discrete,Antebellum Period: slavery and politics part I,all,1,33.333333333333336,33.333333333333336,0,0.0,1,0,-1,mixed,1,1,0,0
+dev,rk4,discrete,Antebellum Period: slavery and politics part I,unmatched,1,33.333333333333336,33.333333333333336,0,0.0,1,0,-1,mixed,1,1,0,0
+dev,rk4,discrete,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Choose the sensory details that match the picture,all,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Choose the sensory details that match the picture,unmatched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Cities of the Midwest,all,3,11.11111111111111,0.0,1,11.11111111111111,1,0,0,higher_tied,1,0,0,0
+dev,rk4,discrete,Cities of the Midwest,unmatched,3,11.11111111111111,0.0,1,11.11111111111111,1,0,0,higher_tied,1,0,0,0
+dev,rk4,discrete,Cities of the Northeast,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Cities of the Northeast,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Cities of the Southeast,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Cities of the Southeast,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Cities of the West,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Cities of the West,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Classify elementary substances and compounds using models,all,18,94.44444444444444,96.29629629629629,-1,-1.8518518518518519,-1,0,0,lower_tied,0,1,0,0
+dev,rk4,discrete,Classify elementary substances and compounds using models,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Classify elementary substances and compounds using models,unmatched,16,93.75,95.83333333333333,-1,-2.0833333333333335,-1,0,0,lower_tied,0,1,0,0
+dev,rk4,discrete,Classify fruits and vegetables as plant parts,all,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Classify fruits and vegetables as plant parts,unmatched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Classify matter as solid or liquid,all,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Classify matter as solid or liquid,unmatched,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,"Classify matter as solid, liquid, or gas",all,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,"Classify matter as solid, liquid, or gas",unmatched,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,"Classify rocks as igneous, sedimentary, or metamorphic",all,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,"Classify rocks as igneous, sedimentary, or metamorphic",unmatched,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Classify symbiotic relationships,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Classify symbiotic relationships,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Compare ages of fossils in a rock sequence,all,6,38.888888888888886,33.333333333333336,1,5.555555555555555,0,0,1,higher_tied,3,2,0,0
+dev,rk4,discrete,Compare ages of fossils in a rock sequence,unmatched,6,38.888888888888886,33.333333333333336,1,5.555555555555555,0,0,1,higher_tied,3,2,0,0
+dev,rk4,discrete,Compare concentrations of solutions,all,58,72.98850574712644,70.6896551724138,4,2.2988505747126435,3,0,1,higher_tied,17,13,0,0
+dev,rk4,discrete,Compare concentrations of solutions,matched,58,72.98850574712644,70.6896551724138,4,2.2988505747126435,3,0,1,higher_tied,17,13,0,0
+dev,rk4,discrete,Compare fossils to modern organisms,all,4,75.0,75.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Compare fossils to modern organisms,unmatched,4,75.0,75.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Compare magnitudes of magnetic forces,all,70,98.57142857142857,88.0952380952381,22,10.476190476190476,10,13,-1,mixed,24,2,0,0
+dev,rk4,discrete,Compare magnitudes of magnetic forces,matched,70,98.57142857142857,88.0952380952381,22,10.476190476190476,10,13,-1,mixed,24,2,0,0
+dev,rk4,discrete,Compare properties of objects,all,73,69.40639269406392,73.05936073059361,-8,-3.65296803652968,-2,-5,-1,lower_all,32,40,0,0
+dev,rk4,discrete,Compare properties of objects,matched,6,77.77777777777777,83.33333333333333,-1,-5.555555555555555,-1,-1,1,mixed,2,3,0,0
+dev,rk4,discrete,Compare properties of objects,unmatched,67,68.65671641791045,72.13930348258707,-7,-3.482587064676617,-1,-4,-2,lower_all,30,37,0,0
+dev,rk4,discrete,Compare strengths of magnetic forces,all,44,98.48484848484848,100.0,-2,-1.5151515151515151,0,-2,0,lower_tied,0,2,0,0
+dev,rk4,discrete,Compare strengths of magnetic forces,matched,44,98.48484848484848,100.0,-2,-1.5151515151515151,0,-2,0,lower_tied,0,2,0,0
+dev,rk4,discrete,Compare thermal energy transfers,all,18,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Compare thermal energy transfers,matched,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Compare thermal energy transfers,unmatched,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Describe and construct conifer life cycles,all,2,83.33333333333333,100.0,-1,-16.666666666666668,0,-1,0,lower_tied,0,1,0,0
+dev,rk4,discrete,Describe and construct conifer life cycles,unmatched,2,83.33333333333333,100.0,-1,-16.666666666666668,0,-1,0,lower_tied,0,1,0,0
+dev,rk4,discrete,Describe and construct flowering plant life cycles,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Describe and construct flowering plant life cycles,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Describe ecosystems,all,27,83.95061728395062,86.41975308641975,-2,-2.4691358024691357,-2,-1,1,mixed,1,3,0,0
+dev,rk4,discrete,Describe ecosystems,unmatched,27,83.95061728395062,86.41975308641975,-2,-2.4691358024691357,-2,-1,1,mixed,1,3,0,0
+dev,rk4,discrete,"Describe populations, communities, and ecosystems",all,8,87.5,87.5,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,"Describe populations, communities, and ecosystems",unmatched,8,87.5,87.5,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Describe tectonic plate boundaries around the world,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Describe tectonic plate boundaries around the world,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Describe the effects of gene mutations on organisms,all,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Describe the effects of gene mutations on organisms,unmatched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,"Describe, classify, and compare kingdoms",all,17,90.19607843137256,98.03921568627452,-4,-7.8431372549019605,-2,-1,-1,lower_all,1,5,0,0
+dev,rk4,discrete,"Describe, classify, and compare kingdoms",unmatched,17,90.19607843137256,98.03921568627452,-4,-7.8431372549019605,-2,-1,-1,lower_all,1,5,0,0
+dev,rk4,discrete,Determine the meaning of domain-specific words with pictures,all,10,36.666666666666664,43.333333333333336,-2,-6.666666666666667,-1,0,-1,lower_tied,3,5,0,0
+dev,rk4,discrete,Determine the meaning of domain-specific words with pictures,unmatched,10,36.666666666666664,43.333333333333336,-2,-6.666666666666667,-1,0,-1,lower_tied,3,5,0,0
+dev,rk4,discrete,Diffusion across membranes,all,9,85.18518518518519,88.88888888888889,-1,-3.7037037037037037,-2,0,1,mixed,3,4,0,0
+dev,rk4,discrete,Diffusion across membranes,matched,9,85.18518518518519,88.88888888888889,-1,-3.7037037037037037,-2,0,1,mixed,3,4,0,0
+dev,rk4,discrete,Early Roman society and politics,all,1,100.0,66.66666666666667,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+dev,rk4,discrete,Early Roman society and politics,unmatched,1,100.0,66.66666666666667,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+dev,rk4,discrete,Evaluate claims about natural resource use: fossil fuels,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Evaluate claims about natural resource use: fossil fuels,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Evaluate claims about natural resource use: groundwater,all,1,33.333333333333336,33.333333333333336,0,0.0,0,-1,1,mixed,1,1,0,0
+dev,rk4,discrete,Evaluate claims about natural resource use: groundwater,unmatched,1,33.333333333333336,33.333333333333336,0,0.0,0,-1,1,mixed,1,1,0,0
+dev,rk4,discrete,Evaluate multiple design solutions to prevent flooding,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Evaluate multiple design solutions to prevent flooding,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Find evidence of changes to Earth's surface,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Find evidence of changes to Earth's surface,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Foundations of Aztec civilization,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Foundations of Aztec civilization,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Foundations of Inca civilization,all,1,33.333333333333336,0.0,1,33.333333333333336,0,0,1,higher_tied,1,0,0,0
+dev,rk4,discrete,Foundations of Inca civilization,unmatched,1,33.333333333333336,0.0,1,33.333333333333336,0,0,1,higher_tied,1,0,0,0
+dev,rk4,discrete,French and English expeditions: part I,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,French and English expeditions: part I,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,How can animal behaviors affect reproductive success? Identify evidence to support a claim,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,How can animal behaviors affect reproductive success? Identify evidence to support a claim,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,How do rock layers form?,all,1,33.333333333333336,0.0,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+dev,rk4,discrete,How do rock layers form?,unmatched,1,33.333333333333336,0.0,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+dev,rk4,discrete,Identify and compare air masses,all,9,44.44444444444444,62.96296296296296,-5,-18.51851851851852,0,-6,1,mixed,2,7,0,0
+dev,rk4,discrete,Identify and compare air masses,unmatched,9,44.44444444444444,62.96296296296296,-5,-18.51851851851852,0,-6,1,mixed,2,7,0,0
+dev,rk4,discrete,Identify and select countries of Oceania,all,47,98.58156028368795,96.45390070921985,3,2.127659574468085,1,0,2,higher_tied,4,1,0,0
+dev,rk4,discrete,Identify and select countries of Oceania,matched,1,66.66666666666667,33.333333333333336,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+dev,rk4,discrete,Identify and select countries of Oceania,unmatched,46,99.27536231884058,97.82608695652173,2,1.4492753623188406,1,-1,2,mixed,3,1,0,0
+dev,rk4,discrete,Identify and select countries of the Caribbean,all,30,98.88888888888889,93.33333333333333,5,5.555555555555555,-1,1,5,mixed,6,1,0,0
+dev,rk4,discrete,Identify and select countries of the Caribbean,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify and select countries of the Caribbean,unmatched,29,98.85057471264368,93.10344827586206,5,5.747126436781609,-1,1,5,mixed,6,1,0,0
+dev,rk4,discrete,"Identify and sort solids, liquids, and gases",all,14,88.0952380952381,88.0952380952381,0,0.0,0,1,-1,mixed,1,1,0,0
+dev,rk4,discrete,"Identify and sort solids, liquids, and gases",unmatched,14,88.0952380952381,88.0952380952381,0,0.0,0,1,-1,mixed,1,1,0,0
+dev,rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",all,15,53.333333333333336,60.0,-3,-6.666666666666667,-1,1,-3,mixed,6,9,0,0
+dev,rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",matched,14,52.38095238095238,59.523809523809526,-3,-7.142857142857143,-2,1,-2,mixed,5,8,0,0
+dev,rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",unmatched,1,66.66666666666667,66.66666666666667,0,0.0,1,0,-1,mixed,1,1,0,0
+dev,rk4,discrete,Identify chemical formulas for ball-and-stick models,all,2,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify chemical formulas for ball-and-stick models,unmatched,2,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify common and scientific names,all,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify common and scientific names,unmatched,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify control and experimental groups,all,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify control and experimental groups,unmatched,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify directions of forces,all,9,100.0,96.29629629629629,1,3.7037037037037037,0,0,1,higher_tied,1,0,0,0
+dev,rk4,discrete,Identify directions of forces,unmatched,9,100.0,96.29629629629629,1,3.7037037037037037,0,0,1,higher_tied,1,0,0,0
+dev,rk4,discrete,Identify elementary substances and compounds using models,all,18,98.14814814814815,100.0,-1,-1.8518518518518519,0,0,-1,lower_tied,0,1,0,0
+dev,rk4,discrete,Identify elementary substances and compounds using models,unmatched,18,98.14814814814815,100.0,-1,-1.8518518518518519,0,0,-1,lower_tied,0,1,0,0
+dev,rk4,discrete,Identify how particle motion affects temperature and pressure,all,68,89.2156862745098,85.29411764705883,8,3.9215686274509802,2,-1,7,mixed,14,6,0,0
+dev,rk4,discrete,Identify how particle motion affects temperature and pressure,matched,68,89.2156862745098,85.29411764705883,8,3.9215686274509802,2,-1,7,mixed,14,6,0,0
+dev,rk4,discrete,Identify independent and dependent variables,all,1,66.66666666666667,100.0,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+dev,rk4,discrete,Identify independent and dependent variables,unmatched,1,66.66666666666667,100.0,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+dev,rk4,discrete,Identify magnets that attract or repel,all,70,62.38095238095238,58.57142857142857,8,3.8095238095238093,1,6,1,higher_all,42,34,0,0
+dev,rk4,discrete,Identify magnets that attract or repel,matched,70,62.38095238095238,58.57142857142857,8,3.8095238095238093,1,6,1,higher_all,42,34,0,0
+dev,rk4,discrete,"Identify mammals, birds, fish, reptiles, and amphibians",all,31,98.9247311827957,100.0,-1,-1.075268817204301,0,-1,0,lower_tied,0,1,0,0
+dev,rk4,discrete,"Identify mammals, birds, fish, reptiles, and amphibians",unmatched,31,98.9247311827957,100.0,-1,-1.075268817204301,0,-1,0,lower_tied,0,1,0,0
+dev,rk4,discrete,Identify materials in objects,all,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify materials in objects,unmatched,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify multiple materials in objects,all,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify multiple materials in objects,unmatched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify oceans and continents,all,22,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify oceans and continents,matched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify oceans and continents,unmatched,18,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify properties of an object,all,18,70.37037037037037,59.25925925925926,6,11.11111111111111,2,-1,5,mixed,12,6,0,0
+dev,rk4,discrete,Identify properties of an object,matched,8,62.5,62.5,0,0.0,1,-2,1,mixed,4,4,0,0
+dev,rk4,discrete,Identify properties of an object,unmatched,10,76.66666666666667,56.666666666666664,6,20.0,1,1,4,higher_all,8,2,0,0
+dev,rk4,discrete,Identify pushes and pulls,all,14,88.0952380952381,92.85714285714286,-2,-4.761904761904762,-3,1,0,mixed,1,3,0,0
+dev,rk4,discrete,Identify pushes and pulls,unmatched,14,88.0952380952381,92.85714285714286,-2,-4.761904761904762,-3,1,0,mixed,1,3,0,0
+dev,rk4,discrete,Identify rocks and minerals,all,29,98.85057471264368,100.0,-1,-1.1494252873563218,-1,0,0,lower_tied,0,1,0,0
+dev,rk4,discrete,Identify rocks and minerals,unmatched,29,98.85057471264368,100.0,-1,-1.1494252873563218,-1,0,0,lower_tied,0,1,0,0
+dev,rk4,discrete,Identify roles in food chains,all,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify roles in food chains,unmatched,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify state capitals of the Midwest,all,70,99.52380952380952,98.57142857142857,2,0.9523809523809523,1,1,0,higher_tied,2,0,0,0
+dev,rk4,discrete,Identify state capitals of the Midwest,unmatched,70,99.52380952380952,98.57142857142857,2,0.9523809523809523,1,1,0,higher_tied,2,0,0,0
+dev,rk4,discrete,Identify state capitals of the Northeast,all,62,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify state capitals of the Northeast,unmatched,62,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify state capitals of the Southeast,all,47,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify state capitals of the Southeast,unmatched,47,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify state capitals of the West,all,76,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify state capitals of the West,unmatched,76,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify states of the Northeast,all,1,33.333333333333336,0.0,1,33.333333333333336,0,0,1,higher_tied,1,0,0,0
+dev,rk4,discrete,Identify states of the Northeast,unmatched,1,33.333333333333336,0.0,1,33.333333333333336,0,0,1,higher_tied,1,0,0,0
+dev,rk4,discrete,Identify states of the Southeast,all,2,16.666666666666668,16.666666666666668,0,0.0,0,-1,1,mixed,1,1,0,0
+dev,rk4,discrete,Identify states of the Southeast,unmatched,2,16.666666666666668,16.666666666666668,0,0.0,0,-1,1,mixed,1,1,0,0
+dev,rk4,discrete,Identify the 50 state capitals,all,63,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify the 50 state capitals,unmatched,63,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify the Thirteen Colonies,all,71,99.53051643192488,99.53051643192488,0,0.0,-1,0,1,mixed,1,1,0,0
+dev,rk4,discrete,Identify the Thirteen Colonies,unmatched,71,99.53051643192488,99.53051643192488,0,0.0,-1,0,1,mixed,1,1,0,0
+dev,rk4,discrete,Identify the experimental question,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Identify the experimental question,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Major U.S. cities,all,2,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Major U.S. cities,unmatched,2,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Match chemical formulas to ball-and-stick models,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Match chemical formulas to ball-and-stick models,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Mesopotamian empires,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Mesopotamian empires,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Oceans and continents,all,43,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Oceans and continents,matched,13,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Oceans and continents,unmatched,30,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Origins of Buddhism,all,3,55.55555555555556,66.66666666666667,-1,-11.11111111111111,0,1,-2,mixed,1,2,0,0
+dev,rk4,discrete,Origins of Buddhism,unmatched,3,55.55555555555556,66.66666666666667,-1,-11.11111111111111,0,1,-2,mixed,1,2,0,0
+dev,rk4,discrete,Origins of scientific names,all,5,80.0,86.66666666666667,-1,-6.666666666666667,0,0,-1,lower_tied,0,1,0,0
+dev,rk4,discrete,Origins of scientific names,unmatched,5,80.0,86.66666666666667,-1,-6.666666666666667,0,0,-1,lower_tied,0,1,0,0
+dev,rk4,discrete,Read a map: cardinal directions,all,93,92.47311827956989,93.18996415770609,-2,-0.7168458781362007,-2,-1,1,mixed,4,6,0,0
+dev,rk4,discrete,Read a map: cardinal directions,unmatched,93,92.47311827956989,93.18996415770609,-2,-0.7168458781362007,-2,-1,1,mixed,4,6,0,0
+dev,rk4,discrete,Read and understand informational passages,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Read and understand informational passages,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Read graphic organizers,all,8,75.0,75.0,0,0.0,1,0,-1,mixed,2,2,0,0
+dev,rk4,discrete,Read graphic organizers,unmatched,8,75.0,75.0,0,0.0,1,0,-1,mixed,2,2,0,0
+dev,rk4,discrete,Read passages about animals,all,6,83.33333333333333,88.88888888888889,-1,-5.555555555555555,-2,0,1,mixed,2,3,0,0
+dev,rk4,discrete,Read passages about animals,unmatched,6,83.33333333333333,88.88888888888889,-1,-5.555555555555555,-2,0,1,mixed,2,3,0,0
+dev,rk4,discrete,Seed disperser: common ostrich,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Seed disperser: common ostrich,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,State and local government,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,State and local government,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,The American Revolution: struggle for independence,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,The American Revolution: struggle for independence,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,The Civil War: the end of the war,all,1,0.0,33.333333333333336,-1,-33.333333333333336,-1,0,0,lower_tied,0,1,0,0
+dev,rk4,discrete,The Civil War: the end of the war,unmatched,1,0.0,33.333333333333336,-1,-33.333333333333336,-1,0,0,lower_tied,0,1,0,0
+dev,rk4,discrete,The abolitionists,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,The abolitionists,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,The ancient Silk Road: geography and transportation,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,The ancient Silk Road: geography and transportation,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,The fall of the Western Roman Empire,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,The fall of the Western Roman Empire,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Trade and specialization,all,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Trade and specialization,unmatched,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Use Punnett squares to calculate probabilities of offspring types,all,11,27.272727272727273,27.272727272727273,0,0.0,0,1,-1,mixed,4,4,0,0
+dev,rk4,discrete,Use Punnett squares to calculate probabilities of offspring types,unmatched,11,27.272727272727273,27.272727272727273,0,0.0,0,1,-1,mixed,4,4,0,0
+dev,rk4,discrete,Use Punnett squares to calculate ratios of offspring types,all,13,30.76923076923077,38.46153846153846,-3,-7.6923076923076925,-3,1,-1,mixed,4,7,0,0
+dev,rk4,discrete,Use Punnett squares to calculate ratios of offspring types,unmatched,13,30.76923076923077,38.46153846153846,-3,-7.6923076923076925,-3,1,-1,mixed,4,7,0,0
+dev,rk4,discrete,Use climate data to make predictions,all,20,91.66666666666667,93.33333333333333,-1,-1.6666666666666667,1,-2,0,mixed,1,2,0,0
+dev,rk4,discrete,Use climate data to make predictions,matched,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Use climate data to make predictions,unmatched,14,88.0952380952381,90.47619047619048,-1,-2.380952380952381,1,-2,0,mixed,1,2,0,0
+dev,rk4,discrete,Use lines of latitude and longitude,all,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Use lines of latitude and longitude,matched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Use lines of latitude and longitude,unmatched,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,Use scientific names to classify organisms,all,59,97.74011299435028,99.43502824858757,-3,-1.694915254237288,-1,-2,0,lower_tied,0,3,0,0
+dev,rk4,discrete,Use scientific names to classify organisms,unmatched,59,97.74011299435028,99.43502824858757,-3,-1.694915254237288,-1,-2,0,lower_tied,0,3,0,0
+dev,rk4,discrete,Weather and climate around the world,all,27,98.76543209876543,97.53086419753086,1,1.2345679012345678,1,0,0,higher_tied,2,1,0,0
+dev,rk4,discrete,Weather and climate around the world,unmatched,27,98.76543209876543,97.53086419753086,1,1.2345679012345678,1,0,0,higher_tied,2,1,0,0
+dev,rk4,discrete,What are atoms and chemical elements?,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,discrete,What are atoms and chemical elements?,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Analyze data to compare properties of planets,all,4,83.33333333333333,91.66666666666667,-1,-8.333333333333334,0,0,-1,lower_tied,1,2,0,0
+dev,rk4,mcout_multi,Analyze data to compare properties of planets,unmatched,4,83.33333333333333,91.66666666666667,-1,-8.333333333333334,0,0,-1,lower_tied,1,2,0,0
+dev,rk4,mcout_multi,Ancient Egyptian religion,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Ancient Egyptian religion,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,"Animal adaptations: beaks, mouths, and necks",all,25,92.0,90.66666666666667,1,1.3333333333333333,0,1,0,higher_tied,2,1,0,0
+dev,rk4,mcout_multi,"Animal adaptations: beaks, mouths, and necks",unmatched,25,92.0,90.66666666666667,1,1.3333333333333333,0,1,0,higher_tied,2,1,0,0
+dev,rk4,mcout_multi,Animal adaptations: feet and limbs,all,20,96.66666666666667,88.33333333333333,5,8.333333333333334,2,1,2,higher_all,5,0,1,0
+dev,rk4,mcout_multi,Animal adaptations: feet and limbs,unmatched,20,96.66666666666667,88.33333333333333,5,8.333333333333334,2,1,2,higher_all,5,0,1,0
+dev,rk4,mcout_multi,Animal adaptations: skins and body coverings,all,19,91.2280701754386,96.49122807017544,-3,-5.2631578947368425,0,-2,-1,lower_tied,1,4,0,0
+dev,rk4,mcout_multi,Animal adaptations: skins and body coverings,unmatched,19,91.2280701754386,96.49122807017544,-3,-5.2631578947368425,0,-2,-1,lower_tied,1,4,0,0
+dev,rk4,mcout_multi,Antebellum Period: slavery and politics part I,all,1,33.333333333333336,0.0,1,33.333333333333336,1,0,0,higher_tied,1,0,0,0
+dev,rk4,mcout_multi,Antebellum Period: slavery and politics part I,unmatched,1,33.333333333333336,0.0,1,33.333333333333336,1,0,0,higher_tied,1,0,0,0
+dev,rk4,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Choose the sensory details that match the picture,all,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Choose the sensory details that match the picture,unmatched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Cities of the Midwest,all,3,11.11111111111111,11.11111111111111,0,0.0,1,0,-1,mixed,1,1,0,0
+dev,rk4,mcout_multi,Cities of the Midwest,unmatched,3,11.11111111111111,11.11111111111111,0,0.0,1,0,-1,mixed,1,1,0,0
+dev,rk4,mcout_multi,Cities of the Northeast,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Cities of the Northeast,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Cities of the Southeast,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Cities of the Southeast,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Cities of the West,all,1,0.0,33.333333333333336,-1,-33.333333333333336,0,-1,0,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Cities of the West,unmatched,1,0.0,33.333333333333336,-1,-33.333333333333336,0,-1,0,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Classify elementary substances and compounds using models,all,18,94.44444444444444,94.44444444444444,0,0.0,-1,0,1,mixed,1,1,0,0
+dev,rk4,mcout_multi,Classify elementary substances and compounds using models,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Classify elementary substances and compounds using models,unmatched,16,93.75,93.75,0,0.0,-1,0,1,mixed,1,1,0,0
+dev,rk4,mcout_multi,Classify fruits and vegetables as plant parts,all,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Classify fruits and vegetables as plant parts,unmatched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Classify matter as solid or liquid,all,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Classify matter as solid or liquid,unmatched,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,"Classify matter as solid, liquid, or gas",all,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,"Classify matter as solid, liquid, or gas",unmatched,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",all,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",unmatched,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Classify symbiotic relationships,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Classify symbiotic relationships,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Compare ages of fossils in a rock sequence,all,6,38.888888888888886,33.333333333333336,1,5.555555555555555,0,0,1,higher_tied,1,0,0,0
+dev,rk4,mcout_multi,Compare ages of fossils in a rock sequence,unmatched,6,38.888888888888886,33.333333333333336,1,5.555555555555555,0,0,1,higher_tied,1,0,0,0
+dev,rk4,mcout_multi,Compare concentrations of solutions,all,58,72.98850574712644,61.49425287356322,20,11.494252873563218,3,9,8,higher_all,36,16,1,1
+dev,rk4,mcout_multi,Compare concentrations of solutions,matched,58,72.98850574712644,61.49425287356322,20,11.494252873563218,3,9,8,higher_all,36,16,1,1
+dev,rk4,mcout_multi,Compare fossils to modern organisms,all,4,75.0,75.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Compare fossils to modern organisms,unmatched,4,75.0,75.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Compare magnitudes of magnetic forces,all,70,98.57142857142857,73.80952380952381,52,24.761904761904763,25,5,22,higher_all,54,2,3,0
+dev,rk4,mcout_multi,Compare magnitudes of magnetic forces,matched,70,98.57142857142857,73.80952380952381,52,24.761904761904763,25,5,22,higher_all,54,2,3,0
+dev,rk4,mcout_multi,Compare properties of objects,all,73,69.40639269406392,70.31963470319634,-2,-0.91324200913242,-5,-3,6,mixed,40,42,3,0
+dev,rk4,mcout_multi,Compare properties of objects,matched,6,77.77777777777777,77.77777777777777,0,0.0,1,-1,0,mixed,3,3,0,0
+dev,rk4,mcout_multi,Compare properties of objects,unmatched,67,68.65671641791045,69.65174129353234,-2,-0.9950248756218906,-6,-2,6,mixed,37,39,3,0
+dev,rk4,mcout_multi,Compare strengths of magnetic forces,all,44,98.48484848484848,90.15151515151516,11,8.333333333333334,5,-1,7,mixed,13,2,0,0
+dev,rk4,mcout_multi,Compare strengths of magnetic forces,matched,44,98.48484848484848,90.15151515151516,11,8.333333333333334,5,-1,7,mixed,13,2,0,0
+dev,rk4,mcout_multi,Compare thermal energy transfers,all,18,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Compare thermal energy transfers,matched,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Compare thermal energy transfers,unmatched,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Describe and construct conifer life cycles,all,2,83.33333333333333,100.0,-1,-16.666666666666668,0,-1,0,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Describe and construct conifer life cycles,unmatched,2,83.33333333333333,100.0,-1,-16.666666666666668,0,-1,0,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Describe and construct flowering plant life cycles,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Describe and construct flowering plant life cycles,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Describe ecosystems,all,27,83.95061728395062,85.18518518518519,-1,-1.2345679012345678,-1,-1,1,mixed,3,4,0,0
+dev,rk4,mcout_multi,Describe ecosystems,unmatched,27,83.95061728395062,85.18518518518519,-1,-1.2345679012345678,-1,-1,1,mixed,3,4,0,0
+dev,rk4,mcout_multi,"Describe populations, communities, and ecosystems",all,8,87.5,79.16666666666667,2,8.333333333333334,0,1,1,higher_tied,2,0,0,0
+dev,rk4,mcout_multi,"Describe populations, communities, and ecosystems",unmatched,8,87.5,79.16666666666667,2,8.333333333333334,0,1,1,higher_tied,2,0,0,0
+dev,rk4,mcout_multi,Describe tectonic plate boundaries around the world,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Describe tectonic plate boundaries around the world,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Describe the effects of gene mutations on organisms,all,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Describe the effects of gene mutations on organisms,unmatched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,"Describe, classify, and compare kingdoms",all,17,90.19607843137256,100.0,-5,-9.803921568627452,-2,-1,-2,lower_all,0,5,0,0
+dev,rk4,mcout_multi,"Describe, classify, and compare kingdoms",unmatched,17,90.19607843137256,100.0,-5,-9.803921568627452,-2,-1,-2,lower_all,0,5,0,0
+dev,rk4,mcout_multi,Determine the meaning of domain-specific words with pictures,all,10,36.666666666666664,53.333333333333336,-5,-16.666666666666668,-3,-2,0,lower_tied,4,9,0,0
+dev,rk4,mcout_multi,Determine the meaning of domain-specific words with pictures,unmatched,10,36.666666666666664,53.333333333333336,-5,-16.666666666666668,-3,-2,0,lower_tied,4,9,0,0
+dev,rk4,mcout_multi,Diffusion across membranes,all,9,85.18518518518519,77.77777777777777,2,7.407407407407407,1,0,1,higher_tied,4,2,0,0
+dev,rk4,mcout_multi,Diffusion across membranes,matched,9,85.18518518518519,77.77777777777777,2,7.407407407407407,1,0,1,higher_tied,4,2,0,0
+dev,rk4,mcout_multi,Early Roman society and politics,all,1,100.0,66.66666666666667,1,33.333333333333336,1,0,0,higher_tied,1,0,0,0
+dev,rk4,mcout_multi,Early Roman society and politics,unmatched,1,100.0,66.66666666666667,1,33.333333333333336,1,0,0,higher_tied,1,0,0,0
+dev,rk4,mcout_multi,Evaluate claims about natural resource use: fossil fuels,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Evaluate claims about natural resource use: fossil fuels,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Evaluate claims about natural resource use: groundwater,all,1,33.333333333333336,33.333333333333336,0,0.0,0,-1,1,mixed,1,1,0,0
+dev,rk4,mcout_multi,Evaluate claims about natural resource use: groundwater,unmatched,1,33.333333333333336,33.333333333333336,0,0.0,0,-1,1,mixed,1,1,0,0
+dev,rk4,mcout_multi,Evaluate multiple design solutions to prevent flooding,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Evaluate multiple design solutions to prevent flooding,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Find evidence of changes to Earth's surface,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Find evidence of changes to Earth's surface,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Foundations of Aztec civilization,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Foundations of Aztec civilization,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Foundations of Inca civilization,all,1,33.333333333333336,0.0,1,33.333333333333336,0,0,1,higher_tied,1,0,0,0
+dev,rk4,mcout_multi,Foundations of Inca civilization,unmatched,1,33.333333333333336,0.0,1,33.333333333333336,0,0,1,higher_tied,1,0,0,0
+dev,rk4,mcout_multi,French and English expeditions: part I,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,French and English expeditions: part I,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,How can animal behaviors affect reproductive success? Identify evidence to support a claim,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,How can animal behaviors affect reproductive success? Identify evidence to support a claim,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,How do rock layers form?,all,1,33.333333333333336,33.333333333333336,0,0.0,-1,1,0,mixed,1,1,0,0
+dev,rk4,mcout_multi,How do rock layers form?,unmatched,1,33.333333333333336,33.333333333333336,0,0.0,-1,1,0,mixed,1,1,0,0
+dev,rk4,mcout_multi,Identify and compare air masses,all,9,44.44444444444444,55.55555555555556,-3,-11.11111111111111,0,-3,0,lower_tied,1,4,0,0
+dev,rk4,mcout_multi,Identify and compare air masses,unmatched,9,44.44444444444444,55.55555555555556,-3,-11.11111111111111,0,-3,0,lower_tied,1,4,0,0
+dev,rk4,mcout_multi,Identify and select countries of Oceania,all,47,98.58156028368795,100.0,-2,-1.4184397163120568,0,-1,-1,lower_tied,0,2,0,0
+dev,rk4,mcout_multi,Identify and select countries of Oceania,matched,1,66.66666666666667,100.0,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Identify and select countries of Oceania,unmatched,46,99.27536231884058,100.0,-1,-0.7246376811594203,0,-1,0,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Identify and select countries of the Caribbean,all,30,98.88888888888889,98.88888888888889,0,0.0,-1,0,1,mixed,1,1,0,0
+dev,rk4,mcout_multi,Identify and select countries of the Caribbean,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify and select countries of the Caribbean,unmatched,29,98.85057471264368,98.85057471264368,0,0.0,-1,0,1,mixed,1,1,0,0
+dev,rk4,mcout_multi,"Identify and sort solids, liquids, and gases",all,14,88.0952380952381,78.57142857142857,4,9.523809523809524,0,3,1,higher_tied,4,0,0,0
+dev,rk4,mcout_multi,"Identify and sort solids, liquids, and gases",unmatched,14,88.0952380952381,78.57142857142857,4,9.523809523809524,0,3,1,higher_tied,4,0,0,0
+dev,rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",all,15,53.333333333333336,48.888888888888886,2,4.444444444444445,1,2,-1,mixed,11,9,0,0
+dev,rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",matched,14,52.38095238095238,50.0,1,2.380952380952381,0,1,0,higher_tied,9,8,0,0
+dev,rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",unmatched,1,66.66666666666667,33.333333333333336,1,33.333333333333336,1,1,-1,mixed,2,1,0,0
+dev,rk4,mcout_multi,Identify chemical formulas for ball-and-stick models,all,2,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify chemical formulas for ball-and-stick models,unmatched,2,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify common and scientific names,all,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify common and scientific names,unmatched,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify control and experimental groups,all,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify control and experimental groups,unmatched,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify directions of forces,all,9,100.0,92.5925925925926,2,7.407407407407407,1,1,0,higher_tied,2,0,0,0
+dev,rk4,mcout_multi,Identify directions of forces,unmatched,9,100.0,92.5925925925926,2,7.407407407407407,1,1,0,higher_tied,2,0,0,0
+dev,rk4,mcout_multi,Identify elementary substances and compounds using models,all,18,98.14814814814815,100.0,-1,-1.8518518518518519,0,0,-1,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Identify elementary substances and compounds using models,unmatched,18,98.14814814814815,100.0,-1,-1.8518518518518519,0,0,-1,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Identify how particle motion affects temperature and pressure,all,68,89.2156862745098,92.15686274509804,-6,-2.9411764705882355,-4,-2,0,lower_tied,4,10,0,1
+dev,rk4,mcout_multi,Identify how particle motion affects temperature and pressure,matched,68,89.2156862745098,92.15686274509804,-6,-2.9411764705882355,-4,-2,0,lower_tied,4,10,0,1
+dev,rk4,mcout_multi,Identify independent and dependent variables,all,1,66.66666666666667,100.0,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Identify independent and dependent variables,unmatched,1,66.66666666666667,100.0,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Identify magnets that attract or repel,all,70,62.38095238095238,64.76190476190476,-5,-2.380952380952381,1,-4,-2,mixed,30,35,0,0
+dev,rk4,mcout_multi,Identify magnets that attract or repel,matched,70,62.38095238095238,64.76190476190476,-5,-2.380952380952381,1,-4,-2,mixed,30,35,0,0
+dev,rk4,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",all,31,98.9247311827957,97.84946236559139,1,1.075268817204301,0,-1,2,mixed,2,1,0,0
+dev,rk4,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",unmatched,31,98.9247311827957,97.84946236559139,1,1.075268817204301,0,-1,2,mixed,2,1,0,0
+dev,rk4,mcout_multi,Identify materials in objects,all,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify materials in objects,unmatched,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify multiple materials in objects,all,5,100.0,73.33333333333333,4,26.666666666666668,2,1,1,higher_all,4,0,0,0
+dev,rk4,mcout_multi,Identify multiple materials in objects,unmatched,5,100.0,73.33333333333333,4,26.666666666666668,2,1,1,higher_all,4,0,0,0
+dev,rk4,mcout_multi,Identify oceans and continents,all,22,100.0,98.48484848484848,1,1.5151515151515151,1,0,0,higher_tied,1,0,0,0
+dev,rk4,mcout_multi,Identify oceans and continents,matched,4,100.0,91.66666666666667,1,8.333333333333334,1,0,0,higher_tied,1,0,0,0
+dev,rk4,mcout_multi,Identify oceans and continents,unmatched,18,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify properties of an object,all,18,70.37037037037037,79.62962962962963,-5,-9.25925925925926,-1,-2,-2,lower_all,6,11,0,0
+dev,rk4,mcout_multi,Identify properties of an object,matched,8,62.5,75.0,-3,-12.5,-1,-1,-1,lower_all,2,5,0,0
+dev,rk4,mcout_multi,Identify properties of an object,unmatched,10,76.66666666666667,83.33333333333333,-2,-6.666666666666667,0,-1,-1,lower_tied,4,6,0,0
+dev,rk4,mcout_multi,Identify pushes and pulls,all,14,88.0952380952381,85.71428571428571,1,2.380952380952381,-2,1,2,mixed,5,4,0,0
+dev,rk4,mcout_multi,Identify pushes and pulls,unmatched,14,88.0952380952381,85.71428571428571,1,2.380952380952381,-2,1,2,mixed,5,4,0,0
+dev,rk4,mcout_multi,Identify rocks and minerals,all,29,98.85057471264368,100.0,-1,-1.1494252873563218,-1,0,0,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Identify rocks and minerals,unmatched,29,98.85057471264368,100.0,-1,-1.1494252873563218,-1,0,0,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Identify roles in food chains,all,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify roles in food chains,unmatched,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify state capitals of the Midwest,all,70,99.52380952380952,98.57142857142857,2,0.9523809523809523,0,1,1,higher_tied,2,0,0,0
+dev,rk4,mcout_multi,Identify state capitals of the Midwest,unmatched,70,99.52380952380952,98.57142857142857,2,0.9523809523809523,0,1,1,higher_tied,2,0,0,0
+dev,rk4,mcout_multi,Identify state capitals of the Northeast,all,62,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify state capitals of the Northeast,unmatched,62,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify state capitals of the Southeast,all,47,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify state capitals of the Southeast,unmatched,47,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify state capitals of the West,all,76,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify state capitals of the West,unmatched,76,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify states of the Northeast,all,1,33.333333333333336,33.333333333333336,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify states of the Northeast,unmatched,1,33.333333333333336,33.333333333333336,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify states of the Southeast,all,2,16.666666666666668,33.333333333333336,-1,-16.666666666666668,-1,-1,1,mixed,1,2,0,0
+dev,rk4,mcout_multi,Identify states of the Southeast,unmatched,2,16.666666666666668,33.333333333333336,-1,-16.666666666666668,-1,-1,1,mixed,1,2,0,0
+dev,rk4,mcout_multi,Identify the 50 state capitals,all,63,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify the 50 state capitals,unmatched,63,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify the Thirteen Colonies,all,71,99.53051643192488,100.0,-1,-0.4694835680751174,-1,0,0,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Identify the Thirteen Colonies,unmatched,71,99.53051643192488,100.0,-1,-0.4694835680751174,-1,0,0,lower_tied,0,1,0,0
+dev,rk4,mcout_multi,Identify the experimental question,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Identify the experimental question,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Major U.S. cities,all,2,50.0,50.0,0,0.0,1,-1,0,mixed,2,2,0,0
+dev,rk4,mcout_multi,Major U.S. cities,unmatched,2,50.0,50.0,0,0.0,1,-1,0,mixed,2,2,0,0
+dev,rk4,mcout_multi,Match chemical formulas to ball-and-stick models,all,2,100.0,83.33333333333333,1,16.666666666666668,0,0,1,higher_tied,1,0,0,0
+dev,rk4,mcout_multi,Match chemical formulas to ball-and-stick models,unmatched,2,100.0,83.33333333333333,1,16.666666666666668,0,0,1,higher_tied,1,0,0,0
+dev,rk4,mcout_multi,Mesopotamian empires,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Mesopotamian empires,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Oceans and continents,all,43,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Oceans and continents,matched,13,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Oceans and continents,unmatched,30,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Origins of Buddhism,all,3,55.55555555555556,66.66666666666667,-1,-11.11111111111111,0,1,-2,mixed,1,2,0,0
+dev,rk4,mcout_multi,Origins of Buddhism,unmatched,3,55.55555555555556,66.66666666666667,-1,-11.11111111111111,0,1,-2,mixed,1,2,0,0
+dev,rk4,mcout_multi,Origins of scientific names,all,5,80.0,100.0,-3,-20.0,-1,-1,-1,lower_all,0,3,0,1
+dev,rk4,mcout_multi,Origins of scientific names,unmatched,5,80.0,100.0,-3,-20.0,-1,-1,-1,lower_all,0,3,0,1
+dev,rk4,mcout_multi,Read a map: cardinal directions,all,93,92.47311827956989,94.26523297491039,-5,-1.7921146953405018,-3,-1,-1,lower_all,6,11,0,1
+dev,rk4,mcout_multi,Read a map: cardinal directions,unmatched,93,92.47311827956989,94.26523297491039,-5,-1.7921146953405018,-3,-1,-1,lower_all,6,11,0,1
+dev,rk4,mcout_multi,Read and understand informational passages,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Read and understand informational passages,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Read graphic organizers,all,8,75.0,83.33333333333333,-2,-8.333333333333334,1,-2,-1,mixed,1,3,0,0
+dev,rk4,mcout_multi,Read graphic organizers,unmatched,8,75.0,83.33333333333333,-2,-8.333333333333334,1,-2,-1,mixed,1,3,0,0
+dev,rk4,mcout_multi,Read passages about animals,all,6,83.33333333333333,66.66666666666667,3,16.666666666666668,-1,1,3,mixed,4,1,0,0
+dev,rk4,mcout_multi,Read passages about animals,unmatched,6,83.33333333333333,66.66666666666667,3,16.666666666666668,-1,1,3,mixed,4,1,0,0
+dev,rk4,mcout_multi,Seed disperser: common ostrich,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Seed disperser: common ostrich,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,State and local government,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,State and local government,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,The American Revolution: struggle for independence,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,The American Revolution: struggle for independence,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,The Civil War: the end of the war,all,1,0.0,66.66666666666667,-2,-66.66666666666667,-1,0,-1,lower_tied,0,2,0,0
+dev,rk4,mcout_multi,The Civil War: the end of the war,unmatched,1,0.0,66.66666666666667,-2,-66.66666666666667,-1,0,-1,lower_tied,0,2,0,0
+dev,rk4,mcout_multi,The abolitionists,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,The abolitionists,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,The ancient Silk Road: geography and transportation,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,The ancient Silk Road: geography and transportation,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,The fall of the Western Roman Empire,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,The fall of the Western Roman Empire,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Trade and specialization,all,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Trade and specialization,unmatched,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,all,11,27.272727272727273,27.272727272727273,0,0.0,0,0,0,all_tied,1,1,0,0
+dev,rk4,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,unmatched,11,27.272727272727273,27.272727272727273,0,0.0,0,0,0,all_tied,1,1,0,0
+dev,rk4,mcout_multi,Use Punnett squares to calculate ratios of offspring types,all,13,30.76923076923077,33.333333333333336,-1,-2.5641025641025643,-2,0,1,mixed,5,6,0,0
+dev,rk4,mcout_multi,Use Punnett squares to calculate ratios of offspring types,unmatched,13,30.76923076923077,33.333333333333336,-1,-2.5641025641025643,-2,0,1,mixed,5,6,0,0
+dev,rk4,mcout_multi,Use climate data to make predictions,all,20,91.66666666666667,93.33333333333333,-1,-1.6666666666666667,1,0,-2,mixed,1,2,0,0
+dev,rk4,mcout_multi,Use climate data to make predictions,matched,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Use climate data to make predictions,unmatched,14,88.0952380952381,90.47619047619048,-1,-2.380952380952381,1,0,-2,mixed,1,2,0,0
+dev,rk4,mcout_multi,Use lines of latitude and longitude,all,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Use lines of latitude and longitude,matched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Use lines of latitude and longitude,unmatched,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,Use scientific names to classify organisms,all,59,97.74011299435028,98.87005649717514,-2,-1.1299435028248588,-1,-2,1,mixed,2,4,0,0
+dev,rk4,mcout_multi,Use scientific names to classify organisms,unmatched,59,97.74011299435028,98.87005649717514,-2,-1.1299435028248588,-1,-2,1,mixed,2,4,0,0
+dev,rk4,mcout_multi,Weather and climate around the world,all,27,98.76543209876543,97.53086419753086,1,1.2345679012345678,1,0,0,higher_tied,2,1,0,0
+dev,rk4,mcout_multi,Weather and climate around the world,unmatched,27,98.76543209876543,97.53086419753086,1,1.2345679012345678,1,0,0,higher_tied,2,1,0,0
+dev,rk4,mcout_multi,What are atoms and chemical elements?,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,rk4,mcout_multi,What are atoms and chemical elements?,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Analyze data to compare properties of planets,all,4,75.0,91.66666666666667,-2,-16.666666666666668,-1,0,-1,lower_tied,0,2,0,0
+dev,discrete,mcout_multi,Analyze data to compare properties of planets,unmatched,4,75.0,91.66666666666667,-2,-16.666666666666668,-1,0,-1,lower_tied,0,2,0,0
+dev,discrete,mcout_multi,Ancient Egyptian religion,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Ancient Egyptian religion,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,"Animal adaptations: beaks, mouths, and necks",all,25,90.66666666666667,90.66666666666667,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,"Animal adaptations: beaks, mouths, and necks",unmatched,25,90.66666666666667,90.66666666666667,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Animal adaptations: feet and limbs,all,20,91.66666666666667,88.33333333333333,2,3.3333333333333335,0,1,1,higher_tied,2,0,0,0
+dev,discrete,mcout_multi,Animal adaptations: feet and limbs,unmatched,20,91.66666666666667,88.33333333333333,2,3.3333333333333335,0,1,1,higher_tied,2,0,0,0
+dev,discrete,mcout_multi,Animal adaptations: skins and body coverings,all,19,92.98245614035088,96.49122807017544,-2,-3.508771929824561,0,-1,-1,lower_tied,1,3,0,0
+dev,discrete,mcout_multi,Animal adaptations: skins and body coverings,unmatched,19,92.98245614035088,96.49122807017544,-2,-3.508771929824561,0,-1,-1,lower_tied,1,3,0,0
+dev,discrete,mcout_multi,Antebellum Period: slavery and politics part I,all,1,33.333333333333336,0.0,1,33.333333333333336,0,0,1,higher_tied,1,0,0,0
+dev,discrete,mcout_multi,Antebellum Period: slavery and politics part I,unmatched,1,33.333333333333336,0.0,1,33.333333333333336,0,0,1,higher_tied,1,0,0,0
+dev,discrete,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Choose the sensory details that match the picture,all,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Choose the sensory details that match the picture,unmatched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Cities of the Midwest,all,3,0.0,11.11111111111111,-1,-11.11111111111111,0,0,-1,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,Cities of the Midwest,unmatched,3,0.0,11.11111111111111,-1,-11.11111111111111,0,0,-1,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,Cities of the Northeast,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Cities of the Northeast,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Cities of the Southeast,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Cities of the Southeast,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Cities of the West,all,1,0.0,33.333333333333336,-1,-33.333333333333336,0,-1,0,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,Cities of the West,unmatched,1,0.0,33.333333333333336,-1,-33.333333333333336,0,-1,0,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,Classify elementary substances and compounds using models,all,18,96.29629629629629,94.44444444444444,1,1.8518518518518519,0,0,1,higher_tied,1,0,0,0
+dev,discrete,mcout_multi,Classify elementary substances and compounds using models,matched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Classify elementary substances and compounds using models,unmatched,16,95.83333333333333,93.75,1,2.0833333333333335,0,0,1,higher_tied,1,0,0,0
+dev,discrete,mcout_multi,Classify fruits and vegetables as plant parts,all,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Classify fruits and vegetables as plant parts,unmatched,5,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Classify matter as solid or liquid,all,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Classify matter as solid or liquid,unmatched,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,"Classify matter as solid, liquid, or gas",all,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,"Classify matter as solid, liquid, or gas",unmatched,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",all,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",unmatched,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Classify symbiotic relationships,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Classify symbiotic relationships,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Compare ages of fossils in a rock sequence,all,6,33.333333333333336,33.333333333333336,0,0.0,0,0,0,all_tied,2,2,0,0
+dev,discrete,mcout_multi,Compare ages of fossils in a rock sequence,unmatched,6,33.333333333333336,33.333333333333336,0,0.0,0,0,0,all_tied,2,2,0,0
+dev,discrete,mcout_multi,Compare concentrations of solutions,all,58,70.6896551724138,61.49425287356322,16,9.195402298850574,0,9,7,higher_tied,36,20,2,0
+dev,discrete,mcout_multi,Compare concentrations of solutions,matched,58,70.6896551724138,61.49425287356322,16,9.195402298850574,0,9,7,higher_tied,36,20,2,0
+dev,discrete,mcout_multi,Compare fossils to modern organisms,all,4,75.0,75.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Compare fossils to modern organisms,unmatched,4,75.0,75.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Compare magnitudes of magnetic forces,all,70,88.0952380952381,73.80952380952381,30,14.285714285714286,15,-8,23,mixed,45,15,1,0
+dev,discrete,mcout_multi,Compare magnitudes of magnetic forces,matched,70,88.0952380952381,73.80952380952381,30,14.285714285714286,15,-8,23,mixed,45,15,1,0
+dev,discrete,mcout_multi,Compare properties of objects,all,73,73.05936073059361,70.31963470319634,6,2.73972602739726,-3,2,7,mixed,40,34,2,0
+dev,discrete,mcout_multi,Compare properties of objects,matched,6,83.33333333333333,77.77777777777777,1,5.555555555555555,2,0,-1,mixed,2,1,0,0
+dev,discrete,mcout_multi,Compare properties of objects,unmatched,67,72.13930348258707,69.65174129353234,5,2.487562189054726,-5,2,8,mixed,38,33,2,0
+dev,discrete,mcout_multi,Compare strengths of magnetic forces,all,44,100.0,90.15151515151516,13,9.848484848484848,5,1,7,higher_all,13,0,0,0
+dev,discrete,mcout_multi,Compare strengths of magnetic forces,matched,44,100.0,90.15151515151516,13,9.848484848484848,5,1,7,higher_all,13,0,0,0
+dev,discrete,mcout_multi,Compare thermal energy transfers,all,18,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Compare thermal energy transfers,matched,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Compare thermal energy transfers,unmatched,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Describe and construct conifer life cycles,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Describe and construct conifer life cycles,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Describe and construct flowering plant life cycles,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Describe and construct flowering plant life cycles,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Describe ecosystems,all,27,86.41975308641975,85.18518518518519,1,1.2345679012345678,1,0,0,higher_tied,4,3,0,0
+dev,discrete,mcout_multi,Describe ecosystems,unmatched,27,86.41975308641975,85.18518518518519,1,1.2345679012345678,1,0,0,higher_tied,4,3,0,0
+dev,discrete,mcout_multi,"Describe populations, communities, and ecosystems",all,8,87.5,79.16666666666667,2,8.333333333333334,0,1,1,higher_tied,2,0,0,0
+dev,discrete,mcout_multi,"Describe populations, communities, and ecosystems",unmatched,8,87.5,79.16666666666667,2,8.333333333333334,0,1,1,higher_tied,2,0,0,0
+dev,discrete,mcout_multi,Describe tectonic plate boundaries around the world,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Describe tectonic plate boundaries around the world,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Describe the effects of gene mutations on organisms,all,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Describe the effects of gene mutations on organisms,unmatched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,"Describe, classify, and compare kingdoms",all,17,98.03921568627452,100.0,-1,-1.9607843137254901,0,0,-1,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,"Describe, classify, and compare kingdoms",unmatched,17,98.03921568627452,100.0,-1,-1.9607843137254901,0,0,-1,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,Determine the meaning of domain-specific words with pictures,all,10,43.333333333333336,53.333333333333336,-3,-10.0,-2,-2,1,mixed,6,9,1,0
+dev,discrete,mcout_multi,Determine the meaning of domain-specific words with pictures,unmatched,10,43.333333333333336,53.333333333333336,-3,-10.0,-2,-2,1,mixed,6,9,1,0
+dev,discrete,mcout_multi,Diffusion across membranes,all,9,88.88888888888889,77.77777777777777,3,11.11111111111111,3,0,0,higher_tied,6,3,0,0
+dev,discrete,mcout_multi,Diffusion across membranes,matched,9,88.88888888888889,77.77777777777777,3,11.11111111111111,3,0,0,higher_tied,6,3,0,0
+dev,discrete,mcout_multi,Early Roman society and politics,all,1,66.66666666666667,66.66666666666667,0,0.0,1,-1,0,mixed,1,1,0,0
+dev,discrete,mcout_multi,Early Roman society and politics,unmatched,1,66.66666666666667,66.66666666666667,0,0.0,1,-1,0,mixed,1,1,0,0
+dev,discrete,mcout_multi,Evaluate claims about natural resource use: fossil fuels,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Evaluate claims about natural resource use: fossil fuels,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Evaluate claims about natural resource use: groundwater,all,1,33.333333333333336,33.333333333333336,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Evaluate claims about natural resource use: groundwater,unmatched,1,33.333333333333336,33.333333333333336,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Evaluate multiple design solutions to prevent flooding,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Evaluate multiple design solutions to prevent flooding,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Find evidence of changes to Earth's surface,all,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Find evidence of changes to Earth's surface,unmatched,4,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Foundations of Aztec civilization,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Foundations of Aztec civilization,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Foundations of Inca civilization,all,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Foundations of Inca civilization,unmatched,1,0.0,0.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,French and English expeditions: part I,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,French and English expeditions: part I,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,How can animal behaviors affect reproductive success? Identify evidence to support a claim,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,How can animal behaviors affect reproductive success? Identify evidence to support a claim,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,How do rock layers form?,all,1,0.0,33.333333333333336,-1,-33.333333333333336,-1,0,0,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,How do rock layers form?,unmatched,1,0.0,33.333333333333336,-1,-33.333333333333336,-1,0,0,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,Identify and compare air masses,all,9,62.96296296296296,55.55555555555556,2,7.407407407407407,0,3,-1,mixed,4,2,0,0
+dev,discrete,mcout_multi,Identify and compare air masses,unmatched,9,62.96296296296296,55.55555555555556,2,7.407407407407407,0,3,-1,mixed,4,2,0,0
+dev,discrete,mcout_multi,Identify and select countries of Oceania,all,47,96.45390070921985,100.0,-5,-3.5460992907801416,-1,-1,-3,lower_all,0,5,0,0
+dev,discrete,mcout_multi,Identify and select countries of Oceania,matched,1,33.333333333333336,100.0,-2,-66.66666666666667,0,-1,-1,lower_tied,0,2,0,0
+dev,discrete,mcout_multi,Identify and select countries of Oceania,unmatched,46,97.82608695652173,100.0,-3,-2.1739130434782608,-1,0,-2,lower_tied,0,3,0,0
+dev,discrete,mcout_multi,Identify and select countries of the Caribbean,all,30,93.33333333333333,98.88888888888889,-5,-5.555555555555555,0,-1,-4,lower_tied,1,6,0,0
+dev,discrete,mcout_multi,Identify and select countries of the Caribbean,matched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify and select countries of the Caribbean,unmatched,29,93.10344827586206,98.85057471264368,-5,-5.747126436781609,0,-1,-4,lower_tied,1,6,0,0
+dev,discrete,mcout_multi,"Identify and sort solids, liquids, and gases",all,14,88.0952380952381,78.57142857142857,4,9.523809523809524,0,2,2,higher_tied,4,0,0,0
+dev,discrete,mcout_multi,"Identify and sort solids, liquids, and gases",unmatched,14,88.0952380952381,78.57142857142857,4,9.523809523809524,0,2,2,higher_tied,4,0,0,0
+dev,discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",all,15,60.0,48.888888888888886,5,11.11111111111111,2,1,2,higher_all,12,7,0,0
+dev,discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",matched,14,59.523809523809526,50.0,4,9.523809523809524,2,0,2,higher_tied,11,7,0,0
+dev,discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",unmatched,1,66.66666666666667,33.333333333333336,1,33.333333333333336,0,1,0,higher_tied,1,0,0,0
+dev,discrete,mcout_multi,Identify chemical formulas for ball-and-stick models,all,2,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify chemical formulas for ball-and-stick models,unmatched,2,50.0,50.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify common and scientific names,all,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify common and scientific names,unmatched,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify control and experimental groups,all,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify control and experimental groups,unmatched,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify directions of forces,all,9,96.29629629629629,92.5925925925926,1,3.7037037037037037,1,1,-1,mixed,2,1,0,0
+dev,discrete,mcout_multi,Identify directions of forces,unmatched,9,96.29629629629629,92.5925925925926,1,3.7037037037037037,1,1,-1,mixed,2,1,0,0
+dev,discrete,mcout_multi,Identify elementary substances and compounds using models,all,18,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify elementary substances and compounds using models,unmatched,18,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify how particle motion affects temperature and pressure,all,68,85.29411764705883,92.15686274509804,-14,-6.862745098039215,-6,-1,-7,lower_all,2,16,0,1
+dev,discrete,mcout_multi,Identify how particle motion affects temperature and pressure,matched,68,85.29411764705883,92.15686274509804,-14,-6.862745098039215,-6,-1,-7,lower_all,2,16,0,1
+dev,discrete,mcout_multi,Identify independent and dependent variables,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify independent and dependent variables,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify magnets that attract or repel,all,70,58.57142857142857,64.76190476190476,-13,-6.190476190476191,0,-10,-3,lower_tied,27,40,0,0
+dev,discrete,mcout_multi,Identify magnets that attract or repel,matched,70,58.57142857142857,64.76190476190476,-13,-6.190476190476191,0,-10,-3,lower_tied,27,40,0,0
+dev,discrete,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",all,31,100.0,97.84946236559139,2,2.150537634408602,0,0,2,higher_tied,2,0,0,0
+dev,discrete,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",unmatched,31,100.0,97.84946236559139,2,2.150537634408602,0,0,2,higher_tied,2,0,0,0
+dev,discrete,mcout_multi,Identify materials in objects,all,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify materials in objects,unmatched,10,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify multiple materials in objects,all,5,100.0,73.33333333333333,4,26.666666666666668,2,1,1,higher_all,4,0,0,0
+dev,discrete,mcout_multi,Identify multiple materials in objects,unmatched,5,100.0,73.33333333333333,4,26.666666666666668,2,1,1,higher_all,4,0,0,0
+dev,discrete,mcout_multi,Identify oceans and continents,all,22,100.0,98.48484848484848,1,1.5151515151515151,1,0,0,higher_tied,1,0,0,0
+dev,discrete,mcout_multi,Identify oceans and continents,matched,4,100.0,91.66666666666667,1,8.333333333333334,1,0,0,higher_tied,1,0,0,0
+dev,discrete,mcout_multi,Identify oceans and continents,unmatched,18,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify properties of an object,all,18,59.25925925925926,79.62962962962963,-11,-20.37037037037037,-3,-1,-7,lower_all,3,14,0,2
+dev,discrete,mcout_multi,Identify properties of an object,matched,8,62.5,75.0,-3,-12.5,-2,1,-2,mixed,1,4,0,0
+dev,discrete,mcout_multi,Identify properties of an object,unmatched,10,56.666666666666664,83.33333333333333,-8,-26.666666666666668,-1,-2,-5,lower_all,2,10,0,2
+dev,discrete,mcout_multi,Identify pushes and pulls,all,14,92.85714285714286,85.71428571428571,3,7.142857142857143,1,0,2,higher_tied,5,2,0,0
+dev,discrete,mcout_multi,Identify pushes and pulls,unmatched,14,92.85714285714286,85.71428571428571,3,7.142857142857143,1,0,2,higher_tied,5,2,0,0
+dev,discrete,mcout_multi,Identify rocks and minerals,all,29,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify rocks and minerals,unmatched,29,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify roles in food chains,all,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify roles in food chains,unmatched,7,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify state capitals of the Midwest,all,70,98.57142857142857,98.57142857142857,0,0.0,-1,0,1,mixed,1,1,0,0
+dev,discrete,mcout_multi,Identify state capitals of the Midwest,unmatched,70,98.57142857142857,98.57142857142857,0,0.0,-1,0,1,mixed,1,1,0,0
+dev,discrete,mcout_multi,Identify state capitals of the Northeast,all,62,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify state capitals of the Northeast,unmatched,62,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify state capitals of the Southeast,all,47,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify state capitals of the Southeast,unmatched,47,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify state capitals of the West,all,76,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify state capitals of the West,unmatched,76,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify states of the Northeast,all,1,0.0,33.333333333333336,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,Identify states of the Northeast,unmatched,1,0.0,33.333333333333336,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,Identify states of the Southeast,all,2,16.666666666666668,33.333333333333336,-1,-16.666666666666668,-1,0,0,lower_tied,1,2,0,0
+dev,discrete,mcout_multi,Identify states of the Southeast,unmatched,2,16.666666666666668,33.333333333333336,-1,-16.666666666666668,-1,0,0,lower_tied,1,2,0,0
+dev,discrete,mcout_multi,Identify the 50 state capitals,all,63,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify the 50 state capitals,unmatched,63,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify the Thirteen Colonies,all,71,99.53051643192488,100.0,-1,-0.4694835680751174,0,0,-1,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,Identify the Thirteen Colonies,unmatched,71,99.53051643192488,100.0,-1,-0.4694835680751174,0,0,-1,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,Identify the experimental question,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Identify the experimental question,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Major U.S. cities,all,2,50.0,50.0,0,0.0,1,-1,0,mixed,2,2,0,0
+dev,discrete,mcout_multi,Major U.S. cities,unmatched,2,50.0,50.0,0,0.0,1,-1,0,mixed,2,2,0,0
+dev,discrete,mcout_multi,Match chemical formulas to ball-and-stick models,all,2,100.0,83.33333333333333,1,16.666666666666668,0,0,1,higher_tied,1,0,0,0
+dev,discrete,mcout_multi,Match chemical formulas to ball-and-stick models,unmatched,2,100.0,83.33333333333333,1,16.666666666666668,0,0,1,higher_tied,1,0,0,0
+dev,discrete,mcout_multi,Mesopotamian empires,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Mesopotamian empires,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Oceans and continents,all,43,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Oceans and continents,matched,13,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Oceans and continents,unmatched,30,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Origins of Buddhism,all,3,66.66666666666667,66.66666666666667,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Origins of Buddhism,unmatched,3,66.66666666666667,66.66666666666667,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Origins of scientific names,all,5,86.66666666666667,100.0,-2,-13.333333333333334,-1,-1,0,lower_tied,0,2,0,0
+dev,discrete,mcout_multi,Origins of scientific names,unmatched,5,86.66666666666667,100.0,-2,-13.333333333333334,-1,-1,0,lower_tied,0,2,0,0
+dev,discrete,mcout_multi,Read a map: cardinal directions,all,93,93.18996415770609,94.26523297491039,-3,-1.075268817204301,-1,0,-2,lower_tied,7,10,0,2
+dev,discrete,mcout_multi,Read a map: cardinal directions,unmatched,93,93.18996415770609,94.26523297491039,-3,-1.075268817204301,-1,0,-2,lower_tied,7,10,0,2
+dev,discrete,mcout_multi,Read and understand informational passages,all,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Read and understand informational passages,unmatched,2,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Read graphic organizers,all,8,75.0,83.33333333333333,-2,-8.333333333333334,0,-2,0,lower_tied,1,3,0,0
+dev,discrete,mcout_multi,Read graphic organizers,unmatched,8,75.0,83.33333333333333,-2,-8.333333333333334,0,-2,0,lower_tied,1,3,0,0
+dev,discrete,mcout_multi,Read passages about animals,all,6,88.88888888888889,66.66666666666667,4,22.22222222222222,1,1,2,higher_all,4,0,0,0
+dev,discrete,mcout_multi,Read passages about animals,unmatched,6,88.88888888888889,66.66666666666667,4,22.22222222222222,1,1,2,higher_all,4,0,0,0
+dev,discrete,mcout_multi,Seed disperser: common ostrich,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Seed disperser: common ostrich,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,State and local government,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,State and local government,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,The American Revolution: struggle for independence,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,The American Revolution: struggle for independence,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,The Civil War: the end of the war,all,1,33.333333333333336,66.66666666666667,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,The Civil War: the end of the war,unmatched,1,33.333333333333336,66.66666666666667,-1,-33.333333333333336,0,0,-1,lower_tied,0,1,0,0
+dev,discrete,mcout_multi,The abolitionists,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,The abolitionists,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,The ancient Silk Road: geography and transportation,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,The ancient Silk Road: geography and transportation,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,The fall of the Western Roman Empire,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,The fall of the Western Roman Empire,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Trade and specialization,all,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Trade and specialization,unmatched,64,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,all,11,27.272727272727273,27.272727272727273,0,0.0,0,-1,1,mixed,3,3,0,0
+dev,discrete,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,unmatched,11,27.272727272727273,27.272727272727273,0,0.0,0,-1,1,mixed,3,3,0,0
+dev,discrete,mcout_multi,Use Punnett squares to calculate ratios of offspring types,all,13,38.46153846153846,33.333333333333336,2,5.128205128205129,1,-1,2,mixed,5,3,0,0
+dev,discrete,mcout_multi,Use Punnett squares to calculate ratios of offspring types,unmatched,13,38.46153846153846,33.333333333333336,2,5.128205128205129,1,-1,2,mixed,5,3,0,0
+dev,discrete,mcout_multi,Use climate data to make predictions,all,20,93.33333333333333,93.33333333333333,0,0.0,0,2,-2,mixed,2,2,0,0
+dev,discrete,mcout_multi,Use climate data to make predictions,matched,6,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Use climate data to make predictions,unmatched,14,90.47619047619048,90.47619047619048,0,0.0,0,2,-2,mixed,2,2,0,0
+dev,discrete,mcout_multi,Use lines of latitude and longitude,all,12,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Use lines of latitude and longitude,matched,3,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Use lines of latitude and longitude,unmatched,9,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,Use scientific names to classify organisms,all,59,99.43502824858757,98.87005649717514,1,0.5649717514124294,0,0,1,higher_tied,2,1,0,0
+dev,discrete,mcout_multi,Use scientific names to classify organisms,unmatched,59,99.43502824858757,98.87005649717514,1,0.5649717514124294,0,0,1,higher_tied,2,1,0,0
+dev,discrete,mcout_multi,Weather and climate around the world,all,27,97.53086419753086,97.53086419753086,0,0.0,0,0,0,all_tied,1,1,0,0
+dev,discrete,mcout_multi,Weather and climate around the world,unmatched,27,97.53086419753086,97.53086419753086,0,0.0,0,0,0,all_tied,1,1,0,0
+dev,discrete,mcout_multi,What are atoms and chemical elements?,all,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0
+dev,discrete,mcout_multi,What are atoms and chemical elements?,unmatched,1,100.0,100.0,0,0.0,0,0,0,all_tied,0,0,0,0

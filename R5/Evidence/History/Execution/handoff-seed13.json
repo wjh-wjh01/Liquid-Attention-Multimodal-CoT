@@ -1,0 +1,14 @@
+{
+  "checkpoint": 1490,
+  "replayed": 7,
+  "weights": "9fc47f02fe4d36f80d4fda2c6fd396347721ece6330861243c636b4aa686a4e2",
+  "optimizer": "48fdc3580844bee2d1c136f02f45606f1cd193c0e207f284e55569216c967b72",
+  "tensors_equal": true,
+  "source_driver": "580.196.07",
+  "target_driver": "595.112.07",
+  "source_protocol": "eac05e8d100cfa9c9ef879216882bed9279b8d57b5974557ea84b0ac261e59d5",
+  "target_protocol": "22fc27721177da929a4bfc196cf1145a904df47d393f9396e59c0382db2b0252",
+  "handoff_sha256": "d292aa6d45a83bec93f70be178fbfba668e481a7db19384147ea340d3f8d1a52",
+  "source_journal_sha256": "ef28ec4eb80f69300784e424a2bda9f002986f26bf0aba990b37bf762e7a86a4",
+  "retained_prefix_sha256": "af7d0195a113f631b285bf545dcb65db4d68584e96b4389a61230d61596089cb"
+}

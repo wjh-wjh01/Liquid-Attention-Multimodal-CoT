@@ -1,0 +1,11 @@
+﻿method,scope,n,carry28,reset28,carry48,reset48,carry_first,reset_first,same_first,neither,carry_reverted,reset_reverted
+rk4,all,558,323,453,467,468,21,156,309,72,12,8
+rk4,miss,487,265,395,411,411,16,152,255,64,6,5
+rk4,matched,443,246,375,390,390,14,148,238,43,4,5
+rk4,old_correct,471,258,384,399,400,15,147,249,60,6,5
+rk4,both_wrong,16,7,11,12,11,1,5,6,4,0,0
+discrete,all,558,320,436,453,453,34,155,300,69,20,25
+discrete,miss,479,262,384,395,392,16,145,257,61,8,21
+discrete,matched,443,251,368,379,379,15,138,247,43,7,17
+discrete,old_correct,462,255,370,381,379,15,138,250,59,8,19
+discrete,both_wrong,17,7,14,14,13,1,7,7,2,0,2

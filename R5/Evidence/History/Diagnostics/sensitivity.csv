@@ -1,0 +1,135 @@
+scope,n,direction,omit_13_pp,omit_21_pp,omit_42_pp
+all,2017,carry_all,3.1978185,3.2226078,3.8919187
+four,242,carry_all,19.0082645,17.9752066,20.4545455
+rest,1775,carry_all,1.0422535,1.2112676,1.6338028
+other,1939,carry_all,1.9339866,2.2692109,2.6044353
+visual,53,carry_all,35.8490566,28.3018868,41.509434
+conflict,44,carry_all,44.3181818,34.0909091,44.3181818
+agree,24,carry_all,16.6666667,12.5,20.8333333
+tie,10,carry_all,35.0,30.0,35.0
+matched,341,carry_all,12.4633431,13.7829912,18.3284457
+unmatched,1676,carry_all,1.3126492,1.0739857,0.9546539
+newstem,647,mixed,1.4683153,0.309119,1.0046368
+visual_conflict,32,carry_all,48.4375,39.0625,56.25
+skill0,78,carry_all,34.6153846,26.9230769,35.8974359
+skill1,74,carry_all,8.7837838,10.8108108,8.7837838
+skill2,45,carry_all,15.5555556,13.3333333,15.5555556
+skill3,45,carry_all,12.2222222,18.8888889,17.7777778
+position0,22,carry_all,34.0909091,34.0909091,36.3636364
+position1,28,carry_all,41.0714286,30.3571429,46.4285714
+position2,28,carry_all,28.5714286,17.8571429,25.0
+Analyze data to compare properties of planets,36,mixed,11.1111111,-1.3888889,9.7222222
+Ancient Egypt: the Old Kingdom,1,carry_and_ties,50.0,100.0,50.0
+Angiosperm and conifer life cycles,2,all_tied,0.0,0.0,0.0
+"Animal adaptations: beaks, mouths, and necks",35,reset_all,-2.8571429,-4.2857143,-4.2857143
+Animal adaptations: feet and limbs,33,all_tied,0.0,0.0,0.0
+Animal adaptations: skins and body coverings,30,mixed,0.0,1.6666667,-1.6666667
+Antebellum Period: slavery and politics part II,1,mixed,0.0,50.0,-50.0
+Benefits of group behavior: African wild dogs,1,all_tied,0.0,0.0,0.0
+Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,2,all_tied,0.0,0.0,0.0
+Causes of the American Revolution: the French and Indian War,1,all_tied,0.0,0.0,0.0
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,1,all_tied,0.0,0.0,0.0
+Choose the sensory details that match the picture,3,all_tied,0.0,0.0,0.0
+Cities of the Midwest,1,all_tied,0.0,0.0,0.0
+Cities of the Northeast,2,all_tied,0.0,0.0,0.0
+Cities of the Southeast,3,all_tied,0.0,0.0,0.0
+Cities of the West,1,carry_and_ties,50.0,50.0,0.0
+Classical Athens: geography and society,1,all_tied,0.0,0.0,0.0
+Classify elementary substances and compounds using models,21,all_tied,0.0,0.0,0.0
+Classify fruits and vegetables as plant parts,1,all_tied,0.0,0.0,0.0
+Classify matter as solid or liquid,6,all_tied,0.0,0.0,0.0
+"Classify matter as solid, liquid, or gas",14,all_tied,0.0,0.0,0.0
+"Classify rocks as igneous, sedimentary, or metamorphic",5,all_tied,0.0,0.0,0.0
+Classify symbiotic relationships,5,all_tied,0.0,0.0,0.0
+Compare ages of fossils in a rock sequence,10,carry_and_ties,20.0,10.0,10.0
+Compare concentrations of solutions,45,carry_all,12.2222222,18.8888889,17.7777778
+Compare fossils to modern organisms,11,reset_and_ties,0.0,-4.5454545,-4.5454545
+Compare magnitudes of magnetic forces,78,carry_all,34.6153846,26.9230769,35.8974359
+Compare properties of objects,84,mixed,-0.5952381,1.1904762,-2.9761905
+Compare strengths of magnetic forces,42,carry_all,14.2857143,16.6666667,23.8095238
+Compare thermal energy transfers,22,carry_and_ties,0.0,4.5454545,4.5454545
+Describe and construct conifer life cycles,2,all_tied,0.0,0.0,0.0
+Describe and construct flowering plant life cycles,3,reset_and_ties,-16.6666667,-16.6666667,0.0
+Describe and graph water on Earth,2,all_tied,0.0,0.0,0.0
+Describe ecosystems,49,reset_and_ties,0.0,-1.0204082,-1.0204082
+"Describe populations, communities, and ecosystems",4,all_tied,0.0,0.0,0.0
+Describe tectonic plate boundaries around the world,3,all_tied,0.0,0.0,0.0
+Describe the effects of gene mutations on organisms,2,all_tied,0.0,0.0,0.0
+"Describe, classify, and compare kingdoms",19,mixed,-2.6315789,0.0,2.6315789
+Determine the meaning of domain-specific words with pictures,9,carry_and_ties,11.1111111,5.5555556,16.6666667
+Diffusion across membranes,9,carry_and_ties,33.3333333,33.3333333,66.6666667
+Evaluate tests of engineering-design solutions,55,mixed,1.8181818,3.6363636,0.0
+Explore air masses,1,all_tied,0.0,0.0,0.0
+Explore chemical structure and properties: food flavors,1,all_tied,0.0,0.0,0.0
+Explore energy transformations: roller coaster ride,1,all_tied,0.0,0.0,0.0
+Find evidence of changes to Earth's surface,4,all_tied,0.0,0.0,0.0
+"Genes, proteins, and traits: understanding the genetic code",1,all_tied,0.0,0.0,0.0
+How do balanced and unbalanced forces affect motion?,1,mixed,0.0,0.0,100.0
+How do plants use and change energy?,1,all_tied,0.0,0.0,0.0
+How do sedimentary rocks form?,1,all_tied,0.0,0.0,0.0
+Identify and compare air masses,5,all_tied,0.0,0.0,0.0
+Identify and select countries of Oceania,51,carry_and_ties,1.9607843,2.9411765,0.9803922
+Identify and select countries of the Caribbean,45,carry_all,15.5555556,13.3333333,15.5555556
+"Identify and sort solids, liquids, and gases",8,all_tied,0.0,0.0,0.0
+"Identify appeals to ethos, pathos, and logos in advertisements",11,reset_all,-31.8181818,-27.2727273,-13.6363636
+Identify common and scientific names,14,all_tied,0.0,0.0,0.0
+Identify control and experimental groups,7,all_tied,0.0,0.0,0.0
+Identify directions of forces,9,all_tied,0.0,0.0,0.0
+Identify elementary substances and compounds using models,14,all_tied,0.0,0.0,0.0
+Identify how particle motion affects temperature and pressure,41,mixed,10.9756098,15.8536585,29.2682927
+Identify independent and dependent variables,7,all_tied,0.0,0.0,0.0
+Identify magnets that attract or repel,52,mixed,0.0,0.9615385,-0.9615385
+"Identify mammals, birds, fish, reptiles, and amphibians",60,mixed,0.0,0.8333333,-0.8333333
+Identify materials in objects,10,all_tied,0.0,0.0,0.0
+Identify multiple materials in objects,16,mixed,-3.125,3.125,6.25
+Identify oceans and continents,37,carry_and_ties,2.7027027,4.0540541,1.3513514
+Identify properties of an object,33,reset_all,-9.0909091,-7.5757576,-10.6060606
+Identify pushes and pulls,8,reset_and_ties,-12.5,-6.25,-6.25
+Identify rocks and minerals,23,carry_and_ties,0.0,2.173913,2.173913
+Identify roles in food chains,6,all_tied,0.0,0.0,0.0
+Identify state capitals of the Midwest,64,reset_and_ties,-0.78125,-0.78125,0.0
+Identify state capitals of the Northeast,59,all_tied,0.0,0.0,0.0
+Identify state capitals of the Southeast,68,all_tied,0.0,0.0,0.0
+Identify state capitals of the West,64,all_tied,0.0,0.0,0.0
+Identify states of the Midwest,7,carry_and_ties,14.2857143,14.2857143,0.0
+Identify states of the Northeast,2,carry_and_ties,25.0,0.0,25.0
+Identify states of the Southeast,3,all_tied,0.0,0.0,0.0
+Identify the 50 state capitals,57,all_tied,0.0,0.0,0.0
+Identify the 50 states,6,all_tied,0.0,0.0,0.0
+Identify the Thirteen Colonies,74,carry_all,8.7837838,10.8108108,8.7837838
+Identify the experimental question,59,mixed,-0.8474576,0.8474576,5.0847458
+Interpret evidence from fossils in rock layers,1,reset_and_ties,0.0,-50.0,-50.0
+Interpret food webs,6,carry_and_ties,16.6666667,16.6666667,0.0
+Interpret food webs I,9,mixed,22.2222222,0.0,11.1111111
+Interpret food webs II,17,mixed,0.0,-8.8235294,-2.9411765
+Investigate primary succession on a volcanic island,1,all_tied,0.0,0.0,0.0
+Life as a colonist,1,all_tied,0.0,0.0,0.0
+Major U.S. cities,5,reset_and_ties,-10.0,0.0,-10.0
+Match chemical formulas to ball-and-stick models,4,all_tied,0.0,0.0,0.0
+Mesopotamian empires,2,all_tied,0.0,0.0,0.0
+Middle colonies: founding and government,1,carry_and_ties,50.0,50.0,0.0
+Moss and fern life cycles,4,reset_and_ties,0.0,-12.5,-12.5
+New England colonies: religion and government,1,mixed,0.0,-50.0,50.0
+Oceans and continents,51,carry_and_ties,0.9803922,1.9607843,0.9803922
+Origins of Christianity,1,all_tied,0.0,0.0,0.0
+Origins of scientific names,4,all_tied,0.0,0.0,0.0
+Read a map: cardinal directions,57,reset_and_ties,-1.754386,-2.6315789,-0.877193
+Read a topographic map,1,all_tied,0.0,0.0,0.0
+Read and understand informational passages,5,all_tied,0.0,0.0,0.0
+Read graphic organizers,9,carry_all,16.6666667,16.6666667,11.1111111
+Read passages about animals,7,all_tied,0.0,0.0,0.0
+Seed disperser: Eurasian red squirrel,1,all_tied,0.0,0.0,0.0
+State and local government,2,all_tied,0.0,0.0,0.0
+The American Revolution: the Thirteen Colonies under British rule,1,reset_and_ties,-50.0,-50.0,0.0
+The Civil War: war tactics and the home front,1,all_tied,0.0,0.0,0.0
+The Mongol Empire,2,carry_and_ties,25.0,25.0,0.0
+The greenhouse effect,1,reset_and_ties,-50.0,-50.0,0.0
+Trade and specialization,71,all_tied,0.0,0.0,0.0
+Understanding cells,1,all_tied,0.0,0.0,0.0
+Use Punnett squares to calculate probabilities of offspring types,18,mixed,2.7777778,0.0,-2.7777778
+Use Punnett squares to calculate ratios of offspring types,17,reset_all,-8.8235294,-14.7058824,-11.7647059
+Use a letter-number grid,6,carry_and_ties,16.6666667,16.6666667,0.0
+Use climate data to make predictions,25,carry_and_ties,4.0,6.0,2.0
+Use lines of latitude and longitude,11,all_tied,0.0,0.0,0.0
+Use scientific names to classify organisms,60,mixed,0.0,0.8333333,-0.8333333
+Weather and climate around the world,27,mixed,-1.8518519,3.7037037,1.8518519

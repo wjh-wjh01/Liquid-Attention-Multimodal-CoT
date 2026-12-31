@@ -1,0 +1,20 @@
+{
+  "train": {
+    "missing image": 1007,
+    "repeat RGB": 67,
+    "incomplete group": 0,
+    "retain": 926
+  },
+  "val": {
+    "missing image": 496,
+    "repeat RGB": 73,
+    "incomplete group": 3,
+    "retain": 428
+  },
+  "test": {
+    "missing image": 1048,
+    "repeat RGB": 175,
+    "incomplete group": 1,
+    "retain": 776
+  }
+}

@@ -1,0 +1,8 @@
+﻿device,inference,comparison,seed_left,seed_right,pairs,changed,gain,loss,wrong_to_wrong,net,change_pct,gap_pp
+formal,native,both_constant_all_seeds,all,all,1642,3,0,3,0,-3,0.18270401948842874,-0.18270401948842874
+48,rk4,both_constant_all_seeds,all,all,1644,2,0,2,0,-2,0.12165450121654502,-0.12165450121654502
+48,discrete,both_constant_all_seeds,all,all,1643,2,0,2,0,-2,0.12172854534388314,-0.12172854534388314
+48,both,both_constant_all_seeds,all,all,3287,4,0,4,0,-4,0.12169151201703682,-0.12169151201703682
+56,rk4,both_constant_all_seeds,all,all,1640,1,0,1,0,-1,0.06097560975609756,-0.06097560975609756
+56,discrete,both_constant_all_seeds,all,all,1644,1,0,1,0,-1,0.06082725060827251,-0.06082725060827251
+56,both,both_constant_all_seeds,all,all,3284,2,0,2,0,-2,0.06090133982947625,-0.06090133982947625

@@ -1,0 +1,1753 @@
+﻿split,group,unit,method,trials,correct,pct,correct_13,correct_21,correct_42
+test,matched,question,rk4,1023,886,86.6080156402737,289,298,299
+test,matched,question,discrete,1023,864,84.4574780058651,287,291,286
+test,matched,question,mcout_multi,1023,824,80.54740957966764,266,297,261
+test,matched/shared,question,rk4,216,194,89.81481481481481,62,68,64
+test,matched/shared,question,discrete,216,192,88.88888888888889,63,66,63
+test,matched/shared,question,mcout_multi,216,187,86.57407407407408,61,64,62
+test,matched/exclusive,question,rk4,807,692,85.74969021065675,227,230,235
+test,matched/exclusive,question,discrete,807,672,83.27137546468401,224,225,223
+test,matched/exclusive,question,mcout_multi,807,637,78.93432465923172,205,233,199
+test,matched/subject/language science,question,rk4,30,18,60.0,5,7,6
+test,matched/subject/language science,question,discrete,30,17,56.666666666666664,6,7,4
+test,matched/subject/language science,question,mcout_multi,30,13,43.333333333333336,2,6,5
+test,matched/subject/natural science,question,rk4,918,793,86.38344226579521,259,266,268
+test,matched/subject/natural science,question,discrete,918,772,84.0958605664488,256,259,257
+test,matched/subject/natural science,question,mcout_multi,918,736,80.17429193899783,239,266,231
+test,matched/subject/social science,question,rk4,75,75,100.0,25,25,25
+test,matched/subject/social science,question,discrete,75,75,100.0,25,25,25
+test,matched/subject/social science,question,mcout_multi,75,75,100.0,25,25,25
+test,matched/topic/biology,question,rk4,9,9,100.0,3,3,3
+test,matched/topic/biology,question,discrete,9,9,100.0,3,3,3
+test,matched/topic/biology,question,mcout_multi,9,9,100.0,3,3,3
+test,matched/topic/chemistry,question,rk4,165,128,77.57575757575758,42,41,45
+test,matched/topic/chemistry,question,discrete,165,119,72.12121212121212,43,40,36
+test,matched/topic/chemistry,question,mcout_multi,165,119,72.12121212121212,38,42,39
+test,matched/topic/civics,question,rk4,6,6,100.0,2,2,2
+test,matched/topic/civics,question,discrete,6,6,100.0,2,2,2
+test,matched/topic/civics,question,mcout_multi,6,6,100.0,2,2,2
+test,matched/topic/earth-science,question,rk4,6,6,100.0,2,2,2
+test,matched/topic/earth-science,question,discrete,6,6,100.0,2,2,2
+test,matched/topic/earth-science,question,mcout_multi,6,6,100.0,2,2,2
+test,matched/topic/geography,question,rk4,69,69,100.0,23,23,23
+test,matched/topic/geography,question,discrete,69,69,100.0,23,23,23
+test,matched/topic/geography,question,mcout_multi,69,69,100.0,23,23,23
+test,matched/topic/physics,question,rk4,738,650,88.07588075880759,212,220,218
+test,matched/topic/physics,question,discrete,738,638,86.44986449864498,208,214,216
+test,matched/topic/physics,question,mcout_multi,738,602,81.57181571815718,196,219,187
+test,matched/topic/writing-strategies,question,rk4,30,18,60.0,5,7,6
+test,matched/topic/writing-strategies,question,discrete,30,17,56.666666666666664,6,7,4
+test,matched/topic/writing-strategies,question,mcout_multi,30,13,43.333333333333336,2,6,5
+test,matched/skill/Classify elementary substances and compounds using models,question,rk4,3,3,100.0,1,1,1
+test,matched/skill/Classify elementary substances and compounds using models,question,discrete,3,3,100.0,1,1,1
+test,matched/skill/Classify elementary substances and compounds using models,question,mcout_multi,3,3,100.0,1,1,1
+test,matched/omit/Classify elementary substances and compounds using models,question,rk4,1020,883,86.56862745098039,288,297,298
+test,matched/omit/Classify elementary substances and compounds using models,question,discrete,1020,861,84.41176470588235,286,290,285
+test,matched/omit/Classify elementary substances and compounds using models,question,mcout_multi,1020,821,80.49019607843137,265,296,260
+test,matched/skill/Compare concentrations of solutions,question,rk4,135,102,75.55555555555556,36,31,35
+test,matched/skill/Compare concentrations of solutions,question,discrete,135,99,73.33333333333333,34,32,33
+test,matched/skill/Compare concentrations of solutions,question,mcout_multi,135,95,70.37037037037037,31,33,31
+test,matched/omit/Compare concentrations of solutions,question,rk4,888,784,88.28828828828829,253,267,264
+test,matched/omit/Compare concentrations of solutions,question,discrete,888,765,86.14864864864865,253,259,253
+test,matched/omit/Compare concentrations of solutions,question,mcout_multi,888,729,82.0945945945946,235,264,230
+test,matched/skill/Compare magnitudes of magnetic forces,question,rk4,234,231,98.71794871794872,78,76,77
+test,matched/skill/Compare magnitudes of magnetic forces,question,discrete,234,218,93.16239316239316,72,68,78
+test,matched/skill/Compare magnitudes of magnetic forces,question,mcout_multi,234,173,73.93162393162393,47,74,52
+test,matched/omit/Compare magnitudes of magnetic forces,question,rk4,789,655,83.01647655259822,211,222,222
+test,matched/omit/Compare magnitudes of magnetic forces,question,discrete,789,646,81.87579214195183,215,223,208
+test,matched/omit/Compare magnitudes of magnetic forces,question,mcout_multi,789,651,82.50950570342205,219,223,209
+test,matched/skill/Compare properties of objects,question,rk4,15,12,80.0,4,4,4
+test,matched/skill/Compare properties of objects,question,discrete,15,11,73.33333333333333,3,3,5
+test,matched/skill/Compare properties of objects,question,mcout_multi,15,13,86.66666666666667,5,4,4
+test,matched/omit/Compare properties of objects,question,rk4,1008,874,86.7063492063492,285,294,295
+test,matched/omit/Compare properties of objects,question,discrete,1008,853,84.62301587301587,284,288,281
+test,matched/omit/Compare properties of objects,question,mcout_multi,1008,811,80.4563492063492,261,293,257
+test,matched/skill/Compare strengths of magnetic forces,question,rk4,126,124,98.41269841269842,42,40,42
+test,matched/skill/Compare strengths of magnetic forces,question,discrete,126,122,96.82539682539682,38,42,42
+test,matched/skill/Compare strengths of magnetic forces,question,mcout_multi,126,121,96.03174603174604,41,42,38
+test,matched/omit/Compare strengths of magnetic forces,question,rk4,897,762,84.94983277591973,247,258,257
+test,matched/omit/Compare strengths of magnetic forces,question,discrete,897,742,82.72017837235228,249,249,244
+test,matched/omit/Compare strengths of magnetic forces,question,mcout_multi,897,703,78.37235228539576,225,255,223
+test,matched/skill/Compare thermal energy transfers,question,rk4,54,54,100.0,18,18,18
+test,matched/skill/Compare thermal energy transfers,question,discrete,54,54,100.0,18,18,18
+test,matched/skill/Compare thermal energy transfers,question,mcout_multi,54,54,100.0,18,18,18
+test,matched/omit/Compare thermal energy transfers,question,rk4,969,832,85.86171310629516,271,280,281
+test,matched/omit/Compare thermal energy transfers,question,discrete,969,810,83.59133126934985,269,273,268
+test,matched/omit/Compare thermal energy transfers,question,mcout_multi,969,770,79.46336429308566,248,279,243
+test,matched/skill/Describe and construct conifer life cycles,question,rk4,3,3,100.0,1,1,1
+test,matched/skill/Describe and construct conifer life cycles,question,discrete,3,3,100.0,1,1,1
+test,matched/skill/Describe and construct conifer life cycles,question,mcout_multi,3,3,100.0,1,1,1
+test,matched/omit/Describe and construct conifer life cycles,question,rk4,1020,883,86.56862745098039,288,297,298
+test,matched/omit/Describe and construct conifer life cycles,question,discrete,1020,861,84.41176470588235,286,290,285
+test,matched/omit/Describe and construct conifer life cycles,question,mcout_multi,1020,821,80.49019607843137,265,296,260
+test,matched/skill/Describe ecosystems,question,rk4,6,6,100.0,2,2,2
+test,matched/skill/Describe ecosystems,question,discrete,6,6,100.0,2,2,2
+test,matched/skill/Describe ecosystems,question,mcout_multi,6,6,100.0,2,2,2
+test,matched/omit/Describe ecosystems,question,rk4,1017,880,86.52900688298918,287,296,297
+test,matched/omit/Describe ecosystems,question,discrete,1017,858,84.36578171091445,285,289,284
+test,matched/omit/Describe ecosystems,question,mcout_multi,1017,818,80.43264503441495,264,295,259
+test,matched/skill/Diffusion across membranes,question,rk4,27,23,85.18518518518519,5,9,9
+test,matched/skill/Diffusion across membranes,question,discrete,27,17,62.96296296296296,8,7,2
+test,matched/skill/Diffusion across membranes,question,mcout_multi,27,21,77.77777777777777,6,8,7
+test,matched/omit/Diffusion across membranes,question,rk4,996,863,86.64658634538152,284,289,290
+test,matched/omit/Diffusion across membranes,question,discrete,996,847,85.04016064257029,279,284,284
+test,matched/omit/Diffusion across membranes,question,mcout_multi,996,803,80.62248995983936,260,289,254
+test,matched/skill/Identify and select countries of Oceania,question,rk4,6,6,100.0,2,2,2
+test,matched/skill/Identify and select countries of Oceania,question,discrete,6,6,100.0,2,2,2
+test,matched/skill/Identify and select countries of Oceania,question,mcout_multi,6,6,100.0,2,2,2
+test,matched/omit/Identify and select countries of Oceania,question,rk4,1017,880,86.52900688298918,287,296,297
+test,matched/omit/Identify and select countries of Oceania,question,discrete,1017,858,84.36578171091445,285,289,284
+test,matched/omit/Identify and select countries of Oceania,question,mcout_multi,1017,818,80.43264503441495,264,295,259
+test,matched/skill/Identify and select countries of the Caribbean,question,rk4,3,3,100.0,1,1,1
+test,matched/skill/Identify and select countries of the Caribbean,question,discrete,3,3,100.0,1,1,1
+test,matched/skill/Identify and select countries of the Caribbean,question,mcout_multi,3,3,100.0,1,1,1
+test,matched/omit/Identify and select countries of the Caribbean,question,rk4,1020,883,86.56862745098039,288,297,298
+test,matched/omit/Identify and select countries of the Caribbean,question,discrete,1020,861,84.41176470588235,286,290,285
+test,matched/omit/Identify and select countries of the Caribbean,question,mcout_multi,1020,821,80.49019607843137,265,296,260
+test,"matched/skill/Identify appeals to ethos, pathos, and logos in advertisements",question,rk4,30,18,60.0,5,7,6
+test,"matched/skill/Identify appeals to ethos, pathos, and logos in advertisements",question,discrete,30,17,56.666666666666664,6,7,4
+test,"matched/skill/Identify appeals to ethos, pathos, and logos in advertisements",question,mcout_multi,30,13,43.333333333333336,2,6,5
+test,"matched/omit/Identify appeals to ethos, pathos, and logos in advertisements",question,rk4,993,868,87.41188318227593,284,291,293
+test,"matched/omit/Identify appeals to ethos, pathos, and logos in advertisements",question,discrete,993,847,85.29707955689828,281,284,282
+test,"matched/omit/Identify appeals to ethos, pathos, and logos in advertisements",question,mcout_multi,993,811,81.67170191339376,264,291,256
+test,matched/skill/Identify how particle motion affects temperature and pressure,question,rk4,123,114,92.6829268292683,37,38,39
+test,matched/skill/Identify how particle motion affects temperature and pressure,question,discrete,123,117,95.1219512195122,40,40,37
+test,matched/skill/Identify how particle motion affects temperature and pressure,question,mcout_multi,123,119,96.7479674796748,40,40,39
+test,matched/omit/Identify how particle motion affects temperature and pressure,question,rk4,900,772,85.77777777777777,252,260,260
+test,matched/omit/Identify how particle motion affects temperature and pressure,question,discrete,900,747,83.0,247,251,249
+test,matched/omit/Identify how particle motion affects temperature and pressure,question,mcout_multi,900,705,78.33333333333333,226,257,222
+test,matched/skill/Identify magnets that attract or repel,question,rk4,156,92,58.97435897435897,27,34,31
+test,matched/skill/Identify magnets that attract or repel,question,discrete,156,93,59.61538461538461,30,34,29
+test,matched/skill/Identify magnets that attract or repel,question,mcout_multi,156,102,65.38461538461539,38,34,30
+test,matched/omit/Identify magnets that attract or repel,question,rk4,867,794,91.58016147635524,262,264,268
+test,matched/omit/Identify magnets that attract or repel,question,discrete,867,771,88.92733564013841,257,257,257
+test,matched/omit/Identify magnets that attract or repel,question,mcout_multi,867,722,83.27566320645906,228,263,231
+test,matched/skill/Identify oceans and continents,question,rk4,12,12,100.0,4,4,4
+test,matched/skill/Identify oceans and continents,question,discrete,12,12,100.0,4,4,4
+test,matched/skill/Identify oceans and continents,question,mcout_multi,12,12,100.0,4,4,4
+test,matched/omit/Identify oceans and continents,question,rk4,1011,874,86.44906033630069,285,294,295
+test,matched/omit/Identify oceans and continents,question,discrete,1011,852,84.27299703264094,283,287,282
+test,matched/omit/Identify oceans and continents,question,mcout_multi,1011,812,80.31651829871414,262,293,257
+test,matched/skill/Identify properties of an object,question,rk4,30,23,76.66666666666667,6,10,7
+test,matched/skill/Identify properties of an object,question,discrete,30,23,76.66666666666667,7,9,7
+test,matched/skill/Identify properties of an object,question,mcout_multi,30,20,66.66666666666667,7,7,6
+test,matched/omit/Identify properties of an object,question,rk4,993,863,86.90835850956697,283,288,292
+test,matched/omit/Identify properties of an object,question,discrete,993,841,84.69284994964754,280,282,279
+test,matched/omit/Identify properties of an object,question,mcout_multi,993,804,80.96676737160121,259,290,255
+test,matched/skill/Oceans and continents,question,rk4,33,33,100.0,11,11,11
+test,matched/skill/Oceans and continents,question,discrete,33,33,100.0,11,11,11
+test,matched/skill/Oceans and continents,question,mcout_multi,33,33,100.0,11,11,11
+test,matched/omit/Oceans and continents,question,rk4,990,853,86.16161616161617,278,287,288
+test,matched/omit/Oceans and continents,question,discrete,990,831,83.93939393939394,276,280,275
+test,matched/omit/Oceans and continents,question,mcout_multi,990,791,79.8989898989899,255,286,250
+test,matched/skill/State and local government,question,rk4,6,6,100.0,2,2,2
+test,matched/skill/State and local government,question,discrete,6,6,100.0,2,2,2
+test,matched/skill/State and local government,question,mcout_multi,6,6,100.0,2,2,2
+test,matched/omit/State and local government,question,rk4,1017,880,86.52900688298918,287,296,297
+test,matched/omit/State and local government,question,discrete,1017,858,84.36578171091445,285,289,284
+test,matched/omit/State and local government,question,mcout_multi,1017,818,80.43264503441495,264,295,259
+test,matched/skill/Use climate data to make predictions,question,rk4,6,6,100.0,2,2,2
+test,matched/skill/Use climate data to make predictions,question,discrete,6,6,100.0,2,2,2
+test,matched/skill/Use climate data to make predictions,question,mcout_multi,6,6,100.0,2,2,2
+test,matched/omit/Use climate data to make predictions,question,rk4,1017,880,86.52900688298918,287,296,297
+test,matched/omit/Use climate data to make predictions,question,discrete,1017,858,84.36578171091445,285,289,284
+test,matched/omit/Use climate data to make predictions,question,mcout_multi,1017,818,80.43264503441495,264,295,259
+test,matched/skill/Use lines of latitude and longitude,question,rk4,15,15,100.0,5,5,5
+test,matched/skill/Use lines of latitude and longitude,question,discrete,15,15,100.0,5,5,5
+test,matched/skill/Use lines of latitude and longitude,question,mcout_multi,15,15,100.0,5,5,5
+test,matched/omit/Use lines of latitude and longitude,question,rk4,1008,871,86.40873015873017,284,293,294
+test,matched/omit/Use lines of latitude and longitude,question,discrete,1008,849,84.22619047619048,282,286,281
+test,matched/omit/Use lines of latitude and longitude,question,mcout_multi,1008,809,80.2579365079365,261,292,256
+test,matched/options/2,question,rk4,288,210,72.91666666666667,62,77,71
+test,matched/options/2,question,discrete,288,207,71.875,70,74,63
+test,matched/options/2,question,mcout_multi,288,218,75.69444444444444,76,74,68
+test,matched/options/3,question,rk4,687,628,91.41193595342067,211,205,212
+test,matched/options/3,question,discrete,687,609,88.646288209607,201,201,207
+test,matched/options/3,question,mcout_multi,687,558,81.22270742358079,174,207,177
+test,matched/options/4,question,rk4,48,48,100.0,16,16,16
+test,matched/options/4,question,discrete,48,48,100.0,16,16,16
+test,matched/options/4,question,mcout_multi,48,48,100.0,16,16,16
+test,matched/known_stem/1,question,rk4,1023,886,86.6080156402737,289,298,299
+test,matched/known_stem/1,question,discrete,1023,864,84.4574780058651,287,291,286
+test,matched/known_stem/1,question,mcout_multi,1023,824,80.54740957966764,266,297,261
+test,matched/known_skill/1,question,rk4,1023,886,86.6080156402737,289,298,299
+test,matched/known_skill/1,question,discrete,1023,864,84.4574780058651,287,291,286
+test,matched/known_skill/1,question,mcout_multi,1023,824,80.54740957966764,266,297,261
+test,unmatched,question,rk4,5028,4510,89.69769291964997,1504,1499,1507
+test,unmatched,question,discrete,5028,4512,89.73747016706444,1507,1504,1501
+test,unmatched,question,mcout_multi,5028,4533,90.15513126491646,1518,1495,1520
+test,unmatched/shared,question,rk4,1110,969,87.29729729729729,326,325,318
+test,unmatched/shared,question,discrete,1110,965,86.93693693693693,320,324,321
+test,unmatched/shared,question,mcout_multi,1110,991,89.27927927927928,339,321,331
+test,unmatched/exclusive,question,rk4,3918,3541,90.3777437468096,1178,1174,1189
+test,unmatched/exclusive,question,discrete,3918,3547,90.5308831036243,1187,1180,1180
+test,unmatched/exclusive,question,mcout_multi,3918,3542,90.40326697294537,1179,1174,1189
+test,unmatched/subject/language science,question,rk4,102,81,79.41176470588235,28,26,27
+test,unmatched/subject/language science,question,discrete,102,81,79.41176470588235,29,25,27
+test,unmatched/subject/language science,question,mcout_multi,102,83,81.37254901960785,29,29,25
+test,unmatched/subject/natural science,question,rk4,2709,2340,86.37873754152824,780,775,785
+test,unmatched/subject/natural science,question,discrete,2709,2343,86.48947951273533,777,786,780
+test,unmatched/subject/natural science,question,mcout_multi,2709,2341,86.4156515319306,786,765,790
+test,unmatched/subject/social science,question,rk4,2217,2089,94.22643211547135,696,698,695
+test,unmatched/subject/social science,question,discrete,2217,2088,94.18132611637348,701,693,694
+test,unmatched/subject/social science,question,mcout_multi,2217,2109,95.12855209742895,703,701,705
+test,unmatched/topic/biology,question,rk4,1200,1048,87.33333333333333,349,346,353
+test,unmatched/topic/biology,question,discrete,1200,1063,88.58333333333333,351,357,355
+test,unmatched/topic/biology,question,mcout_multi,1200,1041,86.75,350,341,350
+test,unmatched/topic/chemistry,question,rk4,117,117,100.0,39,39,39
+test,unmatched/topic/chemistry,question,discrete,117,116,99.14529914529915,39,39,38
+test,unmatched/topic/chemistry,question,mcout_multi,117,117,100.0,39,39,39
+test,unmatched/topic/earth-science,question,rk4,462,372,80.51948051948052,121,123,128
+test,unmatched/topic/earth-science,question,discrete,462,360,77.92207792207792,120,119,121
+test,unmatched/topic/earth-science,question,mcout_multi,462,359,77.7056277056277,115,118,126
+test,unmatched/topic/economics,question,rk4,213,213,100.0,71,71,71
+test,unmatched/topic/economics,question,discrete,213,213,100.0,71,71,71
+test,unmatched/topic/economics,question,mcout_multi,213,213,100.0,71,71,71
+test,unmatched/topic/geography,question,rk4,1731,1617,93.41421143847487,538,542,537
+test,unmatched/topic/geography,question,discrete,1731,1610,93.00982091276718,541,534,535
+test,unmatched/topic/geography,question,mcout_multi,1731,1632,94.28076256499133,545,542,545
+test,unmatched/topic/literacy-in-science,question,rk4,9,9,100.0,3,3,3
+test,unmatched/topic/literacy-in-science,question,discrete,9,9,100.0,3,3,3
+test,unmatched/topic/literacy-in-science,question,mcout_multi,9,8,88.88888888888889,3,2,3
+test,unmatched/topic/physics,question,rk4,537,426,79.32960893854748,146,143,137
+test,unmatched/topic/physics,question,discrete,537,426,79.32960893854748,140,144,142
+test,unmatched/topic/physics,question,mcout_multi,537,444,82.68156424581005,158,141,145
+test,unmatched/topic/reading-comprehension,question,rk4,36,36,100.0,12,12,12
+test,unmatched/topic/reading-comprehension,question,discrete,36,35,97.22222222222223,12,11,12
+test,unmatched/topic/reading-comprehension,question,mcout_multi,36,36,100.0,12,12,12
+test,unmatched/topic/science-and-engineering-practices,question,rk4,384,368,95.83333333333333,122,121,125
+test,unmatched/topic/science-and-engineering-practices,question,discrete,384,369,96.09375,124,124,121
+test,unmatched/topic/science-and-engineering-practices,question,mcout_multi,384,372,96.875,121,124,127
+test,unmatched/topic/us-history,question,rk4,252,241,95.63492063492063,81,79,81
+test,unmatched/topic/us-history,question,discrete,252,248,98.41269841269842,83,83,82
+test,unmatched/topic/us-history,question,mcout_multi,252,246,97.61904761904762,81,82,83
+test,unmatched/topic/vocabulary,question,rk4,15,6,40.0,3,1,2
+test,unmatched/topic/vocabulary,question,discrete,15,6,40.0,2,2,2
+test,unmatched/topic/vocabulary,question,mcout_multi,15,6,40.0,2,3,1
+test,unmatched/topic/word-study,question,rk4,12,6,50.0,2,2,2
+test,unmatched/topic/word-study,question,discrete,12,9,75.0,3,3,3
+test,unmatched/topic/word-study,question,mcout_multi,12,9,75.0,3,3,3
+test,unmatched/topic/world-history,question,rk4,21,18,85.71428571428571,6,6,6
+test,unmatched/topic/world-history,question,discrete,21,17,80.95238095238095,6,5,6
+test,unmatched/topic/world-history,question,mcout_multi,21,18,85.71428571428571,6,6,6
+test,unmatched/topic/writing-strategies,question,rk4,39,33,84.61538461538461,11,11,11
+test,unmatched/topic/writing-strategies,question,discrete,39,31,79.48717948717949,12,9,10
+test,unmatched/topic/writing-strategies,question,mcout_multi,39,32,82.05128205128206,12,11,9
+test,unmatched/skill/Analyze data to compare properties of planets,question,rk4,108,70,64.81481481481481,23,22,25
+test,unmatched/skill/Analyze data to compare properties of planets,question,discrete,108,57,52.77777777777778,20,19,18
+test,unmatched/skill/Analyze data to compare properties of planets,question,mcout_multi,108,61,56.48148148148148,19,18,24
+test,unmatched/omit/Analyze data to compare properties of planets,question,rk4,4920,4440,90.2439024390244,1481,1477,1482
+test,unmatched/omit/Analyze data to compare properties of planets,question,discrete,4920,4455,90.54878048780488,1487,1485,1483
+test,unmatched/omit/Analyze data to compare properties of planets,question,mcout_multi,4920,4472,90.89430894308943,1499,1477,1496
+test,unmatched/skill/Ancient Egypt: the Old Kingdom,question,rk4,3,0,0.0,0,0,0
+test,unmatched/skill/Ancient Egypt: the Old Kingdom,question,discrete,3,0,0.0,0,0,0
+test,unmatched/skill/Ancient Egypt: the Old Kingdom,question,mcout_multi,3,0,0.0,0,0,0
+test,unmatched/omit/Ancient Egypt: the Old Kingdom,question,rk4,5025,4510,89.75124378109453,1504,1499,1507
+test,unmatched/omit/Ancient Egypt: the Old Kingdom,question,discrete,5025,4512,89.7910447761194,1507,1504,1501
+test,unmatched/omit/Ancient Egypt: the Old Kingdom,question,mcout_multi,5025,4533,90.2089552238806,1518,1495,1520
+test,unmatched/skill/Angiosperm and conifer life cycles,question,rk4,6,6,100.0,2,2,2
+test,unmatched/skill/Angiosperm and conifer life cycles,question,discrete,6,6,100.0,2,2,2
+test,unmatched/skill/Angiosperm and conifer life cycles,question,mcout_multi,6,6,100.0,2,2,2
+test,unmatched/omit/Angiosperm and conifer life cycles,question,rk4,5022,4504,89.68538430904022,1502,1497,1505
+test,unmatched/omit/Angiosperm and conifer life cycles,question,discrete,5022,4506,89.72520908004779,1505,1502,1499
+test,unmatched/omit/Angiosperm and conifer life cycles,question,mcout_multi,5022,4527,90.14336917562724,1516,1493,1518
+test,"unmatched/skill/Animal adaptations: beaks, mouths, and necks",question,rk4,105,101,96.19047619047619,34,33,34
+test,"unmatched/skill/Animal adaptations: beaks, mouths, and necks",question,discrete,105,101,96.19047619047619,32,34,35
+test,"unmatched/skill/Animal adaptations: beaks, mouths, and necks",question,mcout_multi,105,101,96.19047619047619,34,34,33
+test,"unmatched/omit/Animal adaptations: beaks, mouths, and necks",question,rk4,4923,4409,89.55921186268536,1470,1466,1473
+test,"unmatched/omit/Animal adaptations: beaks, mouths, and necks",question,discrete,4923,4411,89.5998374974609,1475,1470,1466
+test,"unmatched/omit/Animal adaptations: beaks, mouths, and necks",question,mcout_multi,4923,4432,90.0264066626041,1484,1461,1487
+test,unmatched/skill/Animal adaptations: feet and limbs,question,rk4,99,99,100.0,33,33,33
+test,unmatched/skill/Animal adaptations: feet and limbs,question,discrete,99,98,98.98989898989899,33,33,32
+test,unmatched/skill/Animal adaptations: feet and limbs,question,mcout_multi,99,98,98.98989898989899,33,33,32
+test,unmatched/omit/Animal adaptations: feet and limbs,question,rk4,4929,4411,89.49076891864476,1471,1466,1474
+test,unmatched/omit/Animal adaptations: feet and limbs,question,discrete,4929,4414,89.5516331913167,1474,1471,1469
+test,unmatched/omit/Animal adaptations: feet and limbs,question,mcout_multi,4929,4435,89.97768310002029,1485,1462,1488
+test,unmatched/skill/Animal adaptations: skins and body coverings,question,rk4,90,87,96.66666666666667,29,29,29
+test,unmatched/skill/Animal adaptations: skins and body coverings,question,discrete,90,86,95.55555555555556,28,29,29
+test,unmatched/skill/Animal adaptations: skins and body coverings,question,mcout_multi,90,87,96.66666666666667,30,28,29
+test,unmatched/omit/Animal adaptations: skins and body coverings,question,rk4,4938,4423,89.5706763872013,1475,1470,1478
+test,unmatched/omit/Animal adaptations: skins and body coverings,question,discrete,4938,4426,89.63142972863507,1479,1475,1472
+test,unmatched/omit/Animal adaptations: skins and body coverings,question,mcout_multi,4938,4446,90.03645200486027,1488,1467,1491
+test,unmatched/skill/Antebellum Period: slavery and politics part II,question,rk4,3,1,33.333333333333336,0,1,0
+test,unmatched/skill/Antebellum Period: slavery and politics part II,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Antebellum Period: slavery and politics part II,question,mcout_multi,3,2,66.66666666666667,1,0,1
+test,unmatched/omit/Antebellum Period: slavery and politics part II,question,rk4,5025,4509,89.73134328358209,1504,1498,1507
+test,unmatched/omit/Antebellum Period: slavery and politics part II,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Antebellum Period: slavery and politics part II,question,mcout_multi,5025,4531,90.16915422885572,1517,1495,1519
+test,unmatched/skill/Benefits of group behavior: African wild dogs,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Benefits of group behavior: African wild dogs,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Benefits of group behavior: African wild dogs,question,mcout_multi,3,2,66.66666666666667,1,0,1
+test,unmatched/omit/Benefits of group behavior: African wild dogs,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Benefits of group behavior: African wild dogs,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Benefits of group behavior: African wild dogs,question,mcout_multi,5025,4531,90.16915422885572,1517,1495,1519
+test,unmatched/skill/Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,question,rk4,6,6,100.0,2,2,2
+test,unmatched/skill/Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,question,discrete,6,6,100.0,2,2,2
+test,unmatched/skill/Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,question,mcout_multi,6,6,100.0,2,2,2
+test,unmatched/omit/Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,question,rk4,5022,4504,89.68538430904022,1502,1497,1505
+test,unmatched/omit/Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,question,discrete,5022,4506,89.72520908004779,1505,1502,1499
+test,unmatched/omit/Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,question,mcout_multi,5022,4527,90.14336917562724,1516,1493,1518
+test,unmatched/skill/Causes of the American Revolution: the French and Indian War,question,rk4,3,2,66.66666666666667,1,0,1
+test,unmatched/skill/Causes of the American Revolution: the French and Indian War,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Causes of the American Revolution: the French and Indian War,question,mcout_multi,3,1,33.333333333333336,0,0,1
+test,unmatched/omit/Causes of the American Revolution: the French and Indian War,question,rk4,5025,4508,89.71144278606965,1503,1499,1506
+test,unmatched/omit/Causes of the American Revolution: the French and Indian War,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Causes of the American Revolution: the French and Indian War,question,mcout_multi,5025,4532,90.18905472636816,1518,1495,1519
+test,unmatched/skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Choose the sensory details that match the picture,question,rk4,9,9,100.0,3,3,3
+test,unmatched/skill/Choose the sensory details that match the picture,question,discrete,9,9,100.0,3,3,3
+test,unmatched/skill/Choose the sensory details that match the picture,question,mcout_multi,9,9,100.0,3,3,3
+test,unmatched/omit/Choose the sensory details that match the picture,question,rk4,5019,4501,89.6792189679219,1501,1496,1504
+test,unmatched/omit/Choose the sensory details that match the picture,question,discrete,5019,4503,89.71906754333533,1504,1501,1498
+test,unmatched/omit/Choose the sensory details that match the picture,question,mcout_multi,5019,4524,90.13747758517633,1515,1492,1517
+test,unmatched/skill/Cities of the Midwest,question,rk4,3,0,0.0,0,0,0
+test,unmatched/skill/Cities of the Midwest,question,discrete,3,0,0.0,0,0,0
+test,unmatched/skill/Cities of the Midwest,question,mcout_multi,3,1,33.333333333333336,0,0,1
+test,unmatched/omit/Cities of the Midwest,question,rk4,5025,4510,89.75124378109453,1504,1499,1507
+test,unmatched/omit/Cities of the Midwest,question,discrete,5025,4512,89.7910447761194,1507,1504,1501
+test,unmatched/omit/Cities of the Midwest,question,mcout_multi,5025,4532,90.18905472636816,1518,1495,1519
+test,unmatched/skill/Cities of the Northeast,question,rk4,6,0,0.0,0,0,0
+test,unmatched/skill/Cities of the Northeast,question,discrete,6,0,0.0,0,0,0
+test,unmatched/skill/Cities of the Northeast,question,mcout_multi,6,1,16.666666666666668,1,0,0
+test,unmatched/omit/Cities of the Northeast,question,rk4,5022,4510,89.80485862206292,1504,1499,1507
+test,unmatched/omit/Cities of the Northeast,question,discrete,5022,4512,89.8446833930705,1507,1504,1501
+test,unmatched/omit/Cities of the Northeast,question,mcout_multi,5022,4532,90.24293110314616,1517,1495,1520
+test,unmatched/skill/Cities of the Southeast,question,rk4,9,0,0.0,0,0,0
+test,unmatched/skill/Cities of the Southeast,question,discrete,9,1,11.11111111111111,0,1,0
+test,unmatched/skill/Cities of the Southeast,question,mcout_multi,9,2,22.22222222222222,0,1,1
+test,unmatched/omit/Cities of the Southeast,question,rk4,5019,4510,89.85853755728233,1504,1499,1507
+test,unmatched/omit/Cities of the Southeast,question,discrete,5019,4511,89.87846184498905,1507,1503,1501
+test,unmatched/omit/Cities of the Southeast,question,mcout_multi,5019,4531,90.27694759912333,1518,1494,1519
+test,unmatched/skill/Cities of the West,question,rk4,3,1,33.333333333333336,0,0,1
+test,unmatched/skill/Cities of the West,question,discrete,3,1,33.333333333333336,1,0,0
+test,unmatched/skill/Cities of the West,question,mcout_multi,3,1,33.333333333333336,1,0,0
+test,unmatched/omit/Cities of the West,question,rk4,5025,4509,89.73134328358209,1504,1499,1506
+test,unmatched/omit/Cities of the West,question,discrete,5025,4511,89.77114427860697,1506,1504,1501
+test,unmatched/omit/Cities of the West,question,mcout_multi,5025,4532,90.18905472636816,1517,1495,1520
+test,unmatched/skill/Classical Athens: geography and society,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Classical Athens: geography and society,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Classical Athens: geography and society,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Classical Athens: geography and society,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Classical Athens: geography and society,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Classical Athens: geography and society,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Classify elementary substances and compounds using models,question,rk4,60,60,100.0,20,20,20
+test,unmatched/skill/Classify elementary substances and compounds using models,question,discrete,60,60,100.0,20,20,20
+test,unmatched/skill/Classify elementary substances and compounds using models,question,mcout_multi,60,60,100.0,20,20,20
+test,unmatched/omit/Classify elementary substances and compounds using models,question,rk4,4968,4450,89.573268921095,1484,1479,1487
+test,unmatched/omit/Classify elementary substances and compounds using models,question,discrete,4968,4452,89.61352657004831,1487,1484,1481
+test,unmatched/omit/Classify elementary substances and compounds using models,question,mcout_multi,4968,4473,90.03623188405797,1498,1475,1500
+test,unmatched/skill/Classify fruits and vegetables as plant parts,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Classify fruits and vegetables as plant parts,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Classify fruits and vegetables as plant parts,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Classify fruits and vegetables as plant parts,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Classify fruits and vegetables as plant parts,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Classify fruits and vegetables as plant parts,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Classify matter as solid or liquid,question,rk4,18,18,100.0,6,6,6
+test,unmatched/skill/Classify matter as solid or liquid,question,discrete,18,18,100.0,6,6,6
+test,unmatched/skill/Classify matter as solid or liquid,question,mcout_multi,18,18,100.0,6,6,6
+test,unmatched/omit/Classify matter as solid or liquid,question,rk4,5010,4492,89.66067864271457,1498,1493,1501
+test,unmatched/omit/Classify matter as solid or liquid,question,discrete,5010,4494,89.7005988023952,1501,1498,1495
+test,unmatched/omit/Classify matter as solid or liquid,question,mcout_multi,5010,4515,90.11976047904191,1512,1489,1514
+test,"unmatched/skill/Classify matter as solid, liquid, or gas",question,rk4,42,42,100.0,14,14,14
+test,"unmatched/skill/Classify matter as solid, liquid, or gas",question,discrete,42,42,100.0,14,14,14
+test,"unmatched/skill/Classify matter as solid, liquid, or gas",question,mcout_multi,42,42,100.0,14,14,14
+test,"unmatched/omit/Classify matter as solid, liquid, or gas",question,rk4,4986,4468,89.61091054953872,1490,1485,1493
+test,"unmatched/omit/Classify matter as solid, liquid, or gas",question,discrete,4986,4470,89.65102286401925,1493,1490,1487
+test,"unmatched/omit/Classify matter as solid, liquid, or gas",question,mcout_multi,4986,4491,90.07220216606498,1504,1481,1506
+test,"unmatched/skill/Classify rocks as igneous, sedimentary, or metamorphic",question,rk4,15,15,100.0,5,5,5
+test,"unmatched/skill/Classify rocks as igneous, sedimentary, or metamorphic",question,discrete,15,15,100.0,5,5,5
+test,"unmatched/skill/Classify rocks as igneous, sedimentary, or metamorphic",question,mcout_multi,15,15,100.0,5,5,5
+test,"unmatched/omit/Classify rocks as igneous, sedimentary, or metamorphic",question,rk4,5013,4495,89.66686614801516,1499,1494,1502
+test,"unmatched/omit/Classify rocks as igneous, sedimentary, or metamorphic",question,discrete,5013,4497,89.70676241771395,1502,1499,1496
+test,"unmatched/omit/Classify rocks as igneous, sedimentary, or metamorphic",question,mcout_multi,5013,4518,90.12567324955117,1513,1490,1515
+test,unmatched/skill/Classify symbiotic relationships,question,rk4,15,12,80.0,4,4,4
+test,unmatched/skill/Classify symbiotic relationships,question,discrete,15,12,80.0,4,4,4
+test,unmatched/skill/Classify symbiotic relationships,question,mcout_multi,15,12,80.0,4,4,4
+test,unmatched/omit/Classify symbiotic relationships,question,rk4,5013,4498,89.72671055256333,1500,1495,1503
+test,unmatched/omit/Classify symbiotic relationships,question,discrete,5013,4500,89.76660682226212,1503,1500,1497
+test,unmatched/omit/Classify symbiotic relationships,question,mcout_multi,5013,4521,90.18551765409934,1514,1491,1516
+test,unmatched/skill/Compare ages of fossils in a rock sequence,question,rk4,30,17,56.666666666666664,5,6,6
+test,unmatched/skill/Compare ages of fossils in a rock sequence,question,discrete,30,17,56.666666666666664,6,5,6
+test,unmatched/skill/Compare ages of fossils in a rock sequence,question,mcout_multi,30,18,60.0,5,7,6
+test,unmatched/omit/Compare ages of fossils in a rock sequence,question,rk4,4998,4493,89.89595838335335,1499,1493,1501
+test,unmatched/omit/Compare ages of fossils in a rock sequence,question,discrete,4998,4495,89.9359743897559,1501,1499,1495
+test,unmatched/omit/Compare ages of fossils in a rock sequence,question,mcout_multi,4998,4515,90.33613445378151,1513,1488,1514
+test,unmatched/skill/Compare fossils to modern organisms,question,rk4,33,29,87.87878787878788,9,10,10
+test,unmatched/skill/Compare fossils to modern organisms,question,discrete,33,27,81.81818181818181,9,9,9
+test,unmatched/skill/Compare fossils to modern organisms,question,mcout_multi,33,27,81.81818181818181,9,9,9
+test,unmatched/omit/Compare fossils to modern organisms,question,rk4,4995,4481,89.70970970970971,1495,1489,1497
+test,unmatched/omit/Compare fossils to modern organisms,question,discrete,4995,4485,89.7897897897898,1498,1495,1492
+test,unmatched/omit/Compare fossils to modern organisms,question,mcout_multi,4995,4506,90.2102102102102,1509,1486,1511
+test,unmatched/skill/Compare properties of objects,question,rk4,237,163,68.77637130801688,58,54,51
+test,unmatched/skill/Compare properties of objects,question,discrete,237,156,65.82278481012658,52,55,49
+test,unmatched/skill/Compare properties of objects,question,mcout_multi,237,176,74.26160337552743,66,55,55
+test,unmatched/omit/Compare properties of objects,question,rk4,4791,4347,90.73262366938009,1446,1445,1456
+test,unmatched/omit/Compare properties of objects,question,discrete,4791,4356,90.92047589229806,1455,1449,1452
+test,unmatched/omit/Compare properties of objects,question,mcout_multi,4791,4357,90.94134836151116,1452,1440,1465
+test,unmatched/skill/Compare thermal energy transfers,question,rk4,12,12,100.0,4,4,4
+test,unmatched/skill/Compare thermal energy transfers,question,discrete,12,12,100.0,4,4,4
+test,unmatched/skill/Compare thermal energy transfers,question,mcout_multi,12,12,100.0,4,4,4
+test,unmatched/omit/Compare thermal energy transfers,question,rk4,5016,4498,89.67304625199363,1500,1495,1503
+test,unmatched/omit/Compare thermal energy transfers,question,discrete,5016,4500,89.71291866028709,1503,1500,1497
+test,unmatched/omit/Compare thermal energy transfers,question,mcout_multi,5016,4521,90.13157894736842,1514,1491,1516
+test,unmatched/skill/Describe and construct conifer life cycles,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Describe and construct conifer life cycles,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Describe and construct conifer life cycles,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Describe and construct conifer life cycles,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Describe and construct conifer life cycles,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Describe and construct conifer life cycles,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Describe and construct flowering plant life cycles,question,rk4,9,4,44.44444444444444,2,1,1
+test,unmatched/skill/Describe and construct flowering plant life cycles,question,discrete,9,5,55.55555555555556,1,2,2
+test,unmatched/skill/Describe and construct flowering plant life cycles,question,mcout_multi,9,6,66.66666666666667,2,3,1
+test,unmatched/omit/Describe and construct flowering plant life cycles,question,rk4,5019,4506,89.77884040645547,1502,1498,1506
+test,unmatched/omit/Describe and construct flowering plant life cycles,question,discrete,5019,4507,89.79876469416219,1506,1502,1499
+test,unmatched/omit/Describe and construct flowering plant life cycles,question,mcout_multi,5019,4527,90.19725044829647,1516,1492,1519
+test,unmatched/skill/Describe and graph water on Earth,question,rk4,6,6,100.0,2,2,2
+test,unmatched/skill/Describe and graph water on Earth,question,discrete,6,6,100.0,2,2,2
+test,unmatched/skill/Describe and graph water on Earth,question,mcout_multi,6,6,100.0,2,2,2
+test,unmatched/omit/Describe and graph water on Earth,question,rk4,5022,4504,89.68538430904022,1502,1497,1505
+test,unmatched/omit/Describe and graph water on Earth,question,discrete,5022,4506,89.72520908004779,1505,1502,1499
+test,unmatched/omit/Describe and graph water on Earth,question,mcout_multi,5022,4527,90.14336917562724,1516,1493,1518
+test,unmatched/skill/Describe ecosystems,question,rk4,141,119,84.39716312056737,39,40,40
+test,unmatched/skill/Describe ecosystems,question,discrete,141,124,87.94326241134752,39,42,43
+test,unmatched/skill/Describe ecosystems,question,mcout_multi,141,123,87.23404255319149,41,39,43
+test,unmatched/omit/Describe ecosystems,question,rk4,4887,4391,89.85062410476775,1465,1459,1467
+test,unmatched/omit/Describe ecosystems,question,discrete,4887,4388,89.78923675056272,1468,1462,1458
+test,unmatched/omit/Describe ecosystems,question,mcout_multi,4887,4410,90.23941068139963,1477,1456,1477
+test,"unmatched/skill/Describe populations, communities, and ecosystems",question,rk4,12,6,50.0,2,2,2
+test,"unmatched/skill/Describe populations, communities, and ecosystems",question,discrete,12,6,50.0,2,2,2
+test,"unmatched/skill/Describe populations, communities, and ecosystems",question,mcout_multi,12,6,50.0,2,2,2
+test,"unmatched/omit/Describe populations, communities, and ecosystems",question,rk4,5016,4504,89.792663476874,1502,1497,1505
+test,"unmatched/omit/Describe populations, communities, and ecosystems",question,discrete,5016,4506,89.83253588516746,1505,1502,1499
+test,"unmatched/omit/Describe populations, communities, and ecosystems",question,mcout_multi,5016,4527,90.2511961722488,1516,1493,1518
+test,unmatched/skill/Describe tectonic plate boundaries around the world,question,rk4,9,9,100.0,3,3,3
+test,unmatched/skill/Describe tectonic plate boundaries around the world,question,discrete,9,9,100.0,3,3,3
+test,unmatched/skill/Describe tectonic plate boundaries around the world,question,mcout_multi,9,9,100.0,3,3,3
+test,unmatched/omit/Describe tectonic plate boundaries around the world,question,rk4,5019,4501,89.6792189679219,1501,1496,1504
+test,unmatched/omit/Describe tectonic plate boundaries around the world,question,discrete,5019,4503,89.71906754333533,1504,1501,1498
+test,unmatched/omit/Describe tectonic plate boundaries around the world,question,mcout_multi,5019,4524,90.13747758517633,1515,1492,1517
+test,unmatched/skill/Describe the effects of gene mutations on organisms,question,rk4,6,6,100.0,2,2,2
+test,unmatched/skill/Describe the effects of gene mutations on organisms,question,discrete,6,6,100.0,2,2,2
+test,unmatched/skill/Describe the effects of gene mutations on organisms,question,mcout_multi,6,6,100.0,2,2,2
+test,unmatched/omit/Describe the effects of gene mutations on organisms,question,rk4,5022,4504,89.68538430904022,1502,1497,1505
+test,unmatched/omit/Describe the effects of gene mutations on organisms,question,discrete,5022,4506,89.72520908004779,1505,1502,1499
+test,unmatched/omit/Describe the effects of gene mutations on organisms,question,mcout_multi,5022,4527,90.14336917562724,1516,1493,1518
+test,"unmatched/skill/Describe, classify, and compare kingdoms",question,rk4,57,55,96.49122807017544,18,18,19
+test,"unmatched/skill/Describe, classify, and compare kingdoms",question,discrete,57,55,96.49122807017544,19,19,17
+test,"unmatched/skill/Describe, classify, and compare kingdoms",question,mcout_multi,57,57,100.0,19,19,19
+test,"unmatched/omit/Describe, classify, and compare kingdoms",question,rk4,4971,4455,89.6197948098974,1486,1481,1488
+test,"unmatched/omit/Describe, classify, and compare kingdoms",question,discrete,4971,4457,89.66002816334742,1488,1485,1484
+test,"unmatched/omit/Describe, classify, and compare kingdoms",question,mcout_multi,4971,4476,90.04224502112251,1499,1476,1501
+test,unmatched/skill/Determine the meaning of domain-specific words with pictures,question,rk4,27,12,44.44444444444444,5,3,4
+test,unmatched/skill/Determine the meaning of domain-specific words with pictures,question,discrete,27,15,55.55555555555556,5,5,5
+test,unmatched/skill/Determine the meaning of domain-specific words with pictures,question,mcout_multi,27,15,55.55555555555556,5,6,4
+test,unmatched/omit/Determine the meaning of domain-specific words with pictures,question,rk4,5001,4498,89.94201159768046,1499,1496,1503
+test,unmatched/omit/Determine the meaning of domain-specific words with pictures,question,discrete,5001,4497,89.92201559688063,1502,1499,1496
+test,unmatched/omit/Determine the meaning of domain-specific words with pictures,question,mcout_multi,5001,4518,90.34193161367726,1513,1489,1516
+test,unmatched/skill/Evaluate tests of engineering-design solutions,question,rk4,165,157,95.15151515151516,53,52,52
+test,unmatched/skill/Evaluate tests of engineering-design solutions,question,discrete,165,157,95.15151515151516,55,54,48
+test,unmatched/skill/Evaluate tests of engineering-design solutions,question,mcout_multi,165,160,96.96969696969697,52,54,54
+test,unmatched/omit/Evaluate tests of engineering-design solutions,question,rk4,4863,4353,89.51264651449722,1451,1447,1455
+test,unmatched/omit/Evaluate tests of engineering-design solutions,question,discrete,4863,4355,89.55377339091096,1452,1450,1453
+test,unmatched/omit/Evaluate tests of engineering-design solutions,question,mcout_multi,4863,4373,89.92391527863458,1466,1441,1466
+test,unmatched/skill/Explore air masses,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Explore air masses,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Explore air masses,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Explore air masses,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Explore air masses,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Explore air masses,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Explore chemical structure and properties: food flavors,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Explore chemical structure and properties: food flavors,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Explore chemical structure and properties: food flavors,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Explore chemical structure and properties: food flavors,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Explore chemical structure and properties: food flavors,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Explore chemical structure and properties: food flavors,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Explore energy transformations: roller coaster ride,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Explore energy transformations: roller coaster ride,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Explore energy transformations: roller coaster ride,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Explore energy transformations: roller coaster ride,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Explore energy transformations: roller coaster ride,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Explore energy transformations: roller coaster ride,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Find evidence of changes to Earth's surface,question,rk4,12,11,91.66666666666667,4,3,4
+test,unmatched/skill/Find evidence of changes to Earth's surface,question,discrete,12,12,100.0,4,4,4
+test,unmatched/skill/Find evidence of changes to Earth's surface,question,mcout_multi,12,12,100.0,4,4,4
+test,unmatched/omit/Find evidence of changes to Earth's surface,question,rk4,5016,4499,89.69298245614036,1500,1496,1503
+test,unmatched/omit/Find evidence of changes to Earth's surface,question,discrete,5016,4500,89.71291866028709,1503,1500,1497
+test,unmatched/omit/Find evidence of changes to Earth's surface,question,mcout_multi,5016,4521,90.13157894736842,1514,1491,1516
+test,"unmatched/skill/Genes, proteins, and traits: understanding the genetic code",question,rk4,3,3,100.0,1,1,1
+test,"unmatched/skill/Genes, proteins, and traits: understanding the genetic code",question,discrete,3,3,100.0,1,1,1
+test,"unmatched/skill/Genes, proteins, and traits: understanding the genetic code",question,mcout_multi,3,3,100.0,1,1,1
+test,"unmatched/omit/Genes, proteins, and traits: understanding the genetic code",question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,"unmatched/omit/Genes, proteins, and traits: understanding the genetic code",question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,"unmatched/omit/Genes, proteins, and traits: understanding the genetic code",question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/How do balanced and unbalanced forces affect motion?,question,rk4,3,1,33.333333333333336,1,0,0
+test,unmatched/skill/How do balanced and unbalanced forces affect motion?,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/How do balanced and unbalanced forces affect motion?,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/How do balanced and unbalanced forces affect motion?,question,rk4,5025,4509,89.73134328358209,1503,1499,1507
+test,unmatched/omit/How do balanced and unbalanced forces affect motion?,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/How do balanced and unbalanced forces affect motion?,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/How do plants use and change energy?,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/How do plants use and change energy?,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/How do plants use and change energy?,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/How do plants use and change energy?,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/How do plants use and change energy?,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/How do plants use and change energy?,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/How do sedimentary rocks form?,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/How do sedimentary rocks form?,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/How do sedimentary rocks form?,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/How do sedimentary rocks form?,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/How do sedimentary rocks form?,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/How do sedimentary rocks form?,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Identify and compare air masses,question,rk4,15,5,33.333333333333336,1,2,2
+test,unmatched/skill/Identify and compare air masses,question,discrete,15,7,46.666666666666664,3,2,2
+test,unmatched/skill/Identify and compare air masses,question,mcout_multi,15,6,40.0,2,2,2
+test,unmatched/omit/Identify and compare air masses,question,rk4,5013,4505,89.86634749650908,1503,1497,1505
+test,unmatched/omit/Identify and compare air masses,question,discrete,5013,4505,89.86634749650908,1504,1502,1499
+test,unmatched/omit/Identify and compare air masses,question,mcout_multi,5013,4527,90.30520646319569,1516,1493,1518
+test,unmatched/skill/Identify and select countries of Oceania,question,rk4,147,146,99.31972789115646,48,49,49
+test,unmatched/skill/Identify and select countries of Oceania,question,discrete,147,145,98.63945578231292,49,47,49
+test,unmatched/skill/Identify and select countries of Oceania,question,mcout_multi,147,147,100.0,49,49,49
+test,unmatched/omit/Identify and select countries of Oceania,question,rk4,4881,4364,89.4079082155296,1456,1450,1458
+test,unmatched/omit/Identify and select countries of Oceania,question,discrete,4881,4367,89.46937103052653,1458,1457,1452
+test,unmatched/omit/Identify and select countries of Oceania,question,mcout_multi,4881,4386,89.85863552550707,1469,1446,1471
+test,unmatched/skill/Identify and select countries of the Caribbean,question,rk4,132,131,99.24242424242425,44,43,44
+test,unmatched/skill/Identify and select countries of the Caribbean,question,discrete,132,120,90.9090909090909,43,40,37
+test,unmatched/skill/Identify and select countries of the Caribbean,question,mcout_multi,132,130,98.48484848484848,44,44,42
+test,unmatched/omit/Identify and select countries of the Caribbean,question,rk4,4896,4379,89.44035947712419,1460,1456,1463
+test,unmatched/omit/Identify and select countries of the Caribbean,question,discrete,4896,4392,89.70588235294117,1464,1464,1464
+test,unmatched/omit/Identify and select countries of the Caribbean,question,mcout_multi,4896,4403,89.93055555555556,1474,1451,1478
+test,"unmatched/skill/Identify and sort solids, liquids, and gases",question,rk4,24,24,100.0,8,8,8
+test,"unmatched/skill/Identify and sort solids, liquids, and gases",question,discrete,24,24,100.0,8,8,8
+test,"unmatched/skill/Identify and sort solids, liquids, and gases",question,mcout_multi,24,23,95.83333333333333,8,8,7
+test,"unmatched/omit/Identify and sort solids, liquids, and gases",question,rk4,5004,4486,89.64828137490008,1496,1491,1499
+test,"unmatched/omit/Identify and sort solids, liquids, and gases",question,discrete,5004,4488,89.68824940047962,1499,1496,1493
+test,"unmatched/omit/Identify and sort solids, liquids, and gases",question,mcout_multi,5004,4510,90.12789768185452,1510,1487,1513
+test,"unmatched/skill/Identify appeals to ethos, pathos, and logos in advertisements",question,rk4,3,3,100.0,1,1,1
+test,"unmatched/skill/Identify appeals to ethos, pathos, and logos in advertisements",question,discrete,3,2,66.66666666666667,1,1,0
+test,"unmatched/skill/Identify appeals to ethos, pathos, and logos in advertisements",question,mcout_multi,3,1,33.333333333333336,1,0,0
+test,"unmatched/omit/Identify appeals to ethos, pathos, and logos in advertisements",question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,"unmatched/omit/Identify appeals to ethos, pathos, and logos in advertisements",question,discrete,5025,4510,89.75124378109453,1506,1503,1501
+test,"unmatched/omit/Identify appeals to ethos, pathos, and logos in advertisements",question,mcout_multi,5025,4532,90.18905472636816,1517,1495,1520
+test,unmatched/skill/Identify common and scientific names,question,rk4,42,42,100.0,14,14,14
+test,unmatched/skill/Identify common and scientific names,question,discrete,42,42,100.0,14,14,14
+test,unmatched/skill/Identify common and scientific names,question,mcout_multi,42,42,100.0,14,14,14
+test,unmatched/omit/Identify common and scientific names,question,rk4,4986,4468,89.61091054953872,1490,1485,1493
+test,unmatched/omit/Identify common and scientific names,question,discrete,4986,4470,89.65102286401925,1493,1490,1487
+test,unmatched/omit/Identify common and scientific names,question,mcout_multi,4986,4491,90.07220216606498,1504,1481,1506
+test,unmatched/skill/Identify control and experimental groups,question,rk4,21,20,95.23809523809524,6,7,7
+test,unmatched/skill/Identify control and experimental groups,question,discrete,21,21,100.0,7,7,7
+test,unmatched/skill/Identify control and experimental groups,question,mcout_multi,21,21,100.0,7,7,7
+test,unmatched/omit/Identify control and experimental groups,question,rk4,5007,4490,89.67445576193329,1498,1492,1500
+test,unmatched/omit/Identify control and experimental groups,question,discrete,5007,4491,89.69442780107849,1500,1497,1494
+test,unmatched/omit/Identify control and experimental groups,question,mcout_multi,5007,4512,90.11384062312762,1511,1488,1513
+test,unmatched/skill/Identify directions of forces,question,rk4,27,27,100.0,9,9,9
+test,unmatched/skill/Identify directions of forces,question,discrete,27,26,96.29629629629629,9,8,9
+test,unmatched/skill/Identify directions of forces,question,mcout_multi,27,25,92.5925925925926,9,8,8
+test,unmatched/omit/Identify directions of forces,question,rk4,5001,4483,89.64207158568286,1495,1490,1498
+test,unmatched/omit/Identify directions of forces,question,discrete,5001,4486,89.70205958808238,1498,1496,1492
+test,unmatched/omit/Identify directions of forces,question,mcout_multi,5001,4508,90.14197160567886,1509,1487,1512
+test,unmatched/skill/Identify elementary substances and compounds using models,question,rk4,42,42,100.0,14,14,14
+test,unmatched/skill/Identify elementary substances and compounds using models,question,discrete,42,42,100.0,14,14,14
+test,unmatched/skill/Identify elementary substances and compounds using models,question,mcout_multi,42,42,100.0,14,14,14
+test,unmatched/omit/Identify elementary substances and compounds using models,question,rk4,4986,4468,89.61091054953872,1490,1485,1493
+test,unmatched/omit/Identify elementary substances and compounds using models,question,discrete,4986,4470,89.65102286401925,1493,1490,1487
+test,unmatched/omit/Identify elementary substances and compounds using models,question,mcout_multi,4986,4491,90.07220216606498,1504,1481,1506
+test,unmatched/skill/Identify independent and dependent variables,question,rk4,21,21,100.0,7,7,7
+test,unmatched/skill/Identify independent and dependent variables,question,discrete,21,21,100.0,7,7,7
+test,unmatched/skill/Identify independent and dependent variables,question,mcout_multi,21,21,100.0,7,7,7
+test,unmatched/omit/Identify independent and dependent variables,question,rk4,5007,4489,89.6544837227881,1497,1492,1500
+test,unmatched/omit/Identify independent and dependent variables,question,discrete,5007,4491,89.69442780107849,1500,1497,1494
+test,unmatched/omit/Identify independent and dependent variables,question,mcout_multi,5007,4512,90.11384062312762,1511,1488,1513
+test,"unmatched/skill/Identify mammals, birds, fish, reptiles, and amphibians",question,rk4,180,180,100.0,60,60,60
+test,"unmatched/skill/Identify mammals, birds, fish, reptiles, and amphibians",question,discrete,180,180,100.0,60,60,60
+test,"unmatched/skill/Identify mammals, birds, fish, reptiles, and amphibians",question,mcout_multi,180,180,100.0,60,60,60
+test,"unmatched/omit/Identify mammals, birds, fish, reptiles, and amphibians",question,rk4,4848,4330,89.31518151815182,1444,1439,1447
+test,"unmatched/omit/Identify mammals, birds, fish, reptiles, and amphibians",question,discrete,4848,4332,89.35643564356435,1447,1444,1441
+test,"unmatched/omit/Identify mammals, birds, fish, reptiles, and amphibians",question,mcout_multi,4848,4353,89.78960396039604,1458,1435,1460
+test,unmatched/skill/Identify materials in objects,question,rk4,30,30,100.0,10,10,10
+test,unmatched/skill/Identify materials in objects,question,discrete,30,30,100.0,10,10,10
+test,unmatched/skill/Identify materials in objects,question,mcout_multi,30,30,100.0,10,10,10
+test,unmatched/omit/Identify materials in objects,question,rk4,4998,4480,89.63585434173669,1494,1489,1497
+test,unmatched/omit/Identify materials in objects,question,discrete,4998,4482,89.67587034813926,1497,1494,1491
+test,unmatched/omit/Identify materials in objects,question,mcout_multi,4998,4503,90.09603841536615,1508,1485,1510
+test,unmatched/skill/Identify multiple materials in objects,question,rk4,48,47,97.91666666666667,15,16,16
+test,unmatched/skill/Identify multiple materials in objects,question,discrete,48,45,93.75,14,16,15
+test,unmatched/skill/Identify multiple materials in objects,question,mcout_multi,48,46,95.83333333333333,16,15,15
+test,unmatched/omit/Identify multiple materials in objects,question,rk4,4980,4463,89.61847389558233,1489,1483,1491
+test,unmatched/omit/Identify multiple materials in objects,question,discrete,4980,4467,89.6987951807229,1493,1488,1486
+test,unmatched/omit/Identify multiple materials in objects,question,mcout_multi,4980,4487,90.1004016064257,1502,1480,1505
+test,unmatched/skill/Identify oceans and continents,question,rk4,99,99,100.0,33,33,33
+test,unmatched/skill/Identify oceans and continents,question,discrete,99,99,100.0,33,33,33
+test,unmatched/skill/Identify oceans and continents,question,mcout_multi,99,99,100.0,33,33,33
+test,unmatched/omit/Identify oceans and continents,question,rk4,4929,4411,89.49076891864476,1471,1466,1474
+test,unmatched/omit/Identify oceans and continents,question,discrete,4929,4413,89.53134510042605,1474,1471,1468
+test,unmatched/omit/Identify oceans and continents,question,mcout_multi,4929,4434,89.95739500912964,1485,1462,1487
+test,unmatched/skill/Identify properties of an object,question,rk4,69,39,56.52173913043478,13,15,11
+test,unmatched/skill/Identify properties of an object,question,discrete,69,49,71.01449275362319,14,16,19
+test,unmatched/skill/Identify properties of an object,question,mcout_multi,69,46,66.66666666666667,17,12,17
+test,unmatched/omit/Identify properties of an object,question,rk4,4959,4471,90.1593063117564,1491,1484,1496
+test,unmatched/omit/Identify properties of an object,question,discrete,4959,4463,89.99798346440815,1493,1488,1482
+test,unmatched/omit/Identify properties of an object,question,mcout_multi,4959,4487,90.48195200645291,1501,1483,1503
+test,unmatched/skill/Identify pushes and pulls,question,rk4,24,20,83.33333333333333,7,6,7
+test,unmatched/skill/Identify pushes and pulls,question,discrete,24,18,75.0,7,5,6
+test,unmatched/skill/Identify pushes and pulls,question,mcout_multi,24,20,83.33333333333333,6,7,7
+test,unmatched/omit/Identify pushes and pulls,question,rk4,5004,4490,89.72821742605915,1497,1493,1500
+test,unmatched/omit/Identify pushes and pulls,question,discrete,5004,4494,89.80815347721823,1500,1499,1495
+test,unmatched/omit/Identify pushes and pulls,question,mcout_multi,5004,4513,90.18784972022382,1512,1488,1513
+test,unmatched/skill/Identify rocks and minerals,question,rk4,69,69,100.0,23,23,23
+test,unmatched/skill/Identify rocks and minerals,question,discrete,69,69,100.0,23,23,23
+test,unmatched/skill/Identify rocks and minerals,question,mcout_multi,69,69,100.0,23,23,23
+test,unmatched/omit/Identify rocks and minerals,question,rk4,4959,4441,89.55434563420044,1481,1476,1484
+test,unmatched/omit/Identify rocks and minerals,question,discrete,4959,4443,89.5946763460375,1484,1481,1478
+test,unmatched/omit/Identify rocks and minerals,question,mcout_multi,4959,4464,90.01814882032667,1495,1472,1497
+test,unmatched/skill/Identify roles in food chains,question,rk4,18,18,100.0,6,6,6
+test,unmatched/skill/Identify roles in food chains,question,discrete,18,18,100.0,6,6,6
+test,unmatched/skill/Identify roles in food chains,question,mcout_multi,18,18,100.0,6,6,6
+test,unmatched/omit/Identify roles in food chains,question,rk4,5010,4492,89.66067864271457,1498,1493,1501
+test,unmatched/omit/Identify roles in food chains,question,discrete,5010,4494,89.7005988023952,1501,1498,1495
+test,unmatched/omit/Identify roles in food chains,question,mcout_multi,5010,4515,90.11976047904191,1512,1489,1514
+test,unmatched/skill/Identify state capitals of the Midwest,question,rk4,192,192,100.0,64,64,64
+test,unmatched/skill/Identify state capitals of the Midwest,question,discrete,192,192,100.0,64,64,64
+test,unmatched/skill/Identify state capitals of the Midwest,question,mcout_multi,192,192,100.0,64,64,64
+test,unmatched/omit/Identify state capitals of the Midwest,question,rk4,4836,4318,89.28866832092639,1440,1435,1443
+test,unmatched/omit/Identify state capitals of the Midwest,question,discrete,4836,4320,89.33002481389578,1443,1440,1437
+test,unmatched/omit/Identify state capitals of the Midwest,question,mcout_multi,4836,4341,89.76426799007444,1454,1431,1456
+test,unmatched/skill/Identify state capitals of the Northeast,question,rk4,177,177,100.0,59,59,59
+test,unmatched/skill/Identify state capitals of the Northeast,question,discrete,177,177,100.0,59,59,59
+test,unmatched/skill/Identify state capitals of the Northeast,question,mcout_multi,177,177,100.0,59,59,59
+test,unmatched/omit/Identify state capitals of the Northeast,question,rk4,4851,4333,89.32178932178932,1445,1440,1448
+test,unmatched/omit/Identify state capitals of the Northeast,question,discrete,4851,4335,89.3630179344465,1448,1445,1442
+test,unmatched/omit/Identify state capitals of the Northeast,question,mcout_multi,4851,4356,89.79591836734694,1459,1436,1461
+test,unmatched/skill/Identify state capitals of the Southeast,question,rk4,204,204,100.0,68,68,68
+test,unmatched/skill/Identify state capitals of the Southeast,question,discrete,204,204,100.0,68,68,68
+test,unmatched/skill/Identify state capitals of the Southeast,question,mcout_multi,204,204,100.0,68,68,68
+test,unmatched/omit/Identify state capitals of the Southeast,question,rk4,4824,4306,89.2620232172471,1436,1431,1439
+test,unmatched/omit/Identify state capitals of the Southeast,question,discrete,4824,4308,89.30348258706468,1439,1436,1433
+test,unmatched/omit/Identify state capitals of the Southeast,question,mcout_multi,4824,4329,89.73880597014926,1450,1427,1452
+test,unmatched/skill/Identify state capitals of the West,question,rk4,192,192,100.0,64,64,64
+test,unmatched/skill/Identify state capitals of the West,question,discrete,192,192,100.0,64,64,64
+test,unmatched/skill/Identify state capitals of the West,question,mcout_multi,192,192,100.0,64,64,64
+test,unmatched/omit/Identify state capitals of the West,question,rk4,4836,4318,89.28866832092639,1440,1435,1443
+test,unmatched/omit/Identify state capitals of the West,question,discrete,4836,4320,89.33002481389578,1443,1440,1437
+test,unmatched/omit/Identify state capitals of the West,question,mcout_multi,4836,4341,89.76426799007444,1454,1431,1456
+test,unmatched/skill/Identify states of the Midwest,question,rk4,21,1,4.761904761904762,0,0,1
+test,unmatched/skill/Identify states of the Midwest,question,discrete,21,1,4.761904761904762,1,0,0
+test,unmatched/skill/Identify states of the Midwest,question,mcout_multi,21,3,14.285714285714286,0,1,2
+test,unmatched/omit/Identify states of the Midwest,question,rk4,5007,4509,90.05392450569204,1504,1499,1506
+test,unmatched/omit/Identify states of the Midwest,question,discrete,5007,4511,90.09386858398243,1506,1504,1501
+test,unmatched/omit/Identify states of the Midwest,question,mcout_multi,5007,4530,90.47333732774116,1518,1494,1518
+test,unmatched/skill/Identify states of the Northeast,question,rk4,6,1,16.666666666666668,0,1,0
+test,unmatched/skill/Identify states of the Northeast,question,discrete,6,1,16.666666666666668,0,1,0
+test,unmatched/skill/Identify states of the Northeast,question,mcout_multi,6,0,0.0,0,0,0
+test,unmatched/omit/Identify states of the Northeast,question,rk4,5022,4509,89.78494623655914,1504,1498,1507
+test,unmatched/omit/Identify states of the Northeast,question,discrete,5022,4511,89.82477100756671,1507,1503,1501
+test,unmatched/omit/Identify states of the Northeast,question,mcout_multi,5022,4533,90.26284348864993,1518,1495,1520
+test,unmatched/skill/Identify states of the Southeast,question,rk4,9,0,0.0,0,0,0
+test,unmatched/skill/Identify states of the Southeast,question,discrete,9,0,0.0,0,0,0
+test,unmatched/skill/Identify states of the Southeast,question,mcout_multi,9,3,33.333333333333336,1,0,2
+test,unmatched/omit/Identify states of the Southeast,question,rk4,5019,4510,89.85853755728233,1504,1499,1507
+test,unmatched/omit/Identify states of the Southeast,question,discrete,5019,4512,89.89838613269576,1507,1504,1501
+test,unmatched/omit/Identify states of the Southeast,question,mcout_multi,5019,4530,90.25702331141662,1517,1495,1518
+test,unmatched/skill/Identify the 50 state capitals,question,rk4,171,171,100.0,57,57,57
+test,unmatched/skill/Identify the 50 state capitals,question,discrete,171,171,100.0,57,57,57
+test,unmatched/skill/Identify the 50 state capitals,question,mcout_multi,171,171,100.0,57,57,57
+test,unmatched/omit/Identify the 50 state capitals,question,rk4,4857,4339,89.3349804406012,1447,1442,1450
+test,unmatched/omit/Identify the 50 state capitals,question,discrete,4857,4341,89.37615812229771,1450,1447,1444
+test,unmatched/omit/Identify the 50 state capitals,question,mcout_multi,4857,4362,89.80852378011117,1461,1438,1463
+test,unmatched/skill/Identify the 50 states,question,rk4,18,2,11.11111111111111,1,1,0
+test,unmatched/skill/Identify the 50 states,question,discrete,18,2,11.11111111111111,0,1,1
+test,unmatched/skill/Identify the 50 states,question,mcout_multi,18,2,11.11111111111111,1,0,1
+test,unmatched/omit/Identify the 50 states,question,rk4,5010,4508,89.98003992015968,1503,1498,1507
+test,unmatched/omit/Identify the 50 states,question,discrete,5010,4510,90.01996007984032,1507,1503,1500
+test,unmatched/omit/Identify the 50 states,question,mcout_multi,5010,4531,90.43912175648703,1517,1495,1519
+test,unmatched/skill/Identify the Thirteen Colonies,question,rk4,222,219,98.64864864864865,74,72,73
+test,unmatched/skill/Identify the Thirteen Colonies,question,discrete,222,221,99.54954954954955,74,74,73
+test,unmatched/skill/Identify the Thirteen Colonies,question,mcout_multi,222,222,100.0,74,74,74
+test,unmatched/omit/Identify the Thirteen Colonies,question,rk4,4806,4291,89.284228048273,1430,1427,1434
+test,unmatched/omit/Identify the Thirteen Colonies,question,discrete,4806,4291,89.284228048273,1433,1430,1428
+test,unmatched/omit/Identify the Thirteen Colonies,question,mcout_multi,4806,4311,89.70037453183521,1444,1421,1446
+test,unmatched/skill/Identify the experimental question,question,rk4,177,170,96.045197740113,56,55,59
+test,unmatched/skill/Identify the experimental question,question,discrete,177,170,96.045197740113,55,56,59
+test,unmatched/skill/Identify the experimental question,question,mcout_multi,177,170,96.045197740113,55,56,59
+test,unmatched/omit/Identify the experimental question,question,rk4,4851,4340,89.46608946608947,1448,1444,1448
+test,unmatched/omit/Identify the experimental question,question,discrete,4851,4342,89.50731807874665,1452,1448,1442
+test,unmatched/omit/Identify the experimental question,question,mcout_multi,4851,4363,89.94021851164709,1463,1439,1461
+test,unmatched/skill/Interpret evidence from fossils in rock layers,question,rk4,3,2,66.66666666666667,1,0,1
+test,unmatched/skill/Interpret evidence from fossils in rock layers,question,discrete,3,2,66.66666666666667,1,0,1
+test,unmatched/skill/Interpret evidence from fossils in rock layers,question,mcout_multi,3,0,0.0,0,0,0
+test,unmatched/omit/Interpret evidence from fossils in rock layers,question,rk4,5025,4508,89.71144278606965,1503,1499,1506
+test,unmatched/omit/Interpret evidence from fossils in rock layers,question,discrete,5025,4510,89.75124378109453,1506,1504,1500
+test,unmatched/omit/Interpret evidence from fossils in rock layers,question,mcout_multi,5025,4533,90.2089552238806,1518,1495,1520
+test,unmatched/skill/Interpret food webs,question,rk4,18,17,94.44444444444444,6,6,5
+test,unmatched/skill/Interpret food webs,question,discrete,18,18,100.0,6,6,6
+test,unmatched/skill/Interpret food webs,question,mcout_multi,18,17,94.44444444444444,6,6,5
+test,unmatched/omit/Interpret food webs,question,rk4,5010,4493,89.68063872255489,1498,1493,1502
+test,unmatched/omit/Interpret food webs,question,discrete,5010,4494,89.7005988023952,1501,1498,1495
+test,unmatched/omit/Interpret food webs,question,mcout_multi,5010,4516,90.13972055888223,1512,1489,1515
+test,unmatched/skill/Interpret food webs I,question,rk4,27,20,74.07407407407408,6,7,7
+test,unmatched/skill/Interpret food webs I,question,discrete,27,22,81.48148148148148,7,7,8
+test,unmatched/skill/Interpret food webs I,question,mcout_multi,27,21,77.77777777777777,7,6,8
+test,unmatched/omit/Interpret food webs I,question,rk4,5001,4490,89.78204359128175,1498,1492,1500
+test,unmatched/omit/Interpret food webs I,question,discrete,5001,4490,89.78204359128175,1500,1497,1493
+test,unmatched/omit/Interpret food webs I,question,mcout_multi,5001,4512,90.22195560887822,1511,1489,1512
+test,unmatched/skill/Interpret food webs II,question,rk4,51,31,60.78431372549019,11,10,10
+test,unmatched/skill/Interpret food webs II,question,discrete,51,33,64.70588235294117,11,11,11
+test,unmatched/skill/Interpret food webs II,question,mcout_multi,51,19,37.254901960784316,7,4,8
+test,unmatched/omit/Interpret food webs II,question,rk4,4977,4479,89.99397227245329,1493,1489,1497
+test,unmatched/omit/Interpret food webs II,question,discrete,4977,4479,89.99397227245329,1496,1493,1490
+test,unmatched/omit/Interpret food webs II,question,mcout_multi,4977,4514,90.69720715290336,1511,1491,1512
+test,unmatched/skill/Investigate primary succession on a volcanic island,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Investigate primary succession on a volcanic island,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Investigate primary succession on a volcanic island,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Investigate primary succession on a volcanic island,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Investigate primary succession on a volcanic island,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Investigate primary succession on a volcanic island,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Life as a colonist,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Life as a colonist,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Life as a colonist,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Life as a colonist,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Life as a colonist,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Life as a colonist,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Major U.S. cities,question,rk4,15,2,13.333333333333334,0,1,1
+test,unmatched/skill/Major U.S. cities,question,discrete,15,1,6.666666666666667,0,0,1
+test,unmatched/skill/Major U.S. cities,question,mcout_multi,15,3,20.0,0,2,1
+test,unmatched/omit/Major U.S. cities,question,rk4,5013,4508,89.92619190105725,1504,1498,1506
+test,unmatched/omit/Major U.S. cities,question,discrete,5013,4511,89.98603630560542,1507,1504,1500
+test,unmatched/omit/Major U.S. cities,question,mcout_multi,5013,4530,90.36505086774386,1518,1493,1519
+test,unmatched/skill/Match chemical formulas to ball-and-stick models,question,rk4,12,12,100.0,4,4,4
+test,unmatched/skill/Match chemical formulas to ball-and-stick models,question,discrete,12,11,91.66666666666667,4,4,3
+test,unmatched/skill/Match chemical formulas to ball-and-stick models,question,mcout_multi,12,12,100.0,4,4,4
+test,unmatched/omit/Match chemical formulas to ball-and-stick models,question,rk4,5016,4498,89.67304625199363,1500,1495,1503
+test,unmatched/omit/Match chemical formulas to ball-and-stick models,question,discrete,5016,4501,89.73285486443382,1503,1500,1498
+test,unmatched/omit/Match chemical formulas to ball-and-stick models,question,mcout_multi,5016,4521,90.13157894736842,1514,1491,1516
+test,unmatched/skill/Mesopotamian empires,question,rk4,6,6,100.0,2,2,2
+test,unmatched/skill/Mesopotamian empires,question,discrete,6,6,100.0,2,2,2
+test,unmatched/skill/Mesopotamian empires,question,mcout_multi,6,6,100.0,2,2,2
+test,unmatched/omit/Mesopotamian empires,question,rk4,5022,4504,89.68538430904022,1502,1497,1505
+test,unmatched/omit/Mesopotamian empires,question,discrete,5022,4506,89.72520908004779,1505,1502,1499
+test,unmatched/omit/Mesopotamian empires,question,mcout_multi,5022,4527,90.14336917562724,1516,1493,1518
+test,unmatched/skill/Middle colonies: founding and government,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Middle colonies: founding and government,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Middle colonies: founding and government,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Middle colonies: founding and government,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Middle colonies: founding and government,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Middle colonies: founding and government,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Moss and fern life cycles,question,rk4,12,8,66.66666666666667,3,2,3
+test,unmatched/skill/Moss and fern life cycles,question,discrete,12,8,66.66666666666667,2,3,3
+test,unmatched/skill/Moss and fern life cycles,question,mcout_multi,12,8,66.66666666666667,2,3,3
+test,unmatched/omit/Moss and fern life cycles,question,rk4,5016,4502,89.75279106858054,1501,1497,1504
+test,unmatched/omit/Moss and fern life cycles,question,discrete,5016,4504,89.792663476874,1505,1501,1498
+test,unmatched/omit/Moss and fern life cycles,question,mcout_multi,5016,4525,90.21132376395535,1516,1492,1517
+test,unmatched/skill/New England colonies: religion and government,question,rk4,3,0,0.0,0,0,0
+test,unmatched/skill/New England colonies: religion and government,question,discrete,3,0,0.0,0,0,0
+test,unmatched/skill/New England colonies: religion and government,question,mcout_multi,3,2,66.66666666666667,0,1,1
+test,unmatched/omit/New England colonies: religion and government,question,rk4,5025,4510,89.75124378109453,1504,1499,1507
+test,unmatched/omit/New England colonies: religion and government,question,discrete,5025,4512,89.7910447761194,1507,1504,1501
+test,unmatched/omit/New England colonies: religion and government,question,mcout_multi,5025,4531,90.16915422885572,1518,1494,1519
+test,unmatched/skill/Oceans and continents,question,rk4,120,120,100.0,40,40,40
+test,unmatched/skill/Oceans and continents,question,discrete,120,120,100.0,40,40,40
+test,unmatched/skill/Oceans and continents,question,mcout_multi,120,120,100.0,40,40,40
+test,unmatched/omit/Oceans and continents,question,rk4,4908,4390,89.44580277098615,1464,1459,1467
+test,unmatched/omit/Oceans and continents,question,discrete,4908,4392,89.48655256723717,1467,1464,1461
+test,unmatched/omit/Oceans and continents,question,mcout_multi,4908,4413,89.91442542787286,1478,1455,1480
+test,unmatched/skill/Origins of Christianity,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Origins of Christianity,question,discrete,3,2,66.66666666666667,1,0,1
+test,unmatched/skill/Origins of Christianity,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Origins of Christianity,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Origins of Christianity,question,discrete,5025,4510,89.75124378109453,1506,1504,1500
+test,unmatched/omit/Origins of Christianity,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Origins of scientific names,question,rk4,12,12,100.0,4,4,4
+test,unmatched/skill/Origins of scientific names,question,discrete,12,12,100.0,4,4,4
+test,unmatched/skill/Origins of scientific names,question,mcout_multi,12,12,100.0,4,4,4
+test,unmatched/omit/Origins of scientific names,question,rk4,5016,4498,89.67304625199363,1500,1495,1503
+test,unmatched/omit/Origins of scientific names,question,discrete,5016,4500,89.71291866028709,1503,1500,1497
+test,unmatched/omit/Origins of scientific names,question,mcout_multi,5016,4521,90.13157894736842,1514,1491,1516
+test,unmatched/skill/Read a map: cardinal directions,question,rk4,171,155,90.64327485380117,51,54,50
+test,unmatched/skill/Read a map: cardinal directions,question,discrete,171,158,92.39766081871345,53,51,54
+test,unmatched/skill/Read a map: cardinal directions,question,mcout_multi,171,160,93.5672514619883,55,52,53
+test,unmatched/omit/Read a map: cardinal directions,question,rk4,4857,4355,89.66440189417335,1453,1445,1457
+test,unmatched/omit/Read a map: cardinal directions,question,discrete,4857,4354,89.6438130533251,1454,1453,1447
+test,unmatched/omit/Read a map: cardinal directions,question,mcout_multi,4857,4373,90.03500102944204,1463,1443,1467
+test,unmatched/skill/Read a topographic map,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Read a topographic map,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Read a topographic map,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Read a topographic map,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Read a topographic map,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Read a topographic map,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Read and understand informational passages,question,rk4,15,15,100.0,5,5,5
+test,unmatched/skill/Read and understand informational passages,question,discrete,15,15,100.0,5,5,5
+test,unmatched/skill/Read and understand informational passages,question,mcout_multi,15,15,100.0,5,5,5
+test,unmatched/omit/Read and understand informational passages,question,rk4,5013,4495,89.66686614801516,1499,1494,1502
+test,unmatched/omit/Read and understand informational passages,question,discrete,5013,4497,89.70676241771395,1502,1499,1496
+test,unmatched/omit/Read and understand informational passages,question,mcout_multi,5013,4518,90.12567324955117,1513,1490,1515
+test,unmatched/skill/Read graphic organizers,question,rk4,27,21,77.77777777777777,7,7,7
+test,unmatched/skill/Read graphic organizers,question,discrete,27,20,74.07407407407408,8,5,7
+test,unmatched/skill/Read graphic organizers,question,mcout_multi,27,22,81.48148148148148,8,8,6
+test,unmatched/omit/Read graphic organizers,question,rk4,5001,4489,89.7620475904819,1497,1492,1500
+test,unmatched/omit/Read graphic organizers,question,discrete,5001,4492,89.82203559288142,1499,1499,1494
+test,unmatched/omit/Read graphic organizers,question,mcout_multi,5001,4511,90.20195960807838,1510,1487,1514
+test,unmatched/skill/Read passages about animals,question,rk4,21,21,100.0,7,7,7
+test,unmatched/skill/Read passages about animals,question,discrete,21,20,95.23809523809524,7,6,7
+test,unmatched/skill/Read passages about animals,question,mcout_multi,21,21,100.0,7,7,7
+test,unmatched/omit/Read passages about animals,question,rk4,5007,4489,89.6544837227881,1497,1492,1500
+test,unmatched/omit/Read passages about animals,question,discrete,5007,4492,89.71439984022369,1500,1498,1494
+test,unmatched/omit/Read passages about animals,question,mcout_multi,5007,4512,90.11384062312762,1511,1488,1513
+test,unmatched/skill/Seed disperser: Eurasian red squirrel,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Seed disperser: Eurasian red squirrel,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Seed disperser: Eurasian red squirrel,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Seed disperser: Eurasian red squirrel,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Seed disperser: Eurasian red squirrel,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Seed disperser: Eurasian red squirrel,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/The American Revolution: the Thirteen Colonies under British rule,question,rk4,3,1,33.333333333333336,0,0,1
+test,unmatched/skill/The American Revolution: the Thirteen Colonies under British rule,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/The American Revolution: the Thirteen Colonies under British rule,question,mcout_multi,3,1,33.333333333333336,0,1,0
+test,unmatched/omit/The American Revolution: the Thirteen Colonies under British rule,question,rk4,5025,4509,89.73134328358209,1504,1499,1506
+test,unmatched/omit/The American Revolution: the Thirteen Colonies under British rule,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/The American Revolution: the Thirteen Colonies under British rule,question,mcout_multi,5025,4532,90.18905472636816,1518,1494,1520
+test,unmatched/skill/The Civil War: war tactics and the home front,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/The Civil War: war tactics and the home front,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/The Civil War: war tactics and the home front,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/The Civil War: war tactics and the home front,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/The Civil War: war tactics and the home front,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/The Civil War: war tactics and the home front,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/The Mongol Empire,question,rk4,6,6,100.0,2,2,2
+test,unmatched/skill/The Mongol Empire,question,discrete,6,6,100.0,2,2,2
+test,unmatched/skill/The Mongol Empire,question,mcout_multi,6,6,100.0,2,2,2
+test,unmatched/omit/The Mongol Empire,question,rk4,5022,4504,89.68538430904022,1502,1497,1505
+test,unmatched/omit/The Mongol Empire,question,discrete,5022,4506,89.72520908004779,1505,1502,1499
+test,unmatched/omit/The Mongol Empire,question,mcout_multi,5022,4527,90.14336917562724,1516,1493,1518
+test,unmatched/skill/The greenhouse effect,question,rk4,3,0,0.0,0,0,0
+test,unmatched/skill/The greenhouse effect,question,discrete,3,0,0.0,0,0,0
+test,unmatched/skill/The greenhouse effect,question,mcout_multi,3,0,0.0,0,0,0
+test,unmatched/omit/The greenhouse effect,question,rk4,5025,4510,89.75124378109453,1504,1499,1507
+test,unmatched/omit/The greenhouse effect,question,discrete,5025,4512,89.7910447761194,1507,1504,1501
+test,unmatched/omit/The greenhouse effect,question,mcout_multi,5025,4533,90.2089552238806,1518,1495,1520
+test,unmatched/skill/Trade and specialization,question,rk4,213,213,100.0,71,71,71
+test,unmatched/skill/Trade and specialization,question,discrete,213,213,100.0,71,71,71
+test,unmatched/skill/Trade and specialization,question,mcout_multi,213,213,100.0,71,71,71
+test,unmatched/omit/Trade and specialization,question,rk4,4815,4297,89.24195223260644,1433,1428,1436
+test,unmatched/omit/Trade and specialization,question,discrete,4815,4299,89.2834890965732,1436,1433,1430
+test,unmatched/omit/Trade and specialization,question,mcout_multi,4815,4320,89.7196261682243,1447,1424,1449
+test,unmatched/skill/Understanding cells,question,rk4,3,3,100.0,1,1,1
+test,unmatched/skill/Understanding cells,question,discrete,3,3,100.0,1,1,1
+test,unmatched/skill/Understanding cells,question,mcout_multi,3,3,100.0,1,1,1
+test,unmatched/omit/Understanding cells,question,rk4,5025,4507,89.69154228855722,1503,1498,1506
+test,unmatched/omit/Understanding cells,question,discrete,5025,4509,89.73134328358209,1506,1503,1500
+test,unmatched/omit/Understanding cells,question,mcout_multi,5025,4530,90.14925373134328,1517,1494,1519
+test,unmatched/skill/Use Punnett squares to calculate probabilities of offspring types,question,rk4,54,23,42.592592592592595,7,7,9
+test,unmatched/skill/Use Punnett squares to calculate probabilities of offspring types,question,discrete,54,22,40.74074074074074,7,8,7
+test,unmatched/skill/Use Punnett squares to calculate probabilities of offspring types,question,mcout_multi,54,14,25.925925925925927,5,4,5
+test,unmatched/omit/Use Punnett squares to calculate probabilities of offspring types,question,rk4,4974,4487,90.20908725371935,1497,1492,1498
+test,unmatched/omit/Use Punnett squares to calculate probabilities of offspring types,question,discrete,4974,4490,90.26940088459992,1500,1496,1494
+test,unmatched/omit/Use Punnett squares to calculate probabilities of offspring types,question,mcout_multi,4974,4519,90.85243264977885,1513,1491,1515
+test,unmatched/skill/Use Punnett squares to calculate ratios of offspring types,question,rk4,51,9,17.647058823529413,3,2,4
+test,unmatched/skill/Use Punnett squares to calculate ratios of offspring types,question,discrete,51,14,27.45098039215686,7,4,3
+test,unmatched/skill/Use Punnett squares to calculate ratios of offspring types,question,mcout_multi,51,13,25.49019607843137,5,3,5
+test,unmatched/omit/Use Punnett squares to calculate ratios of offspring types,question,rk4,4977,4501,90.43600562587905,1501,1497,1503
+test,unmatched/omit/Use Punnett squares to calculate ratios of offspring types,question,discrete,4977,4498,90.37572835041189,1500,1500,1498
+test,unmatched/omit/Use Punnett squares to calculate ratios of offspring types,question,mcout_multi,4977,4520,90.81776170383765,1513,1492,1515
+test,unmatched/skill/Use a letter-number grid,question,rk4,18,5,27.77777777777778,3,2,0
+test,unmatched/skill/Use a letter-number grid,question,discrete,18,7,38.888888888888886,3,2,2
+test,unmatched/skill/Use a letter-number grid,question,mcout_multi,18,6,33.333333333333336,2,2,2
+test,unmatched/omit/Use a letter-number grid,question,rk4,5010,4505,89.92015968063872,1501,1497,1507
+test,unmatched/omit/Use a letter-number grid,question,discrete,5010,4505,89.92015968063872,1504,1502,1499
+test,unmatched/omit/Use a letter-number grid,question,mcout_multi,5010,4527,90.35928143712574,1516,1493,1518
+test,unmatched/skill/Use climate data to make predictions,question,rk4,69,56,81.15942028985508,19,19,18
+test,unmatched/skill/Use climate data to make predictions,question,discrete,69,57,82.6086956521739,18,19,20
+test,unmatched/skill/Use climate data to make predictions,question,mcout_multi,69,56,81.15942028985508,17,18,21
+test,unmatched/omit/Use climate data to make predictions,question,rk4,4959,4454,89.81649526114136,1485,1480,1489
+test,unmatched/omit/Use climate data to make predictions,question,discrete,4959,4455,89.83666061705989,1489,1485,1481
+test,unmatched/omit/Use climate data to make predictions,question,mcout_multi,4959,4477,90.2802984472676,1501,1477,1499
+test,unmatched/skill/Use lines of latitude and longitude,question,rk4,18,18,100.0,6,6,6
+test,unmatched/skill/Use lines of latitude and longitude,question,discrete,18,18,100.0,6,6,6
+test,unmatched/skill/Use lines of latitude and longitude,question,mcout_multi,18,18,100.0,6,6,6
+test,unmatched/omit/Use lines of latitude and longitude,question,rk4,5010,4492,89.66067864271457,1498,1493,1501
+test,unmatched/omit/Use lines of latitude and longitude,question,discrete,5010,4494,89.7005988023952,1501,1498,1495
+test,unmatched/omit/Use lines of latitude and longitude,question,mcout_multi,5010,4515,90.11976047904191,1512,1489,1514
+test,unmatched/skill/Use scientific names to classify organisms,question,rk4,180,178,98.88888888888889,59,59,60
+test,unmatched/skill/Use scientific names to classify organisms,question,discrete,180,180,100.0,60,60,60
+test,unmatched/skill/Use scientific names to classify organisms,question,mcout_multi,180,180,100.0,60,60,60
+test,unmatched/omit/Use scientific names to classify organisms,question,rk4,4848,4332,89.35643564356435,1445,1440,1447
+test,unmatched/omit/Use scientific names to classify organisms,question,discrete,4848,4332,89.35643564356435,1447,1444,1441
+test,unmatched/omit/Use scientific names to classify organisms,question,mcout_multi,4848,4353,89.78960396039604,1458,1435,1460
+test,unmatched/skill/Weather and climate around the world,question,rk4,81,74,91.35802469135803,23,25,26
+test,unmatched/skill/Weather and climate around the world,question,discrete,81,73,90.12345679012346,23,25,25
+test,unmatched/skill/Weather and climate around the world,question,mcout_multi,81,71,87.65432098765432,23,24,24
+test,unmatched/omit/Weather and climate around the world,question,rk4,4947,4436,89.67050737820901,1481,1474,1481
+test,unmatched/omit/Weather and climate around the world,question,discrete,4947,4439,89.73115019203557,1484,1479,1476
+test,unmatched/omit/Weather and climate around the world,question,mcout_multi,4947,4462,90.19607843137256,1495,1471,1496
+test,unmatched/options/2,question,rk4,1743,1565,89.7877223178428,523,516,526
+test,unmatched/options/2,question,discrete,1743,1567,89.90246701090075,516,522,529
+test,unmatched/options/2,question,mcout_multi,1743,1562,89.61560527825588,522,516,524
+test,unmatched/options/3,question,rk4,909,777,85.47854785478548,260,260,257
+test,unmatched/options/3,question,discrete,909,775,85.25852585258527,261,262,252
+test,unmatched/options/3,question,mcout_multi,909,790,86.90869086908691,267,257,266
+test,unmatched/options/4,question,rk4,2262,2134,94.34129089301503,711,713,710
+test,unmatched/options/4,question,discrete,2262,2132,94.25287356321839,716,707,709
+test,unmatched/options/4,question,mcout_multi,2262,2153,95.1812555260831,718,715,720
+test,unmatched/options/5,question,rk4,114,34,29.82456140350877,10,10,14
+test,unmatched/options/5,question,discrete,114,38,33.333333333333336,14,13,11
+test,unmatched/options/5,question,mcout_multi,114,28,24.56140350877193,11,7,10
+test,unmatched/known_stem/0,question,rk4,1941,1685,86.81092220504894,562,555,568
+test,unmatched/known_stem/0,question,discrete,1941,1687,86.913961875322,567,561,559
+test,unmatched/known_stem/0,question,mcout_multi,1941,1675,86.29572385368367,554,550,571
+test,unmatched/known_stem/1,question,rk4,3087,2825,91.51279559442824,942,944,939
+test,unmatched/known_stem/1,question,discrete,3087,2825,91.51279559442824,940,943,942
+test,unmatched/known_stem/1,question,mcout_multi,3087,2858,92.58179462261094,964,945,949
+test,unmatched/known_skill/0,question,rk4,519,400,77.07129094412332,135,131,134
+test,unmatched/known_skill/0,question,discrete,519,398,76.6859344894027,137,132,129
+test,unmatched/known_skill/0,question,mcout_multi,519,384,73.98843930635839,124,124,136
+test,unmatched/known_skill/1,question,rk4,4509,4110,91.15103127079175,1369,1368,1373
+test,unmatched/known_skill/1,question,discrete,4509,4114,91.23974273674872,1370,1372,1372
+test,unmatched/known_skill/1,question,mcout_multi,4509,4149,92.01596806387225,1394,1371,1384
+test,matched/other_skills,question,rk4,762,632,82.93963254593176,206,213,213
+test,matched/other_skills,question,discrete,762,629,82.54593175853019,207,216,206
+test,matched/other_skills,question,mcout_multi,762,630,82.67716535433071,213,215,202
+test,matched/mode/same,question,rk4,468,419,89.52991452991454,140,139,140
+test,matched/mode/same,question,discrete,468,416,88.88888888888889,135,143,138
+test,matched/mode/same,question,mcout_multi,468,412,88.03418803418803,136,139,137
+test,matched/mode/different,question,rk4,483,399,82.6086956521739,126,137,136
+test,matched/mode/different,question,discrete,483,386,79.91718426501035,132,127,127
+test,matched/mode/different,question,mcout_multi,483,356,73.70600414078675,114,137,105
+test,matched/mode/tie,question,rk4,72,68,94.44444444444444,23,22,23
+test,matched/mode/tie,question,discrete,72,62,86.11111111111111,20,21,21
+test,matched/mode/tie,question,mcout_multi,72,56,77.77777777777777,16,21,19
+test,matched/unique_mode,question,rk4,951,818,86.01472134595163,266,276,276
+test,matched/unique_mode,question,discrete,951,802,84.3322818086225,267,270,265
+test,matched/unique_mode,question,mcout_multi,951,768,80.7570977917981,250,276,242
+test,modal_prediction,agreement,rk4,951,484,50.8937960042061,168,157,159
+test,modal_prediction,agreement,discrete,951,488,51.31440588853838,157,169,162
+test,modal_prediction,agreement,mcout_multi,951,520,54.679284963196636,177,159,184
+test,both_matched,pair,rk4,258,185,71.70542635658914,60,63,62
+test,both_matched,pair,discrete,258,175,67.82945736434108,59,58,58
+test,both_matched,pair,mcout_multi,258,158,61.24031007751938,48,63,47
+test,both_unmatched,pair,rk4,21,20,95.23809523809524,7,7,6
+test,both_unmatched,pair,discrete,21,19,90.47619047619048,7,7,5
+test,both_unmatched,pair,mcout_multi,21,18,85.71428571428571,6,6,6
+dev,matched,question,rk4,1161,970,83.54866494401378,326,319,325
+dev,matched,question,discrete,1161,934,80.44788975021532,314,304,316
+dev,matched,question,mcout_multi,1161,898,77.34711455641688,294,313,291
+dev,matched/shared,question,rk4,204,170,83.33333333333333,58,57,55
+dev,matched/shared,question,discrete,204,173,84.80392156862744,60,58,55
+dev,matched/shared,question,mcout_multi,204,172,84.31372549019608,57,58,57
+dev,matched/exclusive,question,rk4,957,800,83.59456635318705,268,262,270
+dev,matched/exclusive,question,discrete,957,761,79.51933124346917,254,246,261
+dev,matched/exclusive,question,mcout_multi,957,726,75.86206896551724,237,255,234
+dev,matched/subject/language science,question,rk4,42,22,52.38095238095238,7,8,7
+dev,matched/subject/language science,question,discrete,42,25,59.523809523809526,9,7,9
+dev,matched/subject/language science,question,mcout_multi,42,21,50.0,7,7,7
+dev,matched/subject/natural science,question,rk4,1050,880,83.80952380952381,296,288,296
+dev,matched/subject/natural science,question,discrete,1050,842,80.19047619047619,282,275,285
+dev,matched/subject/natural science,question,mcout_multi,1050,809,77.04761904761905,265,283,261
+dev,matched/subject/social science,question,rk4,69,68,98.55072463768116,23,23,22
+dev,matched/subject/social science,question,discrete,69,67,97.10144927536231,23,22,22
+dev,matched/subject/social science,question,mcout_multi,69,68,98.55072463768116,22,23,23
+dev,matched/topic/chemistry,question,rk4,207,156,75.3623188405797,51,51,54
+dev,matched/topic/chemistry,question,discrete,207,153,73.91304347826087,50,51,52
+dev,matched/topic/chemistry,question,mcout_multi,207,134,64.73429951690821,47,42,45
+dev,matched/topic/earth-science,question,rk4,18,18,100.0,6,6,6
+dev,matched/topic/earth-science,question,discrete,18,18,100.0,6,6,6
+dev,matched/topic/earth-science,question,mcout_multi,18,18,100.0,6,6,6
+dev,matched/topic/geography,question,rk4,66,65,98.48484848484848,22,22,21
+dev,matched/topic/geography,question,discrete,66,64,96.96969696969697,22,21,21
+dev,matched/topic/geography,question,mcout_multi,66,65,98.48484848484848,21,22,22
+dev,matched/topic/physics,question,rk4,825,706,85.57575757575758,239,231,236
+dev,matched/topic/physics,question,discrete,825,671,81.33333333333333,226,218,227
+dev,matched/topic/physics,question,mcout_multi,825,657,79.63636363636364,212,235,210
+dev,matched/topic/us-history,question,rk4,3,3,100.0,1,1,1
+dev,matched/topic/us-history,question,discrete,3,3,100.0,1,1,1
+dev,matched/topic/us-history,question,mcout_multi,3,3,100.0,1,1,1
+dev,matched/topic/writing-strategies,question,rk4,42,22,52.38095238095238,7,8,7
+dev,matched/topic/writing-strategies,question,discrete,42,25,59.523809523809526,9,7,9
+dev,matched/topic/writing-strategies,question,mcout_multi,42,21,50.0,7,7,7
+dev,matched/skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,rk4,3,3,100.0,1,1,1
+dev,matched/skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,discrete,3,3,100.0,1,1,1
+dev,matched/skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,mcout_multi,3,3,100.0,1,1,1
+dev,matched/omit/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,rk4,1158,967,83.50604490500864,325,318,324
+dev,matched/omit/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,discrete,1158,931,80.3972366148532,313,303,315
+dev,matched/omit/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,mcout_multi,1158,895,77.28842832469776,293,312,290
+dev,matched/skill/Classify elementary substances and compounds using models,question,rk4,6,6,100.0,2,2,2
+dev,matched/skill/Classify elementary substances and compounds using models,question,discrete,6,6,100.0,2,2,2
+dev,matched/skill/Classify elementary substances and compounds using models,question,mcout_multi,6,6,100.0,2,2,2
+dev,matched/omit/Classify elementary substances and compounds using models,question,rk4,1155,964,83.46320346320347,324,317,323
+dev,matched/omit/Classify elementary substances and compounds using models,question,discrete,1155,928,80.34632034632034,312,302,314
+dev,matched/omit/Classify elementary substances and compounds using models,question,mcout_multi,1155,892,77.22943722943722,292,311,289
+dev,matched/skill/Compare concentrations of solutions,question,rk4,174,127,72.98850574712644,43,40,44
+dev,matched/skill/Compare concentrations of solutions,question,discrete,174,123,70.6896551724138,40,40,43
+dev,matched/skill/Compare concentrations of solutions,question,mcout_multi,174,107,61.49425287356322,40,31,36
+dev,matched/omit/Compare concentrations of solutions,question,rk4,987,843,85.41033434650456,283,279,281
+dev,matched/omit/Compare concentrations of solutions,question,discrete,987,811,82.16818642350557,274,264,273
+dev,matched/omit/Compare concentrations of solutions,question,mcout_multi,987,791,80.1418439716312,254,282,255
+dev,matched/skill/Compare magnitudes of magnetic forces,question,rk4,210,207,98.57142857142857,69,69,69
+dev,matched/skill/Compare magnitudes of magnetic forces,question,discrete,210,185,88.0952380952381,59,56,70
+dev,matched/skill/Compare magnitudes of magnetic forces,question,mcout_multi,210,155,73.80952380952381,44,64,47
+dev,matched/omit/Compare magnitudes of magnetic forces,question,rk4,951,763,80.23133543638275,257,250,256
+dev,matched/omit/Compare magnitudes of magnetic forces,question,discrete,951,749,78.75920084121977,255,248,246
+dev,matched/omit/Compare magnitudes of magnetic forces,question,mcout_multi,951,743,78.12828601472134,250,249,244
+dev,matched/skill/Compare properties of objects,question,rk4,18,14,77.77777777777777,5,5,4
+dev,matched/skill/Compare properties of objects,question,discrete,18,15,83.33333333333333,6,6,3
+dev,matched/skill/Compare properties of objects,question,mcout_multi,18,14,77.77777777777777,4,6,4
+dev,matched/omit/Compare properties of objects,question,rk4,1143,956,83.63954505686789,321,314,321
+dev,matched/omit/Compare properties of objects,question,discrete,1143,919,80.40244969378827,308,298,313
+dev,matched/omit/Compare properties of objects,question,mcout_multi,1143,884,77.34033245844269,290,307,287
+dev,matched/skill/Compare strengths of magnetic forces,question,rk4,132,130,98.48484848484848,44,42,44
+dev,matched/skill/Compare strengths of magnetic forces,question,discrete,132,132,100.0,44,44,44
+dev,matched/skill/Compare strengths of magnetic forces,question,mcout_multi,132,119,90.15151515151516,39,43,37
+dev,matched/omit/Compare strengths of magnetic forces,question,rk4,1029,840,81.63265306122449,282,277,281
+dev,matched/omit/Compare strengths of magnetic forces,question,discrete,1029,802,77.93974732750243,270,260,272
+dev,matched/omit/Compare strengths of magnetic forces,question,mcout_multi,1029,779,75.70456754130224,255,270,254
+dev,matched/skill/Compare thermal energy transfers,question,rk4,27,27,100.0,9,9,9
+dev,matched/skill/Compare thermal energy transfers,question,discrete,27,27,100.0,9,9,9
+dev,matched/skill/Compare thermal energy transfers,question,mcout_multi,27,27,100.0,9,9,9
+dev,matched/omit/Compare thermal energy transfers,question,rk4,1134,943,83.15696649029982,317,310,316
+dev,matched/omit/Compare thermal energy transfers,question,discrete,1134,907,79.98236331569665,305,295,307
+dev,matched/omit/Compare thermal energy transfers,question,mcout_multi,1134,871,76.80776014109347,285,304,282
+dev,matched/skill/Diffusion across membranes,question,rk4,27,23,85.18518518518519,6,9,8
+dev,matched/skill/Diffusion across membranes,question,discrete,27,24,88.88888888888889,8,9,7
+dev,matched/skill/Diffusion across membranes,question,mcout_multi,27,21,77.77777777777777,5,9,7
+dev,matched/omit/Diffusion across membranes,question,rk4,1134,947,83.50970017636685,320,310,317
+dev,matched/omit/Diffusion across membranes,question,discrete,1134,910,80.24691358024691,306,295,309
+dev,matched/omit/Diffusion across membranes,question,mcout_multi,1134,877,77.336860670194,289,304,284
+dev,matched/skill/Identify and select countries of Oceania,question,rk4,3,2,66.66666666666667,1,1,0
+dev,matched/skill/Identify and select countries of Oceania,question,discrete,3,1,33.333333333333336,1,0,0
+dev,matched/skill/Identify and select countries of Oceania,question,mcout_multi,3,3,100.0,1,1,1
+dev,matched/omit/Identify and select countries of Oceania,question,rk4,1158,968,83.59240069084629,325,318,325
+dev,matched/omit/Identify and select countries of Oceania,question,discrete,1158,933,80.56994818652849,313,304,316
+dev,matched/omit/Identify and select countries of Oceania,question,mcout_multi,1158,895,77.28842832469776,293,312,290
+dev,matched/skill/Identify and select countries of the Caribbean,question,rk4,3,3,100.0,1,1,1
+dev,matched/skill/Identify and select countries of the Caribbean,question,discrete,3,3,100.0,1,1,1
+dev,matched/skill/Identify and select countries of the Caribbean,question,mcout_multi,3,3,100.0,1,1,1
+dev,matched/omit/Identify and select countries of the Caribbean,question,rk4,1158,967,83.50604490500864,325,318,324
+dev,matched/omit/Identify and select countries of the Caribbean,question,discrete,1158,931,80.3972366148532,313,303,315
+dev,matched/omit/Identify and select countries of the Caribbean,question,mcout_multi,1158,895,77.28842832469776,293,312,290
+dev,"matched/skill/Identify appeals to ethos, pathos, and logos in advertisements",question,rk4,42,22,52.38095238095238,7,8,7
+dev,"matched/skill/Identify appeals to ethos, pathos, and logos in advertisements",question,discrete,42,25,59.523809523809526,9,7,9
+dev,"matched/skill/Identify appeals to ethos, pathos, and logos in advertisements",question,mcout_multi,42,21,50.0,7,7,7
+dev,"matched/omit/Identify appeals to ethos, pathos, and logos in advertisements",question,rk4,1119,948,84.71849865951742,319,311,318
+dev,"matched/omit/Identify appeals to ethos, pathos, and logos in advertisements",question,discrete,1119,909,81.23324396782841,305,297,307
+dev,"matched/omit/Identify appeals to ethos, pathos, and logos in advertisements",question,mcout_multi,1119,877,78.37354781054513,287,306,284
+dev,matched/skill/Identify how particle motion affects temperature and pressure,question,rk4,204,182,89.2156862745098,60,60,62
+dev,matched/skill/Identify how particle motion affects temperature and pressure,question,discrete,204,174,85.29411764705883,58,61,55
+dev,matched/skill/Identify how particle motion affects temperature and pressure,question,mcout_multi,204,188,92.15686274509804,64,62,62
+dev,matched/omit/Identify how particle motion affects temperature and pressure,question,rk4,957,788,82.34064785788924,266,259,263
+dev,matched/omit/Identify how particle motion affects temperature and pressure,question,discrete,957,760,79.4148380355277,256,243,261
+dev,matched/omit/Identify how particle motion affects temperature and pressure,question,mcout_multi,957,710,74.1901776384535,230,251,229
+dev,matched/skill/Identify magnets that attract or repel,question,rk4,210,131,62.38095238095238,46,42,43
+dev,matched/skill/Identify magnets that attract or repel,question,discrete,210,123,58.57142857142857,45,36,42
+dev,matched/skill/Identify magnets that attract or repel,question,mcout_multi,210,136,64.76190476190476,45,46,45
+dev,matched/omit/Identify magnets that attract or repel,question,rk4,951,839,88.22292323869611,280,277,282
+dev,matched/omit/Identify magnets that attract or repel,question,discrete,951,811,85.27865404837014,269,268,274
+dev,matched/omit/Identify magnets that attract or repel,question,mcout_multi,951,762,80.12618296529969,249,267,246
+dev,matched/skill/Identify oceans and continents,question,rk4,12,12,100.0,4,4,4
+dev,matched/skill/Identify oceans and continents,question,discrete,12,12,100.0,4,4,4
+dev,matched/skill/Identify oceans and continents,question,mcout_multi,12,11,91.66666666666667,3,4,4
+dev,matched/omit/Identify oceans and continents,question,rk4,1149,958,83.37684943429069,322,315,321
+dev,matched/omit/Identify oceans and continents,question,discrete,1149,922,80.24369016536119,310,300,312
+dev,matched/omit/Identify oceans and continents,question,mcout_multi,1149,887,77.1975630983464,291,309,287
+dev,matched/skill/Identify properties of an object,question,rk4,24,15,62.5,6,4,5
+dev,matched/skill/Identify properties of an object,question,discrete,24,15,62.5,5,6,4
+dev,matched/skill/Identify properties of an object,question,mcout_multi,24,18,75.0,7,5,6
+dev,matched/omit/Identify properties of an object,question,rk4,1137,955,83.99296394019349,320,315,320
+dev,matched/omit/Identify properties of an object,question,discrete,1137,919,80.82673702726473,309,298,312
+dev,matched/omit/Identify properties of an object,question,mcout_multi,1137,880,77.39665787159191,287,308,285
+dev,matched/skill/Oceans and continents,question,rk4,39,39,100.0,13,13,13
+dev,matched/skill/Oceans and continents,question,discrete,39,39,100.0,13,13,13
+dev,matched/skill/Oceans and continents,question,mcout_multi,39,39,100.0,13,13,13
+dev,matched/omit/Oceans and continents,question,rk4,1122,931,82.97682709447416,313,306,312
+dev,matched/omit/Oceans and continents,question,discrete,1122,895,79.76827094474153,301,291,303
+dev,matched/omit/Oceans and continents,question,mcout_multi,1122,859,76.55971479500892,281,300,278
+dev,matched/skill/Use climate data to make predictions,question,rk4,18,18,100.0,6,6,6
+dev,matched/skill/Use climate data to make predictions,question,discrete,18,18,100.0,6,6,6
+dev,matched/skill/Use climate data to make predictions,question,mcout_multi,18,18,100.0,6,6,6
+dev,matched/omit/Use climate data to make predictions,question,rk4,1143,952,83.28958880139983,320,313,319
+dev,matched/omit/Use climate data to make predictions,question,discrete,1143,916,80.13998250218722,308,298,310
+dev,matched/omit/Use climate data to make predictions,question,mcout_multi,1143,880,76.99037620297463,288,307,285
+dev,matched/skill/Use lines of latitude and longitude,question,rk4,9,9,100.0,3,3,3
+dev,matched/skill/Use lines of latitude and longitude,question,discrete,9,9,100.0,3,3,3
+dev,matched/skill/Use lines of latitude and longitude,question,mcout_multi,9,9,100.0,3,3,3
+dev,matched/omit/Use lines of latitude and longitude,question,rk4,1152,961,83.42013888888889,323,316,322
+dev,matched/omit/Use lines of latitude and longitude,question,discrete,1152,925,80.29513888888889,311,301,313
+dev,matched/omit/Use lines of latitude and longitude,question,mcout_multi,1152,889,77.17013888888889,291,310,288
+dev,matched/options/2,question,rk4,306,212,69.28104575163398,72,70,70
+dev,matched/options/2,question,discrete,306,205,66.99346405228758,73,66,66
+dev,matched/options/2,question,mcout_multi,306,218,71.24183006535948,71,75,72
+dev,matched/options/3,question,rk4,795,699,87.9245283018868,234,229,236
+dev,matched/options/3,question,discrete,795,671,84.40251572327044,221,219,231
+dev,matched/options/3,question,mcout_multi,795,621,78.11320754716981,204,218,199
+dev,matched/options/4,question,rk4,60,59,98.33333333333333,20,20,19
+dev,matched/options/4,question,discrete,60,58,96.66666666666667,20,19,19
+dev,matched/options/4,question,mcout_multi,60,59,98.33333333333333,19,20,20
+dev,matched/known_stem/1,question,rk4,1161,970,83.54866494401378,326,319,325
+dev,matched/known_stem/1,question,discrete,1161,934,80.44788975021532,314,304,316
+dev,matched/known_stem/1,question,mcout_multi,1161,898,77.34711455641688,294,313,291
+dev,matched/known_skill/1,question,rk4,1161,970,83.54866494401378,326,319,325
+dev,matched/known_skill/1,question,discrete,1161,934,80.44788975021532,314,304,316
+dev,matched/known_skill/1,question,mcout_multi,1161,898,77.34711455641688,294,313,291
+dev,unmatched,question,rk4,3996,3677,92.01701701701701,1223,1219,1235
+dev,unmatched,question,discrete,3996,3691,92.36736736736736,1233,1231,1227
+dev,unmatched,question,mcout_multi,3996,3692,92.3923923923924,1239,1230,1223
+dev,unmatched/shared,question,rk4,750,669,89.2,223,220,226
+dev,unmatched/shared,question,discrete,750,665,88.66666666666667,222,225,218
+dev,unmatched/shared,question,mcout_multi,750,674,89.86666666666666,229,223,222
+dev,unmatched/exclusive,question,rk4,3246,3008,92.667898952557,1000,999,1009
+dev,unmatched/exclusive,question,discrete,3246,3026,93.22242760320394,1011,1006,1009
+dev,unmatched/exclusive,question,mcout_multi,3246,3018,92.97597042513863,1010,1007,1001
+dev,unmatched/subject/language science,question,rk4,90,61,67.77777777777777,20,20,21
+dev,unmatched/subject/language science,question,discrete,90,64,71.11111111111111,21,20,23
+dev,unmatched/subject/language science,question,mcout_multi,90,64,71.11111111111111,22,22,20
+dev,unmatched/subject/natural science,question,rk4,1785,1561,87.45098039215686,519,515,527
+dev,unmatched/subject/natural science,question,discrete,1785,1581,88.57142857142857,527,528,526
+dev,unmatched/subject/natural science,question,mcout_multi,1785,1566,87.73109243697479,530,521,515
+dev,unmatched/subject/social science,question,rk4,2121,2055,96.88826025459689,684,684,687
+dev,unmatched/subject/social science,question,discrete,2121,2046,96.46393210749646,685,683,678
+dev,unmatched/subject/social science,question,mcout_multi,2121,2062,97.21829325789722,687,687,688
+dev,unmatched/topic/biology,question,rk4,810,716,88.39506172839506,239,237,240
+dev,unmatched/topic/biology,question,discrete,810,728,89.87654320987654,245,241,242
+dev,unmatched/topic/biology,question,mcout_multi,810,723,89.25925925925925,244,243,236
+dev,unmatched/topic/chemistry,question,rk4,117,110,94.01709401709402,36,37,37
+dev,unmatched/topic/chemistry,question,discrete,117,112,95.72649572649573,37,37,38
+dev,unmatched/topic/chemistry,question,mcout_multi,117,110,94.01709401709402,37,37,36
+dev,unmatched/topic/civics,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/topic/civics,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/topic/civics,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/topic/earth-science,question,rk4,339,297,87.61061946902655,100,96,101
+dev,unmatched/topic/earth-science,question,discrete,339,300,88.49557522123894,98,104,98
+dev,unmatched/topic/earth-science,question,mcout_multi,339,301,88.7905604719764,100,99,102
+dev,unmatched/topic/economics,question,rk4,192,192,100.0,64,64,64
+dev,unmatched/topic/economics,question,discrete,192,192,100.0,64,64,64
+dev,unmatched/topic/economics,question,mcout_multi,192,192,100.0,64,64,64
+dev,unmatched/topic/geography,question,rk4,1662,1611,96.93140794223827,536,535,540
+dev,unmatched/topic/geography,question,discrete,1662,1602,96.38989169675091,536,536,530
+dev,unmatched/topic/geography,question,mcout_multi,1662,1617,97.29241877256318,539,539,539
+dev,unmatched/topic/literacy-in-science,question,rk4,12,12,100.0,4,4,4
+dev,unmatched/topic/literacy-in-science,question,discrete,12,12,100.0,4,4,4
+dev,unmatched/topic/literacy-in-science,question,mcout_multi,12,12,100.0,4,4,4
+dev,unmatched/topic/physics,question,rk4,480,400,83.33333333333333,131,132,137
+dev,unmatched/topic/physics,question,discrete,480,402,83.75,134,133,135
+dev,unmatched/topic/physics,question,mcout_multi,480,393,81.875,136,129,128
+dev,unmatched/topic/reading-comprehension,question,rk4,24,21,87.5,6,7,8
+dev,unmatched/topic/reading-comprehension,question,discrete,24,22,91.66666666666667,8,7,7
+dev,unmatched/topic/reading-comprehension,question,mcout_multi,24,18,75.0,7,6,5
+dev,unmatched/topic/science-and-engineering-practices,question,rk4,27,26,96.29629629629629,9,9,8
+dev,unmatched/topic/science-and-engineering-practices,question,discrete,27,27,100.0,9,9,9
+dev,unmatched/topic/science-and-engineering-practices,question,mcout_multi,27,27,100.0,9,9,9
+dev,unmatched/topic/us-history,question,rk4,228,222,97.36842105263158,74,74,74
+dev,unmatched/topic/us-history,question,discrete,228,223,97.80701754385964,75,74,74
+dev,unmatched/topic/us-history,question,mcout_multi,228,224,98.24561403508773,75,74,75
+dev,unmatched/topic/vocabulary,question,rk4,15,4,26.666666666666668,2,0,2
+dev,unmatched/topic/vocabulary,question,discrete,15,6,40.0,2,2,2
+dev,unmatched/topic/vocabulary,question,mcout_multi,15,8,53.333333333333336,2,3,3
+dev,unmatched/topic/word-study,question,rk4,15,7,46.666666666666664,1,4,2
+dev,unmatched/topic/word-study,question,discrete,15,7,46.666666666666664,2,2,3
+dev,unmatched/topic/word-study,question,mcout_multi,15,8,53.333333333333336,4,3,1
+dev,unmatched/topic/world-history,question,rk4,36,27,75.0,9,10,8
+dev,unmatched/topic/world-history,question,discrete,36,26,72.22222222222223,9,8,9
+dev,unmatched/topic/world-history,question,mcout_multi,36,26,72.22222222222223,8,9,9
+dev,unmatched/topic/writing-strategies,question,rk4,36,29,80.55555555555556,11,9,9
+dev,unmatched/topic/writing-strategies,question,discrete,36,29,80.55555555555556,9,9,11
+dev,unmatched/topic/writing-strategies,question,mcout_multi,36,30,83.33333333333333,9,10,11
+dev,unmatched/skill/Analyze data to compare properties of planets,question,rk4,12,10,83.33333333333333,4,3,3
+dev,unmatched/skill/Analyze data to compare properties of planets,question,discrete,12,9,75.0,3,3,3
+dev,unmatched/skill/Analyze data to compare properties of planets,question,mcout_multi,12,11,91.66666666666667,4,3,4
+dev,unmatched/omit/Analyze data to compare properties of planets,question,rk4,3984,3667,92.04317269076306,1219,1216,1232
+dev,unmatched/omit/Analyze data to compare properties of planets,question,discrete,3984,3682,92.41967871485944,1230,1228,1224
+dev,unmatched/omit/Analyze data to compare properties of planets,question,mcout_multi,3984,3681,92.394578313253,1235,1227,1219
+dev,unmatched/skill/Ancient Egyptian religion,question,rk4,3,0,0.0,0,0,0
+dev,unmatched/skill/Ancient Egyptian religion,question,discrete,3,0,0.0,0,0,0
+dev,unmatched/skill/Ancient Egyptian religion,question,mcout_multi,3,0,0.0,0,0,0
+dev,unmatched/omit/Ancient Egyptian religion,question,rk4,3993,3677,92.08615076383671,1223,1219,1235
+dev,unmatched/omit/Ancient Egyptian religion,question,discrete,3993,3691,92.43676433759079,1233,1231,1227
+dev,unmatched/omit/Ancient Egyptian religion,question,mcout_multi,3993,3692,92.4618081642875,1239,1230,1223
+dev,"unmatched/skill/Animal adaptations: beaks, mouths, and necks",question,rk4,75,69,92.0,23,23,23
+dev,"unmatched/skill/Animal adaptations: beaks, mouths, and necks",question,discrete,75,68,90.66666666666667,23,22,23
+dev,"unmatched/skill/Animal adaptations: beaks, mouths, and necks",question,mcout_multi,75,68,90.66666666666667,23,22,23
+dev,"unmatched/omit/Animal adaptations: beaks, mouths, and necks",question,rk4,3921,3608,92.01734251466462,1200,1196,1212
+dev,"unmatched/omit/Animal adaptations: beaks, mouths, and necks",question,discrete,3921,3623,92.39989798520786,1210,1209,1204
+dev,"unmatched/omit/Animal adaptations: beaks, mouths, and necks",question,mcout_multi,3921,3624,92.42540168324408,1216,1208,1200
+dev,unmatched/skill/Animal adaptations: feet and limbs,question,rk4,60,58,96.66666666666667,20,19,19
+dev,unmatched/skill/Animal adaptations: feet and limbs,question,discrete,60,55,91.66666666666667,18,19,18
+dev,unmatched/skill/Animal adaptations: feet and limbs,question,mcout_multi,60,53,88.33333333333333,18,18,17
+dev,unmatched/omit/Animal adaptations: feet and limbs,question,rk4,3936,3619,91.94613821138212,1203,1200,1216
+dev,unmatched/omit/Animal adaptations: feet and limbs,question,discrete,3936,3636,92.3780487804878,1215,1212,1209
+dev,unmatched/omit/Animal adaptations: feet and limbs,question,mcout_multi,3936,3639,92.45426829268293,1221,1212,1206
+dev,unmatched/skill/Animal adaptations: skins and body coverings,question,rk4,57,52,91.2280701754386,18,17,17
+dev,unmatched/skill/Animal adaptations: skins and body coverings,question,discrete,57,53,92.98245614035088,18,18,17
+dev,unmatched/skill/Animal adaptations: skins and body coverings,question,mcout_multi,57,55,96.49122807017544,18,19,18
+dev,unmatched/omit/Animal adaptations: skins and body coverings,question,rk4,3939,3625,92.02843361259202,1205,1202,1218
+dev,unmatched/omit/Animal adaptations: skins and body coverings,question,discrete,3939,3638,92.35846661589235,1215,1213,1210
+dev,unmatched/omit/Animal adaptations: skins and body coverings,question,mcout_multi,3939,3637,92.33307946179234,1221,1211,1205
+dev,unmatched/skill/Antebellum Period: slavery and politics part I,question,rk4,3,1,33.333333333333336,1,0,0
+dev,unmatched/skill/Antebellum Period: slavery and politics part I,question,discrete,3,1,33.333333333333336,0,0,1
+dev,unmatched/skill/Antebellum Period: slavery and politics part I,question,mcout_multi,3,0,0.0,0,0,0
+dev,unmatched/omit/Antebellum Period: slavery and politics part I,question,rk4,3993,3676,92.06110693714,1222,1219,1235
+dev,unmatched/omit/Antebellum Period: slavery and politics part I,question,discrete,3993,3690,92.41172051089407,1233,1231,1226
+dev,unmatched/omit/Antebellum Period: slavery and politics part I,question,mcout_multi,3993,3692,92.4618081642875,1239,1230,1223
+dev,unmatched/skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/skill/Choose the sensory details that match the picture,question,rk4,9,9,100.0,3,3,3
+dev,unmatched/skill/Choose the sensory details that match the picture,question,discrete,9,9,100.0,3,3,3
+dev,unmatched/skill/Choose the sensory details that match the picture,question,mcout_multi,9,9,100.0,3,3,3
+dev,unmatched/omit/Choose the sensory details that match the picture,question,rk4,3987,3668,91.99899673940305,1220,1216,1232
+dev,unmatched/omit/Choose the sensory details that match the picture,question,discrete,3987,3682,92.35013794833208,1230,1228,1224
+dev,unmatched/omit/Choose the sensory details that match the picture,question,mcout_multi,3987,3683,92.37521946325558,1236,1227,1220
+dev,unmatched/skill/Cities of the Midwest,question,rk4,9,1,11.11111111111111,1,0,0
+dev,unmatched/skill/Cities of the Midwest,question,discrete,9,0,0.0,0,0,0
+dev,unmatched/skill/Cities of the Midwest,question,mcout_multi,9,1,11.11111111111111,0,0,1
+dev,unmatched/omit/Cities of the Midwest,question,rk4,3987,3676,92.19964885879106,1222,1219,1235
+dev,unmatched/omit/Cities of the Midwest,question,discrete,3987,3691,92.57587158264359,1233,1231,1227
+dev,unmatched/omit/Cities of the Midwest,question,mcout_multi,3987,3691,92.57587158264359,1239,1230,1222
+dev,unmatched/skill/Cities of the Northeast,question,rk4,3,0,0.0,0,0,0
+dev,unmatched/skill/Cities of the Northeast,question,discrete,3,0,0.0,0,0,0
+dev,unmatched/skill/Cities of the Northeast,question,mcout_multi,3,0,0.0,0,0,0
+dev,unmatched/omit/Cities of the Northeast,question,rk4,3993,3677,92.08615076383671,1223,1219,1235
+dev,unmatched/omit/Cities of the Northeast,question,discrete,3993,3691,92.43676433759079,1233,1231,1227
+dev,unmatched/omit/Cities of the Northeast,question,mcout_multi,3993,3692,92.4618081642875,1239,1230,1223
+dev,unmatched/skill/Cities of the Southeast,question,rk4,3,0,0.0,0,0,0
+dev,unmatched/skill/Cities of the Southeast,question,discrete,3,0,0.0,0,0,0
+dev,unmatched/skill/Cities of the Southeast,question,mcout_multi,3,0,0.0,0,0,0
+dev,unmatched/omit/Cities of the Southeast,question,rk4,3993,3677,92.08615076383671,1223,1219,1235
+dev,unmatched/omit/Cities of the Southeast,question,discrete,3993,3691,92.43676433759079,1233,1231,1227
+dev,unmatched/omit/Cities of the Southeast,question,mcout_multi,3993,3692,92.4618081642875,1239,1230,1223
+dev,unmatched/skill/Cities of the West,question,rk4,3,0,0.0,0,0,0
+dev,unmatched/skill/Cities of the West,question,discrete,3,0,0.0,0,0,0
+dev,unmatched/skill/Cities of the West,question,mcout_multi,3,1,33.333333333333336,0,1,0
+dev,unmatched/omit/Cities of the West,question,rk4,3993,3677,92.08615076383671,1223,1219,1235
+dev,unmatched/omit/Cities of the West,question,discrete,3993,3691,92.43676433759079,1233,1231,1227
+dev,unmatched/omit/Cities of the West,question,mcout_multi,3993,3691,92.43676433759079,1239,1229,1223
+dev,unmatched/skill/Classify elementary substances and compounds using models,question,rk4,48,45,93.75,14,15,16
+dev,unmatched/skill/Classify elementary substances and compounds using models,question,discrete,48,46,95.83333333333333,15,15,16
+dev,unmatched/skill/Classify elementary substances and compounds using models,question,mcout_multi,48,45,93.75,15,15,15
+dev,unmatched/omit/Classify elementary substances and compounds using models,question,rk4,3948,3632,91.99594731509625,1209,1204,1219
+dev,unmatched/omit/Classify elementary substances and compounds using models,question,discrete,3948,3645,92.32522796352583,1218,1216,1211
+dev,unmatched/omit/Classify elementary substances and compounds using models,question,mcout_multi,3948,3647,92.37588652482269,1224,1215,1208
+dev,unmatched/skill/Classify fruits and vegetables as plant parts,question,rk4,15,15,100.0,5,5,5
+dev,unmatched/skill/Classify fruits and vegetables as plant parts,question,discrete,15,15,100.0,5,5,5
+dev,unmatched/skill/Classify fruits and vegetables as plant parts,question,mcout_multi,15,15,100.0,5,5,5
+dev,unmatched/omit/Classify fruits and vegetables as plant parts,question,rk4,3981,3662,91.98693795528762,1218,1214,1230
+dev,unmatched/omit/Classify fruits and vegetables as plant parts,question,discrete,3981,3676,92.3386083898518,1228,1226,1222
+dev,unmatched/omit/Classify fruits and vegetables as plant parts,question,mcout_multi,3981,3677,92.36372770660638,1234,1225,1218
+dev,unmatched/skill/Classify matter as solid or liquid,question,rk4,30,30,100.0,10,10,10
+dev,unmatched/skill/Classify matter as solid or liquid,question,discrete,30,30,100.0,10,10,10
+dev,unmatched/skill/Classify matter as solid or liquid,question,mcout_multi,30,30,100.0,10,10,10
+dev,unmatched/omit/Classify matter as solid or liquid,question,rk4,3966,3647,91.95663136661624,1213,1209,1225
+dev,unmatched/omit/Classify matter as solid or liquid,question,discrete,3966,3661,92.30963187090268,1223,1221,1217
+dev,unmatched/omit/Classify matter as solid or liquid,question,mcout_multi,3966,3662,92.33484619263741,1229,1220,1213
+dev,"unmatched/skill/Classify matter as solid, liquid, or gas",question,rk4,36,36,100.0,12,12,12
+dev,"unmatched/skill/Classify matter as solid, liquid, or gas",question,discrete,36,36,100.0,12,12,12
+dev,"unmatched/skill/Classify matter as solid, liquid, or gas",question,mcout_multi,36,36,100.0,12,12,12
+dev,"unmatched/omit/Classify matter as solid, liquid, or gas",question,rk4,3960,3641,91.94444444444444,1211,1207,1223
+dev,"unmatched/omit/Classify matter as solid, liquid, or gas",question,discrete,3960,3655,92.29797979797979,1221,1219,1215
+dev,"unmatched/omit/Classify matter as solid, liquid, or gas",question,mcout_multi,3960,3656,92.32323232323232,1227,1218,1211
+dev,"unmatched/skill/Classify rocks as igneous, sedimentary, or metamorphic",question,rk4,27,27,100.0,9,9,9
+dev,"unmatched/skill/Classify rocks as igneous, sedimentary, or metamorphic",question,discrete,27,27,100.0,9,9,9
+dev,"unmatched/skill/Classify rocks as igneous, sedimentary, or metamorphic",question,mcout_multi,27,27,100.0,9,9,9
+dev,"unmatched/omit/Classify rocks as igneous, sedimentary, or metamorphic",question,rk4,3969,3650,91.96271101033005,1214,1210,1226
+dev,"unmatched/omit/Classify rocks as igneous, sedimentary, or metamorphic",question,discrete,3969,3664,92.31544469639708,1224,1222,1218
+dev,"unmatched/omit/Classify rocks as igneous, sedimentary, or metamorphic",question,mcout_multi,3969,3665,92.34063995968758,1230,1221,1214
+dev,unmatched/skill/Classify symbiotic relationships,question,rk4,12,12,100.0,4,4,4
+dev,unmatched/skill/Classify symbiotic relationships,question,discrete,12,12,100.0,4,4,4
+dev,unmatched/skill/Classify symbiotic relationships,question,mcout_multi,12,12,100.0,4,4,4
+dev,unmatched/omit/Classify symbiotic relationships,question,rk4,3984,3665,91.9929718875502,1219,1215,1231
+dev,unmatched/omit/Classify symbiotic relationships,question,discrete,3984,3679,92.34437751004016,1229,1227,1223
+dev,unmatched/omit/Classify symbiotic relationships,question,mcout_multi,3984,3680,92.36947791164658,1235,1226,1219
+dev,unmatched/skill/Compare ages of fossils in a rock sequence,question,rk4,18,7,38.888888888888886,2,2,3
+dev,unmatched/skill/Compare ages of fossils in a rock sequence,question,discrete,18,6,33.333333333333336,2,2,2
+dev,unmatched/skill/Compare ages of fossils in a rock sequence,question,mcout_multi,18,6,33.333333333333336,2,2,2
+dev,unmatched/omit/Compare ages of fossils in a rock sequence,question,rk4,3978,3670,92.25741578682755,1221,1217,1232
+dev,unmatched/omit/Compare ages of fossils in a rock sequence,question,discrete,3978,3685,92.63448969331323,1231,1229,1225
+dev,unmatched/omit/Compare ages of fossils in a rock sequence,question,mcout_multi,3978,3686,92.6596279537456,1237,1228,1221
+dev,unmatched/skill/Compare fossils to modern organisms,question,rk4,12,9,75.0,3,3,3
+dev,unmatched/skill/Compare fossils to modern organisms,question,discrete,12,9,75.0,3,3,3
+dev,unmatched/skill/Compare fossils to modern organisms,question,mcout_multi,12,9,75.0,3,3,3
+dev,unmatched/omit/Compare fossils to modern organisms,question,rk4,3984,3668,92.06827309236948,1220,1216,1232
+dev,unmatched/omit/Compare fossils to modern organisms,question,discrete,3984,3682,92.41967871485944,1230,1228,1224
+dev,unmatched/omit/Compare fossils to modern organisms,question,mcout_multi,3984,3683,92.44477911646587,1236,1227,1220
+dev,unmatched/skill/Compare properties of objects,question,rk4,201,138,68.65671641791045,46,44,48
+dev,unmatched/skill/Compare properties of objects,question,discrete,201,145,72.13930348258707,47,48,50
+dev,unmatched/skill/Compare properties of objects,question,mcout_multi,201,140,69.65174129353234,52,46,42
+dev,unmatched/omit/Compare properties of objects,question,rk4,3795,3539,93.25428194993412,1177,1175,1187
+dev,unmatched/omit/Compare properties of objects,question,discrete,3795,3546,93.43873517786561,1186,1183,1177
+dev,unmatched/omit/Compare properties of objects,question,mcout_multi,3795,3552,93.59683794466403,1187,1184,1181
+dev,unmatched/skill/Compare thermal energy transfers,question,rk4,27,27,100.0,9,9,9
+dev,unmatched/skill/Compare thermal energy transfers,question,discrete,27,27,100.0,9,9,9
+dev,unmatched/skill/Compare thermal energy transfers,question,mcout_multi,27,27,100.0,9,9,9
+dev,unmatched/omit/Compare thermal energy transfers,question,rk4,3969,3650,91.96271101033005,1214,1210,1226
+dev,unmatched/omit/Compare thermal energy transfers,question,discrete,3969,3664,92.31544469639708,1224,1222,1218
+dev,unmatched/omit/Compare thermal energy transfers,question,mcout_multi,3969,3665,92.34063995968758,1230,1221,1214
+dev,unmatched/skill/Describe and construct conifer life cycles,question,rk4,6,5,83.33333333333333,2,1,2
+dev,unmatched/skill/Describe and construct conifer life cycles,question,discrete,6,6,100.0,2,2,2
+dev,unmatched/skill/Describe and construct conifer life cycles,question,mcout_multi,6,6,100.0,2,2,2
+dev,unmatched/omit/Describe and construct conifer life cycles,question,rk4,3990,3672,92.03007518796993,1221,1218,1233
+dev,unmatched/omit/Describe and construct conifer life cycles,question,discrete,3990,3685,92.35588972431077,1231,1229,1225
+dev,unmatched/omit/Describe and construct conifer life cycles,question,mcout_multi,3990,3686,92.38095238095238,1237,1228,1221
+dev,unmatched/skill/Describe and construct flowering plant life cycles,question,rk4,6,6,100.0,2,2,2
+dev,unmatched/skill/Describe and construct flowering plant life cycles,question,discrete,6,6,100.0,2,2,2
+dev,unmatched/skill/Describe and construct flowering plant life cycles,question,mcout_multi,6,6,100.0,2,2,2
+dev,unmatched/omit/Describe and construct flowering plant life cycles,question,rk4,3990,3671,92.00501253132832,1221,1217,1233
+dev,unmatched/omit/Describe and construct flowering plant life cycles,question,discrete,3990,3685,92.35588972431077,1231,1229,1225
+dev,unmatched/omit/Describe and construct flowering plant life cycles,question,mcout_multi,3990,3686,92.38095238095238,1237,1228,1221
+dev,unmatched/skill/Describe ecosystems,question,rk4,81,68,83.95061728395062,22,22,24
+dev,unmatched/skill/Describe ecosystems,question,discrete,81,70,86.41975308641975,24,23,23
+dev,unmatched/skill/Describe ecosystems,question,mcout_multi,81,69,85.18518518518519,23,23,23
+dev,unmatched/omit/Describe ecosystems,question,rk4,3915,3609,92.183908045977,1201,1197,1211
+dev,unmatched/omit/Describe ecosystems,question,discrete,3915,3621,92.4904214559387,1209,1208,1204
+dev,unmatched/omit/Describe ecosystems,question,mcout_multi,3915,3623,92.54150702426564,1216,1207,1200
+dev,"unmatched/skill/Describe populations, communities, and ecosystems",question,rk4,24,21,87.5,7,7,7
+dev,"unmatched/skill/Describe populations, communities, and ecosystems",question,discrete,24,21,87.5,7,7,7
+dev,"unmatched/skill/Describe populations, communities, and ecosystems",question,mcout_multi,24,19,79.16666666666667,7,6,6
+dev,"unmatched/omit/Describe populations, communities, and ecosystems",question,rk4,3972,3656,92.04431017119839,1216,1212,1228
+dev,"unmatched/omit/Describe populations, communities, and ecosystems",question,discrete,3972,3670,92.39677744209466,1226,1224,1220
+dev,"unmatched/omit/Describe populations, communities, and ecosystems",question,mcout_multi,3972,3673,92.472306143001,1232,1224,1217
+dev,unmatched/skill/Describe tectonic plate boundaries around the world,question,rk4,12,12,100.0,4,4,4
+dev,unmatched/skill/Describe tectonic plate boundaries around the world,question,discrete,12,12,100.0,4,4,4
+dev,unmatched/skill/Describe tectonic plate boundaries around the world,question,mcout_multi,12,12,100.0,4,4,4
+dev,unmatched/omit/Describe tectonic plate boundaries around the world,question,rk4,3984,3665,91.9929718875502,1219,1215,1231
+dev,unmatched/omit/Describe tectonic plate boundaries around the world,question,discrete,3984,3679,92.34437751004016,1229,1227,1223
+dev,unmatched/omit/Describe tectonic plate boundaries around the world,question,mcout_multi,3984,3680,92.36947791164658,1235,1226,1219
+dev,unmatched/skill/Describe the effects of gene mutations on organisms,question,rk4,9,9,100.0,3,3,3
+dev,unmatched/skill/Describe the effects of gene mutations on organisms,question,discrete,9,9,100.0,3,3,3
+dev,unmatched/skill/Describe the effects of gene mutations on organisms,question,mcout_multi,9,9,100.0,3,3,3
+dev,unmatched/omit/Describe the effects of gene mutations on organisms,question,rk4,3987,3668,91.99899673940305,1220,1216,1232
+dev,unmatched/omit/Describe the effects of gene mutations on organisms,question,discrete,3987,3682,92.35013794833208,1230,1228,1224
+dev,unmatched/omit/Describe the effects of gene mutations on organisms,question,mcout_multi,3987,3683,92.37521946325558,1236,1227,1220
+dev,"unmatched/skill/Describe, classify, and compare kingdoms",question,rk4,51,46,90.19607843137256,15,16,15
+dev,"unmatched/skill/Describe, classify, and compare kingdoms",question,discrete,51,50,98.03921568627452,17,17,16
+dev,"unmatched/skill/Describe, classify, and compare kingdoms",question,mcout_multi,51,51,100.0,17,17,17
+dev,"unmatched/omit/Describe, classify, and compare kingdoms",question,rk4,3945,3631,92.0405576679341,1208,1203,1220
+dev,"unmatched/omit/Describe, classify, and compare kingdoms",question,discrete,3945,3641,92.29404309252217,1216,1214,1211
+dev,"unmatched/omit/Describe, classify, and compare kingdoms",question,mcout_multi,3945,3641,92.29404309252217,1222,1213,1206
+dev,unmatched/skill/Determine the meaning of domain-specific words with pictures,question,rk4,30,11,36.666666666666664,3,4,4
+dev,unmatched/skill/Determine the meaning of domain-specific words with pictures,question,discrete,30,13,43.333333333333336,4,4,5
+dev,unmatched/skill/Determine the meaning of domain-specific words with pictures,question,mcout_multi,30,16,53.333333333333336,6,6,4
+dev,unmatched/omit/Determine the meaning of domain-specific words with pictures,question,rk4,3966,3666,92.4357034795764,1220,1215,1231
+dev,unmatched/omit/Determine the meaning of domain-specific words with pictures,question,discrete,3966,3678,92.73827534039334,1229,1227,1222
+dev,unmatched/omit/Determine the meaning of domain-specific words with pictures,question,mcout_multi,3966,3676,92.68784669692386,1233,1224,1219
+dev,unmatched/skill/Early Roman society and politics,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/Early Roman society and politics,question,discrete,3,2,66.66666666666667,1,0,1
+dev,unmatched/skill/Early Roman society and politics,question,mcout_multi,3,2,66.66666666666667,0,1,1
+dev,unmatched/omit/Early Roman society and politics,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/Early Roman society and politics,question,discrete,3993,3689,92.38667668419734,1232,1231,1226
+dev,unmatched/omit/Early Roman society and politics,question,mcout_multi,3993,3690,92.41172051089407,1239,1229,1222
+dev,unmatched/skill/Evaluate claims about natural resource use: fossil fuels,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/Evaluate claims about natural resource use: fossil fuels,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/Evaluate claims about natural resource use: fossil fuels,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/Evaluate claims about natural resource use: fossil fuels,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/Evaluate claims about natural resource use: fossil fuels,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/Evaluate claims about natural resource use: fossil fuels,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/skill/Evaluate claims about natural resource use: groundwater,question,rk4,3,1,33.333333333333336,0,0,1
+dev,unmatched/skill/Evaluate claims about natural resource use: groundwater,question,discrete,3,1,33.333333333333336,0,1,0
+dev,unmatched/skill/Evaluate claims about natural resource use: groundwater,question,mcout_multi,3,1,33.333333333333336,0,1,0
+dev,unmatched/omit/Evaluate claims about natural resource use: groundwater,question,rk4,3993,3676,92.06110693714,1223,1219,1234
+dev,unmatched/omit/Evaluate claims about natural resource use: groundwater,question,discrete,3993,3690,92.41172051089407,1233,1230,1227
+dev,unmatched/omit/Evaluate claims about natural resource use: groundwater,question,mcout_multi,3993,3691,92.43676433759079,1239,1229,1223
+dev,unmatched/skill/Evaluate multiple design solutions to prevent flooding,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/Evaluate multiple design solutions to prevent flooding,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/Evaluate multiple design solutions to prevent flooding,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/Evaluate multiple design solutions to prevent flooding,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/Evaluate multiple design solutions to prevent flooding,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/Evaluate multiple design solutions to prevent flooding,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/skill/Find evidence of changes to Earth's surface,question,rk4,12,12,100.0,4,4,4
+dev,unmatched/skill/Find evidence of changes to Earth's surface,question,discrete,12,12,100.0,4,4,4
+dev,unmatched/skill/Find evidence of changes to Earth's surface,question,mcout_multi,12,12,100.0,4,4,4
+dev,unmatched/omit/Find evidence of changes to Earth's surface,question,rk4,3984,3665,91.9929718875502,1219,1215,1231
+dev,unmatched/omit/Find evidence of changes to Earth's surface,question,discrete,3984,3679,92.34437751004016,1229,1227,1223
+dev,unmatched/omit/Find evidence of changes to Earth's surface,question,mcout_multi,3984,3680,92.36947791164658,1235,1226,1219
+dev,unmatched/skill/Foundations of Aztec civilization,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/Foundations of Aztec civilization,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/Foundations of Aztec civilization,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/Foundations of Aztec civilization,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/Foundations of Aztec civilization,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/Foundations of Aztec civilization,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/skill/Foundations of Inca civilization,question,rk4,3,1,33.333333333333336,0,0,1
+dev,unmatched/skill/Foundations of Inca civilization,question,discrete,3,0,0.0,0,0,0
+dev,unmatched/skill/Foundations of Inca civilization,question,mcout_multi,3,0,0.0,0,0,0
+dev,unmatched/omit/Foundations of Inca civilization,question,rk4,3993,3676,92.06110693714,1223,1219,1234
+dev,unmatched/omit/Foundations of Inca civilization,question,discrete,3993,3691,92.43676433759079,1233,1231,1227
+dev,unmatched/omit/Foundations of Inca civilization,question,mcout_multi,3993,3692,92.4618081642875,1239,1230,1223
+dev,unmatched/skill/French and English expeditions: part I,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/French and English expeditions: part I,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/French and English expeditions: part I,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/French and English expeditions: part I,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/French and English expeditions: part I,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/French and English expeditions: part I,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/skill/How can animal behaviors affect reproductive success? Identify evidence to support a claim,question,rk4,6,6,100.0,2,2,2
+dev,unmatched/skill/How can animal behaviors affect reproductive success? Identify evidence to support a claim,question,discrete,6,6,100.0,2,2,2
+dev,unmatched/skill/How can animal behaviors affect reproductive success? Identify evidence to support a claim,question,mcout_multi,6,6,100.0,2,2,2
+dev,unmatched/omit/How can animal behaviors affect reproductive success? Identify evidence to support a claim,question,rk4,3990,3671,92.00501253132832,1221,1217,1233
+dev,unmatched/omit/How can animal behaviors affect reproductive success? Identify evidence to support a claim,question,discrete,3990,3685,92.35588972431077,1231,1229,1225
+dev,unmatched/omit/How can animal behaviors affect reproductive success? Identify evidence to support a claim,question,mcout_multi,3990,3686,92.38095238095238,1237,1228,1221
+dev,unmatched/skill/How do rock layers form?,question,rk4,3,1,33.333333333333336,0,1,0
+dev,unmatched/skill/How do rock layers form?,question,discrete,3,0,0.0,0,0,0
+dev,unmatched/skill/How do rock layers form?,question,mcout_multi,3,1,33.333333333333336,1,0,0
+dev,unmatched/omit/How do rock layers form?,question,rk4,3993,3676,92.06110693714,1223,1218,1235
+dev,unmatched/omit/How do rock layers form?,question,discrete,3993,3691,92.43676433759079,1233,1231,1227
+dev,unmatched/omit/How do rock layers form?,question,mcout_multi,3993,3691,92.43676433759079,1238,1230,1223
+dev,unmatched/skill/Identify and compare air masses,question,rk4,27,12,44.44444444444444,5,1,6
+dev,unmatched/skill/Identify and compare air masses,question,discrete,27,17,62.96296296296296,5,7,5
+dev,unmatched/skill/Identify and compare air masses,question,mcout_multi,27,15,55.55555555555556,5,4,6
+dev,unmatched/omit/Identify and compare air masses,question,rk4,3969,3665,92.34063995968758,1218,1218,1229
+dev,unmatched/omit/Identify and compare air masses,question,discrete,3969,3674,92.5673973293021,1228,1224,1222
+dev,unmatched/omit/Identify and compare air masses,question,mcout_multi,3969,3677,92.64298311917359,1234,1226,1217
+dev,unmatched/skill/Identify and select countries of Oceania,question,rk4,138,137,99.27536231884058,46,45,46
+dev,unmatched/skill/Identify and select countries of Oceania,question,discrete,138,135,97.82608695652173,45,46,44
+dev,unmatched/skill/Identify and select countries of Oceania,question,mcout_multi,138,138,100.0,46,46,46
+dev,unmatched/omit/Identify and select countries of Oceania,question,rk4,3858,3540,91.75738724727839,1177,1174,1189
+dev,unmatched/omit/Identify and select countries of Oceania,question,discrete,3858,3556,92.17210990150338,1188,1185,1183
+dev,unmatched/omit/Identify and select countries of Oceania,question,mcout_multi,3858,3554,92.12026956972525,1193,1184,1177
+dev,unmatched/skill/Identify and select countries of the Caribbean,question,rk4,87,86,98.85057471264368,28,29,29
+dev,unmatched/skill/Identify and select countries of the Caribbean,question,discrete,87,81,93.10344827586206,29,28,24
+dev,unmatched/skill/Identify and select countries of the Caribbean,question,mcout_multi,87,86,98.85057471264368,29,29,28
+dev,unmatched/omit/Identify and select countries of the Caribbean,question,rk4,3909,3591,91.8649270913277,1195,1190,1206
+dev,unmatched/omit/Identify and select countries of the Caribbean,question,discrete,3909,3610,92.35098490662574,1204,1203,1203
+dev,unmatched/omit/Identify and select countries of the Caribbean,question,mcout_multi,3909,3606,92.24865694551036,1210,1201,1195
+dev,"unmatched/skill/Identify and sort solids, liquids, and gases",question,rk4,42,37,88.0952380952381,12,13,12
+dev,"unmatched/skill/Identify and sort solids, liquids, and gases",question,discrete,42,37,88.0952380952381,12,12,13
+dev,"unmatched/skill/Identify and sort solids, liquids, and gases",question,mcout_multi,42,33,78.57142857142857,12,10,11
+dev,"unmatched/omit/Identify and sort solids, liquids, and gases",question,rk4,3954,3640,92.05867475973697,1211,1206,1223
+dev,"unmatched/omit/Identify and sort solids, liquids, and gases",question,discrete,3954,3654,92.41274658573596,1221,1219,1214
+dev,"unmatched/omit/Identify and sort solids, liquids, and gases",question,mcout_multi,3954,3659,92.53920080930703,1227,1220,1212
+dev,"unmatched/skill/Identify appeals to ethos, pathos, and logos in advertisements",question,rk4,3,2,66.66666666666667,1,1,0
+dev,"unmatched/skill/Identify appeals to ethos, pathos, and logos in advertisements",question,discrete,3,2,66.66666666666667,0,1,1
+dev,"unmatched/skill/Identify appeals to ethos, pathos, and logos in advertisements",question,mcout_multi,3,1,33.333333333333336,0,0,1
+dev,"unmatched/omit/Identify appeals to ethos, pathos, and logos in advertisements",question,rk4,3993,3675,92.03606311044328,1222,1218,1235
+dev,"unmatched/omit/Identify appeals to ethos, pathos, and logos in advertisements",question,discrete,3993,3689,92.38667668419734,1233,1230,1226
+dev,"unmatched/omit/Identify appeals to ethos, pathos, and logos in advertisements",question,mcout_multi,3993,3691,92.43676433759079,1239,1230,1222
+dev,unmatched/skill/Identify chemical formulas for ball-and-stick models,question,rk4,6,3,50.0,1,1,1
+dev,unmatched/skill/Identify chemical formulas for ball-and-stick models,question,discrete,6,3,50.0,1,1,1
+dev,unmatched/skill/Identify chemical formulas for ball-and-stick models,question,mcout_multi,6,3,50.0,1,1,1
+dev,unmatched/omit/Identify chemical formulas for ball-and-stick models,question,rk4,3990,3674,92.08020050125313,1222,1218,1234
+dev,unmatched/omit/Identify chemical formulas for ball-and-stick models,question,discrete,3990,3688,92.43107769423558,1232,1230,1226
+dev,unmatched/omit/Identify chemical formulas for ball-and-stick models,question,mcout_multi,3990,3689,92.45614035087719,1238,1229,1222
+dev,unmatched/skill/Identify common and scientific names,question,rk4,36,36,100.0,12,12,12
+dev,unmatched/skill/Identify common and scientific names,question,discrete,36,36,100.0,12,12,12
+dev,unmatched/skill/Identify common and scientific names,question,mcout_multi,36,36,100.0,12,12,12
+dev,unmatched/omit/Identify common and scientific names,question,rk4,3960,3641,91.94444444444444,1211,1207,1223
+dev,unmatched/omit/Identify common and scientific names,question,discrete,3960,3655,92.29797979797979,1221,1219,1215
+dev,unmatched/omit/Identify common and scientific names,question,mcout_multi,3960,3656,92.32323232323232,1227,1218,1211
+dev,unmatched/skill/Identify control and experimental groups,question,rk4,21,21,100.0,7,7,7
+dev,unmatched/skill/Identify control and experimental groups,question,discrete,21,21,100.0,7,7,7
+dev,unmatched/skill/Identify control and experimental groups,question,mcout_multi,21,21,100.0,7,7,7
+dev,unmatched/omit/Identify control and experimental groups,question,rk4,3975,3656,91.9748427672956,1216,1212,1228
+dev,unmatched/omit/Identify control and experimental groups,question,discrete,3975,3670,92.32704402515724,1226,1224,1220
+dev,unmatched/omit/Identify control and experimental groups,question,mcout_multi,3975,3671,92.35220125786164,1232,1223,1216
+dev,unmatched/skill/Identify directions of forces,question,rk4,27,27,100.0,9,9,9
+dev,unmatched/skill/Identify directions of forces,question,discrete,27,26,96.29629629629629,9,9,8
+dev,unmatched/skill/Identify directions of forces,question,mcout_multi,27,25,92.5925925925926,8,8,9
+dev,unmatched/omit/Identify directions of forces,question,rk4,3969,3650,91.96271101033005,1214,1210,1226
+dev,unmatched/omit/Identify directions of forces,question,discrete,3969,3665,92.34063995968758,1224,1222,1219
+dev,unmatched/omit/Identify directions of forces,question,mcout_multi,3969,3667,92.39103048626858,1231,1222,1214
+dev,unmatched/skill/Identify elementary substances and compounds using models,question,rk4,54,53,98.14814814814815,18,18,17
+dev,unmatched/skill/Identify elementary substances and compounds using models,question,discrete,54,54,100.0,18,18,18
+dev,unmatched/skill/Identify elementary substances and compounds using models,question,mcout_multi,54,54,100.0,18,18,18
+dev,unmatched/omit/Identify elementary substances and compounds using models,question,rk4,3942,3624,91.93302891933028,1205,1201,1218
+dev,unmatched/omit/Identify elementary substances and compounds using models,question,discrete,3942,3637,92.26281075596144,1215,1213,1209
+dev,unmatched/omit/Identify elementary substances and compounds using models,question,mcout_multi,3942,3638,92.28817858954845,1221,1212,1205
+dev,unmatched/skill/Identify independent and dependent variables,question,rk4,3,2,66.66666666666667,1,1,0
+dev,unmatched/skill/Identify independent and dependent variables,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/Identify independent and dependent variables,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/Identify independent and dependent variables,question,rk4,3993,3675,92.03606311044328,1222,1218,1235
+dev,unmatched/omit/Identify independent and dependent variables,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/Identify independent and dependent variables,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,"unmatched/skill/Identify mammals, birds, fish, reptiles, and amphibians",question,rk4,93,92,98.9247311827957,31,30,31
+dev,"unmatched/skill/Identify mammals, birds, fish, reptiles, and amphibians",question,discrete,93,93,100.0,31,31,31
+dev,"unmatched/skill/Identify mammals, birds, fish, reptiles, and amphibians",question,mcout_multi,93,91,97.84946236559139,31,31,29
+dev,"unmatched/omit/Identify mammals, birds, fish, reptiles, and amphibians",question,rk4,3903,3585,91.85242121445042,1192,1189,1204
+dev,"unmatched/omit/Identify mammals, birds, fish, reptiles, and amphibians",question,discrete,3903,3598,92.1854983346144,1202,1200,1196
+dev,"unmatched/omit/Identify mammals, birds, fish, reptiles, and amphibians",question,mcout_multi,3903,3601,92.26236228542147,1208,1199,1194
+dev,unmatched/skill/Identify materials in objects,question,rk4,30,30,100.0,10,10,10
+dev,unmatched/skill/Identify materials in objects,question,discrete,30,30,100.0,10,10,10
+dev,unmatched/skill/Identify materials in objects,question,mcout_multi,30,30,100.0,10,10,10
+dev,unmatched/omit/Identify materials in objects,question,rk4,3966,3647,91.95663136661624,1213,1209,1225
+dev,unmatched/omit/Identify materials in objects,question,discrete,3966,3661,92.30963187090268,1223,1221,1217
+dev,unmatched/omit/Identify materials in objects,question,mcout_multi,3966,3662,92.33484619263741,1229,1220,1213
+dev,unmatched/skill/Identify multiple materials in objects,question,rk4,15,15,100.0,5,5,5
+dev,unmatched/skill/Identify multiple materials in objects,question,discrete,15,15,100.0,5,5,5
+dev,unmatched/skill/Identify multiple materials in objects,question,mcout_multi,15,11,73.33333333333333,3,4,4
+dev,unmatched/omit/Identify multiple materials in objects,question,rk4,3981,3662,91.98693795528762,1218,1214,1230
+dev,unmatched/omit/Identify multiple materials in objects,question,discrete,3981,3676,92.3386083898518,1228,1226,1222
+dev,unmatched/omit/Identify multiple materials in objects,question,mcout_multi,3981,3681,92.46420497362472,1236,1226,1219
+dev,unmatched/skill/Identify oceans and continents,question,rk4,54,54,100.0,18,18,18
+dev,unmatched/skill/Identify oceans and continents,question,discrete,54,54,100.0,18,18,18
+dev,unmatched/skill/Identify oceans and continents,question,mcout_multi,54,54,100.0,18,18,18
+dev,unmatched/omit/Identify oceans and continents,question,rk4,3942,3623,91.90766108574327,1205,1201,1217
+dev,unmatched/omit/Identify oceans and continents,question,discrete,3942,3637,92.26281075596144,1215,1213,1209
+dev,unmatched/omit/Identify oceans and continents,question,mcout_multi,3942,3638,92.28817858954845,1221,1212,1205
+dev,unmatched/skill/Identify properties of an object,question,rk4,30,23,76.66666666666667,8,7,8
+dev,unmatched/skill/Identify properties of an object,question,discrete,30,17,56.666666666666664,7,6,4
+dev,unmatched/skill/Identify properties of an object,question,mcout_multi,30,25,83.33333333333333,8,8,9
+dev,unmatched/omit/Identify properties of an object,question,rk4,3966,3654,92.13313161875945,1215,1212,1227
+dev,unmatched/omit/Identify properties of an object,question,discrete,3966,3674,92.63741805345437,1226,1225,1223
+dev,unmatched/omit/Identify properties of an object,question,mcout_multi,3966,3667,92.46091780131114,1231,1222,1214
+dev,unmatched/skill/Identify pushes and pulls,question,rk4,42,37,88.0952380952381,10,13,14
+dev,unmatched/skill/Identify pushes and pulls,question,discrete,42,39,92.85714285714286,13,12,14
+dev,unmatched/skill/Identify pushes and pulls,question,mcout_multi,42,36,85.71428571428571,12,12,12
+dev,unmatched/omit/Identify pushes and pulls,question,rk4,3954,3640,92.05867475973697,1213,1206,1221
+dev,unmatched/omit/Identify pushes and pulls,question,discrete,3954,3652,92.36216489630753,1220,1219,1213
+dev,unmatched/omit/Identify pushes and pulls,question,mcout_multi,3954,3656,92.46332827516439,1227,1218,1211
+dev,unmatched/skill/Identify rocks and minerals,question,rk4,87,86,98.85057471264368,28,29,29
+dev,unmatched/skill/Identify rocks and minerals,question,discrete,87,87,100.0,29,29,29
+dev,unmatched/skill/Identify rocks and minerals,question,mcout_multi,87,87,100.0,29,29,29
+dev,unmatched/omit/Identify rocks and minerals,question,rk4,3909,3591,91.8649270913277,1195,1190,1206
+dev,unmatched/omit/Identify rocks and minerals,question,discrete,3909,3604,92.19749296495267,1204,1202,1198
+dev,unmatched/omit/Identify rocks and minerals,question,mcout_multi,3909,3605,92.22307495523151,1210,1201,1194
+dev,unmatched/skill/Identify roles in food chains,question,rk4,21,21,100.0,7,7,7
+dev,unmatched/skill/Identify roles in food chains,question,discrete,21,21,100.0,7,7,7
+dev,unmatched/skill/Identify roles in food chains,question,mcout_multi,21,21,100.0,7,7,7
+dev,unmatched/omit/Identify roles in food chains,question,rk4,3975,3656,91.9748427672956,1216,1212,1228
+dev,unmatched/omit/Identify roles in food chains,question,discrete,3975,3670,92.32704402515724,1226,1224,1220
+dev,unmatched/omit/Identify roles in food chains,question,mcout_multi,3975,3671,92.35220125786164,1232,1223,1216
+dev,unmatched/skill/Identify state capitals of the Midwest,question,rk4,210,209,99.52380952380952,70,70,69
+dev,unmatched/skill/Identify state capitals of the Midwest,question,discrete,210,207,98.57142857142857,69,69,69
+dev,unmatched/skill/Identify state capitals of the Midwest,question,mcout_multi,210,207,98.57142857142857,70,69,68
+dev,unmatched/omit/Identify state capitals of the Midwest,question,rk4,3786,3468,91.60063391442155,1153,1149,1166
+dev,unmatched/omit/Identify state capitals of the Midwest,question,discrete,3786,3484,92.02324352879027,1164,1162,1158
+dev,unmatched/omit/Identify state capitals of the Midwest,question,mcout_multi,3786,3485,92.04965662968833,1169,1161,1155
+dev,unmatched/skill/Identify state capitals of the Northeast,question,rk4,186,186,100.0,62,62,62
+dev,unmatched/skill/Identify state capitals of the Northeast,question,discrete,186,186,100.0,62,62,62
+dev,unmatched/skill/Identify state capitals of the Northeast,question,mcout_multi,186,186,100.0,62,62,62
+dev,unmatched/omit/Identify state capitals of the Northeast,question,rk4,3810,3491,91.62729658792651,1161,1157,1173
+dev,unmatched/omit/Identify state capitals of the Northeast,question,discrete,3810,3505,91.99475065616798,1171,1169,1165
+dev,unmatched/omit/Identify state capitals of the Northeast,question,mcout_multi,3810,3506,92.02099737532808,1177,1168,1161
+dev,unmatched/skill/Identify state capitals of the Southeast,question,rk4,141,141,100.0,47,47,47
+dev,unmatched/skill/Identify state capitals of the Southeast,question,discrete,141,141,100.0,47,47,47
+dev,unmatched/skill/Identify state capitals of the Southeast,question,mcout_multi,141,141,100.0,47,47,47
+dev,unmatched/omit/Identify state capitals of the Southeast,question,rk4,3855,3536,91.72503242542153,1176,1172,1188
+dev,unmatched/omit/Identify state capitals of the Southeast,question,discrete,3855,3550,92.0881971465629,1186,1184,1180
+dev,unmatched/omit/Identify state capitals of the Southeast,question,mcout_multi,3855,3551,92.11413748378729,1192,1183,1176
+dev,unmatched/skill/Identify state capitals of the West,question,rk4,228,228,100.0,76,76,76
+dev,unmatched/skill/Identify state capitals of the West,question,discrete,228,228,100.0,76,76,76
+dev,unmatched/skill/Identify state capitals of the West,question,mcout_multi,228,228,100.0,76,76,76
+dev,unmatched/omit/Identify state capitals of the West,question,rk4,3768,3449,91.53397027600849,1147,1143,1159
+dev,unmatched/omit/Identify state capitals of the West,question,discrete,3768,3463,91.90552016985139,1157,1155,1151
+dev,unmatched/omit/Identify state capitals of the West,question,mcout_multi,3768,3464,91.93205944798301,1163,1154,1147
+dev,unmatched/skill/Identify states of the Northeast,question,rk4,3,1,33.333333333333336,0,0,1
+dev,unmatched/skill/Identify states of the Northeast,question,discrete,3,0,0.0,0,0,0
+dev,unmatched/skill/Identify states of the Northeast,question,mcout_multi,3,1,33.333333333333336,0,0,1
+dev,unmatched/omit/Identify states of the Northeast,question,rk4,3993,3676,92.06110693714,1223,1219,1234
+dev,unmatched/omit/Identify states of the Northeast,question,discrete,3993,3691,92.43676433759079,1233,1231,1227
+dev,unmatched/omit/Identify states of the Northeast,question,mcout_multi,3993,3691,92.43676433759079,1239,1230,1222
+dev,unmatched/skill/Identify states of the Southeast,question,rk4,6,1,16.666666666666668,0,0,1
+dev,unmatched/skill/Identify states of the Southeast,question,discrete,6,1,16.666666666666668,0,1,0
+dev,unmatched/skill/Identify states of the Southeast,question,mcout_multi,6,2,33.333333333333336,1,1,0
+dev,unmatched/omit/Identify states of the Southeast,question,rk4,3990,3676,92.13032581453633,1223,1219,1234
+dev,unmatched/omit/Identify states of the Southeast,question,discrete,3990,3690,92.4812030075188,1233,1230,1227
+dev,unmatched/omit/Identify states of the Southeast,question,mcout_multi,3990,3690,92.4812030075188,1238,1229,1223
+dev,unmatched/skill/Identify the 50 state capitals,question,rk4,189,189,100.0,63,63,63
+dev,unmatched/skill/Identify the 50 state capitals,question,discrete,189,189,100.0,63,63,63
+dev,unmatched/skill/Identify the 50 state capitals,question,mcout_multi,189,189,100.0,63,63,63
+dev,unmatched/omit/Identify the 50 state capitals,question,rk4,3807,3488,91.6206987128973,1160,1156,1172
+dev,unmatched/omit/Identify the 50 state capitals,question,discrete,3807,3502,91.98844234305227,1170,1168,1164
+dev,unmatched/omit/Identify the 50 state capitals,question,mcout_multi,3807,3503,92.0147097452062,1176,1167,1160
+dev,unmatched/skill/Identify the Thirteen Colonies,question,rk4,213,212,99.53051643192488,70,71,71
+dev,unmatched/skill/Identify the Thirteen Colonies,question,discrete,213,212,99.53051643192488,71,71,70
+dev,unmatched/skill/Identify the Thirteen Colonies,question,mcout_multi,213,213,100.0,71,71,71
+dev,unmatched/omit/Identify the Thirteen Colonies,question,rk4,3783,3465,91.59397303727201,1153,1148,1164
+dev,unmatched/omit/Identify the Thirteen Colonies,question,discrete,3783,3479,91.96404969600846,1162,1160,1157
+dev,unmatched/omit/Identify the Thirteen Colonies,question,mcout_multi,3783,3479,91.96404969600846,1168,1159,1152
+dev,unmatched/skill/Identify the experimental question,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/Identify the experimental question,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/Identify the experimental question,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/Identify the experimental question,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/Identify the experimental question,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/Identify the experimental question,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/skill/Major U.S. cities,question,rk4,6,3,50.0,1,1,1
+dev,unmatched/skill/Major U.S. cities,question,discrete,6,3,50.0,1,1,1
+dev,unmatched/skill/Major U.S. cities,question,mcout_multi,6,3,50.0,0,2,1
+dev,unmatched/omit/Major U.S. cities,question,rk4,3990,3674,92.08020050125313,1222,1218,1234
+dev,unmatched/omit/Major U.S. cities,question,discrete,3990,3688,92.43107769423558,1232,1230,1226
+dev,unmatched/omit/Major U.S. cities,question,mcout_multi,3990,3689,92.45614035087719,1239,1228,1222
+dev,unmatched/skill/Match chemical formulas to ball-and-stick models,question,rk4,6,6,100.0,2,2,2
+dev,unmatched/skill/Match chemical formulas to ball-and-stick models,question,discrete,6,6,100.0,2,2,2
+dev,unmatched/skill/Match chemical formulas to ball-and-stick models,question,mcout_multi,6,5,83.33333333333333,2,2,1
+dev,unmatched/omit/Match chemical formulas to ball-and-stick models,question,rk4,3990,3671,92.00501253132832,1221,1217,1233
+dev,unmatched/omit/Match chemical formulas to ball-and-stick models,question,discrete,3990,3685,92.35588972431077,1231,1229,1225
+dev,unmatched/omit/Match chemical formulas to ball-and-stick models,question,mcout_multi,3990,3687,92.40601503759399,1237,1228,1222
+dev,unmatched/skill/Mesopotamian empires,question,rk4,6,6,100.0,2,2,2
+dev,unmatched/skill/Mesopotamian empires,question,discrete,6,6,100.0,2,2,2
+dev,unmatched/skill/Mesopotamian empires,question,mcout_multi,6,6,100.0,2,2,2
+dev,unmatched/omit/Mesopotamian empires,question,rk4,3990,3671,92.00501253132832,1221,1217,1233
+dev,unmatched/omit/Mesopotamian empires,question,discrete,3990,3685,92.35588972431077,1231,1229,1225
+dev,unmatched/omit/Mesopotamian empires,question,mcout_multi,3990,3686,92.38095238095238,1237,1228,1221
+dev,unmatched/skill/Oceans and continents,question,rk4,90,90,100.0,30,30,30
+dev,unmatched/skill/Oceans and continents,question,discrete,90,90,100.0,30,30,30
+dev,unmatched/skill/Oceans and continents,question,mcout_multi,90,90,100.0,30,30,30
+dev,unmatched/omit/Oceans and continents,question,rk4,3906,3587,91.83307731694829,1193,1189,1205
+dev,unmatched/omit/Oceans and continents,question,discrete,3906,3601,92.19150025601638,1203,1201,1197
+dev,unmatched/omit/Oceans and continents,question,mcout_multi,3906,3602,92.21710189452125,1209,1200,1193
+dev,unmatched/skill/Origins of Buddhism,question,rk4,9,5,55.55555555555556,2,3,0
+dev,unmatched/skill/Origins of Buddhism,question,discrete,9,6,66.66666666666667,2,2,2
+dev,unmatched/skill/Origins of Buddhism,question,mcout_multi,9,6,66.66666666666667,2,2,2
+dev,unmatched/omit/Origins of Buddhism,question,rk4,3987,3672,92.09932279909707,1221,1216,1235
+dev,unmatched/omit/Origins of Buddhism,question,discrete,3987,3685,92.42538249310259,1231,1229,1225
+dev,unmatched/omit/Origins of Buddhism,question,mcout_multi,3987,3686,92.45046400802609,1237,1228,1221
+dev,unmatched/skill/Origins of scientific names,question,rk4,15,12,80.0,4,4,4
+dev,unmatched/skill/Origins of scientific names,question,discrete,15,13,86.66666666666667,4,4,5
+dev,unmatched/skill/Origins of scientific names,question,mcout_multi,15,15,100.0,5,5,5
+dev,unmatched/omit/Origins of scientific names,question,rk4,3981,3665,92.06229590555137,1219,1215,1231
+dev,unmatched/omit/Origins of scientific names,question,discrete,3981,3678,92.38884702336097,1229,1227,1222
+dev,unmatched/omit/Origins of scientific names,question,mcout_multi,3981,3677,92.36372770660638,1234,1225,1218
+dev,unmatched/skill/Read a map: cardinal directions,question,rk4,279,258,92.47311827956989,85,85,88
+dev,unmatched/skill/Read a map: cardinal directions,question,discrete,279,260,93.18996415770609,87,86,87
+dev,unmatched/skill/Read a map: cardinal directions,question,mcout_multi,279,263,94.26523297491039,88,86,89
+dev,unmatched/omit/Read a map: cardinal directions,question,rk4,3717,3419,91.98278181329029,1138,1134,1147
+dev,unmatched/omit/Read a map: cardinal directions,question,discrete,3717,3431,92.30562281409739,1146,1145,1140
+dev,unmatched/omit/Read a map: cardinal directions,question,mcout_multi,3717,3429,92.25181598062954,1151,1144,1134
+dev,unmatched/skill/Read and understand informational passages,question,rk4,6,6,100.0,2,2,2
+dev,unmatched/skill/Read and understand informational passages,question,discrete,6,6,100.0,2,2,2
+dev,unmatched/skill/Read and understand informational passages,question,mcout_multi,6,6,100.0,2,2,2
+dev,unmatched/omit/Read and understand informational passages,question,rk4,3990,3671,92.00501253132832,1221,1217,1233
+dev,unmatched/omit/Read and understand informational passages,question,discrete,3990,3685,92.35588972431077,1231,1229,1225
+dev,unmatched/omit/Read and understand informational passages,question,mcout_multi,3990,3686,92.38095238095238,1237,1228,1221
+dev,unmatched/skill/Read graphic organizers,question,rk4,24,18,75.0,7,5,6
+dev,unmatched/skill/Read graphic organizers,question,discrete,24,18,75.0,6,5,7
+dev,unmatched/skill/Read graphic organizers,question,mcout_multi,24,20,83.33333333333333,6,7,7
+dev,unmatched/omit/Read graphic organizers,question,rk4,3972,3659,92.11983887210474,1216,1214,1229
+dev,unmatched/omit/Read graphic organizers,question,discrete,3972,3673,92.472306143001,1227,1226,1220
+dev,unmatched/omit/Read graphic organizers,question,mcout_multi,3972,3672,92.44712990936556,1233,1223,1216
+dev,unmatched/skill/Read passages about animals,question,rk4,18,15,83.33333333333333,4,5,6
+dev,unmatched/skill/Read passages about animals,question,discrete,18,16,88.88888888888889,6,5,5
+dev,unmatched/skill/Read passages about animals,question,mcout_multi,18,12,66.66666666666667,5,4,3
+dev,unmatched/omit/Read passages about animals,question,rk4,3978,3662,92.05630970336853,1219,1214,1229
+dev,unmatched/omit/Read passages about animals,question,discrete,3978,3675,92.38310708898945,1227,1226,1222
+dev,unmatched/omit/Read passages about animals,question,mcout_multi,3978,3680,92.50879839115133,1234,1226,1220
+dev,unmatched/skill/Seed disperser: common ostrich,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/Seed disperser: common ostrich,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/Seed disperser: common ostrich,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/Seed disperser: common ostrich,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/Seed disperser: common ostrich,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/Seed disperser: common ostrich,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/skill/State and local government,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/State and local government,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/State and local government,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/State and local government,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/State and local government,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/State and local government,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/skill/The American Revolution: struggle for independence,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/The American Revolution: struggle for independence,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/The American Revolution: struggle for independence,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/The American Revolution: struggle for independence,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/The American Revolution: struggle for independence,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/The American Revolution: struggle for independence,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/skill/The Civil War: the end of the war,question,rk4,3,0,0.0,0,0,0
+dev,unmatched/skill/The Civil War: the end of the war,question,discrete,3,1,33.333333333333336,1,0,0
+dev,unmatched/skill/The Civil War: the end of the war,question,mcout_multi,3,2,66.66666666666667,1,0,1
+dev,unmatched/omit/The Civil War: the end of the war,question,rk4,3993,3677,92.08615076383671,1223,1219,1235
+dev,unmatched/omit/The Civil War: the end of the war,question,discrete,3993,3690,92.41172051089407,1232,1231,1227
+dev,unmatched/omit/The Civil War: the end of the war,question,mcout_multi,3993,3690,92.41172051089407,1238,1230,1222
+dev,unmatched/skill/The abolitionists,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/The abolitionists,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/The abolitionists,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/The abolitionists,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/The abolitionists,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/The abolitionists,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/skill/The ancient Silk Road: geography and transportation,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/The ancient Silk Road: geography and transportation,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/The ancient Silk Road: geography and transportation,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/The ancient Silk Road: geography and transportation,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/The ancient Silk Road: geography and transportation,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/The ancient Silk Road: geography and transportation,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/skill/The fall of the Western Roman Empire,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/The fall of the Western Roman Empire,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/The fall of the Western Roman Empire,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/The fall of the Western Roman Empire,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/The fall of the Western Roman Empire,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/The fall of the Western Roman Empire,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/skill/Trade and specialization,question,rk4,192,192,100.0,64,64,64
+dev,unmatched/skill/Trade and specialization,question,discrete,192,192,100.0,64,64,64
+dev,unmatched/skill/Trade and specialization,question,mcout_multi,192,192,100.0,64,64,64
+dev,unmatched/omit/Trade and specialization,question,rk4,3804,3485,91.61409043112513,1159,1155,1171
+dev,unmatched/omit/Trade and specialization,question,discrete,3804,3499,91.98212407991588,1169,1167,1163
+dev,unmatched/omit/Trade and specialization,question,mcout_multi,3804,3500,92.00841219768665,1175,1166,1159
+dev,unmatched/skill/Use Punnett squares to calculate probabilities of offspring types,question,rk4,33,9,27.272727272727273,3,4,2
+dev,unmatched/skill/Use Punnett squares to calculate probabilities of offspring types,question,discrete,33,9,27.272727272727273,3,3,3
+dev,unmatched/skill/Use Punnett squares to calculate probabilities of offspring types,question,mcout_multi,33,9,27.272727272727273,3,4,2
+dev,unmatched/omit/Use Punnett squares to calculate probabilities of offspring types,question,rk4,3963,3668,92.55614433509967,1220,1215,1233
+dev,unmatched/omit/Use Punnett squares to calculate probabilities of offspring types,question,discrete,3963,3682,92.90941206156951,1230,1228,1224
+dev,unmatched/omit/Use Punnett squares to calculate probabilities of offspring types,question,mcout_multi,3963,3683,92.93464547060307,1236,1226,1221
+dev,unmatched/skill/Use Punnett squares to calculate ratios of offspring types,question,rk4,39,12,30.76923076923077,3,5,4
+dev,unmatched/skill/Use Punnett squares to calculate ratios of offspring types,question,discrete,39,15,38.46153846153846,6,4,5
+dev,unmatched/skill/Use Punnett squares to calculate ratios of offspring types,question,mcout_multi,39,13,33.333333333333336,5,5,3
+dev,unmatched/omit/Use Punnett squares to calculate ratios of offspring types,question,rk4,3957,3665,92.62067222643417,1220,1214,1231
+dev,unmatched/omit/Use Punnett squares to calculate ratios of offspring types,question,discrete,3957,3676,92.89866060146576,1227,1227,1222
+dev,unmatched/omit/Use Punnett squares to calculate ratios of offspring types,question,mcout_multi,3957,3679,92.974475612838,1234,1225,1220
+dev,unmatched/skill/Use climate data to make predictions,question,rk4,42,37,88.0952380952381,13,12,12
+dev,unmatched/skill/Use climate data to make predictions,question,discrete,42,38,90.47619047619048,12,14,12
+dev,unmatched/skill/Use climate data to make predictions,question,mcout_multi,42,38,90.47619047619048,12,12,14
+dev,unmatched/omit/Use climate data to make predictions,question,rk4,3954,3640,92.05867475973697,1210,1207,1223
+dev,unmatched/omit/Use climate data to make predictions,question,discrete,3954,3653,92.38745574102175,1221,1217,1215
+dev,unmatched/omit/Use climate data to make predictions,question,mcout_multi,3954,3654,92.41274658573596,1227,1218,1209
+dev,unmatched/skill/Use lines of latitude and longitude,question,rk4,27,27,100.0,9,9,9
+dev,unmatched/skill/Use lines of latitude and longitude,question,discrete,27,27,100.0,9,9,9
+dev,unmatched/skill/Use lines of latitude and longitude,question,mcout_multi,27,27,100.0,9,9,9
+dev,unmatched/omit/Use lines of latitude and longitude,question,rk4,3969,3650,91.96271101033005,1214,1210,1226
+dev,unmatched/omit/Use lines of latitude and longitude,question,discrete,3969,3664,92.31544469639708,1224,1222,1218
+dev,unmatched/omit/Use lines of latitude and longitude,question,mcout_multi,3969,3665,92.34063995968758,1230,1221,1214
+dev,unmatched/skill/Use scientific names to classify organisms,question,rk4,177,173,97.74011299435028,58,56,59
+dev,unmatched/skill/Use scientific names to classify organisms,question,discrete,177,176,99.43502824858757,59,58,59
+dev,unmatched/skill/Use scientific names to classify organisms,question,mcout_multi,177,175,98.87005649717514,59,58,58
+dev,unmatched/omit/Use scientific names to classify organisms,question,rk4,3819,3504,91.75176747839748,1165,1163,1176
+dev,unmatched/omit/Use scientific names to classify organisms,question,discrete,3819,3515,92.03980099502488,1174,1173,1168
+dev,unmatched/omit/Use scientific names to classify organisms,question,mcout_multi,3819,3517,92.09217072532077,1180,1172,1165
+dev,unmatched/skill/Weather and climate around the world,question,rk4,81,80,98.76543209876543,27,27,26
+dev,unmatched/skill/Weather and climate around the world,question,discrete,81,79,97.53086419753086,26,27,26
+dev,unmatched/skill/Weather and climate around the world,question,mcout_multi,81,79,97.53086419753086,26,27,26
+dev,unmatched/omit/Weather and climate around the world,question,rk4,3915,3597,91.87739463601532,1196,1192,1209
+dev,unmatched/omit/Weather and climate around the world,question,discrete,3915,3612,92.26053639846744,1207,1204,1201
+dev,unmatched/omit/Weather and climate around the world,question,mcout_multi,3915,3613,92.2860791826309,1213,1203,1197
+dev,unmatched/skill/What are atoms and chemical elements?,question,rk4,3,3,100.0,1,1,1
+dev,unmatched/skill/What are atoms and chemical elements?,question,discrete,3,3,100.0,1,1,1
+dev,unmatched/skill/What are atoms and chemical elements?,question,mcout_multi,3,3,100.0,1,1,1
+dev,unmatched/omit/What are atoms and chemical elements?,question,rk4,3993,3674,92.01101928374656,1222,1218,1234
+dev,unmatched/omit/What are atoms and chemical elements?,question,discrete,3993,3688,92.36163285750062,1232,1230,1226
+dev,unmatched/omit/What are atoms and chemical elements?,question,mcout_multi,3993,3689,92.38667668419734,1238,1229,1222
+dev,unmatched/options/2,question,rk4,1089,981,90.08264462809917,324,327,330
+dev,unmatched/options/2,question,discrete,1089,980,89.99081726354454,328,327,325
+dev,unmatched/options/2,question,mcout_multi,1089,987,90.633608815427,329,329,329
+dev,unmatched/options/3,question,rk4,732,636,86.88524590163935,215,206,215
+dev,unmatched/options/3,question,discrete,732,658,89.89071038251366,217,220,221
+dev,unmatched/options/3,question,mcout_multi,732,644,87.97814207650273,221,211,212
+dev,unmatched/options/4,question,rk4,2100,2036,96.95238095238095,677,676,683
+dev,unmatched/options/4,question,discrete,2100,2026,96.47619047619048,678,676,672
+dev,unmatched/options/4,question,mcout_multi,2100,2036,96.95238095238095,680,680,676
+dev,unmatched/options/5,question,rk4,75,24,32.0,7,10,7
+dev,unmatched/options/5,question,discrete,75,27,36.0,10,8,9
+dev,unmatched/options/5,question,mcout_multi,75,25,33.333333333333336,9,10,6
+dev,unmatched/known_stem/0,question,rk4,1107,984,88.88888888888889,324,328,332
+dev,unmatched/known_stem/0,question,discrete,1107,992,89.61156278229448,331,327,334
+dev,unmatched/known_stem/0,question,mcout_multi,1107,983,88.79855465221318,329,327,327
+dev,unmatched/known_stem/1,question,rk4,2889,2693,93.21564555209414,899,891,903
+dev,unmatched/known_stem/1,question,discrete,2889,2699,93.423329871928,902,904,893
+dev,unmatched/known_stem/1,question,mcout_multi,2889,2709,93.76947040498442,910,903,896
+dev,unmatched/known_skill/0,question,rk4,90,59,65.55555555555556,20,20,19
+dev,unmatched/known_skill/0,question,discrete,90,56,62.22222222222222,19,18,19
+dev,unmatched/known_skill/0,question,mcout_multi,90,59,65.55555555555556,20,19,20
+dev,unmatched/known_skill/1,question,rk4,3906,3618,92.62672811059907,1203,1199,1216
+dev,unmatched/known_skill/1,question,discrete,3906,3635,93.06195596518177,1214,1213,1208
+dev,unmatched/known_skill/1,question,mcout_multi,3906,3633,93.01075268817205,1219,1211,1203
+dev,matched/other_skills,question,rk4,924,740,80.08658008658008,251,241,248
+dev,matched/other_skills,question,discrete,924,725,78.46320346320347,247,239,239
+dev,matched/other_skills,question,mcout_multi,924,722,78.13852813852814,245,240,237
+dev,matched/mode/same,question,rk4,477,431,90.35639412997904,151,141,139
+dev,matched/mode/same,question,discrete,477,430,90.14675052410901,146,148,136
+dev,matched/mode/same,question,mcout_multi,477,424,88.88888888888889,141,139,144
+dev,matched/mode/different,question,rk4,579,443,76.51122625215889,143,144,156
+dev,matched/mode/different,question,discrete,579,417,72.02072538860104,142,126,149
+dev,matched/mode/different,question,mcout_multi,579,400,69.08462867012089,130,149,121
+dev,matched/mode/tie,question,rk4,105,96,91.42857142857143,32,34,30
+dev,matched/mode/tie,question,discrete,105,87,82.85714285714286,26,30,31
+dev,matched/mode/tie,question,mcout_multi,105,74,70.47619047619048,23,25,26
+dev,matched/unique_mode,question,rk4,1056,874,82.76515151515152,294,285,295
+dev,matched/unique_mode,question,discrete,1056,847,80.20833333333333,288,274,285
+dev,matched/unique_mode,question,mcout_multi,1056,824,78.03030303030303,271,288,265
+dev,modal_prediction,agreement,rk4,1056,535,50.66287878787879,195,174,166
+dev,modal_prediction,agreement,discrete,1056,558,52.84090909090909,186,202,170
+dev,modal_prediction,agreement,mcout_multi,1056,568,53.78787878787879,193,174,201

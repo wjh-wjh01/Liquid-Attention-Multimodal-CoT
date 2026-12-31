@@ -1,0 +1,22 @@
+{
+  "initial": {
+    "13": "66d9d185a96f9c71f97fc6b63c74efb1bf13bc2e1e7b8449541e07a2f90ae9b6",
+    "21": "c85227f36e917129bb7b38b1822ab72b468430b7fac992f04aebd0e24f381abd",
+    "42": "2b0964435c131b5b41c3f142c97f8b6927a34564df7fe980b335d3b33df34007"
+  },
+  "assoc": {
+    "train": "07216fe4e66e7c347e30a934968794096908256e8aa68b547eb2bcf6e1f84185",
+    "dev": "d7ece7e0f3fe1b60611103b844440a21ff1e3a192e44a300a4e0f63e2a487de4",
+    "test": "833b325ebaea0c8d22e4535b573acb1e48e44da1736ee970dd7b6c093808c55b"
+  },
+  "packages": {
+    "numpy": "1.26.4",
+    "torch": "2.7.0+cu128",
+    "Pillow": "11.3.0",
+    "transformers": "4.53.3",
+    "peft": "0.16.0",
+    "accelerate": "1.9.0",
+    "safetensors": "0.5.3"
+  },
+  "python": "3.11.13"
+}

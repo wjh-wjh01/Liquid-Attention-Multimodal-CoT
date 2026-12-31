@@ -1,5 +1,13 @@
 # Liquid Attention Multimodal CoT 
 
+## Revised paper and 7B experiments
+
+For **Continuous-Time Dynamics for Multimodal Chain-of-Thought Reasoning**, start with the [R5 replication guide](R5/README.md). It links the 7B training code, item-level results, paired comparisons, graph controls, figures and offline checks. [Inspect the 18 fitted runs](R5/Evidence/AllFits/fits.csv).
+
+The commands below describe the earlier CPU example. To reproduce the paper, use the commands inside [R5](R5/).
+
+## Original CPU baseline
+
 This repository implements a local, CPU-friendly PyTorch baseline for:
 - Liquid Attention with continuous-time dynamics (RK4)
 - Cross-step attention state propagation

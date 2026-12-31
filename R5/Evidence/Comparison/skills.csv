@@ -1,0 +1,346 @@
+﻿skill,contrast,n,seed13,seed21,seed42,direction,followup_direction
+Analyze data to compare properties of planets,RI,36,5,1,5,positive,positive
+Analyze data to compare properties of planets,DI,36,2,-2,-2,mixed_or_tied,negative
+Analyze data to compare properties of planets,RD,36,3,3,7,positive,positive
+Ancient Egypt: the Old Kingdom,RI,1,0,0,0,tied,tied
+Ancient Egypt: the Old Kingdom,DI,1,0,0,0,tied,tied
+Ancient Egypt: the Old Kingdom,RD,1,0,0,0,tied,tied
+Angiosperm and conifer life cycles,RI,2,0,0,0,tied,tied
+Angiosperm and conifer life cycles,DI,2,0,0,0,tied,tied
+Angiosperm and conifer life cycles,RD,2,0,0,0,tied,tied
+"Animal adaptations: beaks, mouths, and necks",RI,35,0,-1,0,mixed_or_tied,mixed_or_tied
+"Animal adaptations: beaks, mouths, and necks",DI,35,-2,0,1,mixed_or_tied,mixed_or_tied
+"Animal adaptations: beaks, mouths, and necks",RD,35,2,-1,-1,mixed_or_tied,negative
+Animal adaptations: feet and limbs,RI,33,1,0,0,mixed_or_tied,tied
+Animal adaptations: feet and limbs,DI,33,1,0,-1,mixed_or_tied,mixed_or_tied
+Animal adaptations: feet and limbs,RD,33,0,0,1,mixed_or_tied,mixed_or_tied
+Animal adaptations: skins and body coverings,RI,30,0,-1,0,mixed_or_tied,mixed_or_tied
+Animal adaptations: skins and body coverings,DI,30,-1,-1,0,mixed_or_tied,mixed_or_tied
+Animal adaptations: skins and body coverings,RD,30,1,0,0,mixed_or_tied,tied
+Antebellum Period: slavery and politics part II,RI,1,-1,1,-1,mixed_or_tied,mixed_or_tied
+Antebellum Period: slavery and politics part II,DI,1,0,1,0,mixed_or_tied,mixed_or_tied
+Antebellum Period: slavery and politics part II,RD,1,-1,0,-1,mixed_or_tied,mixed_or_tied
+Benefits of group behavior: African wild dogs,RI,1,0,0,0,tied,tied
+Benefits of group behavior: African wild dogs,DI,1,0,0,0,tied,tied
+Benefits of group behavior: African wild dogs,RD,1,0,0,0,tied,tied
+Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,RI,2,0,0,0,tied,tied
+Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,DI,2,0,0,0,tied,tied
+Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,RD,2,0,0,0,tied,tied
+Causes of the American Revolution: the French and Indian War,RI,1,1,0,0,mixed_or_tied,tied
+Causes of the American Revolution: the French and Indian War,DI,1,1,1,0,mixed_or_tied,mixed_or_tied
+Causes of the American Revolution: the French and Indian War,RD,1,0,-1,0,mixed_or_tied,mixed_or_tied
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,RI,1,0,0,0,tied,tied
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,DI,1,0,0,0,tied,tied
+Causes of the Civil War: Missouri Compromise to Bleeding Kansas,RD,1,0,0,0,tied,tied
+Choose the sensory details that match the picture,RI,3,0,0,0,tied,tied
+Choose the sensory details that match the picture,DI,3,0,0,0,tied,tied
+Choose the sensory details that match the picture,RD,3,0,0,0,tied,tied
+Cities of the Midwest,RI,1,0,0,0,tied,tied
+Cities of the Midwest,DI,1,0,0,0,tied,tied
+Cities of the Midwest,RD,1,0,0,0,tied,tied
+Cities of the Northeast,RI,2,0,0,0,tied,tied
+Cities of the Northeast,DI,2,0,0,0,tied,tied
+Cities of the Northeast,RD,2,0,0,0,tied,tied
+Cities of the Southeast,RI,3,0,0,0,tied,tied
+Cities of the Southeast,DI,3,0,1,0,mixed_or_tied,mixed_or_tied
+Cities of the Southeast,RD,3,0,-1,0,mixed_or_tied,mixed_or_tied
+Cities of the West,RI,1,-1,0,1,mixed_or_tied,mixed_or_tied
+Cities of the West,DI,1,0,0,0,tied,tied
+Cities of the West,RD,1,-1,0,1,mixed_or_tied,mixed_or_tied
+Classical Athens: geography and society,RI,1,0,0,0,tied,tied
+Classical Athens: geography and society,DI,1,0,0,0,tied,tied
+Classical Athens: geography and society,RD,1,0,0,0,tied,tied
+Classify elementary substances and compounds using models,RI,21,0,0,0,tied,tied
+Classify elementary substances and compounds using models,DI,21,0,0,0,tied,tied
+Classify elementary substances and compounds using models,RD,21,0,0,0,tied,tied
+Classify fruits and vegetables as plant parts,RI,1,0,0,0,tied,tied
+Classify fruits and vegetables as plant parts,DI,1,0,0,0,tied,tied
+Classify fruits and vegetables as plant parts,RD,1,0,0,0,tied,tied
+Classify matter as solid or liquid,RI,6,0,0,0,tied,tied
+Classify matter as solid or liquid,DI,6,0,0,0,tied,tied
+Classify matter as solid or liquid,RD,6,0,0,0,tied,tied
+"Classify matter as solid, liquid, or gas",RI,14,0,0,0,tied,tied
+"Classify matter as solid, liquid, or gas",DI,14,0,0,0,tied,tied
+"Classify matter as solid, liquid, or gas",RD,14,0,0,0,tied,tied
+"Classify rocks as igneous, sedimentary, or metamorphic",RI,5,0,0,0,tied,tied
+"Classify rocks as igneous, sedimentary, or metamorphic",DI,5,0,0,0,tied,tied
+"Classify rocks as igneous, sedimentary, or metamorphic",RD,5,0,0,0,tied,tied
+Classify symbiotic relationships,RI,5,0,0,0,tied,tied
+Classify symbiotic relationships,DI,5,0,0,0,tied,tied
+Classify symbiotic relationships,RD,5,0,0,0,tied,tied
+Compare ages of fossils in a rock sequence,RI,10,0,1,-1,mixed_or_tied,mixed_or_tied
+Compare ages of fossils in a rock sequence,DI,10,1,0,-1,mixed_or_tied,mixed_or_tied
+Compare ages of fossils in a rock sequence,RD,10,-1,1,0,mixed_or_tied,mixed_or_tied
+Compare concentrations of solutions,RI,45,12,0,7,mixed_or_tied,mixed_or_tied
+Compare concentrations of solutions,DI,45,10,1,5,positive,positive
+Compare concentrations of solutions,RD,45,2,-1,2,mixed_or_tied,mixed_or_tied
+Compare fossils to modern organisms,RI,11,-1,1,1,mixed_or_tied,positive
+Compare fossils to modern organisms,DI,11,-1,0,0,mixed_or_tied,tied
+Compare fossils to modern organisms,RD,11,0,1,1,mixed_or_tied,positive
+Compare magnitudes of magnetic forces,RI,78,1,2,0,mixed_or_tied,mixed_or_tied
+Compare magnitudes of magnetic forces,DI,78,-5,-6,1,mixed_or_tied,mixed_or_tied
+Compare magnitudes of magnetic forces,RD,78,6,8,-1,mixed_or_tied,mixed_or_tied
+Compare properties of objects,RI,84,14,1,1,positive,positive
+Compare properties of objects,DI,84,7,1,0,mixed_or_tied,mixed_or_tied
+Compare properties of objects,RD,84,7,0,1,mixed_or_tied,mixed_or_tied
+Compare strengths of magnetic forces,RI,42,0,-2,0,mixed_or_tied,mixed_or_tied
+Compare strengths of magnetic forces,DI,42,-4,0,0,mixed_or_tied,tied
+Compare strengths of magnetic forces,RD,42,4,-2,0,mixed_or_tied,mixed_or_tied
+Compare thermal energy transfers,RI,22,0,0,0,tied,tied
+Compare thermal energy transfers,DI,22,0,0,0,tied,tied
+Compare thermal energy transfers,RD,22,0,0,0,tied,tied
+Describe and construct conifer life cycles,RI,2,0,0,0,tied,tied
+Describe and construct conifer life cycles,DI,2,0,0,0,tied,tied
+Describe and construct conifer life cycles,RD,2,0,0,0,tied,tied
+Describe and construct flowering plant life cycles,RI,3,1,0,0,mixed_or_tied,tied
+Describe and construct flowering plant life cycles,DI,3,0,1,1,mixed_or_tied,positive
+Describe and construct flowering plant life cycles,RD,3,1,-1,-1,mixed_or_tied,negative
+Describe and graph water on Earth,RI,2,0,0,0,tied,tied
+Describe and graph water on Earth,DI,2,0,0,0,tied,tied
+Describe and graph water on Earth,RD,2,0,0,0,tied,tied
+Describe ecosystems,RI,49,-3,1,-1,mixed_or_tied,mixed_or_tied
+Describe ecosystems,DI,49,-3,3,2,mixed_or_tied,positive
+Describe ecosystems,RD,49,0,-2,-3,mixed_or_tied,negative
+"Describe populations, communities, and ecosystems",RI,4,0,0,0,tied,tied
+"Describe populations, communities, and ecosystems",DI,4,0,0,0,tied,tied
+"Describe populations, communities, and ecosystems",RD,4,0,0,0,tied,tied
+Describe tectonic plate boundaries around the world,RI,3,0,0,0,tied,tied
+Describe tectonic plate boundaries around the world,DI,3,0,0,0,tied,tied
+Describe tectonic plate boundaries around the world,RD,3,0,0,0,tied,tied
+Describe the effects of gene mutations on organisms,RI,2,0,0,0,tied,tied
+Describe the effects of gene mutations on organisms,DI,2,0,0,0,tied,tied
+Describe the effects of gene mutations on organisms,RD,2,0,0,0,tied,tied
+"Describe, classify, and compare kingdoms",RI,19,1,-1,3,mixed_or_tied,mixed_or_tied
+"Describe, classify, and compare kingdoms",DI,19,2,0,1,mixed_or_tied,mixed_or_tied
+"Describe, classify, and compare kingdoms",RD,19,-1,-1,2,mixed_or_tied,mixed_or_tied
+Determine the meaning of domain-specific words with pictures,RI,9,0,-2,-1,mixed_or_tied,negative
+Determine the meaning of domain-specific words with pictures,DI,9,0,0,0,tied,tied
+Determine the meaning of domain-specific words with pictures,RD,9,0,-2,-1,mixed_or_tied,negative
+Diffusion across membranes,RI,9,-4,1,0,mixed_or_tied,mixed_or_tied
+Diffusion across membranes,DI,9,-1,-1,-7,negative,negative
+Diffusion across membranes,RD,9,-3,2,7,mixed_or_tied,positive
+Evaluate tests of engineering-design solutions,RI,55,1,0,0,mixed_or_tied,tied
+Evaluate tests of engineering-design solutions,DI,55,3,2,-4,mixed_or_tied,mixed_or_tied
+Evaluate tests of engineering-design solutions,RD,55,-2,-2,4,mixed_or_tied,mixed_or_tied
+Explore air masses,RI,1,0,0,0,tied,tied
+Explore air masses,DI,1,0,0,0,tied,tied
+Explore air masses,RD,1,0,0,0,tied,tied
+Explore chemical structure and properties: food flavors,RI,1,0,0,0,tied,tied
+Explore chemical structure and properties: food flavors,DI,1,0,0,0,tied,tied
+Explore chemical structure and properties: food flavors,RD,1,0,0,0,tied,tied
+Explore energy transformations: roller coaster ride,RI,1,0,0,0,tied,tied
+Explore energy transformations: roller coaster ride,DI,1,0,0,0,tied,tied
+Explore energy transformations: roller coaster ride,RD,1,0,0,0,tied,tied
+Find evidence of changes to Earth's surface,RI,4,0,-1,0,mixed_or_tied,mixed_or_tied
+Find evidence of changes to Earth's surface,DI,4,0,0,0,tied,tied
+Find evidence of changes to Earth's surface,RD,4,0,-1,0,mixed_or_tied,mixed_or_tied
+"Genes, proteins, and traits: understanding the genetic code",RI,1,0,0,0,tied,tied
+"Genes, proteins, and traits: understanding the genetic code",DI,1,0,0,0,tied,tied
+"Genes, proteins, and traits: understanding the genetic code",RD,1,0,0,0,tied,tied
+How do balanced and unbalanced forces affect motion?,RI,1,0,-1,-1,mixed_or_tied,negative
+How do balanced and unbalanced forces affect motion?,DI,1,0,0,0,tied,tied
+How do balanced and unbalanced forces affect motion?,RD,1,0,-1,-1,mixed_or_tied,negative
+How do plants use and change energy?,RI,1,0,0,0,tied,tied
+How do plants use and change energy?,DI,1,0,0,0,tied,tied
+How do plants use and change energy?,RD,1,0,0,0,tied,tied
+How do sedimentary rocks form?,RI,1,0,0,0,tied,tied
+How do sedimentary rocks form?,DI,1,0,0,0,tied,tied
+How do sedimentary rocks form?,RD,1,0,0,0,tied,tied
+Identify and compare air masses,RI,5,-1,-1,0,mixed_or_tied,mixed_or_tied
+Identify and compare air masses,DI,5,1,-1,0,mixed_or_tied,mixed_or_tied
+Identify and compare air masses,RD,5,-2,0,0,mixed_or_tied,tied
+Identify and select countries of Oceania,RI,51,-1,1,1,mixed_or_tied,positive
+Identify and select countries of Oceania,DI,51,0,-1,1,mixed_or_tied,mixed_or_tied
+Identify and select countries of Oceania,RD,51,-1,2,0,mixed_or_tied,mixed_or_tied
+Identify and select countries of the Caribbean,RI,45,0,7,2,mixed_or_tied,positive
+Identify and select countries of the Caribbean,DI,45,-1,4,-5,mixed_or_tied,mixed_or_tied
+Identify and select countries of the Caribbean,RD,45,1,3,7,positive,positive
+"Identify and sort solids, liquids, and gases",RI,8,0,0,0,tied,tied
+"Identify and sort solids, liquids, and gases",DI,8,0,0,0,tied,tied
+"Identify and sort solids, liquids, and gases",RD,8,0,0,0,tied,tied
+"Identify appeals to ethos, pathos, and logos in advertisements",RI,11,-1,3,-1,mixed_or_tied,mixed_or_tied
+"Identify appeals to ethos, pathos, and logos in advertisements",DI,11,0,3,-4,mixed_or_tied,mixed_or_tied
+"Identify appeals to ethos, pathos, and logos in advertisements",RD,11,-1,0,3,mixed_or_tied,mixed_or_tied
+Identify common and scientific names,RI,14,0,0,0,tied,tied
+Identify common and scientific names,DI,14,0,0,0,tied,tied
+Identify common and scientific names,RD,14,0,0,0,tied,tied
+Identify control and experimental groups,RI,7,-1,0,1,mixed_or_tied,mixed_or_tied
+Identify control and experimental groups,DI,7,0,0,1,mixed_or_tied,mixed_or_tied
+Identify control and experimental groups,RD,7,-1,0,0,mixed_or_tied,tied
+Identify directions of forces,RI,9,0,0,1,mixed_or_tied,mixed_or_tied
+Identify directions of forces,DI,9,0,-1,1,mixed_or_tied,mixed_or_tied
+Identify directions of forces,RD,9,0,1,0,mixed_or_tied,mixed_or_tied
+Identify elementary substances and compounds using models,RI,14,0,0,0,tied,tied
+Identify elementary substances and compounds using models,DI,14,0,0,0,tied,tied
+Identify elementary substances and compounds using models,RD,14,0,0,0,tied,tied
+Identify how particle motion affects temperature and pressure,RI,41,-2,0,1,mixed_or_tied,mixed_or_tied
+Identify how particle motion affects temperature and pressure,DI,41,1,2,-1,mixed_or_tied,mixed_or_tied
+Identify how particle motion affects temperature and pressure,RD,41,-3,-2,2,mixed_or_tied,mixed_or_tied
+Identify independent and dependent variables,RI,7,0,0,0,tied,tied
+Identify independent and dependent variables,DI,7,0,0,0,tied,tied
+Identify independent and dependent variables,RD,7,0,0,0,tied,tied
+Identify magnets that attract or repel,RI,52,2,8,5,positive,positive
+Identify magnets that attract or repel,DI,52,5,8,3,positive,positive
+Identify magnets that attract or repel,RD,52,-3,0,2,mixed_or_tied,mixed_or_tied
+"Identify mammals, birds, fish, reptiles, and amphibians",RI,60,0,0,0,tied,tied
+"Identify mammals, birds, fish, reptiles, and amphibians",DI,60,0,0,0,tied,tied
+"Identify mammals, birds, fish, reptiles, and amphibians",RD,60,0,0,0,tied,tied
+Identify materials in objects,RI,10,0,0,0,tied,tied
+Identify materials in objects,DI,10,0,0,0,tied,tied
+Identify materials in objects,RD,10,0,0,0,tied,tied
+Identify multiple materials in objects,RI,16,-1,2,0,mixed_or_tied,mixed_or_tied
+Identify multiple materials in objects,DI,16,-2,2,-1,mixed_or_tied,mixed_or_tied
+Identify multiple materials in objects,RD,16,1,0,1,mixed_or_tied,mixed_or_tied
+Identify oceans and continents,RI,37,0,0,0,tied,tied
+Identify oceans and continents,DI,37,0,0,0,tied,tied
+Identify oceans and continents,RD,37,0,0,0,tied,tied
+Identify properties of an object,RI,33,-2,3,-2,mixed_or_tied,mixed_or_tied
+Identify properties of an object,DI,33,0,3,6,mixed_or_tied,positive
+Identify properties of an object,RD,33,-2,0,-8,mixed_or_tied,mixed_or_tied
+Identify pushes and pulls,RI,8,1,0,1,mixed_or_tied,mixed_or_tied
+Identify pushes and pulls,DI,8,1,-1,0,mixed_or_tied,mixed_or_tied
+Identify pushes and pulls,RD,8,0,1,1,mixed_or_tied,positive
+Identify rocks and minerals,RI,23,0,0,0,tied,tied
+Identify rocks and minerals,DI,23,0,0,0,tied,tied
+Identify rocks and minerals,RD,23,0,0,0,tied,tied
+Identify roles in food chains,RI,6,0,0,0,tied,tied
+Identify roles in food chains,DI,6,0,0,0,tied,tied
+Identify roles in food chains,RD,6,0,0,0,tied,tied
+Identify state capitals of the Midwest,RI,64,0,0,0,tied,tied
+Identify state capitals of the Midwest,DI,64,0,0,0,tied,tied
+Identify state capitals of the Midwest,RD,64,0,0,0,tied,tied
+Identify state capitals of the Northeast,RI,59,0,0,0,tied,tied
+Identify state capitals of the Northeast,DI,59,0,0,0,tied,tied
+Identify state capitals of the Northeast,RD,59,0,0,0,tied,tied
+Identify state capitals of the Southeast,RI,68,0,0,0,tied,tied
+Identify state capitals of the Southeast,DI,68,0,0,0,tied,tied
+Identify state capitals of the Southeast,RD,68,0,0,0,tied,tied
+Identify state capitals of the West,RI,64,0,0,0,tied,tied
+Identify state capitals of the West,DI,64,0,0,0,tied,tied
+Identify state capitals of the West,RD,64,0,0,0,tied,tied
+Identify states of the Midwest,RI,7,0,0,1,mixed_or_tied,mixed_or_tied
+Identify states of the Midwest,DI,7,1,0,0,mixed_or_tied,tied
+Identify states of the Midwest,RD,7,-1,0,1,mixed_or_tied,mixed_or_tied
+Identify states of the Northeast,RI,2,-1,1,0,mixed_or_tied,mixed_or_tied
+Identify states of the Northeast,DI,2,-1,1,0,mixed_or_tied,mixed_or_tied
+Identify states of the Northeast,RD,2,0,0,0,tied,tied
+Identify states of the Southeast,RI,3,0,0,0,tied,tied
+Identify states of the Southeast,DI,3,0,0,0,tied,tied
+Identify states of the Southeast,RD,3,0,0,0,tied,tied
+Identify the 50 state capitals,RI,57,0,0,0,tied,tied
+Identify the 50 state capitals,DI,57,0,0,0,tied,tied
+Identify the 50 state capitals,RD,57,0,0,0,tied,tied
+Identify the 50 states,RI,6,1,1,0,mixed_or_tied,mixed_or_tied
+Identify the 50 states,DI,6,0,1,1,mixed_or_tied,positive
+Identify the 50 states,RD,6,1,0,-1,mixed_or_tied,mixed_or_tied
+Identify the Thirteen Colonies,RI,74,0,-2,0,mixed_or_tied,mixed_or_tied
+Identify the Thirteen Colonies,DI,74,0,0,0,tied,tied
+Identify the Thirteen Colonies,RD,74,0,-2,0,mixed_or_tied,mixed_or_tied
+Identify the experimental question,RI,59,7,7,2,positive,positive
+Identify the experimental question,DI,59,6,8,2,positive,positive
+Identify the experimental question,RD,59,1,-1,0,mixed_or_tied,mixed_or_tied
+Interpret evidence from fossils in rock layers,RI,1,0,-1,0,mixed_or_tied,mixed_or_tied
+Interpret evidence from fossils in rock layers,DI,1,0,-1,0,mixed_or_tied,mixed_or_tied
+Interpret evidence from fossils in rock layers,RD,1,0,0,0,tied,tied
+Interpret food webs,RI,6,1,0,-1,mixed_or_tied,mixed_or_tied
+Interpret food webs,DI,6,1,0,0,mixed_or_tied,tied
+Interpret food webs,RD,6,0,0,-1,mixed_or_tied,mixed_or_tied
+Interpret food webs I,RI,9,-1,1,0,mixed_or_tied,mixed_or_tied
+Interpret food webs I,DI,9,0,1,1,mixed_or_tied,positive
+Interpret food webs I,RD,9,-1,0,-1,mixed_or_tied,mixed_or_tied
+Interpret food webs II,RI,17,1,-1,2,mixed_or_tied,mixed_or_tied
+Interpret food webs II,DI,17,1,0,3,mixed_or_tied,mixed_or_tied
+Interpret food webs II,RD,17,0,-1,-1,mixed_or_tied,negative
+Investigate primary succession on a volcanic island,RI,1,0,0,0,tied,tied
+Investigate primary succession on a volcanic island,DI,1,0,0,0,tied,tied
+Investigate primary succession on a volcanic island,RD,1,0,0,0,tied,tied
+Life as a colonist,RI,1,0,0,0,tied,tied
+Life as a colonist,DI,1,0,0,0,tied,tied
+Life as a colonist,RD,1,0,0,0,tied,tied
+Major U.S. cities,RI,5,-1,0,0,mixed_or_tied,tied
+Major U.S. cities,DI,5,-1,-1,0,mixed_or_tied,mixed_or_tied
+Major U.S. cities,RD,5,0,1,0,mixed_or_tied,mixed_or_tied
+Match chemical formulas to ball-and-stick models,RI,4,0,0,1,mixed_or_tied,mixed_or_tied
+Match chemical formulas to ball-and-stick models,DI,4,0,0,0,tied,tied
+Match chemical formulas to ball-and-stick models,RD,4,0,0,1,mixed_or_tied,mixed_or_tied
+Mesopotamian empires,RI,2,0,0,0,tied,tied
+Mesopotamian empires,DI,2,0,0,0,tied,tied
+Mesopotamian empires,RD,2,0,0,0,tied,tied
+Middle colonies: founding and government,RI,1,0,0,0,tied,tied
+Middle colonies: founding and government,DI,1,0,0,0,tied,tied
+Middle colonies: founding and government,RD,1,0,0,0,tied,tied
+Moss and fern life cycles,RI,4,0,-1,0,mixed_or_tied,mixed_or_tied
+Moss and fern life cycles,DI,4,-1,0,0,mixed_or_tied,tied
+Moss and fern life cycles,RD,4,1,-1,0,mixed_or_tied,mixed_or_tied
+New England colonies: religion and government,RI,1,0,0,-1,mixed_or_tied,mixed_or_tied
+New England colonies: religion and government,DI,1,0,0,-1,mixed_or_tied,mixed_or_tied
+New England colonies: religion and government,RD,1,0,0,0,tied,tied
+Oceans and continents,RI,51,0,0,0,tied,tied
+Oceans and continents,DI,51,0,0,0,tied,tied
+Oceans and continents,RD,51,0,0,0,tied,tied
+Origins of Christianity,RI,1,0,0,0,tied,tied
+Origins of Christianity,DI,1,0,-1,0,mixed_or_tied,mixed_or_tied
+Origins of Christianity,RD,1,0,1,0,mixed_or_tied,mixed_or_tied
+Origins of scientific names,RI,4,0,0,0,tied,tied
+Origins of scientific names,DI,4,0,0,0,tied,tied
+Origins of scientific names,RD,4,0,0,0,tied,tied
+Read a map: cardinal directions,RI,57,-5,1,-2,mixed_or_tied,mixed_or_tied
+Read a map: cardinal directions,DI,57,-3,-2,2,mixed_or_tied,mixed_or_tied
+Read a map: cardinal directions,RD,57,-2,3,-4,mixed_or_tied,mixed_or_tied
+Read a topographic map,RI,1,0,0,0,tied,tied
+Read a topographic map,DI,1,0,0,0,tied,tied
+Read a topographic map,RD,1,0,0,0,tied,tied
+Read and understand informational passages,RI,5,0,0,0,tied,tied
+Read and understand informational passages,DI,5,0,0,0,tied,tied
+Read and understand informational passages,RD,5,0,0,0,tied,tied
+Read graphic organizers,RI,9,-1,0,-1,mixed_or_tied,mixed_or_tied
+Read graphic organizers,DI,9,0,-2,-1,mixed_or_tied,negative
+Read graphic organizers,RD,9,-1,2,0,mixed_or_tied,mixed_or_tied
+Read passages about animals,RI,7,0,0,0,tied,tied
+Read passages about animals,DI,7,0,-1,0,mixed_or_tied,mixed_or_tied
+Read passages about animals,RD,7,0,1,0,mixed_or_tied,mixed_or_tied
+Seed disperser: Eurasian red squirrel,RI,1,0,0,0,tied,tied
+Seed disperser: Eurasian red squirrel,DI,1,0,0,0,tied,tied
+Seed disperser: Eurasian red squirrel,RD,1,0,0,0,tied,tied
+State and local government,RI,2,0,0,0,tied,tied
+State and local government,DI,2,0,0,0,tied,tied
+State and local government,RD,2,0,0,0,tied,tied
+The American Revolution: the Thirteen Colonies under British rule,RI,1,-1,0,1,mixed_or_tied,mixed_or_tied
+The American Revolution: the Thirteen Colonies under British rule,DI,1,0,1,1,mixed_or_tied,positive
+The American Revolution: the Thirteen Colonies under British rule,RD,1,-1,-1,0,mixed_or_tied,mixed_or_tied
+The Civil War: war tactics and the home front,RI,1,0,0,0,tied,tied
+The Civil War: war tactics and the home front,DI,1,0,0,0,tied,tied
+The Civil War: war tactics and the home front,RD,1,0,0,0,tied,tied
+The Mongol Empire,RI,2,0,0,0,tied,tied
+The Mongol Empire,DI,2,0,0,0,tied,tied
+The Mongol Empire,RD,2,0,0,0,tied,tied
+The greenhouse effect,RI,1,0,0,0,tied,tied
+The greenhouse effect,DI,1,0,0,0,tied,tied
+The greenhouse effect,RD,1,0,0,0,tied,tied
+Trade and specialization,RI,71,0,0,0,tied,tied
+Trade and specialization,DI,71,0,0,0,tied,tied
+Trade and specialization,RD,71,0,0,0,tied,tied
+Understanding cells,RI,1,0,0,0,tied,tied
+Understanding cells,DI,1,0,0,0,tied,tied
+Understanding cells,RD,1,0,0,0,tied,tied
+Use Punnett squares to calculate probabilities of offspring types,RI,18,2,4,4,positive,positive
+Use Punnett squares to calculate probabilities of offspring types,DI,18,2,5,2,positive,positive
+Use Punnett squares to calculate probabilities of offspring types,RD,18,0,-1,2,mixed_or_tied,mixed_or_tied
+Use Punnett squares to calculate ratios of offspring types,RI,17,-2,-3,-3,negative,negative
+Use Punnett squares to calculate ratios of offspring types,DI,17,2,-1,-4,mixed_or_tied,negative
+Use Punnett squares to calculate ratios of offspring types,RD,17,-4,-2,1,mixed_or_tied,mixed_or_tied
+Use a letter-number grid,RI,6,1,1,-3,mixed_or_tied,mixed_or_tied
+Use a letter-number grid,DI,6,1,1,-1,mixed_or_tied,mixed_or_tied
+Use a letter-number grid,RD,6,0,0,-2,mixed_or_tied,mixed_or_tied
+Use climate data to make predictions,RI,25,0,1,-2,mixed_or_tied,mixed_or_tied
+Use climate data to make predictions,DI,25,-1,1,0,mixed_or_tied,mixed_or_tied
+Use climate data to make predictions,RD,25,1,0,-2,mixed_or_tied,mixed_or_tied
+Use lines of latitude and longitude,RI,11,0,0,0,tied,tied
+Use lines of latitude and longitude,DI,11,0,0,0,tied,tied
+Use lines of latitude and longitude,RD,11,0,0,0,tied,tied
+Use scientific names to classify organisms,RI,60,-1,-1,0,mixed_or_tied,mixed_or_tied
+Use scientific names to classify organisms,DI,60,0,0,0,tied,tied
+Use scientific names to classify organisms,RD,60,-1,-1,0,mixed_or_tied,mixed_or_tied
+Weather and climate around the world,RI,27,-2,0,1,mixed_or_tied,mixed_or_tied
+Weather and climate around the world,DI,27,-2,0,0,mixed_or_tied,tied
+Weather and climate around the world,RD,27,0,0,1,mixed_or_tied,mixed_or_tied

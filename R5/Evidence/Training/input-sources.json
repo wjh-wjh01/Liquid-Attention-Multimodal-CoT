@@ -1,0 +1,57 @@
+{
+  "official_problems_sha256": "4d9b598da966d9736dd79e430a97da861a2216aeb7483a5092350e823ab20ce7",
+  "origins": {
+    "github_commit": "2cbf8318e07b9ece895bb2ae605e71e38d623264",
+    "hf_commit": "f18b0a70359ebfb41f658fd564208d0355b013f4",
+    "official_split_sha256": "85c7820b9f136e572579a01dab2c77a7f8140b59211e421fa5182491d45ee3a7"
+  },
+  "panels": {
+    "train": {
+      "full_file": "train-00000-of-00001-1028f23e353fbe3e.parquet",
+      "records": 12726,
+      "sha256": "62c90a28e3fb1bc0ad7bbcab1ac62b483ae6758291a655944d8f494bf6445745"
+    },
+    "dev": {
+      "full_file": "validation-00000-of-00001-6c7328ff6c84284c.parquet",
+      "records": 4241,
+      "sha256": "e66b5215ce71e748ade4ee629bc14fbf86762071d355a4fcd831581cc04d72d8"
+    },
+    "test": {
+      "full_file": "test-00000-of-00001-f0e719df791966ff.parquet",
+      "records": 4241,
+      "sha256": "235e92d1f30155266df76bc9f28fc6e4fcb6bec2c6a8c7d67f9086ea6b392a84"
+    }
+  },
+  "expected_partitions": {
+    "test": {
+      "rows": 2017,
+      "source_rows": 4241,
+      "stimulus_groups": 1799,
+      "manifest_sha256": "502abb8f405293b565c835da4621884808fc1869fcdbeb3f88254d664d32efdd",
+      "excluded": {
+        "no_image": 2224
+      }
+    },
+    "dev": {
+      "rows": 1719,
+      "source_rows": 4241,
+      "stimulus_groups": 1652,
+      "manifest_sha256": "3e73326a288052f582feca1387748852550db9c7202a005871541ca5cac79031",
+      "excluded": {
+        "no_image": 2144,
+        "shared_with_test": 378
+      }
+    },
+    "train": {
+      "rows": 4726,
+      "source_rows": 12726,
+      "stimulus_groups": 4352,
+      "manifest_sha256": "1880ab76be0b755853218a71bf00dffd617fbbb28fdc6a6787a83b324c4b60d7",
+      "excluded": {
+        "shared_with_test": 1128,
+        "no_image": 6508,
+        "shared_with_dev": 364
+      }
+    }
+  }
+}

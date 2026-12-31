@@ -1,0 +1,34 @@
+# Reproduction. Offline, local model directories.
+backend = "hf"
+language = "models/qwen"
+vision = "models/clip"
+language_revision = "a09a35458c702b33eeacc393d103063234e8bc28"
+vision_revision = "32bd64288804d66eefd0ccbe215aa642df71cc41"
+width = 1024
+heads = 16
+slots = 8
+slot_map = { MMMU = 12, MathVista = 12 }
+rank = 16
+alpha = 32
+dropout = 0.05
+method = "rk4"
+steps = 12
+tau_floor = 0.05
+diffusion = 0.1
+score_init = "zero"
+rtol = 0.001
+atol = 0.0001
+cap = 32
+recompute = true
+stages = [1000,1000,1000]
+eval_every = 250
+batch = 64
+warmup = 100
+lr = 0.0001
+lr_lm = 0.00002
+lr_vision = 0.00001
+max_prompt = 4096
+max_rationale = 256
+max_answer = 96
+rationale_weight = 0.1
+seed = 13

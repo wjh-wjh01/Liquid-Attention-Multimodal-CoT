@@ -1,0 +1,77 @@
+{
+  "utc": "2026-12-27T17:16:11.094167+00:00",
+  "frozen": "d1da38b41be833518a17a52b138f47d951066eeb4e78dcd11f60226253ac15b2",
+  "results": {
+    "budget.csv": "160c9b274cb15be408c6d4e9c627900f95289077a24fd93ab3761b0bf5a3e0d5",
+    "paired_ci.csv": "498076cda378a7222bec1b8d6c0dd2946ba62bc5a916d6738a7eab040a7c9b8e",
+    "repeat_audit.csv": "c1543059441da8783c01997973b2bb4bbbcb881c2e8b77ef81a001e7d6b6b3e0",
+    "robustness.csv": "315d5261191792d2c6af867949a7080cebaa1b6fc9b93f4fa8065090be9e2f92",
+    "seed_summary.csv": "d81802808dae80ff5395ec203e2a9255c183497ad8ea678ccb180f72e24bf826",
+    "switch.csv": "274538d45f60877fad416e8e8e32e8e4e215b3435899bd430c80f56a064bbf3b",
+    "switch_ci.csv": "623c19dcc88be7eb63e0010e5c5df9020ba606a07de6489f85b64ca03e0c3ce7",
+    "switch_events.csv": "d858246b3555da464b5c14f6d627322119b1956c9ede535dc9f507e3fd1018a4"
+  },
+  "switch_events": 5580,
+  "repeats": [
+    {
+      "method": "rk4",
+      "seed": 13,
+      "selected": 2750,
+      "n": 2017,
+      "different_predictions": 15,
+      "max_score_delta": 4.703798294067383,
+      "original_accuracy": 0.8889439762022806,
+      "repeat_accuracy": 0.8899355478433317
+    },
+    {
+      "method": "discrete",
+      "seed": 13,
+      "selected": 2750,
+      "n": 2017,
+      "different_predictions": 5,
+      "max_score_delta": 4.35902214050293,
+      "original_accuracy": 0.8894397620228062,
+      "repeat_accuracy": 0.8894397620228062
+    },
+    {
+      "method": "rk4",
+      "seed": 21,
+      "selected": 2250,
+      "n": 2017,
+      "different_predictions": 17,
+      "max_score_delta": 8.70678424835205,
+      "original_accuracy": 0.8909271194843827,
+      "repeat_accuracy": 0.8899355478433317
+    },
+    {
+      "method": "discrete",
+      "seed": 21,
+      "selected": 3000,
+      "n": 2017,
+      "different_predictions": 10,
+      "max_score_delta": 4.076547622680664,
+      "original_accuracy": 0.8899355478433317,
+      "repeat_accuracy": 0.8879524045612296
+    },
+    {
+      "method": "rk4",
+      "seed": 42,
+      "selected": 2500,
+      "n": 2017,
+      "different_predictions": 12,
+      "max_score_delta": 4.723423004150391,
+      "original_accuracy": 0.8953891918691126,
+      "repeat_accuracy": 0.894893406048587
+    },
+    {
+      "method": "discrete",
+      "seed": 42,
+      "selected": 2250,
+      "n": 2017,
+      "different_predictions": 20,
+      "max_score_delta": 4.255455017089844,
+      "original_accuracy": 0.8859692612791275,
+      "repeat_accuracy": 0.8839861179970253
+    }
+  ]
+}

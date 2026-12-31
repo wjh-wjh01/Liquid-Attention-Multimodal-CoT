@@ -1,0 +1,9 @@
+{
+  "github_commit": "2cbf8318e07b9ece895bb2ae605e71e38d623264",
+  "hf_commit": "f18b0a70359ebfb41f658fd564208d0355b013f4",
+  "official_ref": "inputs/bench-01/official-prefix.json",
+  "official_ref_sha256": "68a5367c22d0d01445c89d7a9ffd51605d35dc4e4827035488668c1341a65d40",
+  "official_split_sha256": "85c7820b9f136e572579a01dab2c77a7f8140b59211e421fa5182491d45ee3a7",
+  "conversion": "scripts/prepare_data.py convert(ScienceQA), training=True only for train. First eligible unique RGB stimuli in split order with exact question, choices, answer, hint and solution. No selection by model results.",
+  "method": "Only full official records for included IDs, matched to the first parquet row group."
+}

@@ -1,0 +1,789 @@
+﻿subset,skill,seed,questions,responses,matched_templates,common,common_wrong,original_rk4,original_discrete,original_net,reordered_rk4,reordered_discrete,reordered_net,both_rk4,both_discrete,both_net,changed_rk4,changed_discrete,changed_net,corrected_rk4,corrected_discrete,corrected_net,lost_rk4,lost_discrete,lost_net,retained_rk4,retained_discrete,retained_net,recovered_rk4,recovered_discrete,recovered_net,gap_change_net
+binary,Analyze data to compare properties of planets,13,36,36,0,17,11,22,20,2,25,20,5,21,20,1,5,0,5,4,0,4,1,0,1,16,17,-1,3,0,3,3
+binary,Analyze data to compare properties of planets,21,36,36,0,17,12,22,19,3,22,20,2,21,19,2,2,1,1,1,1,0,1,0,1,17,17,0,1,0,1,-1
+binary,Analyze data to compare properties of planets,42,36,36,0,16,10,25,17,8,22,18,4,19,16,3,9,3,6,3,2,1,6,1,5,13,15,-2,2,0,2,-4
+binary,Analyze data to compare properties of planets,all,36,108,0,50,33,69,56,13,69,58,11,61,55,6,16,4,12,8,3,5,8,1,7,46,49,-3,6,0,6,-2
+binary,Angiosperm and conifer life cycles,13,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Angiosperm and conifer life cycles,21,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Angiosperm and conifer life cycles,42,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Angiosperm and conifer life cycles,all,2,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+binary,"Animal adaptations: beaks, mouths, and necks",13,35,35,0,31,0,34,32,2,34,33,1,33,31,2,2,3,-1,1,2,-1,1,1,0,31,30,1,0,0,0,-1
+binary,"Animal adaptations: beaks, mouths, and necks",21,35,35,0,32,0,33,34,-1,34,33,1,32,33,-1,3,1,2,2,0,2,1,1,0,32,31,1,0,0,0,2
+binary,"Animal adaptations: beaks, mouths, and necks",42,35,35,0,34,0,34,35,-1,34,34,0,34,34,0,0,1,-1,0,0,0,0,1,-1,34,34,0,0,0,0,1
+binary,"Animal adaptations: beaks, mouths, and necks",all,35,105,0,97,0,101,101,0,102,100,2,99,98,1,5,5,0,3,2,1,2,3,-1,97,95,2,0,0,0,2
+binary,Animal adaptations: feet and limbs,13,33,33,0,33,0,33,33,0,31,31,0,31,31,0,2,2,0,0,0,0,2,2,0,31,31,0,0,0,0,0
+binary,Animal adaptations: feet and limbs,21,33,33,0,33,0,33,33,0,33,32,1,33,32,1,0,1,-1,0,0,0,0,1,-1,33,32,1,0,0,0,1
+binary,Animal adaptations: feet and limbs,42,33,33,0,32,0,33,32,1,31,31,0,31,31,0,2,1,1,0,0,0,2,1,1,31,31,0,0,0,0,-1
+binary,Animal adaptations: feet and limbs,all,33,99,0,98,0,99,98,1,95,94,1,95,94,1,4,4,0,0,0,0,4,4,0,95,94,1,0,0,0,0
+binary,Animal adaptations: skins and body coverings,13,30,30,0,28,1,29,28,1,29,29,0,29,27,2,0,3,-3,0,2,-2,0,1,-1,28,27,1,0,1,-1,-1
+binary,Animal adaptations: skins and body coverings,21,30,30,0,29,1,29,29,0,29,29,0,29,29,0,0,0,0,0,0,0,0,0,0,29,29,0,0,0,0,0
+binary,Animal adaptations: skins and body coverings,42,30,30,0,29,1,29,29,0,30,29,1,29,29,0,1,0,1,1,0,1,0,0,0,29,29,0,1,0,1,1
+binary,Animal adaptations: skins and body coverings,all,30,90,0,86,3,87,86,1,88,87,1,87,85,2,1,3,-2,1,2,-1,0,1,-1,86,85,1,1,1,0,0
+binary,Benefits of group behavior: African wild dogs,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Benefits of group behavior: African wild dogs,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Benefits of group behavior: African wild dogs,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Benefits of group behavior: African wild dogs,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,13,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,21,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,42,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,all,2,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+binary,Causes of the American Revolution: the French and Indian War,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Causes of the American Revolution: the French and Indian War,21,1,1,0,0,0,0,1,-1,0,0,0,0,0,0,0,1,-1,0,0,0,0,1,-1,0,0,0,0,0,0,1
+binary,Causes of the American Revolution: the French and Indian War,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Causes of the American Revolution: the French and Indian War,all,1,3,0,2,0,2,3,-1,2,2,0,2,2,0,0,1,-1,0,0,0,0,1,-1,2,2,0,0,0,0,1
+binary,Classify elementary substances and compounds using models,13,21,21,1,21,0,21,21,0,21,21,0,21,21,0,0,0,0,0,0,0,0,0,0,21,21,0,0,0,0,0
+binary,Classify elementary substances and compounds using models,21,21,21,1,21,0,21,21,0,21,21,0,21,21,0,0,0,0,0,0,0,0,0,0,21,21,0,0,0,0,0
+binary,Classify elementary substances and compounds using models,42,21,21,1,21,0,21,21,0,21,21,0,21,21,0,0,0,0,0,0,0,0,0,0,21,21,0,0,0,0,0
+binary,Classify elementary substances and compounds using models,all,21,63,1,63,0,63,63,0,63,63,0,63,63,0,0,0,0,0,0,0,0,0,0,63,63,0,0,0,0,0
+binary,Classify matter as solid or liquid,13,6,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+binary,Classify matter as solid or liquid,21,6,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+binary,Classify matter as solid or liquid,42,6,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+binary,Classify matter as solid or liquid,all,6,18,0,18,0,18,18,0,18,18,0,18,18,0,0,0,0,0,0,0,0,0,0,18,18,0,0,0,0,0
+binary,"Classify rocks as igneous, sedimentary, or metamorphic",13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,"Classify rocks as igneous, sedimentary, or metamorphic",21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,"Classify rocks as igneous, sedimentary, or metamorphic",42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,"Classify rocks as igneous, sedimentary, or metamorphic",all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,Compare ages of fossils in a rock sequence,13,10,10,0,4,3,5,6,-1,7,7,0,3,4,-1,6,5,1,4,3,1,2,2,0,3,3,0,3,3,0,1
+binary,Compare ages of fossils in a rock sequence,21,10,10,0,5,4,6,5,1,8,7,1,5,3,2,4,6,-2,3,4,-1,1,2,-1,4,3,1,3,3,0,0
+binary,Compare ages of fossils in a rock sequence,42,10,10,0,5,3,6,6,0,6,8,-2,6,5,1,0,4,-4,0,3,-3,0,1,-1,5,5,0,0,2,-2,-2
+binary,Compare ages of fossils in a rock sequence,all,10,30,0,14,10,17,17,0,21,22,-1,14,12,2,10,15,-5,7,10,-3,3,5,-2,12,11,1,6,8,-2,-1
+binary,Compare fossils to modern organisms,13,6,6,0,5,1,5,5,0,5,5,0,5,5,0,0,0,0,0,0,0,0,0,0,5,5,0,0,0,0,0
+binary,Compare fossils to modern organisms,21,6,6,0,5,1,5,5,0,5,6,-1,5,5,0,0,1,-1,0,1,-1,0,0,0,5,5,0,0,1,-1,-1
+binary,Compare fossils to modern organisms,42,6,6,0,5,1,5,5,0,5,5,0,5,5,0,0,0,0,0,0,0,0,0,0,5,5,0,0,0,0,0
+binary,Compare fossils to modern organisms,all,6,18,0,15,3,15,15,0,15,16,-1,15,15,0,0,1,-1,0,1,-1,0,0,0,15,15,0,0,1,-1,-1
+binary,Compare properties of objects,13,14,14,3,11,0,13,12,1,13,14,-1,12,12,0,2,2,0,1,2,-1,1,0,1,10,11,-1,0,0,0,-2
+binary,Compare properties of objects,21,14,14,3,11,0,13,12,1,12,12,0,12,11,1,1,2,-1,0,1,-1,1,1,0,10,10,0,0,0,0,-1
+binary,Compare properties of objects,42,14,14,3,11,1,12,12,0,12,14,-2,12,12,0,0,2,-2,0,2,-2,0,0,0,11,11,0,0,1,-1,-2
+binary,Compare properties of objects,all,14,42,3,33,1,38,36,2,37,40,-3,36,35,1,3,6,-3,1,5,-4,2,1,1,31,32,-1,0,1,-1,-5
+binary,Compare thermal energy transfers,13,22,22,18,22,0,22,22,0,22,22,0,22,22,0,0,0,0,0,0,0,0,0,0,22,22,0,0,0,0,0
+binary,Compare thermal energy transfers,21,22,22,18,22,0,22,22,0,22,22,0,22,22,0,0,0,0,0,0,0,0,0,0,22,22,0,0,0,0,0
+binary,Compare thermal energy transfers,42,22,22,18,22,0,22,22,0,22,22,0,22,22,0,0,0,0,0,0,0,0,0,0,22,22,0,0,0,0,0
+binary,Compare thermal energy transfers,all,22,66,18,66,0,66,66,0,66,66,0,66,66,0,0,0,0,0,0,0,0,0,0,66,66,0,0,0,0,0
+binary,Describe and construct conifer life cycles,13,1,1,1,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Describe and construct conifer life cycles,21,1,1,1,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Describe and construct conifer life cycles,42,1,1,1,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Describe and construct conifer life cycles,all,1,3,1,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,Describe and construct flowering plant life cycles,13,3,3,0,1,1,2,1,1,2,1,1,1,1,0,2,0,2,1,0,1,1,0,1,1,1,0,1,0,1,0
+binary,Describe and construct flowering plant life cycles,21,3,3,0,1,1,1,2,-1,1,3,-2,1,2,-1,0,1,-1,0,1,-1,0,0,0,1,1,0,0,1,-1,-1
+binary,Describe and construct flowering plant life cycles,42,3,3,0,1,1,1,2,-1,1,3,-2,1,2,-1,0,1,-1,0,1,-1,0,0,0,1,1,0,0,1,-1,-1
+binary,Describe and construct flowering plant life cycles,all,3,9,0,3,3,4,5,-1,4,7,-3,3,5,-2,2,2,0,1,2,-1,1,0,1,3,3,0,1,2,-1,-2
+binary,Describe and graph water on Earth,13,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Describe and graph water on Earth,21,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Describe and graph water on Earth,42,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Describe and graph water on Earth,all,2,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+binary,Describe ecosystems,13,40,40,2,32,4,34,34,0,32,32,0,30,29,1,6,8,-2,2,3,-1,4,5,-1,29,29,0,2,2,0,0
+binary,Describe ecosystems,21,40,40,2,34,3,34,37,-3,36,36,0,32,35,-3,6,3,3,4,1,3,2,2,0,32,33,-1,1,1,0,3
+binary,Describe ecosystems,42,40,40,2,34,3,34,37,-3,33,36,-3,30,36,-6,7,1,6,3,0,3,4,1,3,30,33,-3,0,0,0,0
+binary,Describe ecosystems,all,40,120,2,100,10,102,108,-6,101,104,-3,92,100,-8,19,12,7,9,4,5,10,8,2,91,95,-4,3,3,0,3
+binary,Describe the effects of gene mutations on organisms,13,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Describe the effects of gene mutations on organisms,21,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Describe the effects of gene mutations on organisms,42,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Describe the effects of gene mutations on organisms,all,2,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+binary,"Describe, classify, and compare kingdoms",13,19,19,0,18,0,18,19,-1,17,19,-2,17,19,-2,1,0,1,0,0,0,1,0,1,17,18,-1,0,0,0,-1
+binary,"Describe, classify, and compare kingdoms",21,19,19,0,18,0,18,19,-1,18,19,-1,17,19,-2,2,0,2,1,0,1,1,0,1,17,18,-1,0,0,0,0
+binary,"Describe, classify, and compare kingdoms",42,19,19,0,18,0,19,18,1,18,16,2,18,16,2,1,2,-1,0,0,0,1,2,-1,17,16,1,0,0,0,1
+binary,"Describe, classify, and compare kingdoms",all,19,57,0,54,0,55,56,-1,53,54,-1,52,54,-2,4,2,2,1,0,1,3,2,1,51,52,-1,0,0,0,0
+binary,Determine the meaning of domain-specific words with pictures,13,9,9,0,4,3,5,5,0,1,2,-1,1,2,-1,4,3,1,0,0,0,4,3,1,1,1,0,0,0,0,-1
+binary,Determine the meaning of domain-specific words with pictures,21,9,9,0,3,4,3,5,-2,3,3,0,2,3,-1,2,2,0,1,0,1,1,2,-1,2,2,0,1,0,1,2
+binary,Determine the meaning of domain-specific words with pictures,42,9,9,0,4,4,4,5,-1,4,4,0,3,3,0,2,3,-1,1,1,0,1,2,-1,3,3,0,1,1,0,1
+binary,Determine the meaning of domain-specific words with pictures,all,9,27,0,11,11,12,15,-3,8,9,-1,6,8,-2,8,8,0,2,1,1,6,7,-1,6,6,0,2,1,1,2
+binary,Diffusion across membranes,13,9,9,9,6,1,6,8,-2,5,8,-3,5,7,-2,1,2,-1,0,1,-1,1,1,0,5,6,-1,0,1,-1,-1
+binary,Diffusion across membranes,21,9,9,9,7,0,9,7,2,9,7,2,9,5,4,0,4,-4,0,2,-2,0,2,-2,7,5,2,0,0,0,0
+binary,Diffusion across membranes,42,9,9,9,2,0,9,2,7,8,7,1,8,0,8,1,9,-8,0,7,-7,1,2,-1,2,0,2,0,0,0,-6
+binary,Diffusion across membranes,all,9,27,9,15,1,24,17,7,22,22,0,22,12,10,2,15,-13,0,10,-10,2,5,-3,14,11,3,0,1,-1,-7
+binary,Evaluate tests of engineering-design solutions,13,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+binary,Evaluate tests of engineering-design solutions,21,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+binary,Evaluate tests of engineering-design solutions,42,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+binary,Evaluate tests of engineering-design solutions,all,14,42,0,42,0,42,42,0,42,42,0,42,42,0,0,0,0,0,0,0,0,0,0,42,42,0,0,0,0,0
+binary,Explore air masses,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Explore air masses,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Explore air masses,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Explore air masses,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,Explore chemical structure and properties: food flavors,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Explore chemical structure and properties: food flavors,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Explore chemical structure and properties: food flavors,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Explore chemical structure and properties: food flavors,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,Explore energy transformations: roller coaster ride,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Explore energy transformations: roller coaster ride,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Explore energy transformations: roller coaster ride,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Explore energy transformations: roller coaster ride,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,Find evidence of changes to Earth's surface,13,4,4,0,4,0,4,4,0,4,3,1,4,3,1,0,1,-1,0,0,0,0,1,-1,4,3,1,0,0,0,1
+binary,Find evidence of changes to Earth's surface,21,4,4,0,3,0,3,4,-1,3,4,-1,3,4,-1,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,Find evidence of changes to Earth's surface,42,4,4,0,4,0,4,4,0,3,4,-1,3,4,-1,1,0,1,0,0,0,1,0,1,3,4,-1,0,0,0,-1
+binary,Find evidence of changes to Earth's surface,all,4,12,0,11,0,11,12,-1,10,11,-1,10,11,-1,1,1,0,0,0,0,1,1,0,10,10,0,0,0,0,0
+binary,"Genes, proteins, and traits: understanding the genetic code",13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,"Genes, proteins, and traits: understanding the genetic code",21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,"Genes, proteins, and traits: understanding the genetic code",42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,"Genes, proteins, and traits: understanding the genetic code",all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,How do balanced and unbalanced forces affect motion?,13,1,1,0,1,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+binary,How do balanced and unbalanced forces affect motion?,21,1,1,0,0,0,0,1,-1,0,0,0,0,0,0,0,1,-1,0,0,0,0,1,-1,0,0,0,0,0,0,1
+binary,How do balanced and unbalanced forces affect motion?,42,1,1,0,0,0,0,1,-1,0,0,0,0,0,0,0,1,-1,0,0,0,0,1,-1,0,0,0,0,0,0,1
+binary,How do balanced and unbalanced forces affect motion?,all,1,3,0,1,0,1,3,-2,0,0,0,0,0,0,1,3,-2,0,0,0,1,3,-2,0,0,0,0,0,0,2
+binary,How do plants use and change energy?,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,How do plants use and change energy?,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,How do plants use and change energy?,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,How do plants use and change energy?,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,How do sedimentary rocks form?,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,How do sedimentary rocks form?,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,How do sedimentary rocks form?,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,How do sedimentary rocks form?,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,Identify common and scientific names,13,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+binary,Identify common and scientific names,21,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+binary,Identify common and scientific names,42,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+binary,Identify common and scientific names,all,14,42,0,42,0,42,42,0,42,42,0,42,42,0,0,0,0,0,0,0,0,0,0,42,42,0,0,0,0,0
+binary,Identify control and experimental groups,13,7,7,0,6,0,6,7,-1,7,7,0,6,7,-1,1,0,1,1,0,1,0,0,0,6,6,0,0,0,0,1
+binary,Identify control and experimental groups,21,7,7,0,7,0,7,7,0,7,7,0,7,7,0,0,0,0,0,0,0,0,0,0,7,7,0,0,0,0,0
+binary,Identify control and experimental groups,42,7,7,0,7,0,7,7,0,6,7,-1,6,7,-1,1,0,1,0,0,0,1,0,1,6,7,-1,0,0,0,-1
+binary,Identify control and experimental groups,all,7,21,0,20,0,20,21,-1,20,21,-1,19,21,-2,2,0,2,1,0,1,1,0,1,19,20,-1,0,0,0,0
+binary,Identify directions of forces,13,9,9,0,9,0,9,9,0,8,9,-1,8,9,-1,1,0,1,0,0,0,1,0,1,8,9,-1,0,0,0,-1
+binary,Identify directions of forces,21,9,9,0,8,0,9,8,1,9,9,0,9,8,1,0,1,-1,0,1,-1,0,0,0,8,8,0,0,0,0,-1
+binary,Identify directions of forces,42,9,9,0,9,0,9,9,0,9,9,0,9,9,0,0,0,0,0,0,0,0,0,0,9,9,0,0,0,0,0
+binary,Identify directions of forces,all,9,27,0,26,0,27,26,1,26,27,-1,26,26,0,1,1,0,0,1,-1,1,0,1,25,26,-1,0,0,0,-2
+binary,Identify independent and dependent variables,13,7,7,0,7,0,7,7,0,7,7,0,7,7,0,0,0,0,0,0,0,0,0,0,7,7,0,0,0,0,0
+binary,Identify independent and dependent variables,21,7,7,0,7,0,7,7,0,7,7,0,7,7,0,0,0,0,0,0,0,0,0,0,7,7,0,0,0,0,0
+binary,Identify independent and dependent variables,42,7,7,0,7,0,7,7,0,7,7,0,7,7,0,0,0,0,0,0,0,0,0,0,7,7,0,0,0,0,0
+binary,Identify independent and dependent variables,all,7,21,0,21,0,21,21,0,21,21,0,21,21,0,0,0,0,0,0,0,0,0,0,21,21,0,0,0,0,0
+binary,Identify magnets that attract or repel,13,52,52,52,26,21,27,30,-3,27,31,-4,25,29,-4,4,3,1,2,2,0,2,1,1,24,25,-1,2,2,0,-1
+binary,Identify magnets that attract or repel,21,52,52,52,24,8,34,34,0,34,28,6,34,17,17,0,28,-28,0,11,-11,0,17,-17,24,16,8,0,4,-4,6
+binary,Identify magnets that attract or repel,42,52,52,52,13,6,30,29,1,32,30,2,27,29,-2,8,1,7,5,1,4,3,0,3,11,13,-2,2,1,1,1
+binary,Identify magnets that attract or repel,all,52,156,52,63,35,91,93,-2,93,89,4,86,75,11,12,32,-20,7,14,-7,5,18,-13,59,54,5,4,7,-3,6
+binary,"Identify mammals, birds, fish, reptiles, and amphibians",13,40,40,0,40,0,40,40,0,40,40,0,40,40,0,0,0,0,0,0,0,0,0,0,40,40,0,0,0,0,0
+binary,"Identify mammals, birds, fish, reptiles, and amphibians",21,40,40,0,40,0,40,40,0,40,40,0,40,40,0,0,0,0,0,0,0,0,0,0,40,40,0,0,0,0,0
+binary,"Identify mammals, birds, fish, reptiles, and amphibians",42,40,40,0,40,0,40,40,0,40,40,0,40,40,0,0,0,0,0,0,0,0,0,0,40,40,0,0,0,0,0
+binary,"Identify mammals, birds, fish, reptiles, and amphibians",all,40,120,0,120,0,120,120,0,120,120,0,120,120,0,0,0,0,0,0,0,0,0,0,120,120,0,0,0,0,0
+binary,Identify materials in objects,13,10,10,0,10,0,10,10,0,10,10,0,10,10,0,0,0,0,0,0,0,0,0,0,10,10,0,0,0,0,0
+binary,Identify materials in objects,21,10,10,0,10,0,10,10,0,10,10,0,10,10,0,0,0,0,0,0,0,0,0,0,10,10,0,0,0,0,0
+binary,Identify materials in objects,42,10,10,0,10,0,10,10,0,10,10,0,10,10,0,0,0,0,0,0,0,0,0,0,10,10,0,0,0,0,0
+binary,Identify materials in objects,all,10,30,0,30,0,30,30,0,30,30,0,30,30,0,0,0,0,0,0,0,0,0,0,30,30,0,0,0,0,0
+binary,Identify multiple materials in objects,13,16,16,0,14,1,15,14,1,15,15,0,14,14,0,2,1,1,1,1,0,1,0,1,13,14,-1,1,1,0,-1
+binary,Identify multiple materials in objects,21,16,16,0,16,0,16,16,0,16,16,0,16,16,0,0,0,0,0,0,0,0,0,0,16,16,0,0,0,0,0
+binary,Identify multiple materials in objects,42,16,16,0,15,0,16,15,1,16,16,0,16,15,1,0,1,-1,0,1,-1,0,0,0,15,15,0,0,0,0,-1
+binary,Identify multiple materials in objects,all,16,48,0,45,1,47,45,2,47,47,0,46,45,1,2,2,0,1,2,-1,1,0,1,44,45,-1,1,1,0,-2
+binary,Identify properties of an object,13,33,33,10,15,7,19,22,-3,19,20,-1,16,17,-1,6,8,-2,3,3,0,3,5,-2,13,14,-1,2,2,0,2
+binary,Identify properties of an object,21,33,33,10,20,4,25,24,1,24,22,2,22,22,0,5,2,3,2,0,2,3,2,1,19,18,1,1,0,1,1
+binary,Identify properties of an object,42,33,33,10,16,4,19,26,-7,20,27,-7,17,24,-7,5,5,0,3,3,0,2,2,0,14,14,0,1,1,0,0
+binary,Identify properties of an object,all,33,99,10,51,15,63,72,-9,63,69,-6,55,63,-8,16,15,1,8,6,2,8,9,-1,46,46,0,4,3,1,3
+binary,Identify pushes and pulls,13,8,8,0,7,1,7,7,0,6,6,0,5,5,0,3,3,0,1,1,0,2,2,0,5,5,0,1,1,0,0
+binary,Identify pushes and pulls,21,8,8,0,5,2,6,5,1,6,7,-1,5,5,0,2,2,0,1,2,-1,1,0,1,5,5,0,1,1,0,-2
+binary,Identify pushes and pulls,42,8,8,0,6,1,7,6,1,6,6,0,5,5,0,3,2,1,1,1,0,2,1,1,5,5,0,1,1,0,-1
+binary,Identify pushes and pulls,all,8,24,0,18,4,20,18,2,18,19,-1,15,15,0,8,7,1,3,4,-1,5,3,2,15,15,0,3,3,0,-3
+binary,Identify rocks and minerals,13,23,23,0,23,0,23,23,0,23,23,0,23,23,0,0,0,0,0,0,0,0,0,0,23,23,0,0,0,0,0
+binary,Identify rocks and minerals,21,23,23,0,23,0,23,23,0,23,23,0,23,23,0,0,0,0,0,0,0,0,0,0,23,23,0,0,0,0,0
+binary,Identify rocks and minerals,42,23,23,0,23,0,23,23,0,22,23,-1,22,23,-1,1,0,1,0,0,0,1,0,1,22,23,-1,0,0,0,-1
+binary,Identify rocks and minerals,all,23,69,0,69,0,69,69,0,68,69,-1,68,69,-1,1,0,1,0,0,0,1,0,1,68,69,-1,0,0,0,-1
+binary,Identify roles in food chains,13,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+binary,Identify roles in food chains,21,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+binary,Identify roles in food chains,42,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+binary,Identify roles in food chains,all,4,12,0,12,0,12,12,0,12,12,0,12,12,0,0,0,0,0,0,0,0,0,0,12,12,0,0,0,0,0
+binary,Identify the experimental question,13,59,59,0,52,0,56,55,1,55,57,-2,52,54,-2,7,4,3,3,3,0,4,1,3,51,51,0,0,0,0,-3
+binary,Identify the experimental question,21,59,59,0,55,3,55,56,-1,56,54,2,55,54,1,1,2,-1,1,0,1,0,2,-2,55,53,2,0,0,0,3
+binary,Identify the experimental question,42,59,59,0,59,0,59,59,0,59,56,3,59,56,3,0,3,-3,0,0,0,0,3,-3,59,56,3,0,0,0,3
+binary,Identify the experimental question,all,59,177,0,166,3,170,170,0,170,167,3,166,164,2,8,9,-1,4,3,1,4,6,-2,165,160,5,0,0,0,3
+binary,Interpret evidence from fossils in rock layers,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Interpret evidence from fossils in rock layers,21,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+binary,Interpret evidence from fossils in rock layers,42,1,1,0,1,0,1,1,0,0,1,-1,0,1,-1,1,0,1,0,0,0,1,0,1,0,1,-1,0,0,0,-1
+binary,Interpret evidence from fossils in rock layers,all,1,3,0,2,1,2,2,0,1,2,-1,1,2,-1,1,0,1,0,0,0,1,0,1,1,2,-1,0,0,0,-1
+binary,Interpret food webs,13,6,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+binary,Interpret food webs,21,6,6,0,6,0,6,6,0,6,5,1,6,5,1,0,1,-1,0,0,0,0,1,-1,6,5,1,0,0,0,1
+binary,Interpret food webs,42,6,6,0,5,0,5,6,-1,5,4,1,4,4,0,2,2,0,1,0,1,1,2,-1,4,3,1,0,0,0,2
+binary,Interpret food webs,all,6,18,0,17,0,17,18,-1,17,15,2,16,15,1,2,3,-1,1,0,1,1,3,-2,16,14,2,0,0,0,3
+binary,Interpret food webs II,13,6,6,0,5,1,5,5,0,2,3,-1,2,3,-1,3,2,1,0,0,0,3,2,1,2,3,-1,0,0,0,-1
+binary,Interpret food webs II,21,6,6,0,3,3,3,3,0,1,2,-1,1,2,-1,2,1,1,0,0,0,2,1,1,1,2,-1,0,0,0,-1
+binary,Interpret food webs II,42,6,6,0,3,2,3,4,-1,4,1,3,2,1,1,3,3,0,2,0,2,1,3,-2,2,0,2,1,0,1,4
+binary,Interpret food webs II,all,6,18,0,11,6,11,12,-1,7,6,1,5,6,-1,8,6,2,2,0,2,6,6,0,5,5,0,1,0,1,2
+binary,Life as a colonist,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Life as a colonist,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Life as a colonist,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Life as a colonist,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,Moss and fern life cycles,13,4,4,0,2,1,3,2,1,3,3,0,3,2,1,0,1,-1,0,1,-1,0,0,0,2,2,0,0,0,0,-1
+binary,Moss and fern life cycles,21,4,4,0,2,1,2,3,-1,2,3,-1,2,3,-1,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+binary,Moss and fern life cycles,42,4,4,0,3,1,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,Moss and fern life cycles,all,4,12,0,7,3,8,8,0,8,9,-1,8,8,0,0,1,-1,0,1,-1,0,0,0,7,7,0,0,0,0,-1
+binary,Origins of scientific names,13,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+binary,Origins of scientific names,21,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+binary,Origins of scientific names,42,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+binary,Origins of scientific names,all,4,12,0,12,0,12,12,0,12,12,0,12,12,0,0,0,0,0,0,0,0,0,0,12,12,0,0,0,0,0
+binary,Read and understand informational passages,13,5,5,0,5,0,5,5,0,5,5,0,5,5,0,0,0,0,0,0,0,0,0,0,5,5,0,0,0,0,0
+binary,Read and understand informational passages,21,5,5,0,5,0,5,5,0,4,5,-1,4,5,-1,1,0,1,0,0,0,1,0,1,4,5,-1,0,0,0,-1
+binary,Read and understand informational passages,42,5,5,0,5,0,5,5,0,5,5,0,5,5,0,0,0,0,0,0,0,0,0,0,5,5,0,0,0,0,0
+binary,Read and understand informational passages,all,5,15,0,15,0,15,15,0,14,15,-1,14,15,-1,1,0,1,0,0,0,1,0,1,14,15,-1,0,0,0,-1
+binary,Read graphic organizers,13,9,9,0,8,1,8,8,0,8,7,1,8,7,1,0,1,-1,0,0,0,0,1,-1,8,7,1,0,0,0,1
+binary,Read graphic organizers,21,9,9,0,5,2,7,5,2,7,7,0,6,5,1,2,2,0,1,2,-1,1,0,1,5,5,0,1,1,0,-2
+binary,Read graphic organizers,42,9,9,0,7,2,7,7,0,8,7,1,7,6,1,1,2,-1,1,1,0,0,1,-1,7,6,1,1,1,0,1
+binary,Read graphic organizers,all,9,27,0,20,5,22,20,2,23,21,2,21,18,3,3,5,-2,2,3,-1,1,2,-1,20,18,2,2,2,0,0
+binary,Seed disperser: Eurasian red squirrel,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Seed disperser: Eurasian red squirrel,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Seed disperser: Eurasian red squirrel,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+binary,Seed disperser: Eurasian red squirrel,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+binary,The greenhouse effect,13,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+binary,The greenhouse effect,21,1,1,0,0,1,0,0,0,1,0,1,0,0,0,1,0,1,1,0,1,0,0,0,0,0,0,1,0,1,1
+binary,The greenhouse effect,42,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+binary,The greenhouse effect,all,1,3,0,0,3,0,0,0,1,0,1,0,0,0,1,0,1,1,0,1,0,0,0,0,0,0,1,0,1,1
+binary,Weather and climate around the world,13,27,27,0,22,3,23,23,0,25,26,-1,23,23,0,2,3,-1,2,3,-1,0,0,0,22,22,0,1,2,-1,-1
+binary,Weather and climate around the world,21,27,27,0,25,2,25,25,0,26,25,1,25,24,1,1,2,-1,1,1,0,0,1,-1,25,24,1,1,1,0,1
+binary,Weather and climate around the world,42,27,27,0,24,0,26,25,1,26,26,0,25,25,0,2,1,1,1,1,0,1,0,1,24,24,0,0,0,0,-1
+binary,Weather and climate around the world,all,27,81,0,71,5,74,73,1,77,77,0,73,72,1,5,6,-1,4,5,-1,1,1,0,71,70,1,2,3,-1,-1
+longer,Ancient Egypt: the Old Kingdom,13,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Ancient Egypt: the Old Kingdom,21,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Ancient Egypt: the Old Kingdom,42,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Ancient Egypt: the Old Kingdom,all,1,3,0,0,3,0,0,0,0,0,0,0,0,0,0,1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Antebellum Period: slavery and politics part II,13,1,1,0,0,0,0,1,-1,0,0,0,0,0,0,0,1,-1,0,0,0,0,1,-1,0,0,0,0,0,0,1
+longer,Antebellum Period: slavery and politics part II,21,1,1,0,1,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+longer,Antebellum Period: slavery and politics part II,42,1,1,0,0,0,0,1,-1,0,0,0,0,0,0,0,1,-1,0,0,0,0,1,-1,0,0,0,0,0,0,1
+longer,Antebellum Period: slavery and politics part II,all,1,3,0,1,0,1,3,-2,0,0,0,0,0,0,1,3,-2,0,0,0,1,3,-2,0,0,0,0,0,0,2
+longer,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,Choose the sensory details that match the picture,13,3,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,Choose the sensory details that match the picture,21,3,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,Choose the sensory details that match the picture,42,3,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,Choose the sensory details that match the picture,all,3,9,0,9,0,9,9,0,9,9,0,9,9,0,0,0,0,0,0,0,0,0,0,9,9,0,0,0,0,0
+longer,Cities of the Midwest,13,1,1,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Cities of the Midwest,21,1,1,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Cities of the Midwest,42,1,1,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Cities of the Midwest,all,1,3,0,0,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Cities of the Northeast,13,2,2,0,0,2,0,0,0,0,0,0,0,0,0,1,2,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Cities of the Northeast,21,2,2,0,0,2,0,0,0,0,0,0,0,0,0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Cities of the Northeast,42,2,2,0,0,2,0,0,0,0,0,0,0,0,0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Cities of the Northeast,all,2,6,0,0,6,0,0,0,0,0,0,0,0,0,5,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Cities of the Southeast,13,3,3,0,0,3,0,0,0,1,0,1,0,0,0,2,0,2,1,0,1,0,0,0,0,0,0,1,0,1,1
+longer,Cities of the Southeast,21,3,3,0,0,2,0,1,-1,1,1,0,0,1,-1,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,1
+longer,Cities of the Southeast,42,3,3,0,0,3,0,0,0,0,0,0,0,0,0,1,2,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Cities of the Southeast,all,3,9,0,0,8,0,1,-1,2,1,1,0,1,-1,4,2,2,2,0,2,0,0,0,0,0,0,1,0,1,2
+longer,Cities of the West,13,1,1,0,0,0,0,1,-1,0,1,-1,0,1,-1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Cities of the West,21,1,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Cities of the West,42,1,1,0,0,0,1,0,1,1,1,0,1,0,1,0,1,-1,0,1,-1,0,0,0,0,0,0,0,0,0,-1
+longer,Cities of the West,all,1,3,0,0,1,1,1,0,1,2,-1,1,1,0,2,1,1,0,1,-1,0,0,0,0,0,0,0,0,0,-1
+longer,Classical Athens: geography and society,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Classical Athens: geography and society,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Classical Athens: geography and society,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Classical Athens: geography and society,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,Classify fruits and vegetables as plant parts,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Classify fruits and vegetables as plant parts,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Classify fruits and vegetables as plant parts,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Classify fruits and vegetables as plant parts,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,"Classify matter as solid, liquid, or gas",13,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+longer,"Classify matter as solid, liquid, or gas",21,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+longer,"Classify matter as solid, liquid, or gas",42,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+longer,"Classify matter as solid, liquid, or gas",all,14,42,0,42,0,42,42,0,42,42,0,42,42,0,0,0,0,0,0,0,0,0,0,42,42,0,0,0,0,0
+longer,"Classify rocks as igneous, sedimentary, or metamorphic",13,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+longer,"Classify rocks as igneous, sedimentary, or metamorphic",21,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+longer,"Classify rocks as igneous, sedimentary, or metamorphic",42,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+longer,"Classify rocks as igneous, sedimentary, or metamorphic",all,4,12,0,12,0,12,12,0,12,12,0,12,12,0,0,0,0,0,0,0,0,0,0,12,12,0,0,0,0,0
+longer,Classify symbiotic relationships,13,5,5,0,4,1,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+longer,Classify symbiotic relationships,21,5,5,0,4,1,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+longer,Classify symbiotic relationships,42,5,5,0,4,1,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+longer,Classify symbiotic relationships,all,5,15,0,12,3,12,12,0,12,12,0,12,12,0,0,0,0,0,0,0,0,0,0,12,12,0,0,0,0,0
+longer,Compare concentrations of solutions,13,45,45,45,30,5,36,34,2,37,33,4,36,33,3,1,2,-1,1,0,1,0,1,-1,30,29,1,0,0,0,2
+longer,Compare concentrations of solutions,21,45,45,45,25,7,31,32,-1,32,33,-1,29,31,-2,6,3,3,3,2,1,2,1,1,23,24,-1,0,1,-1,0
+longer,Compare concentrations of solutions,42,45,45,45,29,6,35,33,2,35,31,4,34,30,4,3,4,-1,1,1,0,1,3,-2,28,27,1,1,0,1,2
+longer,Compare concentrations of solutions,all,45,135,45,84,18,102,99,3,104,97,7,99,94,5,10,9,1,5,3,2,3,5,-2,81,80,1,1,1,0,4
+longer,Compare fossils to modern organisms,13,5,5,0,4,1,4,4,0,4,3,1,4,3,1,0,1,-1,0,0,0,0,1,-1,4,3,1,0,0,0,1
+longer,Compare fossils to modern organisms,21,5,5,0,4,0,5,4,1,4,3,1,4,3,1,1,1,0,0,0,0,1,1,0,4,3,1,0,0,0,0
+longer,Compare fossils to modern organisms,42,5,5,0,4,0,5,4,1,3,3,0,3,3,0,2,1,1,0,0,0,2,1,1,3,3,0,0,0,0,-1
+longer,Compare fossils to modern organisms,all,5,15,0,12,1,14,12,2,11,9,2,11,9,2,3,3,0,0,0,0,3,3,0,11,9,2,0,0,0,0
+longer,Compare magnitudes of magnetic forces,13,78,78,78,72,0,78,72,6,76,71,5,76,70,6,2,3,-1,0,1,-1,2,2,0,71,70,1,0,0,0,-1
+longer,Compare magnitudes of magnetic forces,21,78,78,78,68,2,76,68,8,76,66,10,76,66,10,0,2,-2,0,0,0,0,2,-2,68,66,2,0,0,0,2
+longer,Compare magnitudes of magnetic forces,42,78,78,78,77,0,77,78,-1,77,77,0,77,77,0,0,1,-1,0,0,0,0,1,-1,77,77,0,0,0,0,1
+longer,Compare magnitudes of magnetic forces,all,78,234,78,217,2,231,218,13,229,214,15,229,213,16,2,6,-4,0,1,-1,2,5,-3,216,213,3,0,0,0,2
+longer,Compare properties of objects,13,70,70,2,40,18,49,43,6,41,39,2,34,33,1,25,20,5,7,6,1,15,10,5,33,31,2,5,3,2,-4
+longer,Compare properties of objects,21,70,70,2,34,13,44,47,-3,39,48,-9,34,39,-5,17,17,0,5,9,-4,10,8,2,27,29,-2,2,3,-1,-6
+longer,Compare properties of objects,42,70,70,2,34,19,43,42,1,39,43,-4,31,34,-3,21,19,2,8,9,-1,12,8,4,25,30,-5,6,8,-2,-5
+longer,Compare properties of objects,all,70,210,2,108,50,136,132,4,119,130,-11,99,106,-7,63,56,7,20,24,-4,37,26,11,85,90,-5,13,14,-1,-15
+longer,Compare strengths of magnetic forces,13,42,42,42,38,0,42,38,4,42,40,2,42,38,4,0,2,-2,0,2,-2,0,0,0,38,38,0,0,0,0,-2
+longer,Compare strengths of magnetic forces,21,42,42,42,40,0,40,42,-2,40,42,-2,40,42,-2,0,0,0,0,0,0,0,0,0,40,40,0,0,0,0,0
+longer,Compare strengths of magnetic forces,42,42,42,42,42,0,42,42,0,42,42,0,42,42,0,0,0,0,0,0,0,0,0,0,42,42,0,0,0,0,0
+longer,Compare strengths of magnetic forces,all,42,126,42,120,0,124,122,2,124,124,0,124,122,2,0,2,-2,0,2,-2,0,0,0,120,120,0,0,0,0,-2
+longer,Describe and construct conifer life cycles,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Describe and construct conifer life cycles,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Describe and construct conifer life cycles,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Describe and construct conifer life cycles,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,Describe ecosystems,13,9,9,0,7,2,7,7,0,7,7,0,7,7,0,0,0,0,0,0,0,0,0,0,7,7,0,0,0,0,0
+longer,Describe ecosystems,21,9,9,0,7,1,8,7,1,7,7,0,7,7,0,1,0,1,0,0,0,1,0,1,7,7,0,0,0,0,-1
+longer,Describe ecosystems,42,9,9,0,8,1,8,8,0,7,7,0,7,7,0,1,1,0,0,0,0,1,1,0,7,7,0,0,0,0,0
+longer,Describe ecosystems,all,9,27,0,22,4,23,22,1,21,21,0,21,21,0,2,1,1,0,0,0,2,1,1,21,21,0,0,0,0,-1
+longer,"Describe populations, communities, and ecosystems",13,4,4,0,2,2,2,2,0,2,2,0,2,2,0,1,1,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,"Describe populations, communities, and ecosystems",21,4,4,0,2,2,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,"Describe populations, communities, and ecosystems",42,4,4,0,2,2,2,2,0,3,2,1,2,2,0,1,0,1,1,0,1,0,0,0,2,2,0,1,0,1,1
+longer,"Describe populations, communities, and ecosystems",all,4,12,0,6,6,6,6,0,7,6,1,6,6,0,2,1,1,1,0,1,0,0,0,6,6,0,1,0,1,1
+longer,Describe tectonic plate boundaries around the world,13,3,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,Describe tectonic plate boundaries around the world,21,3,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,Describe tectonic plate boundaries around the world,42,3,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,Describe tectonic plate boundaries around the world,all,3,9,0,9,0,9,9,0,9,9,0,9,9,0,0,0,0,0,0,0,0,0,0,9,9,0,0,0,0,0
+longer,Evaluate tests of engineering-design solutions,13,41,41,0,39,0,39,41,-2,38,38,0,37,38,-1,3,3,0,1,0,1,2,3,-1,37,37,0,0,0,0,2
+longer,Evaluate tests of engineering-design solutions,21,41,41,0,37,0,38,40,-2,40,39,1,37,38,-1,4,3,1,3,1,2,1,2,-1,36,35,1,0,0,0,3
+longer,Evaluate tests of engineering-design solutions,42,41,41,0,32,2,38,33,5,38,31,7,37,29,8,2,7,-5,1,2,-1,1,4,-3,32,29,3,1,1,0,2
+longer,Evaluate tests of engineering-design solutions,all,41,123,0,108,2,115,114,1,116,108,8,111,105,6,9,13,-4,5,3,2,4,9,-5,105,101,4,1,1,0,7
+longer,Identify and compare air masses,13,5,5,0,1,2,1,3,-2,2,2,0,1,2,-1,1,1,0,1,0,1,0,1,-1,1,1,0,0,0,0,2
+longer,Identify and compare air masses,21,5,5,0,1,2,2,2,0,2,3,-1,1,2,-1,2,1,1,1,1,0,1,0,1,1,1,0,0,1,-1,-1
+longer,Identify and compare air masses,42,5,5,0,2,3,2,2,0,2,3,-1,2,2,0,0,1,-1,0,1,-1,0,0,0,2,2,0,0,1,-1,-1
+longer,Identify and compare air masses,all,5,15,0,4,7,5,7,-2,6,8,-2,4,6,-2,3,3,0,2,2,0,1,1,0,4,4,0,0,2,-2,0
+longer,Identify and select countries of Oceania,13,51,51,2,51,0,51,51,0,49,50,-1,49,50,-1,2,1,1,0,0,0,2,1,1,49,50,-1,0,0,0,-1
+longer,Identify and select countries of Oceania,21,51,51,2,49,0,51,49,2,50,50,0,50,49,1,1,1,0,0,1,-1,1,0,1,48,49,-1,0,0,0,-2
+longer,Identify and select countries of Oceania,42,51,51,2,51,0,51,51,0,51,48,3,51,48,3,0,3,-3,0,0,0,0,3,-3,51,48,3,0,0,0,3
+longer,Identify and select countries of Oceania,all,51,153,2,151,0,153,151,2,150,148,2,150,147,3,3,5,-2,0,1,-1,3,4,-1,148,147,1,0,0,0,0
+longer,Identify and select countries of the Caribbean,13,45,45,1,44,0,45,44,1,44,44,0,44,43,1,1,2,-1,0,1,-1,1,1,0,44,43,1,0,0,0,-1
+longer,Identify and select countries of the Caribbean,21,45,45,1,41,1,44,41,3,43,43,0,42,39,3,3,6,-3,1,4,-3,2,2,0,39,39,0,1,1,0,-3
+longer,Identify and select countries of the Caribbean,42,45,45,1,38,0,45,38,7,43,38,5,43,34,9,2,8,-6,0,4,-4,2,4,-2,36,34,2,0,0,0,-2
+longer,Identify and select countries of the Caribbean,all,45,135,1,123,1,134,123,11,130,125,5,129,116,13,6,16,-10,1,9,-8,5,7,-2,119,116,3,1,1,0,-6
+longer,"Identify and sort solids, liquids, and gases",13,8,8,0,8,0,8,8,0,8,7,1,8,7,1,0,1,-1,0,0,0,0,1,-1,8,7,1,0,0,0,1
+longer,"Identify and sort solids, liquids, and gases",21,8,8,0,8,0,8,8,0,8,8,0,8,8,0,0,0,0,0,0,0,0,0,0,8,8,0,0,0,0,0
+longer,"Identify and sort solids, liquids, and gases",42,8,8,0,8,0,8,8,0,8,8,0,8,8,0,0,0,0,0,0,0,0,0,0,8,8,0,0,0,0,0
+longer,"Identify and sort solids, liquids, and gases",all,8,24,0,24,0,24,24,0,24,23,1,24,23,1,0,1,-1,0,0,0,0,1,-1,24,23,1,0,0,0,1
+longer,"Identify appeals to ethos, pathos, and logos in advertisements",13,11,11,10,6,4,6,7,-1,1,7,-6,1,7,-6,5,1,4,0,0,0,5,0,5,1,6,-5,0,0,0,-5
+longer,"Identify appeals to ethos, pathos, and logos in advertisements",21,11,11,10,7,2,8,8,0,6,3,3,6,3,3,3,5,-2,0,0,0,2,5,-3,5,2,3,0,0,0,3
+longer,"Identify appeals to ethos, pathos, and logos in advertisements",42,11,11,10,3,3,7,4,3,7,4,3,6,2,4,2,4,-2,1,2,-1,1,2,-1,3,2,1,1,0,1,0
+longer,"Identify appeals to ethos, pathos, and logos in advertisements",all,11,33,10,16,9,21,19,2,14,14,0,13,12,1,10,10,0,1,2,-1,8,7,1,9,10,-1,1,0,1,-2
+longer,Identify elementary substances and compounds using models,13,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+longer,Identify elementary substances and compounds using models,21,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+longer,Identify elementary substances and compounds using models,42,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+longer,Identify elementary substances and compounds using models,all,14,42,0,42,0,42,42,0,42,42,0,42,42,0,0,0,0,0,0,0,0,0,0,42,42,0,0,0,0,0
+longer,Identify how particle motion affects temperature and pressure,13,41,41,41,37,1,37,40,-3,37,40,-3,37,40,-3,0,0,0,0,0,0,0,0,0,37,37,0,0,0,0,0
+longer,Identify how particle motion affects temperature and pressure,21,41,41,41,38,1,38,40,-2,38,40,-2,38,40,-2,0,0,0,0,0,0,0,0,0,38,38,0,0,0,0,0
+longer,Identify how particle motion affects temperature and pressure,42,41,41,41,35,0,39,37,2,40,38,2,39,37,2,1,1,0,1,1,0,0,0,0,35,35,0,0,0,0,0
+longer,Identify how particle motion affects temperature and pressure,all,41,123,41,110,2,114,117,-3,115,118,-3,114,117,-3,1,1,0,1,1,0,0,0,0,110,110,0,0,0,0,0
+longer,"Identify mammals, birds, fish, reptiles, and amphibians",13,20,20,0,20,0,20,20,0,20,20,0,20,20,0,0,0,0,0,0,0,0,0,0,20,20,0,0,0,0,0
+longer,"Identify mammals, birds, fish, reptiles, and amphibians",21,20,20,0,20,0,20,20,0,20,20,0,20,20,0,0,0,0,0,0,0,0,0,0,20,20,0,0,0,0,0
+longer,"Identify mammals, birds, fish, reptiles, and amphibians",42,20,20,0,20,0,20,20,0,20,20,0,20,20,0,0,0,0,0,0,0,0,0,0,20,20,0,0,0,0,0
+longer,"Identify mammals, birds, fish, reptiles, and amphibians",all,20,60,0,60,0,60,60,0,60,60,0,60,60,0,0,0,0,0,0,0,0,0,0,60,60,0,0,0,0,0
+longer,Identify oceans and continents,13,37,37,4,37,0,37,37,0,37,37,0,37,37,0,0,0,0,0,0,0,0,0,0,37,37,0,0,0,0,0
+longer,Identify oceans and continents,21,37,37,4,37,0,37,37,0,37,37,0,37,37,0,0,0,0,0,0,0,0,0,0,37,37,0,0,0,0,0
+longer,Identify oceans and continents,42,37,37,4,37,0,37,37,0,37,37,0,37,37,0,0,0,0,0,0,0,0,0,0,37,37,0,0,0,0,0
+longer,Identify oceans and continents,all,37,111,4,111,0,111,111,0,111,111,0,111,111,0,0,0,0,0,0,0,0,0,0,111,111,0,0,0,0,0
+longer,Identify roles in food chains,13,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,Identify roles in food chains,21,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,Identify roles in food chains,42,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,Identify roles in food chains,all,2,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+longer,Identify state capitals of the Midwest,13,64,64,0,64,0,64,64,0,64,64,0,64,64,0,0,0,0,0,0,0,0,0,0,64,64,0,0,0,0,0
+longer,Identify state capitals of the Midwest,21,64,64,0,64,0,64,64,0,64,64,0,64,64,0,0,0,0,0,0,0,0,0,0,64,64,0,0,0,0,0
+longer,Identify state capitals of the Midwest,42,64,64,0,64,0,64,64,0,64,64,0,64,64,0,0,0,0,0,0,0,0,0,0,64,64,0,0,0,0,0
+longer,Identify state capitals of the Midwest,all,64,192,0,192,0,192,192,0,192,192,0,192,192,0,0,0,0,0,0,0,0,0,0,192,192,0,0,0,0,0
+longer,Identify state capitals of the Northeast,13,59,59,0,59,0,59,59,0,59,59,0,59,59,0,0,0,0,0,0,0,0,0,0,59,59,0,0,0,0,0
+longer,Identify state capitals of the Northeast,21,59,59,0,59,0,59,59,0,59,59,0,59,59,0,0,0,0,0,0,0,0,0,0,59,59,0,0,0,0,0
+longer,Identify state capitals of the Northeast,42,59,59,0,59,0,59,59,0,59,59,0,59,59,0,0,0,0,0,0,0,0,0,0,59,59,0,0,0,0,0
+longer,Identify state capitals of the Northeast,all,59,177,0,177,0,177,177,0,177,177,0,177,177,0,0,0,0,0,0,0,0,0,0,177,177,0,0,0,0,0
+longer,Identify state capitals of the Southeast,13,68,68,0,68,0,68,68,0,68,68,0,68,68,0,0,0,0,0,0,0,0,0,0,68,68,0,0,0,0,0
+longer,Identify state capitals of the Southeast,21,68,68,0,68,0,68,68,0,68,68,0,68,68,0,0,0,0,0,0,0,0,0,0,68,68,0,0,0,0,0
+longer,Identify state capitals of the Southeast,42,68,68,0,68,0,68,68,0,68,68,0,68,68,0,0,0,0,0,0,0,0,0,0,68,68,0,0,0,0,0
+longer,Identify state capitals of the Southeast,all,68,204,0,204,0,204,204,0,204,204,0,204,204,0,0,0,0,0,0,0,0,0,0,204,204,0,0,0,0,0
+longer,Identify state capitals of the West,13,64,64,0,64,0,64,64,0,64,64,0,64,64,0,0,0,0,0,0,0,0,0,0,64,64,0,0,0,0,0
+longer,Identify state capitals of the West,21,64,64,0,64,0,64,64,0,64,64,0,64,64,0,0,0,0,0,0,0,0,0,0,64,64,0,0,0,0,0
+longer,Identify state capitals of the West,42,64,64,0,64,0,64,64,0,64,64,0,64,64,0,0,0,0,0,0,0,0,0,0,64,64,0,0,0,0,0
+longer,Identify state capitals of the West,all,64,192,0,192,0,192,192,0,192,192,0,192,192,0,0,0,0,0,0,0,0,0,0,192,192,0,0,0,0,0
+longer,Identify states of the Midwest,13,7,7,0,0,6,0,1,-1,0,0,0,0,0,0,3,5,-2,0,0,0,0,1,-1,0,0,0,0,0,0,1
+longer,Identify states of the Midwest,21,7,7,0,0,7,0,0,0,0,1,-1,0,0,0,2,4,-2,0,1,-1,0,0,0,0,0,0,0,1,-1,-1
+longer,Identify states of the Midwest,42,7,7,0,0,6,1,0,1,1,0,1,0,0,0,2,3,-1,1,0,1,1,0,1,0,0,0,1,0,1,0
+longer,Identify states of the Midwest,all,7,21,0,0,19,1,1,0,1,1,0,0,0,0,7,12,-5,1,1,0,1,1,0,0,0,0,1,1,0,0
+longer,Identify states of the Northeast,13,2,2,0,0,2,0,0,0,0,0,0,0,0,0,0,2,-2,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Identify states of the Northeast,21,2,2,0,1,1,1,1,0,0,0,0,0,0,0,1,2,-1,0,0,0,1,1,0,0,0,0,0,0,0,0
+longer,Identify states of the Northeast,42,2,2,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Identify states of the Northeast,all,2,6,0,1,5,1,1,0,0,0,0,0,0,0,1,4,-3,0,0,0,1,1,0,0,0,0,0,0,0,0
+longer,Identify states of the Southeast,13,3,3,0,0,3,0,0,0,0,0,0,0,0,0,3,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Identify states of the Southeast,21,3,3,0,0,3,0,0,0,0,0,0,0,0,0,1,2,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Identify states of the Southeast,42,3,3,0,0,3,0,0,0,0,1,-1,0,0,0,2,2,0,0,1,-1,0,0,0,0,0,0,0,1,-1,-1
+longer,Identify states of the Southeast,all,3,9,0,0,9,0,0,0,0,1,-1,0,0,0,6,6,0,0,1,-1,0,0,0,0,0,0,0,1,-1,-1
+longer,Identify the 50 state capitals,13,57,57,0,57,0,57,57,0,57,57,0,57,57,0,0,0,0,0,0,0,0,0,0,57,57,0,0,0,0,0
+longer,Identify the 50 state capitals,21,57,57,0,57,0,57,57,0,57,57,0,57,57,0,0,0,0,0,0,0,0,0,0,57,57,0,0,0,0,0
+longer,Identify the 50 state capitals,42,57,57,0,57,0,57,57,0,57,57,0,57,57,0,0,0,0,0,0,0,0,0,0,57,57,0,0,0,0,0
+longer,Identify the 50 state capitals,all,57,171,0,171,0,171,171,0,171,171,0,171,171,0,0,0,0,0,0,0,0,0,0,171,171,0,0,0,0,0
+longer,Identify the 50 states,13,6,6,0,0,5,1,0,1,0,0,0,0,0,0,2,3,-1,0,0,0,1,0,1,0,0,0,0,0,0,-1
+longer,Identify the 50 states,21,6,6,0,1,5,1,1,0,1,0,1,0,0,0,2,5,-3,1,0,1,1,1,0,0,0,0,1,0,1,1
+longer,Identify the 50 states,42,6,6,0,0,5,0,1,-1,0,0,0,0,0,0,3,2,1,0,0,0,0,1,-1,0,0,0,0,0,0,1
+longer,Identify the 50 states,all,6,18,0,1,15,2,2,0,1,0,1,0,0,0,7,10,-3,1,0,1,2,2,0,0,0,0,1,0,1,1
+longer,Identify the Thirteen Colonies,13,74,74,0,74,0,74,74,0,74,74,0,74,74,0,0,0,0,0,0,0,0,0,0,74,74,0,0,0,0,0
+longer,Identify the Thirteen Colonies,21,74,74,0,72,0,72,74,-2,74,74,0,72,74,-2,2,0,2,2,0,2,0,0,0,72,72,0,0,0,0,2
+longer,Identify the Thirteen Colonies,42,74,74,0,73,1,73,73,0,72,73,-1,71,73,-2,3,0,3,1,0,1,2,0,2,71,73,-2,1,0,1,-1
+longer,Identify the Thirteen Colonies,all,74,222,0,219,1,219,221,-2,220,221,-1,217,221,-4,5,0,5,3,0,3,2,0,2,217,219,-2,1,0,1,1
+longer,Interpret food webs I,13,9,9,0,6,2,6,7,-1,6,5,1,5,5,0,2,2,0,1,0,1,1,2,-1,5,4,1,0,0,0,2
+longer,Interpret food webs I,21,9,9,0,7,2,7,7,0,6,9,-3,5,7,-2,3,2,1,1,2,-1,2,0,2,5,7,-2,1,2,-1,-3
+longer,Interpret food webs I,42,9,9,0,7,1,7,8,-1,6,5,1,5,5,0,4,3,1,1,0,1,2,3,-1,5,4,1,1,0,1,2
+longer,Interpret food webs I,all,9,27,0,20,5,20,22,-2,18,19,-1,15,17,-2,9,7,2,3,2,1,5,5,0,15,15,0,2,2,0,1
+longer,Interpret food webs II,13,11,11,0,6,5,6,6,0,5,4,1,3,3,0,7,8,-1,2,1,1,3,3,0,3,3,0,2,1,1,1
+longer,Interpret food webs II,21,11,11,0,6,3,7,7,0,4,5,-1,4,4,0,7,6,1,0,1,-1,3,3,0,3,3,0,0,0,0,-1
+longer,Interpret food webs II,42,11,11,0,5,3,7,6,1,6,4,2,6,3,3,3,7,-4,0,1,-1,1,3,-2,4,3,1,0,0,0,1
+longer,Interpret food webs II,all,11,33,0,17,11,20,19,1,15,13,2,13,10,3,17,21,-4,2,3,-1,7,9,-2,10,9,1,2,1,1,1
+longer,Investigate primary succession on a volcanic island,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Investigate primary succession on a volcanic island,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Investigate primary succession on a volcanic island,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Investigate primary succession on a volcanic island,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,Major U.S. cities,13,5,5,0,0,5,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Major U.S. cities,21,5,5,0,0,5,0,0,0,0,1,-1,0,0,0,1,4,-3,0,1,-1,0,0,0,0,0,0,0,1,-1,-1
+longer,Major U.S. cities,42,5,5,0,0,3,1,1,0,0,1,-1,0,0,0,2,3,-1,0,1,-1,1,1,0,0,0,0,0,1,-1,-1
+longer,Major U.S. cities,all,5,15,0,0,13,1,1,0,0,2,-2,0,0,0,6,10,-4,0,2,-2,1,1,0,0,0,0,0,2,-2,-2
+longer,Match chemical formulas to ball-and-stick models,13,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+longer,Match chemical formulas to ball-and-stick models,21,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+longer,Match chemical formulas to ball-and-stick models,42,4,4,0,3,0,4,3,1,4,4,0,4,3,1,0,1,-1,0,1,-1,0,0,0,3,3,0,0,0,0,-1
+longer,Match chemical formulas to ball-and-stick models,all,4,12,0,11,0,12,11,1,12,12,0,12,11,1,0,1,-1,0,1,-1,0,0,0,11,11,0,0,0,0,-1
+longer,Mesopotamian empires,13,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,Mesopotamian empires,21,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,Mesopotamian empires,42,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,Mesopotamian empires,all,2,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+longer,Middle colonies: founding and government,13,1,1,0,1,0,1,1,0,0,1,-1,0,1,-1,1,0,1,0,0,0,1,0,1,0,1,-1,0,0,0,-1
+longer,Middle colonies: founding and government,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Middle colonies: founding and government,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Middle colonies: founding and government,all,1,3,0,3,0,3,3,0,2,3,-1,2,3,-1,1,0,1,0,0,0,1,0,1,2,3,-1,0,0,0,-1
+longer,New England colonies: religion and government,13,1,1,0,0,1,0,0,0,0,1,-1,0,0,0,0,1,-1,0,1,-1,0,0,0,0,0,0,0,1,-1,-1
+longer,New England colonies: religion and government,21,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,New England colonies: religion and government,42,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,New England colonies: religion and government,all,1,3,0,0,3,0,0,0,0,1,-1,0,0,0,0,2,-2,0,1,-1,0,0,0,0,0,0,0,1,-1,-1
+longer,Oceans and continents,13,51,51,11,51,0,51,51,0,51,51,0,51,51,0,0,0,0,0,0,0,0,0,0,51,51,0,0,0,0,0
+longer,Oceans and continents,21,51,51,11,51,0,51,51,0,50,51,-1,50,51,-1,1,0,1,0,0,0,1,0,1,50,51,-1,0,0,0,-1
+longer,Oceans and continents,42,51,51,11,51,0,51,51,0,51,51,0,51,51,0,0,0,0,0,0,0,0,0,0,51,51,0,0,0,0,0
+longer,Oceans and continents,all,51,153,11,153,0,153,153,0,152,153,-1,152,153,-1,1,0,1,0,0,0,1,0,1,152,153,-1,0,0,0,-1
+longer,Origins of Christianity,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Origins of Christianity,21,1,1,0,0,0,1,0,1,1,0,1,1,0,1,0,1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+longer,Origins of Christianity,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Origins of Christianity,all,1,3,0,2,0,3,2,1,3,2,1,3,2,1,0,1,-1,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,Read a map: cardinal directions,13,57,57,0,51,4,51,53,-2,55,56,-1,51,52,-1,4,5,-1,4,4,0,0,1,-1,51,50,1,4,4,0,1
+longer,Read a map: cardinal directions,21,57,57,0,51,3,54,51,3,55,53,2,52,50,2,5,5,0,3,3,0,2,1,1,50,50,0,3,1,2,-1
+longer,Read a map: cardinal directions,42,57,57,0,49,2,50,54,-4,53,56,-3,49,53,-4,5,4,1,4,3,1,1,1,0,48,49,-1,1,2,-1,1
+longer,Read a map: cardinal directions,all,57,171,0,151,9,155,158,-3,163,165,-2,152,155,-3,14,14,0,11,10,1,3,3,0,149,149,0,8,7,1,1
+longer,Read a topographic map,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Read a topographic map,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Read a topographic map,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Read a topographic map,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,Read passages about animals,13,7,7,0,7,0,7,7,0,7,7,0,7,7,0,0,0,0,0,0,0,0,0,0,7,7,0,0,0,0,0
+longer,Read passages about animals,21,7,7,0,6,0,7,6,1,7,7,0,7,6,1,0,1,-1,0,1,-1,0,0,0,6,6,0,0,0,0,-1
+longer,Read passages about animals,42,7,7,0,7,0,7,7,0,7,7,0,7,7,0,0,0,0,0,0,0,0,0,0,7,7,0,0,0,0,0
+longer,Read passages about animals,all,7,21,0,20,0,21,20,1,21,21,0,21,20,1,0,1,-1,0,1,-1,0,0,0,20,20,0,0,0,0,-1
+longer,State and local government,13,2,2,2,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,State and local government,21,2,2,2,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,State and local government,42,2,2,2,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,State and local government,all,2,6,2,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+longer,The American Revolution: the Thirteen Colonies under British rule,13,1,1,0,0,0,0,1,-1,0,0,0,0,0,0,1,1,0,0,0,0,0,1,-1,0,0,0,0,0,0,1
+longer,The American Revolution: the Thirteen Colonies under British rule,21,1,1,0,0,0,0,1,-1,1,1,0,0,1,-1,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,1
+longer,The American Revolution: the Thirteen Colonies under British rule,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,The American Revolution: the Thirteen Colonies under British rule,all,1,3,0,1,0,1,3,-2,2,2,0,1,2,-1,2,1,1,1,0,1,0,1,-1,1,1,0,0,0,0,2
+longer,The Civil War: war tactics and the home front,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,The Civil War: war tactics and the home front,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,The Civil War: war tactics and the home front,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,The Civil War: war tactics and the home front,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,The Mongol Empire,13,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,The Mongol Empire,21,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,The Mongol Empire,42,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+longer,The Mongol Empire,all,2,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+longer,Trade and specialization,13,71,71,0,71,0,71,71,0,71,71,0,71,71,0,0,0,0,0,0,0,0,0,0,71,71,0,0,0,0,0
+longer,Trade and specialization,21,71,71,0,71,0,71,71,0,71,71,0,71,71,0,0,0,0,0,0,0,0,0,0,71,71,0,0,0,0,0
+longer,Trade and specialization,42,71,71,0,71,0,71,71,0,71,71,0,71,71,0,0,0,0,0,0,0,0,0,0,71,71,0,0,0,0,0
+longer,Trade and specialization,all,71,213,0,213,0,213,213,0,213,213,0,213,213,0,0,0,0,0,0,0,0,0,0,213,213,0,0,0,0,0
+longer,Understanding cells,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Understanding cells,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Understanding cells,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+longer,Understanding cells,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+longer,Use Punnett squares to calculate probabilities of offspring types,13,18,18,0,2,6,7,7,0,6,5,1,4,5,-1,7,5,2,2,0,2,3,2,1,2,1,1,0,0,0,1
+longer,Use Punnett squares to calculate probabilities of offspring types,21,18,18,0,6,9,7,8,-1,6,8,-2,3,5,-2,10,7,3,3,3,0,4,3,1,3,4,-1,3,3,0,-1
+longer,Use Punnett squares to calculate probabilities of offspring types,42,18,18,0,7,9,9,7,2,5,8,-3,5,7,-2,6,2,4,0,1,-1,4,0,4,5,7,-2,0,0,0,-5
+longer,Use Punnett squares to calculate probabilities of offspring types,all,18,54,0,15,24,23,22,1,17,21,-4,12,17,-5,23,14,9,5,4,1,11,5,6,10,12,-2,3,3,0,-5
+longer,Use Punnett squares to calculate ratios of offspring types,13,17,17,0,3,10,3,7,-4,3,5,-2,2,5,-3,5,3,2,1,0,1,1,2,-1,2,2,0,0,0,0,2
+longer,Use Punnett squares to calculate ratios of offspring types,21,17,17,0,1,12,2,4,-2,3,4,-1,0,2,-2,11,7,4,3,2,1,2,2,0,0,1,-1,2,2,0,1
+longer,Use Punnett squares to calculate ratios of offspring types,42,17,17,0,3,13,4,3,1,5,5,0,3,3,0,6,7,-1,2,2,0,1,0,1,3,3,0,2,2,0,-1
+longer,Use Punnett squares to calculate ratios of offspring types,all,17,51,0,7,35,9,14,-5,11,14,-3,5,10,-5,22,17,5,6,4,2,4,4,0,5,6,-1,4,4,0,2
+longer,Use a letter-number grid,13,6,6,0,1,1,3,3,0,2,2,0,2,0,2,4,6,-2,0,2,-2,1,3,-2,0,0,0,0,0,0,0
+longer,Use a letter-number grid,21,6,6,0,1,3,2,2,0,1,3,-2,1,1,0,2,4,-2,0,2,-2,1,1,0,1,0,1,0,2,-2,-2
+longer,Use a letter-number grid,42,6,6,0,0,4,0,2,-2,0,1,-1,0,1,-1,5,4,1,0,0,0,0,1,-1,0,0,0,0,0,0,1
+longer,Use a letter-number grid,all,6,18,0,2,8,5,7,-2,3,6,-3,3,2,1,11,14,-3,0,4,-4,2,5,-3,1,0,1,0,2,-2,-1
+longer,Use climate data to make predictions,13,25,25,2,20,4,21,20,1,23,24,-1,20,20,0,4,4,0,3,4,-1,1,0,1,19,20,-1,3,3,0,-2
+longer,Use climate data to make predictions,21,25,25,2,19,2,21,21,0,22,24,-2,20,20,0,3,5,-2,2,4,-2,1,1,0,18,18,0,1,2,-1,-2
+longer,Use climate data to make predictions,42,25,25,2,20,3,20,22,-2,21,23,-2,19,22,-3,3,1,2,2,1,1,1,0,1,19,20,-1,0,1,-1,0
+longer,Use climate data to make predictions,all,25,75,2,59,9,62,63,-1,66,71,-5,59,62,-3,10,10,0,7,9,-2,3,1,2,56,58,-2,4,6,-2,-4
+longer,Use lines of latitude and longitude,13,11,11,5,11,0,11,11,0,11,11,0,11,11,0,0,0,0,0,0,0,0,0,0,11,11,0,0,0,0,0
+longer,Use lines of latitude and longitude,21,11,11,5,11,0,11,11,0,11,11,0,11,11,0,0,0,0,0,0,0,0,0,0,11,11,0,0,0,0,0
+longer,Use lines of latitude and longitude,42,11,11,5,11,0,11,11,0,11,11,0,11,11,0,0,0,0,0,0,0,0,0,0,11,11,0,0,0,0,0
+longer,Use lines of latitude and longitude,all,11,33,5,33,0,33,33,0,33,33,0,33,33,0,0,0,0,0,0,0,0,0,0,33,33,0,0,0,0,0
+longer,Use scientific names to classify organisms,13,60,60,0,59,0,59,60,-1,60,59,1,59,59,0,1,1,0,1,0,1,0,1,-1,59,58,1,0,0,0,2
+longer,Use scientific names to classify organisms,21,60,60,0,59,0,59,60,-1,59,60,-1,58,60,-2,2,0,2,1,0,1,1,0,1,58,59,-1,0,0,0,0
+longer,Use scientific names to classify organisms,42,60,60,0,60,0,60,60,0,60,60,0,60,60,0,0,0,0,0,0,0,0,0,0,60,60,0,0,0,0,0
+longer,Use scientific names to classify organisms,all,60,180,0,178,0,178,180,-2,179,179,0,177,179,-2,3,1,2,2,0,2,1,1,0,177,177,0,0,0,0,2
+3,Antebellum Period: slavery and politics part II,13,1,1,0,0,0,0,1,-1,0,0,0,0,0,0,0,1,-1,0,0,0,0,1,-1,0,0,0,0,0,0,1
+3,Antebellum Period: slavery and politics part II,21,1,1,0,1,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+3,Antebellum Period: slavery and politics part II,42,1,1,0,0,0,0,1,-1,0,0,0,0,0,0,0,1,-1,0,0,0,0,1,-1,0,0,0,0,0,0,1
+3,Antebellum Period: slavery and politics part II,all,1,3,0,1,0,1,3,-2,0,0,0,0,0,0,1,3,-2,0,0,0,1,3,-2,0,0,0,0,0,0,2
+3,Choose the sensory details that match the picture,13,3,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+3,Choose the sensory details that match the picture,21,3,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+3,Choose the sensory details that match the picture,42,3,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+3,Choose the sensory details that match the picture,all,3,9,0,9,0,9,9,0,9,9,0,9,9,0,0,0,0,0,0,0,0,0,0,9,9,0,0,0,0,0
+3,Classify fruits and vegetables as plant parts,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Classify fruits and vegetables as plant parts,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Classify fruits and vegetables as plant parts,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Classify fruits and vegetables as plant parts,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+3,"Classify matter as solid, liquid, or gas",13,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+3,"Classify matter as solid, liquid, or gas",21,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+3,"Classify matter as solid, liquid, or gas",42,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+3,"Classify matter as solid, liquid, or gas",all,14,42,0,42,0,42,42,0,42,42,0,42,42,0,0,0,0,0,0,0,0,0,0,42,42,0,0,0,0,0
+3,"Classify rocks as igneous, sedimentary, or metamorphic",13,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+3,"Classify rocks as igneous, sedimentary, or metamorphic",21,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+3,"Classify rocks as igneous, sedimentary, or metamorphic",42,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+3,"Classify rocks as igneous, sedimentary, or metamorphic",all,4,12,0,12,0,12,12,0,12,12,0,12,12,0,0,0,0,0,0,0,0,0,0,12,12,0,0,0,0,0
+3,Classify symbiotic relationships,13,5,5,0,4,1,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+3,Classify symbiotic relationships,21,5,5,0,4,1,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+3,Classify symbiotic relationships,42,5,5,0,4,1,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+3,Classify symbiotic relationships,all,5,15,0,12,3,12,12,0,12,12,0,12,12,0,0,0,0,0,0,0,0,0,0,12,12,0,0,0,0,0
+3,Compare concentrations of solutions,13,45,45,45,30,5,36,34,2,37,33,4,36,33,3,1,2,-1,1,0,1,0,1,-1,30,29,1,0,0,0,2
+3,Compare concentrations of solutions,21,45,45,45,25,7,31,32,-1,32,33,-1,29,31,-2,6,3,3,3,2,1,2,1,1,23,24,-1,0,1,-1,0
+3,Compare concentrations of solutions,42,45,45,45,29,6,35,33,2,35,31,4,34,30,4,3,4,-1,1,1,0,1,3,-2,28,27,1,1,0,1,2
+3,Compare concentrations of solutions,all,45,135,45,84,18,102,99,3,104,97,7,99,94,5,10,9,1,5,3,2,3,5,-2,81,80,1,1,1,0,4
+3,Compare fossils to modern organisms,13,5,5,0,4,1,4,4,0,4,3,1,4,3,1,0,1,-1,0,0,0,0,1,-1,4,3,1,0,0,0,1
+3,Compare fossils to modern organisms,21,5,5,0,4,0,5,4,1,4,3,1,4,3,1,1,1,0,0,0,0,1,1,0,4,3,1,0,0,0,0
+3,Compare fossils to modern organisms,42,5,5,0,4,0,5,4,1,3,3,0,3,3,0,2,1,1,0,0,0,2,1,1,3,3,0,0,0,0,-1
+3,Compare fossils to modern organisms,all,5,15,0,12,1,14,12,2,11,9,2,11,9,2,3,3,0,0,0,0,3,3,0,11,9,2,0,0,0,0
+3,Compare magnitudes of magnetic forces,13,78,78,78,72,0,78,72,6,76,71,5,76,70,6,2,3,-1,0,1,-1,2,2,0,71,70,1,0,0,0,-1
+3,Compare magnitudes of magnetic forces,21,78,78,78,68,2,76,68,8,76,66,10,76,66,10,0,2,-2,0,0,0,0,2,-2,68,66,2,0,0,0,2
+3,Compare magnitudes of magnetic forces,42,78,78,78,77,0,77,78,-1,77,77,0,77,77,0,0,1,-1,0,0,0,0,1,-1,77,77,0,0,0,0,1
+3,Compare magnitudes of magnetic forces,all,78,234,78,217,2,231,218,13,229,214,15,229,213,16,2,6,-4,0,1,-1,2,5,-3,216,213,3,0,0,0,2
+3,Compare properties of objects,13,70,70,2,40,18,49,43,6,41,39,2,34,33,1,25,20,5,7,6,1,15,10,5,33,31,2,5,3,2,-4
+3,Compare properties of objects,21,70,70,2,34,13,44,47,-3,39,48,-9,34,39,-5,17,17,0,5,9,-4,10,8,2,27,29,-2,2,3,-1,-6
+3,Compare properties of objects,42,70,70,2,34,19,43,42,1,39,43,-4,31,34,-3,21,19,2,8,9,-1,12,8,4,25,30,-5,6,8,-2,-5
+3,Compare properties of objects,all,70,210,2,108,50,136,132,4,119,130,-11,99,106,-7,63,56,7,20,24,-4,37,26,11,85,90,-5,13,14,-1,-15
+3,Compare strengths of magnetic forces,13,42,42,42,38,0,42,38,4,42,40,2,42,38,4,0,2,-2,0,2,-2,0,0,0,38,38,0,0,0,0,-2
+3,Compare strengths of magnetic forces,21,42,42,42,40,0,40,42,-2,40,42,-2,40,42,-2,0,0,0,0,0,0,0,0,0,40,40,0,0,0,0,0
+3,Compare strengths of magnetic forces,42,42,42,42,42,0,42,42,0,42,42,0,42,42,0,0,0,0,0,0,0,0,0,0,42,42,0,0,0,0,0
+3,Compare strengths of magnetic forces,all,42,126,42,120,0,124,122,2,124,124,0,124,122,2,0,2,-2,0,2,-2,0,0,0,120,120,0,0,0,0,-2
+3,Describe and construct conifer life cycles,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Describe and construct conifer life cycles,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Describe and construct conifer life cycles,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Describe and construct conifer life cycles,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+3,Describe ecosystems,13,9,9,0,7,2,7,7,0,7,7,0,7,7,0,0,0,0,0,0,0,0,0,0,7,7,0,0,0,0,0
+3,Describe ecosystems,21,9,9,0,7,1,8,7,1,7,7,0,7,7,0,1,0,1,0,0,0,1,0,1,7,7,0,0,0,0,-1
+3,Describe ecosystems,42,9,9,0,8,1,8,8,0,7,7,0,7,7,0,1,1,0,0,0,0,1,1,0,7,7,0,0,0,0,0
+3,Describe ecosystems,all,9,27,0,22,4,23,22,1,21,21,0,21,21,0,2,1,1,0,0,0,2,1,1,21,21,0,0,0,0,-1
+3,"Describe populations, communities, and ecosystems",13,4,4,0,2,2,2,2,0,2,2,0,2,2,0,1,1,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+3,"Describe populations, communities, and ecosystems",21,4,4,0,2,2,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+3,"Describe populations, communities, and ecosystems",42,4,4,0,2,2,2,2,0,3,2,1,2,2,0,1,0,1,1,0,1,0,0,0,2,2,0,1,0,1,1
+3,"Describe populations, communities, and ecosystems",all,4,12,0,6,6,6,6,0,7,6,1,6,6,0,2,1,1,1,0,1,0,0,0,6,6,0,1,0,1,1
+3,Describe tectonic plate boundaries around the world,13,3,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+3,Describe tectonic plate boundaries around the world,21,3,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+3,Describe tectonic plate boundaries around the world,42,3,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+3,Describe tectonic plate boundaries around the world,all,3,9,0,9,0,9,9,0,9,9,0,9,9,0,0,0,0,0,0,0,0,0,0,9,9,0,0,0,0,0
+3,Evaluate tests of engineering-design solutions,13,41,41,0,39,0,39,41,-2,38,38,0,37,38,-1,3,3,0,1,0,1,2,3,-1,37,37,0,0,0,0,2
+3,Evaluate tests of engineering-design solutions,21,41,41,0,37,0,38,40,-2,40,39,1,37,38,-1,4,3,1,3,1,2,1,2,-1,36,35,1,0,0,0,3
+3,Evaluate tests of engineering-design solutions,42,41,41,0,32,2,38,33,5,38,31,7,37,29,8,2,7,-5,1,2,-1,1,4,-3,32,29,3,1,1,0,2
+3,Evaluate tests of engineering-design solutions,all,41,123,0,108,2,115,114,1,116,108,8,111,105,6,9,13,-4,5,3,2,4,9,-5,105,101,4,1,1,0,7
+3,Identify and compare air masses,13,5,5,0,1,2,1,3,-2,2,2,0,1,2,-1,1,1,0,1,0,1,0,1,-1,1,1,0,0,0,0,2
+3,Identify and compare air masses,21,5,5,0,1,2,2,2,0,2,3,-1,1,2,-1,2,1,1,1,1,0,1,0,1,1,1,0,0,1,-1,-1
+3,Identify and compare air masses,42,5,5,0,2,3,2,2,0,2,3,-1,2,2,0,0,1,-1,0,1,-1,0,0,0,2,2,0,0,1,-1,-1
+3,Identify and compare air masses,all,5,15,0,4,7,5,7,-2,6,8,-2,4,6,-2,3,3,0,2,2,0,1,1,0,4,4,0,0,2,-2,0
+3,"Identify and sort solids, liquids, and gases",13,8,8,0,8,0,8,8,0,8,7,1,8,7,1,0,1,-1,0,0,0,0,1,-1,8,7,1,0,0,0,1
+3,"Identify and sort solids, liquids, and gases",21,8,8,0,8,0,8,8,0,8,8,0,8,8,0,0,0,0,0,0,0,0,0,0,8,8,0,0,0,0,0
+3,"Identify and sort solids, liquids, and gases",42,8,8,0,8,0,8,8,0,8,8,0,8,8,0,0,0,0,0,0,0,0,0,0,8,8,0,0,0,0,0
+3,"Identify and sort solids, liquids, and gases",all,8,24,0,24,0,24,24,0,24,23,1,24,23,1,0,1,-1,0,0,0,0,1,-1,24,23,1,0,0,0,1
+3,"Identify appeals to ethos, pathos, and logos in advertisements",13,11,11,10,6,4,6,7,-1,1,7,-6,1,7,-6,5,1,4,0,0,0,5,0,5,1,6,-5,0,0,0,-5
+3,"Identify appeals to ethos, pathos, and logos in advertisements",21,11,11,10,7,2,8,8,0,6,3,3,6,3,3,3,5,-2,0,0,0,2,5,-3,5,2,3,0,0,0,3
+3,"Identify appeals to ethos, pathos, and logos in advertisements",42,11,11,10,3,3,7,4,3,7,4,3,6,2,4,2,4,-2,1,2,-1,1,2,-1,3,2,1,1,0,1,0
+3,"Identify appeals to ethos, pathos, and logos in advertisements",all,11,33,10,16,9,21,19,2,14,14,0,13,12,1,10,10,0,1,2,-1,8,7,1,9,10,-1,1,0,1,-2
+3,Identify elementary substances and compounds using models,13,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+3,Identify elementary substances and compounds using models,21,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+3,Identify elementary substances and compounds using models,42,14,14,0,14,0,14,14,0,14,14,0,14,14,0,0,0,0,0,0,0,0,0,0,14,14,0,0,0,0,0
+3,Identify elementary substances and compounds using models,all,14,42,0,42,0,42,42,0,42,42,0,42,42,0,0,0,0,0,0,0,0,0,0,42,42,0,0,0,0,0
+3,Identify how particle motion affects temperature and pressure,13,41,41,41,37,1,37,40,-3,37,40,-3,37,40,-3,0,0,0,0,0,0,0,0,0,37,37,0,0,0,0,0
+3,Identify how particle motion affects temperature and pressure,21,41,41,41,38,1,38,40,-2,38,40,-2,38,40,-2,0,0,0,0,0,0,0,0,0,38,38,0,0,0,0,0
+3,Identify how particle motion affects temperature and pressure,42,41,41,41,35,0,39,37,2,40,38,2,39,37,2,1,1,0,1,1,0,0,0,0,35,35,0,0,0,0,0
+3,Identify how particle motion affects temperature and pressure,all,41,123,41,110,2,114,117,-3,115,118,-3,114,117,-3,1,1,0,1,1,0,0,0,0,110,110,0,0,0,0,0
+3,Identify oceans and continents,13,5,5,2,5,0,5,5,0,5,5,0,5,5,0,0,0,0,0,0,0,0,0,0,5,5,0,0,0,0,0
+3,Identify oceans and continents,21,5,5,2,5,0,5,5,0,5,5,0,5,5,0,0,0,0,0,0,0,0,0,0,5,5,0,0,0,0,0
+3,Identify oceans and continents,42,5,5,2,5,0,5,5,0,5,5,0,5,5,0,0,0,0,0,0,0,0,0,0,5,5,0,0,0,0,0
+3,Identify oceans and continents,all,5,15,2,15,0,15,15,0,15,15,0,15,15,0,0,0,0,0,0,0,0,0,0,15,15,0,0,0,0,0
+3,Identify roles in food chains,13,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+3,Identify roles in food chains,21,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+3,Identify roles in food chains,42,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+3,Identify roles in food chains,all,2,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+3,Interpret food webs I,13,3,3,0,1,2,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Interpret food webs I,21,3,3,0,2,1,2,2,0,2,3,-1,2,2,0,0,1,-1,0,1,-1,0,0,0,2,2,0,0,1,-1,-1
+3,Interpret food webs I,42,3,3,0,2,1,2,2,0,3,1,2,2,1,1,1,1,0,1,0,1,0,1,-1,2,1,1,1,0,1,2
+3,Interpret food webs I,all,3,9,0,5,4,5,5,0,6,5,1,5,4,1,1,2,-1,1,1,0,0,1,-1,5,4,1,1,1,0,1
+3,Interpret food webs II,13,6,6,0,5,1,5,5,0,2,2,0,2,2,0,3,4,-1,0,0,0,3,3,0,2,2,0,0,0,0,0
+3,Interpret food webs II,21,6,6,0,5,1,5,5,0,3,3,0,3,3,0,3,3,0,0,0,0,2,2,0,3,3,0,0,0,0,0
+3,Interpret food webs II,42,6,6,0,4,1,5,4,1,4,3,1,4,2,2,2,4,-2,0,1,-1,1,2,-1,3,2,1,0,0,0,0
+3,Interpret food webs II,all,6,18,0,14,3,15,14,1,9,8,1,9,7,2,8,11,-3,0,1,-1,6,7,-1,8,7,1,0,0,0,0
+3,Investigate primary succession on a volcanic island,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Investigate primary succession on a volcanic island,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Investigate primary succession on a volcanic island,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Investigate primary succession on a volcanic island,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+3,Middle colonies: founding and government,13,1,1,0,1,0,1,1,0,0,1,-1,0,1,-1,1,0,1,0,0,0,1,0,1,0,1,-1,0,0,0,-1
+3,Middle colonies: founding and government,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Middle colonies: founding and government,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Middle colonies: founding and government,all,1,3,0,3,0,3,3,0,2,3,-1,2,3,-1,1,0,1,0,0,0,1,0,1,2,3,-1,0,0,0,-1
+3,New England colonies: religion and government,13,1,1,0,0,1,0,0,0,0,1,-1,0,0,0,0,1,-1,0,1,-1,0,0,0,0,0,0,0,1,-1,-1
+3,New England colonies: religion and government,21,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3,New England colonies: religion and government,42,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+3,New England colonies: religion and government,all,1,3,0,0,3,0,0,0,0,1,-1,0,0,0,0,2,-2,0,1,-1,0,0,0,0,0,0,0,1,-1,-1
+3,Read a topographic map,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Read a topographic map,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Read a topographic map,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Read a topographic map,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+3,Read passages about animals,13,6,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+3,Read passages about animals,21,6,6,0,5,0,6,5,1,6,6,0,6,5,1,0,1,-1,0,1,-1,0,0,0,5,5,0,0,0,0,-1
+3,Read passages about animals,42,6,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+3,Read passages about animals,all,6,18,0,17,0,18,17,1,18,18,0,18,17,1,0,1,-1,0,1,-1,0,0,0,17,17,0,0,0,0,-1
+3,State and local government,13,2,2,2,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+3,State and local government,21,2,2,2,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+3,State and local government,42,2,2,2,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+3,State and local government,all,2,6,2,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+3,The Mongol Empire,13,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+3,The Mongol Empire,21,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+3,The Mongol Empire,42,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+3,The Mongol Empire,all,2,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+3,Understanding cells,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Understanding cells,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Understanding cells,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+3,Understanding cells,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+3,Use climate data to make predictions,13,25,25,2,20,4,21,20,1,23,24,-1,20,20,0,4,4,0,3,4,-1,1,0,1,19,20,-1,3,3,0,-2
+3,Use climate data to make predictions,21,25,25,2,19,2,21,21,0,22,24,-2,20,20,0,3,5,-2,2,4,-2,1,1,0,18,18,0,1,2,-1,-2
+3,Use climate data to make predictions,42,25,25,2,20,3,20,22,-2,21,23,-2,19,22,-3,3,1,2,2,1,1,1,0,1,19,20,-1,0,1,-1,0
+3,Use climate data to make predictions,all,25,75,2,59,9,62,63,-1,66,71,-5,59,62,-3,10,10,0,7,9,-2,3,1,2,56,58,-2,4,6,-2,-4
+3,Use lines of latitude and longitude,13,11,11,5,11,0,11,11,0,11,11,0,11,11,0,0,0,0,0,0,0,0,0,0,11,11,0,0,0,0,0
+3,Use lines of latitude and longitude,21,11,11,5,11,0,11,11,0,11,11,0,11,11,0,0,0,0,0,0,0,0,0,0,11,11,0,0,0,0,0
+3,Use lines of latitude and longitude,42,11,11,5,11,0,11,11,0,11,11,0,11,11,0,0,0,0,0,0,0,0,0,0,11,11,0,0,0,0,0
+3,Use lines of latitude and longitude,all,11,33,5,33,0,33,33,0,33,33,0,33,33,0,0,0,0,0,0,0,0,0,0,33,33,0,0,0,0,0
+3,Use scientific names to classify organisms,13,60,60,0,59,0,59,60,-1,60,59,1,59,59,0,1,1,0,1,0,1,0,1,-1,59,58,1,0,0,0,2
+3,Use scientific names to classify organisms,21,60,60,0,59,0,59,60,-1,59,60,-1,58,60,-2,2,0,2,1,0,1,1,0,1,58,59,-1,0,0,0,0
+3,Use scientific names to classify organisms,42,60,60,0,60,0,60,60,0,60,60,0,60,60,0,0,0,0,0,0,0,0,0,0,60,60,0,0,0,0,0
+3,Use scientific names to classify organisms,all,60,180,0,178,0,178,180,-2,179,179,0,177,179,-2,3,1,2,2,0,2,1,1,0,177,177,0,0,0,0,2
+4,Ancient Egypt: the Old Kingdom,13,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Ancient Egypt: the Old Kingdom,21,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Ancient Egypt: the Old Kingdom,42,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Ancient Egypt: the Old Kingdom,all,1,3,0,0,3,0,0,0,0,0,0,0,0,0,0,1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+4,Cities of the Midwest,13,1,1,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Cities of the Midwest,21,1,1,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Cities of the Midwest,42,1,1,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Cities of the Midwest,all,1,3,0,0,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Cities of the Northeast,13,2,2,0,0,2,0,0,0,0,0,0,0,0,0,1,2,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Cities of the Northeast,21,2,2,0,0,2,0,0,0,0,0,0,0,0,0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Cities of the Northeast,42,2,2,0,0,2,0,0,0,0,0,0,0,0,0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Cities of the Northeast,all,2,6,0,0,6,0,0,0,0,0,0,0,0,0,5,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Cities of the Southeast,13,3,3,0,0,3,0,0,0,1,0,1,0,0,0,2,0,2,1,0,1,0,0,0,0,0,0,1,0,1,1
+4,Cities of the Southeast,21,3,3,0,0,2,0,1,-1,1,1,0,0,1,-1,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,1
+4,Cities of the Southeast,42,3,3,0,0,3,0,0,0,0,0,0,0,0,0,1,2,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Cities of the Southeast,all,3,9,0,0,8,0,1,-1,2,1,1,0,1,-1,4,2,2,2,0,2,0,0,0,0,0,0,1,0,1,2
+4,Cities of the West,13,1,1,0,0,0,0,1,-1,0,1,-1,0,1,-1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Cities of the West,21,1,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Cities of the West,42,1,1,0,0,0,1,0,1,1,1,0,1,0,1,0,1,-1,0,1,-1,0,0,0,0,0,0,0,0,0,-1
+4,Cities of the West,all,1,3,0,0,1,1,1,0,1,2,-1,1,1,0,2,1,1,0,1,-1,0,0,0,0,0,0,0,0,0,-1
+4,Classical Athens: geography and society,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,Classical Athens: geography and society,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,Classical Athens: geography and society,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,Classical Athens: geography and society,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+4,Identify and select countries of Oceania,13,51,51,2,51,0,51,51,0,49,50,-1,49,50,-1,2,1,1,0,0,0,2,1,1,49,50,-1,0,0,0,-1
+4,Identify and select countries of Oceania,21,51,51,2,49,0,51,49,2,50,50,0,50,49,1,1,1,0,0,1,-1,1,0,1,48,49,-1,0,0,0,-2
+4,Identify and select countries of Oceania,42,51,51,2,51,0,51,51,0,51,48,3,51,48,3,0,3,-3,0,0,0,0,3,-3,51,48,3,0,0,0,3
+4,Identify and select countries of Oceania,all,51,153,2,151,0,153,151,2,150,148,2,150,147,3,3,5,-2,0,1,-1,3,4,-1,148,147,1,0,0,0,0
+4,Identify and select countries of the Caribbean,13,45,45,1,44,0,45,44,1,44,44,0,44,43,1,1,2,-1,0,1,-1,1,1,0,44,43,1,0,0,0,-1
+4,Identify and select countries of the Caribbean,21,45,45,1,41,1,44,41,3,43,43,0,42,39,3,3,6,-3,1,4,-3,2,2,0,39,39,0,1,1,0,-3
+4,Identify and select countries of the Caribbean,42,45,45,1,38,0,45,38,7,43,38,5,43,34,9,2,8,-6,0,4,-4,2,4,-2,36,34,2,0,0,0,-2
+4,Identify and select countries of the Caribbean,all,45,135,1,123,1,134,123,11,130,125,5,129,116,13,6,16,-10,1,9,-8,5,7,-2,119,116,3,1,1,0,-6
+4,"Identify mammals, birds, fish, reptiles, and amphibians",13,20,20,0,20,0,20,20,0,20,20,0,20,20,0,0,0,0,0,0,0,0,0,0,20,20,0,0,0,0,0
+4,"Identify mammals, birds, fish, reptiles, and amphibians",21,20,20,0,20,0,20,20,0,20,20,0,20,20,0,0,0,0,0,0,0,0,0,0,20,20,0,0,0,0,0
+4,"Identify mammals, birds, fish, reptiles, and amphibians",42,20,20,0,20,0,20,20,0,20,20,0,20,20,0,0,0,0,0,0,0,0,0,0,20,20,0,0,0,0,0
+4,"Identify mammals, birds, fish, reptiles, and amphibians",all,20,60,0,60,0,60,60,0,60,60,0,60,60,0,0,0,0,0,0,0,0,0,0,60,60,0,0,0,0,0
+4,Identify oceans and continents,13,32,32,2,32,0,32,32,0,32,32,0,32,32,0,0,0,0,0,0,0,0,0,0,32,32,0,0,0,0,0
+4,Identify oceans and continents,21,32,32,2,32,0,32,32,0,32,32,0,32,32,0,0,0,0,0,0,0,0,0,0,32,32,0,0,0,0,0
+4,Identify oceans and continents,42,32,32,2,32,0,32,32,0,32,32,0,32,32,0,0,0,0,0,0,0,0,0,0,32,32,0,0,0,0,0
+4,Identify oceans and continents,all,32,96,2,96,0,96,96,0,96,96,0,96,96,0,0,0,0,0,0,0,0,0,0,96,96,0,0,0,0,0
+4,Identify state capitals of the Midwest,13,64,64,0,64,0,64,64,0,64,64,0,64,64,0,0,0,0,0,0,0,0,0,0,64,64,0,0,0,0,0
+4,Identify state capitals of the Midwest,21,64,64,0,64,0,64,64,0,64,64,0,64,64,0,0,0,0,0,0,0,0,0,0,64,64,0,0,0,0,0
+4,Identify state capitals of the Midwest,42,64,64,0,64,0,64,64,0,64,64,0,64,64,0,0,0,0,0,0,0,0,0,0,64,64,0,0,0,0,0
+4,Identify state capitals of the Midwest,all,64,192,0,192,0,192,192,0,192,192,0,192,192,0,0,0,0,0,0,0,0,0,0,192,192,0,0,0,0,0
+4,Identify state capitals of the Northeast,13,59,59,0,59,0,59,59,0,59,59,0,59,59,0,0,0,0,0,0,0,0,0,0,59,59,0,0,0,0,0
+4,Identify state capitals of the Northeast,21,59,59,0,59,0,59,59,0,59,59,0,59,59,0,0,0,0,0,0,0,0,0,0,59,59,0,0,0,0,0
+4,Identify state capitals of the Northeast,42,59,59,0,59,0,59,59,0,59,59,0,59,59,0,0,0,0,0,0,0,0,0,0,59,59,0,0,0,0,0
+4,Identify state capitals of the Northeast,all,59,177,0,177,0,177,177,0,177,177,0,177,177,0,0,0,0,0,0,0,0,0,0,177,177,0,0,0,0,0
+4,Identify state capitals of the Southeast,13,68,68,0,68,0,68,68,0,68,68,0,68,68,0,0,0,0,0,0,0,0,0,0,68,68,0,0,0,0,0
+4,Identify state capitals of the Southeast,21,68,68,0,68,0,68,68,0,68,68,0,68,68,0,0,0,0,0,0,0,0,0,0,68,68,0,0,0,0,0
+4,Identify state capitals of the Southeast,42,68,68,0,68,0,68,68,0,68,68,0,68,68,0,0,0,0,0,0,0,0,0,0,68,68,0,0,0,0,0
+4,Identify state capitals of the Southeast,all,68,204,0,204,0,204,204,0,204,204,0,204,204,0,0,0,0,0,0,0,0,0,0,204,204,0,0,0,0,0
+4,Identify state capitals of the West,13,64,64,0,64,0,64,64,0,64,64,0,64,64,0,0,0,0,0,0,0,0,0,0,64,64,0,0,0,0,0
+4,Identify state capitals of the West,21,64,64,0,64,0,64,64,0,64,64,0,64,64,0,0,0,0,0,0,0,0,0,0,64,64,0,0,0,0,0
+4,Identify state capitals of the West,42,64,64,0,64,0,64,64,0,64,64,0,64,64,0,0,0,0,0,0,0,0,0,0,64,64,0,0,0,0,0
+4,Identify state capitals of the West,all,64,192,0,192,0,192,192,0,192,192,0,192,192,0,0,0,0,0,0,0,0,0,0,192,192,0,0,0,0,0
+4,Identify states of the Midwest,13,7,7,0,0,6,0,1,-1,0,0,0,0,0,0,3,5,-2,0,0,0,0,1,-1,0,0,0,0,0,0,1
+4,Identify states of the Midwest,21,7,7,0,0,7,0,0,0,0,1,-1,0,0,0,2,4,-2,0,1,-1,0,0,0,0,0,0,0,1,-1,-1
+4,Identify states of the Midwest,42,7,7,0,0,6,1,0,1,1,0,1,0,0,0,2,3,-1,1,0,1,1,0,1,0,0,0,1,0,1,0
+4,Identify states of the Midwest,all,7,21,0,0,19,1,1,0,1,1,0,0,0,0,7,12,-5,1,1,0,1,1,0,0,0,0,1,1,0,0
+4,Identify states of the Northeast,13,2,2,0,0,2,0,0,0,0,0,0,0,0,0,0,2,-2,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Identify states of the Northeast,21,2,2,0,1,1,1,1,0,0,0,0,0,0,0,1,2,-1,0,0,0,1,1,0,0,0,0,0,0,0,0
+4,Identify states of the Northeast,42,2,2,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Identify states of the Northeast,all,2,6,0,1,5,1,1,0,0,0,0,0,0,0,1,4,-3,0,0,0,1,1,0,0,0,0,0,0,0,0
+4,Identify states of the Southeast,13,3,3,0,0,3,0,0,0,0,0,0,0,0,0,3,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Identify states of the Southeast,21,3,3,0,0,3,0,0,0,0,0,0,0,0,0,1,2,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Identify states of the Southeast,42,3,3,0,0,3,0,0,0,0,1,-1,0,0,0,2,2,0,0,1,-1,0,0,0,0,0,0,0,1,-1,-1
+4,Identify states of the Southeast,all,3,9,0,0,9,0,0,0,0,1,-1,0,0,0,6,6,0,0,1,-1,0,0,0,0,0,0,0,1,-1,-1
+4,Identify the 50 state capitals,13,57,57,0,57,0,57,57,0,57,57,0,57,57,0,0,0,0,0,0,0,0,0,0,57,57,0,0,0,0,0
+4,Identify the 50 state capitals,21,57,57,0,57,0,57,57,0,57,57,0,57,57,0,0,0,0,0,0,0,0,0,0,57,57,0,0,0,0,0
+4,Identify the 50 state capitals,42,57,57,0,57,0,57,57,0,57,57,0,57,57,0,0,0,0,0,0,0,0,0,0,57,57,0,0,0,0,0
+4,Identify the 50 state capitals,all,57,171,0,171,0,171,171,0,171,171,0,171,171,0,0,0,0,0,0,0,0,0,0,171,171,0,0,0,0,0
+4,Identify the 50 states,13,6,6,0,0,5,1,0,1,0,0,0,0,0,0,2,3,-1,0,0,0,1,0,1,0,0,0,0,0,0,-1
+4,Identify the 50 states,21,6,6,0,1,5,1,1,0,1,0,1,0,0,0,2,5,-3,1,0,1,1,1,0,0,0,0,1,0,1,1
+4,Identify the 50 states,42,6,6,0,0,5,0,1,-1,0,0,0,0,0,0,3,2,1,0,0,0,0,1,-1,0,0,0,0,0,0,1
+4,Identify the 50 states,all,6,18,0,1,15,2,2,0,1,0,1,0,0,0,7,10,-3,1,0,1,2,2,0,0,0,0,1,0,1,1
+4,Identify the Thirteen Colonies,13,74,74,0,74,0,74,74,0,74,74,0,74,74,0,0,0,0,0,0,0,0,0,0,74,74,0,0,0,0,0
+4,Identify the Thirteen Colonies,21,74,74,0,72,0,72,74,-2,74,74,0,72,74,-2,2,0,2,2,0,2,0,0,0,72,72,0,0,0,0,2
+4,Identify the Thirteen Colonies,42,74,74,0,73,1,73,73,0,72,73,-1,71,73,-2,3,0,3,1,0,1,2,0,2,71,73,-2,1,0,1,-1
+4,Identify the Thirteen Colonies,all,74,222,0,219,1,219,221,-2,220,221,-1,217,221,-4,5,0,5,3,0,3,2,0,2,217,219,-2,1,0,1,1
+4,Interpret food webs I,13,6,6,0,5,0,5,6,-1,5,4,1,4,4,0,2,2,0,1,0,1,1,2,-1,4,3,1,0,0,0,2
+4,Interpret food webs I,21,6,6,0,5,1,5,5,0,4,6,-2,3,5,-2,3,1,2,1,1,0,2,0,2,3,5,-2,1,1,0,-2
+4,Interpret food webs I,42,6,6,0,5,0,5,6,-1,3,4,-1,3,4,-1,3,2,1,0,0,0,2,2,0,3,3,0,0,0,0,0
+4,Interpret food webs I,all,6,18,0,15,1,15,17,-2,12,14,-2,10,13,-3,8,5,3,2,1,1,5,4,1,10,11,-1,1,1,0,0
+4,Interpret food webs II,13,2,2,0,1,1,1,1,0,2,1,1,1,1,0,1,1,0,1,0,1,0,0,0,1,1,0,1,0,1,1
+4,Interpret food webs II,21,2,2,0,0,0,1,1,0,1,2,-1,1,1,0,1,1,0,0,1,-1,0,0,0,0,0,0,0,0,0,-1
+4,Interpret food webs II,42,2,2,0,1,0,1,2,-1,1,1,0,1,1,0,1,1,0,0,0,0,0,1,-1,1,1,0,0,0,0,1
+4,Interpret food webs II,all,2,6,0,2,1,3,4,-1,4,4,0,3,3,0,3,3,0,1,1,0,0,1,-1,2,2,0,1,0,1,1
+4,Major U.S. cities,13,5,5,0,0,5,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Major U.S. cities,21,5,5,0,0,5,0,0,0,0,1,-1,0,0,0,1,4,-3,0,1,-1,0,0,0,0,0,0,0,1,-1,-1
+4,Major U.S. cities,42,5,5,0,0,3,1,1,0,0,1,-1,0,0,0,2,3,-1,0,1,-1,1,1,0,0,0,0,0,1,-1,-1
+4,Major U.S. cities,all,5,15,0,0,13,1,1,0,0,2,-2,0,0,0,6,10,-4,0,2,-2,1,1,0,0,0,0,0,2,-2,-2
+4,Match chemical formulas to ball-and-stick models,13,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+4,Match chemical formulas to ball-and-stick models,21,4,4,0,4,0,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,0
+4,Match chemical formulas to ball-and-stick models,42,4,4,0,3,0,4,3,1,4,4,0,4,3,1,0,1,-1,0,1,-1,0,0,0,3,3,0,0,0,0,-1
+4,Match chemical formulas to ball-and-stick models,all,4,12,0,11,0,12,11,1,12,12,0,12,11,1,0,1,-1,0,1,-1,0,0,0,11,11,0,0,0,0,-1
+4,Mesopotamian empires,13,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+4,Mesopotamian empires,21,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+4,Mesopotamian empires,42,2,2,0,2,0,2,2,0,2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+4,Mesopotamian empires,all,2,6,0,6,0,6,6,0,6,6,0,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0
+4,Oceans and continents,13,51,51,11,51,0,51,51,0,51,51,0,51,51,0,0,0,0,0,0,0,0,0,0,51,51,0,0,0,0,0
+4,Oceans and continents,21,51,51,11,51,0,51,51,0,50,51,-1,50,51,-1,1,0,1,0,0,0,1,0,1,50,51,-1,0,0,0,-1
+4,Oceans and continents,42,51,51,11,51,0,51,51,0,51,51,0,51,51,0,0,0,0,0,0,0,0,0,0,51,51,0,0,0,0,0
+4,Oceans and continents,all,51,153,11,153,0,153,153,0,152,153,-1,152,153,-1,1,0,1,0,0,0,1,0,1,152,153,-1,0,0,0,-1
+4,Origins of Christianity,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,Origins of Christianity,21,1,1,0,0,0,1,0,1,1,0,1,1,0,1,0,1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Origins of Christianity,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,Origins of Christianity,all,1,3,0,2,0,3,2,1,3,2,1,3,2,1,0,1,-1,0,0,0,0,0,0,2,2,0,0,0,0,0
+4,Read a map: cardinal directions,13,57,57,0,51,4,51,53,-2,55,56,-1,51,52,-1,4,5,-1,4,4,0,0,1,-1,51,50,1,4,4,0,1
+4,Read a map: cardinal directions,21,57,57,0,51,3,54,51,3,55,53,2,52,50,2,5,5,0,3,3,0,2,1,1,50,50,0,3,1,2,-1
+4,Read a map: cardinal directions,42,57,57,0,49,2,50,54,-4,53,56,-3,49,53,-4,5,4,1,4,3,1,1,1,0,48,49,-1,1,2,-1,1
+4,Read a map: cardinal directions,all,57,171,0,151,9,155,158,-3,163,165,-2,152,155,-3,14,14,0,11,10,1,3,3,0,149,149,0,8,7,1,1
+4,Read passages about animals,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,Read passages about animals,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,Read passages about animals,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,Read passages about animals,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+4,The American Revolution: the Thirteen Colonies under British rule,13,1,1,0,0,0,0,1,-1,0,0,0,0,0,0,1,1,0,0,0,0,0,1,-1,0,0,0,0,0,0,1
+4,The American Revolution: the Thirteen Colonies under British rule,21,1,1,0,0,0,0,1,-1,1,1,0,0,1,-1,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,1
+4,The American Revolution: the Thirteen Colonies under British rule,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,The American Revolution: the Thirteen Colonies under British rule,all,1,3,0,1,0,1,3,-2,2,2,0,1,2,-1,2,1,1,1,0,1,0,1,-1,1,1,0,0,0,0,2
+4,The Civil War: war tactics and the home front,13,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,The Civil War: war tactics and the home front,21,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,The Civil War: war tactics and the home front,42,1,1,0,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+4,The Civil War: war tactics and the home front,all,1,3,0,3,0,3,3,0,3,3,0,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+4,Trade and specialization,13,71,71,0,71,0,71,71,0,71,71,0,71,71,0,0,0,0,0,0,0,0,0,0,71,71,0,0,0,0,0
+4,Trade and specialization,21,71,71,0,71,0,71,71,0,71,71,0,71,71,0,0,0,0,0,0,0,0,0,0,71,71,0,0,0,0,0
+4,Trade and specialization,42,71,71,0,71,0,71,71,0,71,71,0,71,71,0,0,0,0,0,0,0,0,0,0,71,71,0,0,0,0,0
+4,Trade and specialization,all,71,213,0,213,0,213,213,0,213,213,0,213,213,0,0,0,0,0,0,0,0,0,0,213,213,0,0,0,0,0
+4,Use a letter-number grid,13,6,6,0,1,1,3,3,0,2,2,0,2,0,2,4,6,-2,0,2,-2,1,3,-2,0,0,0,0,0,0,0
+4,Use a letter-number grid,21,6,6,0,1,3,2,2,0,1,3,-2,1,1,0,2,4,-2,0,2,-2,1,1,0,1,0,1,0,2,-2,-2
+4,Use a letter-number grid,42,6,6,0,0,4,0,2,-2,0,1,-1,0,1,-1,5,4,1,0,0,0,0,1,-1,0,0,0,0,0,0,1
+4,Use a letter-number grid,all,6,18,0,2,8,5,7,-2,3,6,-3,3,2,1,11,14,-3,0,4,-4,2,5,-3,1,0,1,0,2,-2,-1
+5,Interpret food webs II,13,3,3,0,0,3,0,0,0,1,1,0,0,0,0,3,3,0,1,1,0,0,0,0,0,0,0,1,1,0,0
+5,Interpret food webs II,21,3,3,0,1,2,1,1,0,0,0,0,0,0,0,3,2,1,0,0,0,1,1,0,0,0,0,0,0,0,0
+5,Interpret food webs II,42,3,3,0,0,2,1,0,1,1,0,1,1,0,1,0,2,-2,0,0,0,0,0,0,0,0,0,0,0,0,0
+5,Interpret food webs II,all,3,9,0,1,7,2,1,1,2,1,1,1,0,1,6,7,-1,1,1,0,1,1,0,0,0,0,1,1,0,0
+5,Use Punnett squares to calculate probabilities of offspring types,13,18,18,0,2,6,7,7,0,6,5,1,4,5,-1,7,5,2,2,0,2,3,2,1,2,1,1,0,0,0,1
+5,Use Punnett squares to calculate probabilities of offspring types,21,18,18,0,6,9,7,8,-1,6,8,-2,3,5,-2,10,7,3,3,3,0,4,3,1,3,4,-1,3,3,0,-1
+5,Use Punnett squares to calculate probabilities of offspring types,42,18,18,0,7,9,9,7,2,5,8,-3,5,7,-2,6,2,4,0,1,-1,4,0,4,5,7,-2,0,0,0,-5
+5,Use Punnett squares to calculate probabilities of offspring types,all,18,54,0,15,24,23,22,1,17,21,-4,12,17,-5,23,14,9,5,4,1,11,5,6,10,12,-2,3,3,0,-5
+5,Use Punnett squares to calculate ratios of offspring types,13,17,17,0,3,10,3,7,-4,3,5,-2,2,5,-3,5,3,2,1,0,1,1,2,-1,2,2,0,0,0,0,2
+5,Use Punnett squares to calculate ratios of offspring types,21,17,17,0,1,12,2,4,-2,3,4,-1,0,2,-2,11,7,4,3,2,1,2,2,0,0,1,-1,2,2,0,1
+5,Use Punnett squares to calculate ratios of offspring types,42,17,17,0,3,13,4,3,1,5,5,0,3,3,0,6,7,-1,2,2,0,1,0,1,3,3,0,2,2,0,-1
+5,Use Punnett squares to calculate ratios of offspring types,all,17,51,0,7,35,9,14,-5,11,14,-3,5,10,-5,22,17,5,6,4,2,4,4,0,5,6,-1,4,4,0,2

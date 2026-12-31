@@ -1,0 +1,4 @@
+tau,previous_weight,recovered,lost,correct,changed_top1_vs_instant,gained_vs_instant,lost_vs_instant
+0.1,4.5399929762484854e-05,47,15,655,0,0,0
+0.5,0.1353352832366127,43,12,654,13,5,6
+1.5,0.513417119032592,29,5,647,39,13,21

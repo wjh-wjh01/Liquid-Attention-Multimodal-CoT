@@ -1,0 +1,9 @@
+﻿split,subset,seed,questions,responses,common,original_rk4,original_discrete,original_net,reordered_rk4,reordered_discrete,reordered_net,both_rk4,both_discrete,both_net,changed_rk4,changed_discrete,changed_net,retained_rk4,retained_discrete,retained_net,corrected_rk4,corrected_discrete,corrected_net,lost_rk4,lost_discrete,lost_net
+dev,binary,13,465,465,379,396,400,-4,383,394,-11,363,372,-9,53,50,3,351,354,-3,20,22,-2,33,28,5
+dev,binary,21,465,465,369,397,393,4,405,394,11,384,352,32,34,83,-49,358,341,17,21,42,-21,13,41,-28
+dev,binary,42,465,465,361,404,391,13,394,392,2,380,374,6,38,35,3,351,347,4,14,18,-4,24,17,7
+dev,binary,all,465,1395,1109,1197,1184,13,1182,1180,2,1127,1098,29,125,168,-43,1060,1042,18,55,82,-27,70,86,-16
+dev,diffusion,13,9,9,5,5,8,-3,6,8,-2,5,8,-3,1,0,1,5,5,0,1,0,1,0,0,0
+dev,diffusion,21,9,9,9,9,9,0,9,5,4,9,5,4,0,4,-4,9,5,4,0,0,0,0,4,-4
+dev,diffusion,42,9,9,6,8,7,1,8,2,6,8,0,8,0,9,-9,6,0,6,0,2,-2,0,7,-7
+dev,diffusion,all,9,27,20,22,24,-2,23,15,8,22,13,9,1,13,-12,20,10,10,1,2,-1,0,11,-11

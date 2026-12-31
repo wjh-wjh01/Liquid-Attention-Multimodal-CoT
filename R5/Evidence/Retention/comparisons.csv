@@ -1,0 +1,717 @@
+﻿condition,scope,seed,trials,rk4_lost,discrete_lost,rk4_gained,discrete_gained,net,common,rk4_kept,discrete_kept
+irrelevant,all,13,2017,70,63,39,30,2,1732,1678,1683
+irrelevant,all,21,2017,65,92,34,30,31,1715,1669,1639
+irrelevant,all,42,2017,110,137,44,40,31,1717,1629,1607
+irrelevant,all,all,6051,245,292,117,100,64,5164,4976,4929
+irrelevant,omit_three,13,1781,56,43,35,22,0,1536,1492,1506
+irrelevant,omit_three,21,1781,42,56,28,27,15,1531,1502,1485
+irrelevant,omit_three,42,1781,86,76,30,33,-13,1521,1452,1468
+irrelevant,omit_three,all,5343,184,175,93,82,2,4588,4446,4459
+irrelevant,stem_seen_0,13,647,20,9,11,4,-4,543,533,538
+irrelevant,stem_seen_0,21,647,9,12,13,13,3,539,533,532
+irrelevant,stem_seen_0,42,647,18,12,10,6,-2,542,532,537
+irrelevant,stem_seen_0,all,1941,47,33,34,23,-3,1624,1598,1607
+irrelevant,stem_seen_1,13,1370,50,54,28,26,6,1189,1145,1145
+irrelevant,stem_seen_1,21,1370,56,80,21,17,28,1176,1136,1107
+irrelevant,stem_seen_1,42,1370,92,125,34,34,33,1175,1097,1070
+irrelevant,stem_seen_1,all,4110,198,259,83,77,67,3540,3378,3322
+irrelevant,skill/Identify the Thirteen Colonies,13,74,2,3,0,0,1,74,72,71
+irrelevant,skill/Identify the Thirteen Colonies,21,74,7,16,0,0,9,72,65,57
+irrelevant,skill/Identify the Thirteen Colonies,42,74,8,26,0,0,18,73,65,47
+irrelevant,skill/Identify the Thirteen Colonies,all,222,17,45,0,0,28,219,202,175
+irrelevant,skill/Compare magnitudes of magnetic forces,13,78,6,4,0,0,-2,71,65,67
+irrelevant,skill/Compare magnitudes of magnetic forces,21,78,1,4,0,0,3,68,67,64
+irrelevant,skill/Compare magnitudes of magnetic forces,42,78,0,21,1,0,22,77,77,56
+irrelevant,skill/Compare magnitudes of magnetic forces,all,234,7,29,1,0,23,216,209,187
+irrelevant,skill/Compare properties of objects,13,84,6,13,4,8,3,51,49,39
+irrelevant,skill/Compare properties of objects,21,84,15,16,6,3,4,44,35,33
+irrelevant,skill/Compare properties of objects,42,84,16,14,13,7,4,46,35,36
+irrelevant,skill/Compare properties of objects,all,252,37,43,23,18,11,141,119,108
+irrelevant,skill/Identify how particle motion affects temperature and pressure,13,41,0,2,2,0,4,37,37,36
+irrelevant,skill/Identify how particle motion affects temperature and pressure,21,41,0,0,1,0,1,38,38,38
+irrelevant,skill/Identify how particle motion affects temperature and pressure,42,41,2,3,0,0,1,36,35,33
+irrelevant,skill/Identify how particle motion affects temperature and pressure,all,123,2,5,3,0,6,111,110,107
+irrelevant,skill/Read a map: cardinal directions,13,57,0,0,0,0,0,51,51,51
+irrelevant,skill/Read a map: cardinal directions,21,57,0,1,1,1,1,51,51,50
+irrelevant,skill/Read a map: cardinal directions,42,57,0,3,4,2,5,49,49,48
+irrelevant,skill/Read a map: cardinal directions,all,171,0,4,5,3,6,151,151,149
+irrelevant,skill/Interpret food webs II,13,17,2,0,2,0,0,11,9,11
+irrelevant,skill/Interpret food webs II,21,17,0,0,2,0,2,9,9,9
+irrelevant,skill/Interpret food webs II,42,17,0,2,1,0,3,8,8,7
+irrelevant,skill/Interpret food webs II,all,51,2,2,5,0,5,28,26,27
+irrelevant,skill/Compare concentrations of solutions,13,45,1,1,0,0,0,30,29,29
+irrelevant,skill/Compare concentrations of solutions,21,45,2,4,1,3,0,24,23,21
+irrelevant,skill/Compare concentrations of solutions,42,45,3,5,2,0,4,30,29,27
+irrelevant,skill/Compare concentrations of solutions,all,135,6,10,3,3,4,84,81,77
+irrelevant,skill/Evaluate tests of engineering-design solutions,13,55,0,0,1,0,1,53,53,53
+irrelevant,skill/Evaluate tests of engineering-design solutions,21,55,0,3,2,1,4,51,51,50
+irrelevant,skill/Evaluate tests of engineering-design solutions,42,55,2,2,0,1,-1,46,44,45
+irrelevant,skill/Evaluate tests of engineering-design solutions,all,165,2,5,3,2,4,150,148,148
+irrelevant,skill/Identify oceans and continents,13,37,0,0,0,0,0,37,37,37
+irrelevant,skill/Identify oceans and continents,21,37,0,2,0,0,2,37,37,35
+irrelevant,skill/Identify oceans and continents,42,37,3,5,0,0,2,37,34,32
+irrelevant,skill/Identify oceans and continents,all,111,3,7,0,0,4,111,108,104
+irrelevant,skill/Interpret food webs I,13,9,0,0,1,0,1,6,6,6
+irrelevant,skill/Interpret food webs I,21,9,0,2,0,0,2,7,7,5
+irrelevant,skill/Interpret food webs I,42,9,0,1,0,0,1,7,7,7
+irrelevant,skill/Interpret food webs I,all,27,0,3,1,0,4,20,20,18
+irrelevant,skill/Use Punnett squares to calculate ratios of offspring types,13,17,1,4,0,0,3,3,2,1
+irrelevant,skill/Use Punnett squares to calculate ratios of offspring types,21,17,0,0,3,1,2,1,1,1
+irrelevant,skill/Use Punnett squares to calculate ratios of offspring types,42,17,1,0,1,1,-1,3,3,3
+irrelevant,skill/Use Punnett squares to calculate ratios of offspring types,all,51,2,4,4,2,4,7,6,5
+irrelevant,skill/Diffusion across membranes,13,9,0,3,0,0,3,5,5,4
+irrelevant,skill/Diffusion across membranes,21,9,1,0,0,0,-1,7,7,7
+irrelevant,skill/Diffusion across membranes,42,9,0,0,1,0,1,2,2,2
+irrelevant,skill/Diffusion across membranes,all,27,1,3,1,0,3,14,14,13
+irrelevant,skill/Identify and compare air masses,13,5,0,0,1,0,1,1,1,1
+irrelevant,skill/Identify and compare air masses,21,5,0,0,1,0,1,1,1,1
+irrelevant,skill/Identify and compare air masses,42,5,0,0,1,0,1,2,2,2
+irrelevant,skill/Identify and compare air masses,all,15,0,0,3,0,3,4,4,4
+irrelevant,skill/Identify properties of an object,13,33,4,4,3,5,-2,15,11,13
+irrelevant,skill/Identify properties of an object,21,33,1,4,3,3,3,19,18,16
+irrelevant,skill/Identify properties of an object,42,33,6,10,2,4,2,16,12,12
+irrelevant,skill/Identify properties of an object,all,99,11,18,8,12,3,50,41,41
+irrelevant,skill/Identify states of the Midwest,13,7,0,1,1,0,2,0,0,0
+irrelevant,skill/Identify states of the Midwest,21,7,0,0,1,0,1,0,0,0
+irrelevant,skill/Identify states of the Midwest,42,7,0,0,0,0,0,0,0,0
+irrelevant,skill/Identify states of the Midwest,all,21,0,1,2,0,3,0,0,0
+irrelevant,skill/Antebellum Period: slavery and politics part II,13,1,0,1,0,0,1,0,0,0
+irrelevant,skill/Antebellum Period: slavery and politics part II,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Antebellum Period: slavery and politics part II,42,1,0,1,0,0,1,0,0,0
+irrelevant,skill/Antebellum Period: slavery and politics part II,all,3,0,2,0,0,2,1,1,1
+irrelevant,skill/Cities of the Northeast,13,2,0,0,0,0,0,0,0,0
+irrelevant,skill/Cities of the Northeast,21,2,0,0,1,0,1,0,0,0
+irrelevant,skill/Cities of the Northeast,42,2,0,0,1,0,1,0,0,0
+irrelevant,skill/Cities of the Northeast,all,6,0,0,2,0,2,0,0,0
+irrelevant,skill/Cities of the Southeast,13,3,0,0,0,0,0,0,0,0
+irrelevant,skill/Cities of the Southeast,21,3,0,1,0,0,1,0,0,0
+irrelevant,skill/Cities of the Southeast,42,3,0,0,1,0,1,0,0,0
+irrelevant,skill/Cities of the Southeast,all,9,0,1,1,0,2,0,0,0
+irrelevant,skill/Describe and construct flowering plant life cycles,13,3,0,0,0,0,0,1,1,1
+irrelevant,skill/Describe and construct flowering plant life cycles,21,3,0,1,0,0,1,1,1,1
+irrelevant,skill/Describe and construct flowering plant life cycles,42,3,0,1,0,0,1,1,1,1
+irrelevant,skill/Describe and construct flowering plant life cycles,all,9,0,2,0,0,2,3,3,3
+irrelevant,skill/How do balanced and unbalanced forces affect motion?,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/How do balanced and unbalanced forces affect motion?,21,1,0,1,0,0,1,0,0,0
+irrelevant,skill/How do balanced and unbalanced forces affect motion?,42,1,0,0,1,0,1,0,0,0
+irrelevant,skill/How do balanced and unbalanced forces affect motion?,all,3,0,1,1,0,2,1,1,1
+irrelevant,skill/Interpret food webs,13,6,0,0,0,0,0,6,6,6
+irrelevant,skill/Interpret food webs,21,6,0,0,0,0,0,6,6,6
+irrelevant,skill/Interpret food webs,42,6,0,1,1,0,2,5,5,5
+irrelevant,skill/Interpret food webs,all,18,0,1,1,0,2,17,17,17
+irrelevant,skill/Use a letter-number grid,13,6,2,1,1,1,-1,1,0,0
+irrelevant,skill/Use a letter-number grid,21,6,0,1,1,1,1,1,1,1
+irrelevant,skill/Use a letter-number grid,42,6,0,0,2,0,2,0,0,0
+irrelevant,skill/Use a letter-number grid,all,18,2,2,4,2,2,2,1,1
+irrelevant,skill/Identify and select countries of the Caribbean,13,45,2,7,0,0,5,44,43,37
+irrelevant,skill/Identify and select countries of the Caribbean,21,45,6,10,0,1,3,41,37,31
+irrelevant,skill/Identify and select countries of the Caribbean,42,45,14,10,1,4,-7,37,25,28
+irrelevant,skill/Identify and select countries of the Caribbean,all,135,22,27,1,5,1,122,105,96
+irrelevant,skill/Identify multiple materials in objects,13,16,0,1,1,0,2,14,14,13
+irrelevant,skill/Identify multiple materials in objects,21,16,0,0,0,0,0,16,16,16
+irrelevant,skill/Identify multiple materials in objects,42,16,0,0,0,1,-1,15,15,15
+irrelevant,skill/Identify multiple materials in objects,all,48,0,1,1,1,1,45,45,44
+irrelevant,skill/Identify state capitals of the Northeast,13,59,0,0,0,0,0,59,59,59
+irrelevant,skill/Identify state capitals of the Northeast,21,59,0,1,0,0,1,59,59,58
+irrelevant,skill/Identify state capitals of the Northeast,42,59,0,0,0,0,0,59,59,59
+irrelevant,skill/Identify state capitals of the Northeast,all,177,0,1,0,0,1,177,177,176
+irrelevant,skill/Use lines of latitude and longitude,13,11,0,0,0,0,0,11,11,11
+irrelevant,skill/Use lines of latitude and longitude,21,11,0,0,0,0,0,11,11,11
+irrelevant,skill/Use lines of latitude and longitude,42,11,0,1,0,0,1,11,11,10
+irrelevant,skill/Use lines of latitude and longitude,all,33,0,1,0,0,1,33,33,32
+irrelevant,skill/Use scientific names to classify organisms,13,60,1,0,0,0,-1,59,58,59
+irrelevant,skill/Use scientific names to classify organisms,21,60,0,1,0,0,1,59,59,58
+irrelevant,skill/Use scientific names to classify organisms,42,60,0,1,0,0,1,60,60,59
+irrelevant,skill/Use scientific names to classify organisms,all,180,1,2,0,0,1,178,177,176
+irrelevant,skill/Ancient Egypt: the Old Kingdom,13,1,0,0,0,0,0,0,0,0
+irrelevant,skill/Ancient Egypt: the Old Kingdom,21,1,0,0,0,0,0,0,0,0
+irrelevant,skill/Ancient Egypt: the Old Kingdom,42,1,0,0,0,0,0,0,0,0
+irrelevant,skill/Ancient Egypt: the Old Kingdom,all,3,0,0,0,0,0,0,0,0
+irrelevant,skill/Angiosperm and conifer life cycles,13,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Angiosperm and conifer life cycles,21,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Angiosperm and conifer life cycles,42,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Angiosperm and conifer life cycles,all,6,0,0,0,0,0,6,6,6
+irrelevant,skill/Animal adaptations: skins and body coverings,13,30,0,0,0,0,0,28,28,28
+irrelevant,skill/Animal adaptations: skins and body coverings,21,30,0,0,0,0,0,29,29,29
+irrelevant,skill/Animal adaptations: skins and body coverings,42,30,0,0,0,0,0,29,29,29
+irrelevant,skill/Animal adaptations: skins and body coverings,all,90,0,0,0,0,0,86,86,86
+irrelevant,skill/Benefits of group behavior: African wild dogs,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Benefits of group behavior: African wild dogs,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Benefits of group behavior: African wild dogs,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Benefits of group behavior: African wild dogs,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,13,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,21,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,42,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,all,6,0,0,0,0,0,6,6,6
+irrelevant,skill/Causes of the American Revolution: the French and Indian War,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Causes of the American Revolution: the French and Indian War,21,1,0,0,0,0,0,0,0,0
+irrelevant,skill/Causes of the American Revolution: the French and Indian War,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Causes of the American Revolution: the French and Indian War,all,3,0,0,0,0,0,2,2,2
+irrelevant,skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Causes of the Civil War: Missouri Compromise to Bleeding Kansas,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Choose the sensory details that match the picture,13,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Choose the sensory details that match the picture,21,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Choose the sensory details that match the picture,42,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Choose the sensory details that match the picture,all,9,0,0,0,0,0,9,9,9
+irrelevant,skill/Cities of the Midwest,13,1,0,0,0,0,0,0,0,0
+irrelevant,skill/Cities of the Midwest,21,1,0,0,0,0,0,0,0,0
+irrelevant,skill/Cities of the Midwest,42,1,0,0,0,0,0,0,0,0
+irrelevant,skill/Cities of the Midwest,all,3,0,0,0,0,0,0,0,0
+irrelevant,skill/Classical Athens: geography and society,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Classical Athens: geography and society,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Classical Athens: geography and society,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Classical Athens: geography and society,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Classify elementary substances and compounds using models,13,21,0,0,0,0,0,21,21,21
+irrelevant,skill/Classify elementary substances and compounds using models,21,21,0,0,0,0,0,21,21,21
+irrelevant,skill/Classify elementary substances and compounds using models,42,21,0,0,0,0,0,21,21,21
+irrelevant,skill/Classify elementary substances and compounds using models,all,63,0,0,0,0,0,63,63,63
+irrelevant,skill/Classify fruits and vegetables as plant parts,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Classify fruits and vegetables as plant parts,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Classify fruits and vegetables as plant parts,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Classify fruits and vegetables as plant parts,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Classify matter as solid or liquid,13,6,0,0,0,0,0,6,6,6
+irrelevant,skill/Classify matter as solid or liquid,21,6,0,0,0,0,0,6,6,6
+irrelevant,skill/Classify matter as solid or liquid,42,6,0,0,0,0,0,6,6,6
+irrelevant,skill/Classify matter as solid or liquid,all,18,0,0,0,0,0,18,18,18
+irrelevant,"skill/Classify matter as solid, liquid, or gas",13,14,0,0,0,0,0,14,14,14
+irrelevant,"skill/Classify matter as solid, liquid, or gas",21,14,0,0,0,0,0,14,14,14
+irrelevant,"skill/Classify matter as solid, liquid, or gas",42,14,0,0,0,0,0,14,14,14
+irrelevant,"skill/Classify matter as solid, liquid, or gas",all,42,0,0,0,0,0,42,42,42
+irrelevant,"skill/Classify rocks as igneous, sedimentary, or metamorphic",13,5,0,0,0,0,0,5,5,5
+irrelevant,"skill/Classify rocks as igneous, sedimentary, or metamorphic",21,5,0,0,0,0,0,5,5,5
+irrelevant,"skill/Classify rocks as igneous, sedimentary, or metamorphic",42,5,0,0,0,0,0,5,5,5
+irrelevant,"skill/Classify rocks as igneous, sedimentary, or metamorphic",all,15,0,0,0,0,0,15,15,15
+irrelevant,skill/Classify symbiotic relationships,13,5,0,0,0,0,0,4,4,4
+irrelevant,skill/Classify symbiotic relationships,21,5,0,0,0,0,0,4,4,4
+irrelevant,skill/Classify symbiotic relationships,42,5,0,0,0,0,0,4,4,4
+irrelevant,skill/Classify symbiotic relationships,all,15,0,0,0,0,0,12,12,12
+irrelevant,skill/Compare thermal energy transfers,13,22,0,0,0,0,0,22,22,22
+irrelevant,skill/Compare thermal energy transfers,21,22,2,2,0,0,0,22,20,20
+irrelevant,skill/Compare thermal energy transfers,42,22,1,1,0,0,0,22,21,21
+irrelevant,skill/Compare thermal energy transfers,all,66,3,3,0,0,0,66,63,63
+irrelevant,skill/Describe and construct conifer life cycles,13,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Describe and construct conifer life cycles,21,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Describe and construct conifer life cycles,42,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Describe and construct conifer life cycles,all,6,0,0,0,0,0,6,6,6
+irrelevant,skill/Describe and graph water on Earth,13,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Describe and graph water on Earth,21,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Describe and graph water on Earth,42,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Describe and graph water on Earth,all,6,0,0,0,0,0,6,6,6
+irrelevant,"skill/Describe populations, communities, and ecosystems",13,4,0,0,0,0,0,2,2,2
+irrelevant,"skill/Describe populations, communities, and ecosystems",21,4,0,0,0,0,0,2,2,2
+irrelevant,"skill/Describe populations, communities, and ecosystems",42,4,0,0,0,0,0,2,2,2
+irrelevant,"skill/Describe populations, communities, and ecosystems",all,12,0,0,0,0,0,6,6,6
+irrelevant,skill/Describe tectonic plate boundaries around the world,13,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Describe tectonic plate boundaries around the world,21,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Describe tectonic plate boundaries around the world,42,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Describe tectonic plate boundaries around the world,all,9,0,0,0,0,0,9,9,9
+irrelevant,"skill/Describe, classify, and compare kingdoms",13,19,0,0,1,0,1,18,18,18
+irrelevant,"skill/Describe, classify, and compare kingdoms",21,19,1,0,0,0,-1,18,17,18
+irrelevant,"skill/Describe, classify, and compare kingdoms",42,19,1,1,0,0,0,18,17,17
+irrelevant,"skill/Describe, classify, and compare kingdoms",all,57,2,1,1,0,0,54,52,53
+irrelevant,skill/Determine the meaning of domain-specific words with pictures,13,9,1,1,0,0,0,4,3,4
+irrelevant,skill/Determine the meaning of domain-specific words with pictures,21,9,0,0,1,0,1,3,3,3
+irrelevant,skill/Determine the meaning of domain-specific words with pictures,42,9,1,0,0,0,-1,4,3,4
+irrelevant,skill/Determine the meaning of domain-specific words with pictures,all,27,2,1,1,0,0,11,9,11
+irrelevant,skill/Explore air masses,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Explore air masses,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Explore air masses,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Explore air masses,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Explore chemical structure and properties: food flavors,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Explore chemical structure and properties: food flavors,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Explore chemical structure and properties: food flavors,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Explore chemical structure and properties: food flavors,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Explore energy transformations: roller coaster ride,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Explore energy transformations: roller coaster ride,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Explore energy transformations: roller coaster ride,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Explore energy transformations: roller coaster ride,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Find evidence of changes to Earth's surface,13,4,0,0,0,0,0,4,4,4
+irrelevant,skill/Find evidence of changes to Earth's surface,21,4,0,0,0,0,0,3,3,3
+irrelevant,skill/Find evidence of changes to Earth's surface,42,4,0,0,0,0,0,4,4,4
+irrelevant,skill/Find evidence of changes to Earth's surface,all,12,0,0,0,0,0,11,11,11
+irrelevant,"skill/Genes, proteins, and traits: understanding the genetic code",13,1,0,0,0,0,0,1,1,1
+irrelevant,"skill/Genes, proteins, and traits: understanding the genetic code",21,1,0,0,0,0,0,1,1,1
+irrelevant,"skill/Genes, proteins, and traits: understanding the genetic code",42,1,0,0,0,0,0,1,1,1
+irrelevant,"skill/Genes, proteins, and traits: understanding the genetic code",all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/How do plants use and change energy?,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/How do plants use and change energy?,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/How do plants use and change energy?,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/How do plants use and change energy?,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/How do sedimentary rocks form?,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/How do sedimentary rocks form?,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/How do sedimentary rocks form?,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/How do sedimentary rocks form?,all,3,0,0,0,0,0,3,3,3
+irrelevant,"skill/Identify and sort solids, liquids, and gases",13,8,0,0,0,0,0,8,8,8
+irrelevant,"skill/Identify and sort solids, liquids, and gases",21,8,0,0,0,0,0,8,8,8
+irrelevant,"skill/Identify and sort solids, liquids, and gases",42,8,0,0,0,0,0,8,8,8
+irrelevant,"skill/Identify and sort solids, liquids, and gases",all,24,0,0,0,0,0,24,24,24
+irrelevant,skill/Identify common and scientific names,13,14,0,0,0,0,0,14,14,14
+irrelevant,skill/Identify common and scientific names,21,14,0,0,0,0,0,14,14,14
+irrelevant,skill/Identify common and scientific names,42,14,0,0,0,0,0,14,14,14
+irrelevant,skill/Identify common and scientific names,all,42,0,0,0,0,0,42,42,42
+irrelevant,skill/Identify control and experimental groups,13,7,0,0,0,0,0,6,6,6
+irrelevant,skill/Identify control and experimental groups,21,7,0,0,0,0,0,7,7,7
+irrelevant,skill/Identify control and experimental groups,42,7,0,0,0,0,0,7,7,7
+irrelevant,skill/Identify control and experimental groups,all,21,0,0,0,0,0,20,20,20
+irrelevant,skill/Identify directions of forces,13,9,0,0,0,0,0,9,9,9
+irrelevant,skill/Identify directions of forces,21,9,0,0,0,0,0,8,8,8
+irrelevant,skill/Identify directions of forces,42,9,0,0,0,0,0,9,9,9
+irrelevant,skill/Identify directions of forces,all,27,0,0,0,0,0,26,26,26
+irrelevant,skill/Identify elementary substances and compounds using models,13,14,0,0,0,0,0,14,14,14
+irrelevant,skill/Identify elementary substances and compounds using models,21,14,0,0,0,0,0,14,14,14
+irrelevant,skill/Identify elementary substances and compounds using models,42,14,0,0,0,0,0,14,14,14
+irrelevant,skill/Identify elementary substances and compounds using models,all,42,0,0,0,0,0,42,42,42
+irrelevant,skill/Identify independent and dependent variables,13,7,0,0,0,0,0,7,7,7
+irrelevant,skill/Identify independent and dependent variables,21,7,0,0,0,0,0,7,7,7
+irrelevant,skill/Identify independent and dependent variables,42,7,0,0,0,0,0,7,7,7
+irrelevant,skill/Identify independent and dependent variables,all,21,0,0,0,0,0,21,21,21
+irrelevant,"skill/Identify mammals, birds, fish, reptiles, and amphibians",13,60,0,0,0,0,0,60,60,60
+irrelevant,"skill/Identify mammals, birds, fish, reptiles, and amphibians",21,60,0,0,0,0,0,60,60,60
+irrelevant,"skill/Identify mammals, birds, fish, reptiles, and amphibians",42,60,0,0,0,0,0,60,60,60
+irrelevant,"skill/Identify mammals, birds, fish, reptiles, and amphibians",all,180,0,0,0,0,0,180,180,180
+irrelevant,skill/Identify materials in objects,13,10,0,0,0,0,0,10,10,10
+irrelevant,skill/Identify materials in objects,21,10,0,0,0,0,0,10,10,10
+irrelevant,skill/Identify materials in objects,42,10,0,0,0,0,0,10,10,10
+irrelevant,skill/Identify materials in objects,all,30,0,0,0,0,0,30,30,30
+irrelevant,skill/Identify rocks and minerals,13,23,0,0,0,0,0,23,23,23
+irrelevant,skill/Identify rocks and minerals,21,23,0,0,0,0,0,23,23,23
+irrelevant,skill/Identify rocks and minerals,42,23,0,0,0,0,0,23,23,23
+irrelevant,skill/Identify rocks and minerals,all,69,0,0,0,0,0,69,69,69
+irrelevant,skill/Identify roles in food chains,13,6,0,0,0,0,0,6,6,6
+irrelevant,skill/Identify roles in food chains,21,6,0,0,0,0,0,6,6,6
+irrelevant,skill/Identify roles in food chains,42,6,0,0,0,0,0,6,6,6
+irrelevant,skill/Identify roles in food chains,all,18,0,0,0,0,0,18,18,18
+irrelevant,skill/Identify state capitals of the Midwest,13,64,0,0,0,0,0,64,64,64
+irrelevant,skill/Identify state capitals of the Midwest,21,64,0,0,0,0,0,64,64,64
+irrelevant,skill/Identify state capitals of the Midwest,42,64,0,0,0,0,0,64,64,64
+irrelevant,skill/Identify state capitals of the Midwest,all,192,0,0,0,0,0,192,192,192
+irrelevant,skill/Identify state capitals of the Southeast,13,68,0,0,0,0,0,68,68,68
+irrelevant,skill/Identify state capitals of the Southeast,21,68,0,0,0,0,0,68,68,68
+irrelevant,skill/Identify state capitals of the Southeast,42,68,0,0,0,0,0,68,68,68
+irrelevant,skill/Identify state capitals of the Southeast,all,204,0,0,0,0,0,204,204,204
+irrelevant,skill/Identify state capitals of the West,13,64,0,0,0,0,0,64,64,64
+irrelevant,skill/Identify state capitals of the West,21,64,0,0,0,0,0,64,64,64
+irrelevant,skill/Identify state capitals of the West,42,64,0,0,0,0,0,64,64,64
+irrelevant,skill/Identify state capitals of the West,all,192,0,0,0,0,0,192,192,192
+irrelevant,skill/Identify states of the Northeast,13,2,0,0,0,0,0,0,0,0
+irrelevant,skill/Identify states of the Northeast,21,2,0,0,0,0,0,0,0,0
+irrelevant,skill/Identify states of the Northeast,42,2,0,0,1,1,0,0,0,0
+irrelevant,skill/Identify states of the Northeast,all,6,0,0,1,1,0,0,0,0
+irrelevant,skill/Identify states of the Southeast,13,3,0,0,0,0,0,0,0,0
+irrelevant,skill/Identify states of the Southeast,21,3,0,0,0,0,0,0,0,0
+irrelevant,skill/Identify states of the Southeast,42,3,0,0,0,0,0,0,0,0
+irrelevant,skill/Identify states of the Southeast,all,9,0,0,0,0,0,0,0,0
+irrelevant,skill/Identify the 50 state capitals,13,57,0,0,0,0,0,57,57,57
+irrelevant,skill/Identify the 50 state capitals,21,57,0,0,0,0,0,57,57,57
+irrelevant,skill/Identify the 50 state capitals,42,57,0,0,0,0,0,57,57,57
+irrelevant,skill/Identify the 50 state capitals,all,171,0,0,0,0,0,171,171,171
+irrelevant,skill/Interpret evidence from fossils in rock layers,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Interpret evidence from fossils in rock layers,21,1,0,0,0,0,0,0,0,0
+irrelevant,skill/Interpret evidence from fossils in rock layers,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Interpret evidence from fossils in rock layers,all,3,0,0,0,0,0,2,2,2
+irrelevant,skill/Investigate primary succession on a volcanic island,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Investigate primary succession on a volcanic island,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Investigate primary succession on a volcanic island,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Investigate primary succession on a volcanic island,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Life as a colonist,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Life as a colonist,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Life as a colonist,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Life as a colonist,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Mesopotamian empires,13,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Mesopotamian empires,21,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Mesopotamian empires,42,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Mesopotamian empires,all,6,0,0,0,0,0,6,6,6
+irrelevant,skill/Middle colonies: founding and government,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Middle colonies: founding and government,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Middle colonies: founding and government,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Middle colonies: founding and government,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/New England colonies: religion and government,13,1,0,0,0,0,0,0,0,0
+irrelevant,skill/New England colonies: religion and government,21,1,0,0,0,0,0,0,0,0
+irrelevant,skill/New England colonies: religion and government,42,1,0,0,0,0,0,0,0,0
+irrelevant,skill/New England colonies: religion and government,all,3,0,0,0,0,0,0,0,0
+irrelevant,skill/Origins of Christianity,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Origins of Christianity,21,1,0,0,0,0,0,0,0,0
+irrelevant,skill/Origins of Christianity,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Origins of Christianity,all,3,0,0,0,0,0,2,2,2
+irrelevant,skill/Origins of scientific names,13,4,0,0,0,0,0,4,4,4
+irrelevant,skill/Origins of scientific names,21,4,0,0,0,0,0,4,4,4
+irrelevant,skill/Origins of scientific names,42,4,0,0,0,0,0,4,4,4
+irrelevant,skill/Origins of scientific names,all,12,0,0,0,0,0,12,12,12
+irrelevant,skill/Read a topographic map,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Read a topographic map,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Read a topographic map,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Read a topographic map,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/Read and understand informational passages,13,5,0,0,0,0,0,5,5,5
+irrelevant,skill/Read and understand informational passages,21,5,0,0,0,0,0,5,5,5
+irrelevant,skill/Read and understand informational passages,42,5,0,0,0,0,0,5,5,5
+irrelevant,skill/Read and understand informational passages,all,15,0,0,0,0,0,15,15,15
+irrelevant,skill/Read graphic organizers,13,9,0,0,0,0,0,8,8,8
+irrelevant,skill/Read graphic organizers,21,9,1,1,0,1,-1,6,5,5
+irrelevant,skill/Read graphic organizers,42,9,0,0,1,0,1,7,7,7
+irrelevant,skill/Read graphic organizers,all,27,1,1,1,1,0,21,20,20
+irrelevant,skill/Read passages about animals,13,7,0,0,0,0,0,7,7,7
+irrelevant,skill/Read passages about animals,21,7,0,0,0,0,0,6,6,6
+irrelevant,skill/Read passages about animals,42,7,0,0,0,0,0,7,7,7
+irrelevant,skill/Read passages about animals,all,21,0,0,0,0,0,20,20,20
+irrelevant,skill/Seed disperser: Eurasian red squirrel,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Seed disperser: Eurasian red squirrel,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Seed disperser: Eurasian red squirrel,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Seed disperser: Eurasian red squirrel,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/State and local government,13,2,0,0,0,0,0,2,2,2
+irrelevant,skill/State and local government,21,2,0,0,0,0,0,2,2,2
+irrelevant,skill/State and local government,42,2,0,0,0,0,0,2,2,2
+irrelevant,skill/State and local government,all,6,0,0,0,0,0,6,6,6
+irrelevant,skill/The Civil War: war tactics and the home front,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/The Civil War: war tactics and the home front,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/The Civil War: war tactics and the home front,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/The Civil War: war tactics and the home front,all,3,0,0,0,0,0,3,3,3
+irrelevant,skill/The Mongol Empire,13,2,0,0,0,0,0,2,2,2
+irrelevant,skill/The Mongol Empire,21,2,0,0,0,0,0,2,2,2
+irrelevant,skill/The Mongol Empire,42,2,0,0,0,0,0,2,2,2
+irrelevant,skill/The Mongol Empire,all,6,0,0,0,0,0,6,6,6
+irrelevant,skill/The greenhouse effect,13,1,0,0,0,0,0,0,0,0
+irrelevant,skill/The greenhouse effect,21,1,0,0,0,0,0,0,0,0
+irrelevant,skill/The greenhouse effect,42,1,0,0,0,0,0,0,0,0
+irrelevant,skill/The greenhouse effect,all,3,0,0,0,0,0,0,0,0
+irrelevant,skill/Trade and specialization,13,71,0,0,0,0,0,71,71,71
+irrelevant,skill/Trade and specialization,21,71,0,0,0,0,0,71,71,71
+irrelevant,skill/Trade and specialization,42,71,0,0,0,0,0,71,71,71
+irrelevant,skill/Trade and specialization,all,213,0,0,0,0,0,213,213,213
+irrelevant,skill/Understanding cells,13,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Understanding cells,21,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Understanding cells,42,1,0,0,0,0,0,1,1,1
+irrelevant,skill/Understanding cells,all,3,0,0,0,0,0,3,3,3
+irrelevant,"skill/Animal adaptations: beaks, mouths, and necks",13,35,0,0,0,1,-1,32,32,32
+irrelevant,"skill/Animal adaptations: beaks, mouths, and necks",21,35,1,0,1,0,0,32,32,32
+irrelevant,"skill/Animal adaptations: beaks, mouths, and necks",42,35,0,0,0,0,0,33,33,33
+irrelevant,"skill/Animal adaptations: beaks, mouths, and necks",all,105,1,0,1,1,-1,97,97,97
+irrelevant,skill/Cities of the West,13,1,0,0,0,0,0,0,0,0
+irrelevant,skill/Cities of the West,21,1,0,0,0,0,0,0,0,0
+irrelevant,skill/Cities of the West,42,1,0,0,0,1,-1,0,0,0
+irrelevant,skill/Cities of the West,all,3,0,0,0,1,-1,0,0,0
+irrelevant,skill/Compare fossils to modern organisms,13,11,0,0,0,0,0,9,9,9
+irrelevant,skill/Compare fossils to modern organisms,21,11,1,0,0,0,-1,9,9,9
+irrelevant,skill/Compare fossils to modern organisms,42,11,0,0,0,0,0,9,9,9
+irrelevant,skill/Compare fossils to modern organisms,all,33,1,0,0,0,-1,27,27,27
+irrelevant,skill/Describe the effects of gene mutations on organisms,13,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Describe the effects of gene mutations on organisms,21,2,0,0,0,0,0,2,2,2
+irrelevant,skill/Describe the effects of gene mutations on organisms,42,2,1,0,0,0,-1,2,1,2
+irrelevant,skill/Describe the effects of gene mutations on organisms,all,6,1,0,0,0,-1,6,5,6
+irrelevant,skill/Identify the 50 states,13,6,0,0,0,0,0,0,0,0
+irrelevant,skill/Identify the 50 states,21,6,2,0,0,0,-2,1,0,1
+irrelevant,skill/Identify the 50 states,42,6,0,1,0,0,1,0,0,0
+irrelevant,skill/Identify the 50 states,all,18,2,1,0,0,-1,1,0,1
+irrelevant,skill/Major U.S. cities,13,5,0,0,0,1,-1,0,0,0
+irrelevant,skill/Major U.S. cities,21,5,0,0,1,0,1,0,0,0
+irrelevant,skill/Major U.S. cities,42,5,0,0,1,2,-1,0,0,0
+irrelevant,skill/Major U.S. cities,all,15,0,0,2,3,-1,0,0,0
+irrelevant,skill/Match chemical formulas to ball-and-stick models,13,4,0,0,0,0,0,4,4,4
+irrelevant,skill/Match chemical formulas to ball-and-stick models,21,4,1,0,0,0,-1,4,3,4
+irrelevant,skill/Match chemical formulas to ball-and-stick models,42,4,0,0,0,0,0,4,4,4
+irrelevant,skill/Match chemical formulas to ball-and-stick models,all,12,1,0,0,0,-1,12,11,12
+irrelevant,skill/The American Revolution: the Thirteen Colonies under British rule,13,1,0,0,0,0,0,0,0,0
+irrelevant,skill/The American Revolution: the Thirteen Colonies under British rule,21,1,0,0,0,0,0,0,0,0
+irrelevant,skill/The American Revolution: the Thirteen Colonies under British rule,42,1,1,0,0,0,-1,1,0,1
+irrelevant,skill/The American Revolution: the Thirteen Colonies under British rule,all,3,1,0,0,0,-1,1,0,1
+irrelevant,skill/Animal adaptations: feet and limbs,13,33,1,0,0,0,-1,33,32,33
+irrelevant,skill/Animal adaptations: feet and limbs,21,33,0,0,0,0,0,33,33,33
+irrelevant,skill/Animal adaptations: feet and limbs,42,33,0,0,0,1,-1,32,32,32
+irrelevant,skill/Animal adaptations: feet and limbs,all,99,1,0,0,1,-2,98,97,98
+irrelevant,skill/Compare ages of fossils in a rock sequence,13,10,0,0,0,0,0,4,4,4
+irrelevant,skill/Compare ages of fossils in a rock sequence,21,10,0,0,1,3,-2,4,4,4
+irrelevant,skill/Compare ages of fossils in a rock sequence,42,10,0,0,0,0,0,5,5,5
+irrelevant,skill/Compare ages of fossils in a rock sequence,all,30,0,0,1,3,-2,13,13,13
+irrelevant,skill/Compare strengths of magnetic forces,13,42,2,2,0,2,-2,38,36,36
+irrelevant,skill/Compare strengths of magnetic forces,21,42,0,0,1,0,1,40,40,40
+irrelevant,skill/Compare strengths of magnetic forces,42,42,1,0,0,0,-1,42,41,42
+irrelevant,skill/Compare strengths of magnetic forces,all,126,3,2,1,2,-2,120,117,118
+irrelevant,skill/Identify pushes and pulls,13,8,1,0,0,0,-1,7,6,7
+irrelevant,skill/Identify pushes and pulls,21,8,1,1,0,0,0,6,5,5
+irrelevant,skill/Identify pushes and pulls,42,8,1,0,0,0,-1,6,6,6
+irrelevant,skill/Identify pushes and pulls,all,24,3,1,0,0,-2,19,17,18
+irrelevant,skill/Moss and fern life cycles,13,4,1,0,0,0,-1,2,2,2
+irrelevant,skill/Moss and fern life cycles,21,4,0,0,0,0,0,2,2,2
+irrelevant,skill/Moss and fern life cycles,42,4,1,0,0,0,-1,3,2,3
+irrelevant,skill/Moss and fern life cycles,all,12,2,0,0,0,-2,7,6,7
+irrelevant,skill/Use Punnett squares to calculate probabilities of offspring types,13,18,2,2,0,1,-1,2,1,1
+irrelevant,skill/Use Punnett squares to calculate probabilities of offspring types,21,18,4,3,5,3,1,6,3,3
+irrelevant,skill/Use Punnett squares to calculate probabilities of offspring types,42,18,3,0,1,0,-2,7,5,7
+irrelevant,skill/Use Punnett squares to calculate probabilities of offspring types,all,54,9,5,6,4,-2,15,9,11
+irrelevant,skill/Oceans and continents,13,51,3,4,0,0,1,51,48,47
+irrelevant,skill/Oceans and continents,21,51,8,4,0,0,-4,50,42,46
+irrelevant,skill/Oceans and continents,42,51,13,13,0,0,0,51,38,38
+irrelevant,skill/Oceans and continents,all,153,24,21,0,0,-3,152,128,131
+irrelevant,skill/Use climate data to make predictions,13,25,2,1,0,0,-1,20,19,19
+irrelevant,skill/Use climate data to make predictions,21,25,0,2,0,0,2,19,19,18
+irrelevant,skill/Use climate data to make predictions,42,25,4,1,0,1,-4,20,17,19
+irrelevant,skill/Use climate data to make predictions,all,75,6,4,0,1,-3,59,55,56
+irrelevant,"skill/Identify appeals to ethos, pathos, and logos in advertisements",13,11,3,1,1,2,-3,6,3,6
+irrelevant,"skill/Identify appeals to ethos, pathos, and logos in advertisements",21,11,2,3,1,1,1,6,4,4
+irrelevant,"skill/Identify appeals to ethos, pathos, and logos in advertisements",42,11,2,3,1,4,-2,3,1,1
+irrelevant,"skill/Identify appeals to ethos, pathos, and logos in advertisements",all,33,7,7,3,7,-4,15,8,11
+irrelevant,skill/Identify the experimental question,13,59,4,0,2,0,-2,53,51,53
+irrelevant,skill/Identify the experimental question,21,59,0,0,0,0,0,56,56,56
+irrelevant,skill/Identify the experimental question,42,59,2,0,0,0,-2,59,57,59
+irrelevant,skill/Identify the experimental question,all,177,6,0,2,0,-4,168,164,168
+irrelevant,skill/Describe ecosystems,13,49,2,0,0,2,-4,39,38,39
+irrelevant,skill/Describe ecosystems,21,49,0,0,0,1,-1,41,41,41
+irrelevant,skill/Describe ecosystems,42,49,0,1,0,1,0,41,41,40
+irrelevant,skill/Describe ecosystems,all,147,2,1,0,4,-5,121,120,120
+irrelevant,skill/Identify magnets that attract or repel,13,52,12,0,14,2,0,26,14,26
+irrelevant,skill/Identify magnets that attract or repel,21,52,3,1,0,3,-5,24,23,23
+irrelevant,skill/Identify magnets that attract or repel,42,52,4,6,4,6,0,13,10,10
+irrelevant,skill/Identify magnets that attract or repel,all,156,19,7,18,11,-5,63,47,59
+irrelevant,skill/Weather and climate around the world,13,27,0,1,1,4,-2,22,22,22
+irrelevant,skill/Weather and climate around the world,21,27,1,0,0,1,-2,24,24,24
+irrelevant,skill/Weather and climate around the world,42,27,0,1,0,2,-1,24,24,23
+irrelevant,skill/Weather and climate around the world,all,81,1,2,1,7,-5,70,70,69
+irrelevant,skill/Identify and select countries of Oceania,13,51,5,6,1,0,2,50,45,44
+irrelevant,skill/Identify and select countries of Oceania,21,51,2,7,0,1,4,49,48,42
+irrelevant,skill/Identify and select countries of Oceania,42,51,13,1,0,0,-12,51,38,50
+irrelevant,skill/Identify and select countries of Oceania,all,153,20,14,1,1,-6,150,131,136
+irrelevant,skill/Analyze data to compare properties of planets,13,36,4,0,2,1,-3,18,18,18
+irrelevant,skill/Analyze data to compare properties of planets,21,36,2,0,0,2,-4,17,16,17
+irrelevant,skill/Analyze data to compare properties of planets,42,36,6,1,2,1,-4,17,16,17
+irrelevant,skill/Analyze data to compare properties of planets,all,108,12,1,4,4,-11,52,50,52
+irrelevant,rule/ineligible,13,1087,41,33,18,23,-13,889,861,869
+irrelevant,rule/ineligible,21,1087,31,34,23,19,7,888,867,862
+irrelevant,rule/ineligible,42,1087,45,56,23,20,14,907,878,866
+irrelevant,rule/ineligible,all,3261,117,123,64,62,8,2684,2606,2597
+irrelevant,rule/R01,13,312,0,0,0,0,0,312,312,312
+irrelevant,rule/R01,21,312,0,1,0,0,1,312,312,311
+irrelevant,rule/R01,42,312,0,0,0,0,0,312,312,312
+irrelevant,rule/R01,all,936,0,1,0,0,1,936,936,935
+irrelevant,rule/R02,13,74,2,3,0,0,1,74,72,71
+irrelevant,rule/R02,21,74,7,16,0,0,9,72,65,57
+irrelevant,rule/R02,42,74,8,26,0,0,18,73,65,47
+irrelevant,rule/R02,all,222,17,45,0,0,28,219,202,175
+irrelevant,rule/R03,13,96,7,13,1,0,7,94,88,81
+irrelevant,rule/R03,21,96,8,17,0,2,7,90,85,73
+irrelevant,rule/R03,42,96,27,11,1,4,-19,88,63,78
+irrelevant,rule/R03,all,288,42,41,2,6,-5,272,236,232
+irrelevant,rule/R04,13,60,0,2,0,0,2,60,60,58
+irrelevant,rule/R04,21,60,0,2,0,0,2,60,60,58
+irrelevant,rule/R04,42,60,5,10,0,0,5,60,55,50
+irrelevant,rule/R04,all,180,5,14,0,0,9,180,175,166
+irrelevant,rule/R05,13,28,3,2,0,0,-1,28,25,26
+irrelevant,rule/R05,21,28,8,4,0,0,-4,27,19,23
+irrelevant,rule/R05,42,28,11,8,0,0,-3,28,17,20
+irrelevant,rule/R05,all,84,22,14,0,0,-8,83,61,69
+irrelevant,rule/R06,13,52,12,0,14,2,0,26,14,26
+irrelevant,rule/R06,21,52,3,1,0,3,-5,24,23,23
+irrelevant,rule/R06,42,52,4,6,4,6,0,13,10,10
+irrelevant,rule/R06,all,156,19,7,18,11,-5,63,47,59
+irrelevant,rule/R07,13,50,3,10,2,4,5,28,27,19
+irrelevant,rule/R07,21,50,8,9,5,1,5,22,18,17
+irrelevant,rule/R07,42,50,8,10,8,4,6,23,18,16
+irrelevant,rule/R07,all,150,19,29,15,9,16,73,63,52
+irrelevant,rule/R08,13,92,0,0,2,0,2,79,79,79
+irrelevant,rule/R08,21,92,0,5,3,4,4,78,78,75
+irrelevant,rule/R08,42,92,2,3,0,1,0,74,72,73
+irrelevant,rule/R08,all,276,2,8,5,5,6,231,229,227
+irrelevant,rule/R09,13,90,1,0,2,1,0,67,66,67
+irrelevant,rule/R09,21,90,0,2,3,1,4,67,67,66
+irrelevant,rule/R09,42,90,0,6,8,5,9,63,63,60
+irrelevant,rule/R09,all,270,1,8,13,7,13,197,196,193
+irrelevant,rule/R10,13,60,1,0,0,0,-1,59,58,59
+irrelevant,rule/R10,21,60,0,1,0,0,1,59,59,58
+irrelevant,rule/R10,42,60,0,1,0,0,1,60,60,59
+irrelevant,rule/R10,all,180,1,2,0,0,1,178,177,176
+irrelevant,rule/R11,13,16,0,0,0,0,0,16,16,16
+irrelevant,rule/R11,21,16,0,0,0,0,0,16,16,16
+irrelevant,rule/R11,42,16,0,0,0,0,0,16,16,16
+irrelevant,rule/R11,all,48,0,0,0,0,0,48,48,48
+paraphrase,all,13,930,16,15,9,8,0,843,830,830
+paraphrase,all,21,930,13,39,7,13,20,827,819,792
+paraphrase,all,42,930,14,25,12,12,11,810,799,791
+paraphrase,all,all,2790,43,79,28,33,31,2480,2448,2413
+paraphrase,omit_three,13,768,9,11,9,8,3,681,675,672
+paraphrase,omit_three,21,768,13,16,6,13,-4,668,660,655
+paraphrase,omit_three,42,768,12,10,12,12,-2,649,640,645
+paraphrase,omit_three,all,2304,34,37,27,33,-3,1998,1975,1972
+paraphrase,stem_seen_0,13,129,0,2,2,0,4,111,111,111
+paraphrase,stem_seen_0,21,129,2,1,3,3,-1,109,109,108
+paraphrase,stem_seen_0,42,129,2,2,2,2,0,104,102,104
+paraphrase,stem_seen_0,all,387,4,5,7,5,3,324,322,323
+paraphrase,stem_seen_1,13,801,16,13,7,8,-4,732,719,719
+paraphrase,stem_seen_1,21,801,11,38,4,10,21,718,710,684
+paraphrase,stem_seen_1,42,801,12,23,10,10,11,706,697,687
+paraphrase,stem_seen_1,all,2403,39,74,21,28,28,2156,2126,2090
+paraphrase,skill/Identify the Thirteen Colonies,13,74,7,1,0,0,-6,74,67,73
+paraphrase,skill/Identify the Thirteen Colonies,21,74,0,21,0,0,21,72,72,52
+paraphrase,skill/Identify the Thirteen Colonies,42,74,1,5,0,0,4,73,72,68
+paraphrase,skill/Identify the Thirteen Colonies,all,222,8,27,0,0,19,219,211,193
+paraphrase,skill/Oceans and continents,13,51,0,3,0,0,3,51,51,48
+paraphrase,skill/Oceans and continents,21,51,0,1,1,0,2,50,50,49
+paraphrase,skill/Oceans and continents,42,51,1,4,0,0,3,51,50,47
+paraphrase,skill/Oceans and continents,all,153,1,8,1,0,8,152,151,144
+paraphrase,skill/Identify oceans and continents,13,37,0,0,0,0,0,37,37,37
+paraphrase,skill/Identify oceans and continents,21,37,0,1,0,0,1,37,37,36
+paraphrase,skill/Identify oceans and continents,42,37,0,6,0,0,6,37,37,31
+paraphrase,skill/Identify oceans and continents,all,111,0,7,0,0,7,111,111,104
+paraphrase,skill/Read a map: cardinal directions,13,57,2,3,2,0,3,51,49,48
+paraphrase,skill/Read a map: cardinal directions,21,57,2,1,1,1,-1,51,50,50
+paraphrase,skill/Read a map: cardinal directions,42,57,1,3,2,0,4,49,49,48
+paraphrase,skill/Read a map: cardinal directions,all,171,5,7,5,1,6,151,148,146
+paraphrase,skill/Interpret food webs I,13,9,0,2,1,0,3,6,6,6
+paraphrase,skill/Interpret food webs I,21,9,0,0,0,0,0,7,7,7
+paraphrase,skill/Interpret food webs I,42,9,0,1,0,0,1,7,7,7
+paraphrase,skill/Interpret food webs I,all,27,0,3,1,0,4,20,20,20
+paraphrase,skill/Identify and select countries of Oceania,13,51,1,0,1,0,0,50,49,50
+paraphrase,skill/Identify and select countries of Oceania,21,51,0,5,0,1,4,49,49,44
+paraphrase,skill/Identify and select countries of Oceania,42,51,2,1,0,0,-1,51,49,50
+paraphrase,skill/Identify and select countries of Oceania,all,153,3,6,1,1,3,150,147,144
+paraphrase,skill/Compare ages of fossils in a rock sequence,13,10,0,0,1,0,1,4,4,4
+paraphrase,skill/Compare ages of fossils in a rock sequence,21,10,0,0,1,2,-1,4,4,4
+paraphrase,skill/Compare ages of fossils in a rock sequence,42,10,0,1,0,0,1,5,5,5
+paraphrase,skill/Compare ages of fossils in a rock sequence,all,30,0,1,2,2,1,13,13,13
+paraphrase,"skill/Identify mammals, birds, fish, reptiles, and amphibians",13,16,0,0,0,0,0,16,16,16
+paraphrase,"skill/Identify mammals, birds, fish, reptiles, and amphibians",21,16,0,1,0,0,1,16,16,15
+paraphrase,"skill/Identify mammals, birds, fish, reptiles, and amphibians",42,16,0,0,0,0,0,16,16,16
+paraphrase,"skill/Identify mammals, birds, fish, reptiles, and amphibians",all,48,0,1,0,0,1,48,48,47
+paraphrase,skill/Cities of the Midwest,13,1,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the Midwest,21,1,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the Midwest,42,1,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the Midwest,all,3,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the Northeast,13,2,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the Northeast,21,2,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the Northeast,42,2,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the Northeast,all,6,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the Southeast,13,3,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the Southeast,21,3,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the Southeast,42,3,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the Southeast,all,9,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the West,13,1,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the West,21,1,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the West,42,1,0,0,0,0,0,0,0,0
+paraphrase,skill/Cities of the West,all,3,0,0,0,0,0,0,0,0
+paraphrase,skill/Classical Athens: geography and society,13,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Classical Athens: geography and society,21,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Classical Athens: geography and society,42,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Classical Athens: geography and society,all,3,0,0,0,0,0,3,3,3
+paraphrase,skill/Describe and graph water on Earth,13,2,0,0,0,0,0,2,2,2
+paraphrase,skill/Describe and graph water on Earth,21,2,0,0,0,0,0,2,2,2
+paraphrase,skill/Describe and graph water on Earth,42,2,0,0,0,0,0,2,2,2
+paraphrase,skill/Describe and graph water on Earth,all,6,0,0,0,0,0,6,6,6
+paraphrase,"skill/Describe populations, communities, and ecosystems",13,4,0,0,0,0,0,2,2,2
+paraphrase,"skill/Describe populations, communities, and ecosystems",21,4,0,0,0,0,0,2,2,2
+paraphrase,"skill/Describe populations, communities, and ecosystems",42,4,0,0,0,0,0,2,2,2
+paraphrase,"skill/Describe populations, communities, and ecosystems",all,12,0,0,0,0,0,6,6,6
+paraphrase,skill/Explore air masses,13,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Explore air masses,21,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Explore air masses,42,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Explore air masses,all,3,0,0,0,0,0,3,3,3
+paraphrase,skill/Explore chemical structure and properties: food flavors,13,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Explore chemical structure and properties: food flavors,21,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Explore chemical structure and properties: food flavors,42,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Explore chemical structure and properties: food flavors,all,3,0,0,0,0,0,3,3,3
+paraphrase,skill/Explore energy transformations: roller coaster ride,13,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Explore energy transformations: roller coaster ride,21,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Explore energy transformations: roller coaster ride,42,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Explore energy transformations: roller coaster ride,all,3,0,0,0,0,0,3,3,3
+paraphrase,skill/Identify independent and dependent variables,13,7,0,0,0,0,0,7,7,7
+paraphrase,skill/Identify independent and dependent variables,21,7,0,0,0,0,0,7,7,7
+paraphrase,skill/Identify independent and dependent variables,42,7,0,0,0,0,0,7,7,7
+paraphrase,skill/Identify independent and dependent variables,all,21,0,0,0,0,0,21,21,21
+paraphrase,skill/Identify state capitals of the Northeast,13,59,0,0,0,0,0,59,59,59
+paraphrase,skill/Identify state capitals of the Northeast,21,59,0,0,0,0,0,59,59,59
+paraphrase,skill/Identify state capitals of the Northeast,42,59,0,0,0,0,0,59,59,59
+paraphrase,skill/Identify state capitals of the Northeast,all,177,0,0,0,0,0,177,177,177
+paraphrase,skill/Identify state capitals of the Southeast,13,68,0,0,0,0,0,68,68,68
+paraphrase,skill/Identify state capitals of the Southeast,21,68,0,0,0,0,0,68,68,68
+paraphrase,skill/Identify state capitals of the Southeast,42,68,0,0,0,0,0,68,68,68
+paraphrase,skill/Identify state capitals of the Southeast,all,204,0,0,0,0,0,204,204,204
+paraphrase,skill/Identify state capitals of the West,13,64,0,0,0,0,0,64,64,64
+paraphrase,skill/Identify state capitals of the West,21,64,0,0,0,0,0,64,64,64
+paraphrase,skill/Identify state capitals of the West,42,64,0,0,0,0,0,64,64,64
+paraphrase,skill/Identify state capitals of the West,all,192,0,0,0,0,0,192,192,192
+paraphrase,skill/Identify the 50 state capitals,13,57,0,0,0,0,0,57,57,57
+paraphrase,skill/Identify the 50 state capitals,21,57,0,0,0,0,0,57,57,57
+paraphrase,skill/Identify the 50 state capitals,42,57,0,0,0,0,0,57,57,57
+paraphrase,skill/Identify the 50 state capitals,all,171,0,0,0,0,0,171,171,171
+paraphrase,skill/Understanding cells,13,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Understanding cells,21,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Understanding cells,42,1,0,0,0,0,0,1,1,1
+paraphrase,skill/Understanding cells,all,3,0,0,0,0,0,3,3,3
+paraphrase,skill/Use lines of latitude and longitude,13,11,0,0,0,0,0,11,11,11
+paraphrase,skill/Use lines of latitude and longitude,21,11,0,0,0,0,0,11,11,11
+paraphrase,skill/Use lines of latitude and longitude,42,11,0,0,0,0,0,11,11,11
+paraphrase,skill/Use lines of latitude and longitude,all,33,0,0,0,0,0,33,33,33
+paraphrase,skill/Use scientific names to classify organisms,13,60,0,0,0,0,0,59,59,59
+paraphrase,skill/Use scientific names to classify organisms,21,60,0,0,0,0,0,59,59,59
+paraphrase,skill/Use scientific names to classify organisms,42,60,0,0,0,0,0,60,60,60
+paraphrase,skill/Use scientific names to classify organisms,all,180,0,0,0,0,0,178,178,178
+paraphrase,skill/Evaluate tests of engineering-design solutions,13,55,0,0,0,0,0,53,53,53
+paraphrase,skill/Evaluate tests of engineering-design solutions,21,55,1,0,2,0,1,51,51,51
+paraphrase,skill/Evaluate tests of engineering-design solutions,42,55,1,0,0,1,-2,46,45,46
+paraphrase,skill/Evaluate tests of engineering-design solutions,all,165,2,0,2,1,-1,150,149,150
+paraphrase,skill/Identify state capitals of the Midwest,13,64,0,0,0,0,0,64,64,64
+paraphrase,skill/Identify state capitals of the Midwest,21,64,1,0,0,0,-1,64,63,64
+paraphrase,skill/Identify state capitals of the Midwest,42,64,1,1,0,0,0,64,63,63
+paraphrase,skill/Identify state capitals of the Midwest,all,192,2,1,0,0,-1,192,190,191
+paraphrase,skill/Interpret food webs II,13,10,0,0,0,0,0,5,5,5
+paraphrase,skill/Interpret food webs II,21,10,1,1,0,1,-1,5,5,4
+paraphrase,skill/Interpret food webs II,42,10,1,0,2,1,0,3,2,3
+paraphrase,skill/Interpret food webs II,all,30,2,1,2,2,-1,13,12,12
+paraphrase,skill/Major U.S. cities,13,5,0,0,0,0,0,0,0,0
+paraphrase,skill/Major U.S. cities,21,5,0,0,0,0,0,0,0,0
+paraphrase,skill/Major U.S. cities,42,5,0,0,0,1,-1,0,0,0
+paraphrase,skill/Major U.S. cities,all,15,0,0,0,1,-1,0,0,0
+paraphrase,skill/Identify magnets that attract or repel,13,52,0,0,0,0,0,26,26,26
+paraphrase,skill/Identify magnets that attract or repel,21,52,1,0,0,1,-2,24,24,24
+paraphrase,skill/Identify magnets that attract or repel,42,52,3,0,1,0,-2,13,12,13
+paraphrase,skill/Identify magnets that attract or repel,all,156,4,0,1,1,-4,63,62,63
+paraphrase,skill/Compare properties of objects,13,50,4,5,4,8,-3,28,26,23
+paraphrase,skill/Compare properties of objects,21,50,5,5,1,5,-4,22,18,20
+paraphrase,skill/Compare properties of objects,42,50,2,2,7,5,2,23,21,22
+paraphrase,skill/Compare properties of objects,all,150,11,12,12,18,-5,73,65,65
+paraphrase,skill/Identify and select countries of the Caribbean,13,45,2,1,0,0,-1,44,43,43
+paraphrase,skill/Identify and select countries of the Caribbean,21,45,2,3,1,2,0,41,39,38
+paraphrase,skill/Identify and select countries of the Caribbean,42,45,1,1,0,4,-4,37,36,37
+paraphrase,skill/Identify and select countries of the Caribbean,all,135,5,5,1,6,-5,122,118,118
+paraphrase,rule/R01,13,312,0,0,0,0,0,312,312,312
+paraphrase,rule/R01,21,312,1,0,0,0,-1,312,311,312
+paraphrase,rule/R01,42,312,1,1,0,0,0,312,311,311
+paraphrase,rule/R01,all,936,2,1,0,0,-1,936,934,935
+paraphrase,rule/R02,13,74,7,1,0,0,-6,74,67,73
+paraphrase,rule/R02,21,74,0,21,0,0,21,72,72,52
+paraphrase,rule/R02,42,74,1,5,0,0,4,73,72,68
+paraphrase,rule/R02,all,222,8,27,0,0,19,219,211,193
+paraphrase,rule/R03,13,96,3,1,1,0,-1,94,92,93
+paraphrase,rule/R03,21,96,2,8,1,3,4,90,88,82
+paraphrase,rule/R03,42,96,3,2,0,4,-5,88,85,87
+paraphrase,rule/R03,all,288,8,11,2,7,-2,272,265,262
+paraphrase,rule/R04,13,60,0,0,0,0,0,60,60,60
+paraphrase,rule/R04,21,60,0,1,0,0,1,60,60,59
+paraphrase,rule/R04,42,60,0,9,0,0,9,60,60,51
+paraphrase,rule/R04,all,180,0,10,0,0,10,180,180,170
+paraphrase,rule/R05,13,28,0,3,0,0,3,28,28,25
+paraphrase,rule/R05,21,28,0,1,1,0,2,27,27,26
+paraphrase,rule/R05,42,28,1,1,0,0,0,28,27,27
+paraphrase,rule/R05,all,84,1,5,1,0,5,83,82,78
+paraphrase,rule/R06,13,52,0,0,0,0,0,26,26,26
+paraphrase,rule/R06,21,52,1,0,0,1,-2,24,24,24
+paraphrase,rule/R06,42,52,3,0,1,0,-2,13,12,13
+paraphrase,rule/R06,all,156,4,0,1,1,-4,63,62,63
+paraphrase,rule/R07,13,50,4,5,4,8,-3,28,26,23
+paraphrase,rule/R07,21,50,5,5,1,5,-4,22,18,20
+paraphrase,rule/R07,42,50,2,2,7,5,2,23,21,22
+paraphrase,rule/R07,all,150,11,12,12,18,-5,73,65,65
+paraphrase,rule/R08,13,92,0,2,2,0,4,79,79,79
+paraphrase,rule/R08,21,92,1,0,3,2,0,78,78,78
+paraphrase,rule/R08,42,92,1,2,0,1,0,74,73,74
+paraphrase,rule/R08,all,276,2,4,5,3,4,231,230,231
+paraphrase,rule/R09,13,90,2,3,2,0,3,67,65,64
+paraphrase,rule/R09,21,90,3,2,1,2,-2,67,66,65
+paraphrase,rule/R09,42,90,2,3,4,2,3,63,62,62
+paraphrase,rule/R09,all,270,7,8,7,4,4,197,193,191
+paraphrase,rule/R10,13,60,0,0,0,0,0,59,59,59
+paraphrase,rule/R10,21,60,0,0,0,0,0,59,59,59
+paraphrase,rule/R10,42,60,0,0,0,0,0,60,60,60
+paraphrase,rule/R10,all,180,0,0,0,0,0,178,178,178
+paraphrase,rule/R11,13,16,0,0,0,0,0,16,16,16
+paraphrase,rule/R11,21,16,0,1,0,0,1,16,16,15
+paraphrase,rule/R11,42,16,0,0,0,0,0,16,16,16
+paraphrase,rule/R11,all,48,0,1,0,0,1,48,48,47

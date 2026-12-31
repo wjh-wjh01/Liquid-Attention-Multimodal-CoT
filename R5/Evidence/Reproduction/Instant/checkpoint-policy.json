@@ -1,0 +1,11 @@
+{
+  "version": "autosave-10-v1",
+  "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7",
+  "checkpoint_every": 10,
+  "permanent_every": 50,
+  "keep_extra_per_run": 3,
+  "unit": "completed optimizer updates",
+  "activation": "New training workers only. Existing workers finish normally.",
+  "retention": "Preserve existing, first, permanent, validation and pause checkpoints. Rotate only extra tensor pairs created by this policy. Retain their complete metadata and all logs.",
+  "unchanged": "Training, sampling, evaluation, selection and test protocol."
+}

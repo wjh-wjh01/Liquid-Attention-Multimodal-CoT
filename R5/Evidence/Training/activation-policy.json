@@ -1,0 +1,19 @@
+{
+  "version": "activation-v1",
+  "utc": "2026-12-22T08:24:00.790902+00:00",
+  "first_update": {
+    "13": 101,
+    "21": 101,
+    "42": 42
+  },
+  "max_lm_tokens_per_item": 480,
+  "solver_recompute": false,
+  "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+  "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7",
+  "prior_locked_sha256": "bf5ef9b217df0d27764414bb6f7d88e47d44c1c30a571bad350af5efd1924033",
+  "prior_runner_sha256": "3ae4893c03ee8be321d037c2a70c824f39c1fa8b062696999ac2eb3633c1195c",
+  "strict_evidence_sha256": "32df2f865bd0ae75fecc210357e2f6a0a22bacc2125b74e4819519a8b75eb46a",
+  "speed_evidence_sha256": "77bc96e0ad87a7011bf9d21cc0cc5c89a725242d129915ac37bf3bc9b0f86709",
+  "meaning": "Execution amendment to recompute=true only. Keep solver activations; keep full Qwen calls fitting a cumulative 480-token per-item cap. All others use the original checkpointing. Training only. Native execution settings unchanged. Seed-matched boundary.",
+  "limitations": "Two repeated windows per method from seed 13 at step 100 on the same draw. Exact equality under deterministic replay only. Native GPU arithmetic is non-deterministic. Stages 1 and 2 use stress probes, not fitted late-stage results."
+}

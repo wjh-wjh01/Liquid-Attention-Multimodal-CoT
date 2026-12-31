@@ -1,0 +1,23 @@
+{
+  "RK4": {
+    "query_accuracy_pct": 99.82638888888887,
+    "exact_set_pct": 94.66145833333333,
+    "ms_per_768_median": 28.903750000000002,
+    "wrong_queries": 4,
+    "wrong_sets": 123
+  },
+  "Discrete": {
+    "query_accuracy_pct": 99.86979166666667,
+    "exact_set_pct": 95.00868055555554,
+    "ms_per_768_median": 25.6684,
+    "wrong_queries": 3,
+    "wrong_sets": 115
+  },
+  "paired_set_difference_RK4_minus_Discrete_pp": -0.34722222222222215,
+  "percentile_95_fixed_seeds_pp": [
+    -0.6510416666666665,
+    -0.13020833333333331
+  ],
+  "matched": "trainable coefficients, initial values, training batches, optimization updates and paired drive calls only",
+  "scope": "Independent six-parameter graph study. CPU timings include H and S collection. No 7B output, matched FLOPs or matched GPU latency."
+}

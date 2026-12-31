@@ -1,0 +1,73 @@
+cohort,configuration,seed,update,correct,n,selected
+Table 3,RK4-12,13,2250,1525,1719,0
+Table 3,RK4-12,13,2500,1548,1719,0
+Table 3,RK4-12,13,2750,1549,1719,1
+Table 3,RK4-12,13,3000,1539,1719,0
+Table 3,RK4-12,21,2250,1538,1719,1
+Table 3,RK4-12,21,2500,1526,1719,0
+Table 3,RK4-12,21,2750,1534,1719,0
+Table 3,RK4-12,21,3000,1531,1719,0
+Table 3,RK4-12,42,2250,1558,1719,0
+Table 3,RK4-12,42,2500,1560,1719,1
+Table 3,RK4-12,42,2750,1558,1719,0
+Table 3,RK4-12,42,3000,1555,1719,0
+Table 3,Discrete-48,13,2250,1525,1719,0
+Table 3,Discrete-48,13,2500,1540,1719,0
+Table 3,Discrete-48,13,2750,1547,1719,1
+Table 3,Discrete-48,13,3000,1542,1719,0
+Table 3,Discrete-48,21,2250,1490,1719,0
+Table 3,Discrete-48,21,2500,1509,1719,0
+Table 3,Discrete-48,21,2750,1531,1719,0
+Table 3,Discrete-48,21,3000,1535,1719,1
+Table 3,Discrete-48,42,2250,1543,1719,1
+Table 3,Discrete-48,42,2500,1539,1719,0
+Table 3,Discrete-48,42,2750,1537,1719,0
+Table 3,Discrete-48,42,3000,1540,1719,0
+Table 3,Adapted MCOUT-Multi,13,2250,1530,1719,0
+Table 3,Adapted MCOUT-Multi,13,2500,1533,1719,1
+Table 3,Adapted MCOUT-Multi,13,2750,1521,1719,0
+Table 3,Adapted MCOUT-Multi,13,3000,1528,1719,0
+Table 3,Adapted MCOUT-Multi,21,2250,1543,1719,1
+Table 3,Adapted MCOUT-Multi,21,2500,1536,1719,0
+Table 3,Adapted MCOUT-Multi,21,2750,1531,1719,0
+Table 3,Adapted MCOUT-Multi,21,3000,1537,1719,0
+Table 3,Adapted MCOUT-Multi,42,2250,1508,1719,0
+Table 3,Adapted MCOUT-Multi,42,2500,1511,1719,0
+Table 3,Adapted MCOUT-Multi,42,2750,1514,1719,1
+Table 3,Adapted MCOUT-Multi,42,3000,1504,1719,0
+Table 3,Instantaneous RK4,13,2250,1518,1719,0
+Table 3,Instantaneous RK4,13,2500,1533,1719,0
+Table 3,Instantaneous RK4,13,2750,1529,1719,0
+Table 3,Instantaneous RK4,13,3000,1535,1719,1
+Table 3,Instantaneous RK4,21,2250,1527,1719,0
+Table 3,Instantaneous RK4,21,2500,1532,1719,0
+Table 3,Instantaneous RK4,21,2750,1535,1719,0
+Table 3,Instantaneous RK4,21,3000,1541,1719,1
+Table 3,Instantaneous RK4,42,2250,1520,1719,0
+Table 3,Instantaneous RK4,42,2500,1516,1719,0
+Table 3,Instantaneous RK4,42,2750,1539,1719,1
+Table 3,Instantaneous RK4,42,3000,1536,1719,0
+Appendix E,Boundary carry,13,2250,1525,1719,0
+Appendix E,Boundary carry,13,2500,1548,1719,0
+Appendix E,Boundary carry,13,2750,1549,1719,1
+Appendix E,Boundary carry,13,3000,1544,1719,0
+Appendix E,Boundary carry,21,2250,1539,1719,0
+Appendix E,Boundary carry,21,2500,1535,1719,0
+Appendix E,Boundary carry,21,2750,1552,1719,1
+Appendix E,Boundary carry,21,3000,1543,1719,0
+Appendix E,Boundary carry,42,2250,1536,1719,0
+Appendix E,Boundary carry,42,2500,1545,1719,1
+Appendix E,Boundary carry,42,2750,1543,1719,0
+Appendix E,Boundary carry,42,3000,1540,1719,0
+Appendix E,Boundary reset,13,2250,1416,1719,0
+Appendix E,Boundary reset,13,2500,1407,1719,0
+Appendix E,Boundary reset,13,2750,1433,1719,0
+Appendix E,Boundary reset,13,3000,1441,1719,1
+Appendix E,Boundary reset,21,2250,1428,1719,0
+Appendix E,Boundary reset,21,2500,1445,1719,0
+Appendix E,Boundary reset,21,2750,1450,1719,0
+Appendix E,Boundary reset,21,3000,1452,1719,1
+Appendix E,Boundary reset,42,2250,1480,1719,0
+Appendix E,Boundary reset,42,2500,1481,1719,0
+Appendix E,Boundary reset,42,2750,1500,1719,1
+Appendix E,Boundary reset,42,3000,1488,1719,0

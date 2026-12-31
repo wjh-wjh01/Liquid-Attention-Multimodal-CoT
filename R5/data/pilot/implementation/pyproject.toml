@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctmcot"
+version = "0.1.0"
+description = "Continuous-time multimodal reasoning with controlled recurrent comparisons"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.6,<3", "numpy>=1.26,<3", "pillow>=10", "safetensors>=0.5.3,<1"]
+
+[project.optional-dependencies]
+hf = ["transformers==4.53.3", "peft==0.16.0", "accelerate==1.9.0"]
+figures = ["matplotlib>=3.8,<4"]
+dev = ["pytest>=8,<9", "ruff==0.12.7", "build>=1.2"]
+
+[project.scripts]
+ctmcot = "ctmcot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

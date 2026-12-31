@@ -1,0 +1,265 @@
+{
+  "preflight_sha256": "68fcf6c2f83e08fd5940eca642ae8e6c585c91fc9dcc1e3f451cc8f5f15c7a7a",
+  "pinned": {
+    "__init__.py": "69716f5e3071c292a70a2765262f1b9083b5cbbc13904b903ce2ccb66b0652e6",
+    "__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+    "backbones.py": "3bec9b8325498b7e0127340f8011721b393f5f3ccf3574b3c35e61add556a8d6",
+    "cli.py": "624eee4f434eb742463e8ddd6172d21a892a74c41e00ec93cac7c53c81985aa0",
+    "compare.py": "c0aa42c991c3c357eb91d7b5ac33b227e111190d3b3b4b435acdd7adbbf7bbba",
+    "config.py": "71ceb2bb4b4ffdfd1df1927e5c82eb7fd9a33d80aaa2df375531040a00a3823d",
+    "data.py": "89c192fd88213cb6e6e9c63f22d7889a733fc72224504f678f909db320c7546d",
+    "dynamics.py": "4ddbb7a2a20221c3a1ac4c89658baffd6c2bb81722cad6e2eda4a932706a7583",
+    "evaluate.py": "d1635b9cc52bde46fb3eaeb31e2dd8530ab129a16e66d9dbb5d51a9e79967150",
+    "longrun.py": "5219f921a06aa6e5e70d7415d3eafba29fc61e9472d797809f34e899506034bd",
+    "model.py": "d4b1e24a76478b7c49c4f5558b9cdbbcd9fd334ca386270c58ee308c5f513e33",
+    "objectives.py": "15c57786a5db5b29ad5668b02fb70b270fb05c3bf0e9d30e00e45b1a4ea73c33",
+    "records.py": "b4d0a732a7cf88431f4431b842af92b218ac2fb807619f2161d9fd3ba54e088c",
+    "solver.py": "a71dc9a64ad390668c29c8806989abd83ade39c51f066f7b18d0edae09c16245",
+    "train.py": "022d5882d3f918c7cfd87fcbe78c89799110e226abfc28bf2171e831e22a11d1"
+  },
+  "packages": {
+    "numpy": "1.26.4",
+    "torch": "2.7.0+cu128",
+    "Pillow": "11.3.0",
+    "transformers": "4.53.3",
+    "peft": "0.16.0",
+    "accelerate": "1.9.0",
+    "safetensors": "0.5.3"
+  },
+  "receipts": [
+    {
+      "attempt_sha256": "4fdae4b21f1c87766a52d93c2b7bc293a068d5cf9fb8ff84fb89aa7a3dc6f94f",
+      "job": "rk4-42",
+      "receipt_sha256": "b7671d1630ddb3ee4f27db4464f1d22b607684d3a01eb9d55ca28ebf9a2fcb4c",
+      "driver": "580.196.07",
+      "used_for_committed_update": false,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "3ce728b57eeae410cb39fbfb4e0bdfc2dee8b90d4353e8483ac671d8a2948e9b",
+      "job": "rk4-42",
+      "receipt_sha256": "b7671d1630ddb3ee4f27db4464f1d22b607684d3a01eb9d55ca28ebf9a2fcb4c",
+      "driver": "580.196.07",
+      "used_for_committed_update": true,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "08c12047cb13623796520dd8a0c5a47984251a30bf78475b84efde2e79c965a9",
+      "job": "rk4-42",
+      "receipt_sha256": "b7671d1630ddb3ee4f27db4464f1d22b607684d3a01eb9d55ca28ebf9a2fcb4c",
+      "driver": "580.196.07",
+      "used_for_committed_update": true,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "a250c5d871df8a8c3a52baf298e5d8ba07bff4027201cf6c36078ab1cd91cc2e",
+      "job": "rk4-42",
+      "receipt_sha256": "b7671d1630ddb3ee4f27db4464f1d22b607684d3a01eb9d55ca28ebf9a2fcb4c",
+      "driver": "580.196.07",
+      "used_for_committed_update": false,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "40eecce17da6b0920859aef85411fc2b5f80d555ebe43341e432f93486f2be27",
+      "job": "rk4-42",
+      "receipt_sha256": "b7671d1630ddb3ee4f27db4464f1d22b607684d3a01eb9d55ca28ebf9a2fcb4c",
+      "driver": "580.196.07",
+      "used_for_committed_update": true,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "b14c93d88a4d310406d4daac35e73e0ced34d6663e5cf415ec21fd79e73ef13f",
+      "job": "rk4-42",
+      "receipt_sha256": "b7671d1630ddb3ee4f27db4464f1d22b607684d3a01eb9d55ca28ebf9a2fcb4c",
+      "driver": "580.196.07",
+      "used_for_committed_update": true,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "e6674ba58ac3414c607e6fb895a590380c8d47072d9a212ce98f88438b314d02",
+      "job": "discrete-42",
+      "receipt_sha256": "994dd150f2ea1af46bb4af33d97cd538302eda7d434118d6bc582024a8a92803",
+      "driver": "580.196.07",
+      "used_for_committed_update": true,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "f5d5ce86a1bb26afce636ad30b1edef491ff867f2f103c992e17d1966c4a6139",
+      "job": "discrete-42",
+      "receipt_sha256": "01e919e27479322cbd4babd803e2e8e0c5545a0ecd121dd15fa2de2440f7b463",
+      "driver": "580.196.07",
+      "used_for_committed_update": false,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "15088e4d6cdbddcc6b7b194ed0551f8f4c6b1b57f1d7f3a48bcb06fb5049eb3e",
+      "job": "discrete-42",
+      "receipt_sha256": "01e919e27479322cbd4babd803e2e8e0c5545a0ecd121dd15fa2de2440f7b463",
+      "driver": "580.196.07",
+      "used_for_committed_update": false,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "fdae4a8b6c460817043c7171112bc728c7ccb44a1e21084544b42bbfb6cf959c",
+      "job": "discrete-42",
+      "receipt_sha256": "0218efefd0c1af2f739a5ed770c0aa32f8d35fd08651156263fead538968250c",
+      "driver": "580.196.07",
+      "used_for_committed_update": true,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "fb2175a5ff59da07fe38143aa9195bcb4b076c72fc1c90e2be10e6cbac8effd5",
+      "job": "discrete-42",
+      "receipt_sha256": "13c8367f6651010c0c64ad375cbc1c3a71db6c7b5b1b5548b94c301f9dc7e677",
+      "driver": "580.196.07",
+      "used_for_committed_update": true,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "aa6c0bf1c1c89e3a99d73e6c2a04746064cd14324520c801cebe5c68a09cab1b",
+      "job": "discrete-42",
+      "receipt_sha256": "13c8367f6651010c0c64ad375cbc1c3a71db6c7b5b1b5548b94c301f9dc7e677",
+      "driver": "580.196.07",
+      "used_for_committed_update": true,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "e89d565c5b8fbde8c16081e3e0d4f96a0d246846713cf6ca4c7958be0605f783",
+      "job": "discrete-42",
+      "receipt_sha256": "13c8367f6651010c0c64ad375cbc1c3a71db6c7b5b1b5548b94c301f9dc7e677",
+      "driver": "580.196.07",
+      "used_for_committed_update": true,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "faf6393a8c55095661cd16be0930f4733e53823d0c056a042fa115ce0ac66762",
+      "job": "discrete-42",
+      "receipt_sha256": "86b82a739a418ec4330660e1a029e980e44a1e9a230a65926afe452c6ebd1d55",
+      "driver": "580.196.07",
+      "used_for_committed_update": true,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "a45c7df7d4340537a02a21a36b0448b0ebcec8ba0fb9ff9b3bf8791b6e7789bb",
+      "job": "discrete-42",
+      "receipt_sha256": "86b82a739a418ec4330660e1a029e980e44a1e9a230a65926afe452c6ebd1d55",
+      "driver": "580.196.07",
+      "used_for_committed_update": false,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "5533b08db410a10b6b5c7dda4614347d90acf5808b4c3d563dac215912d05504",
+      "job": "discrete-42",
+      "receipt_sha256": "86b82a739a418ec4330660e1a029e980e44a1e9a230a65926afe452c6ebd1d55",
+      "driver": "580.196.07",
+      "used_for_committed_update": false,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "f1c19a2a6c36d1a7659d07642f0a9b0146a8bf6ecf796a3dafeb199d8aac64a2",
+      "job": "discrete-42",
+      "receipt_sha256": "86b82a739a418ec4330660e1a029e980e44a1e9a230a65926afe452c6ebd1d55",
+      "driver": "580.196.07",
+      "used_for_committed_update": true,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    },
+    {
+      "attempt_sha256": "b6064e20c97cad7ad8caa3e3a662b4a1bba27b4d3c5f5f5767f0422a75a13dc5",
+      "job": "discrete-42",
+      "receipt_sha256": "86b82a739a418ec4330660e1a029e980e44a1e9a230a65926afe452c6ebd1d55",
+      "driver": "580.196.07",
+      "used_for_committed_update": true,
+      "lock_sha256": "3b5ca268cd80af3fa2019a21ab132508a9933cc83a278a6387e1bcd5e951948f",
+      "sources": {
+        "worker48.py": "beb0ba15d2e7db7a7a31ea91aa0cc1526f8bd97db986c797f113ee0065d18cf5",
+        "scripts/checkpoint_policy.py": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+        "scripts/ct_activation.py": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205"
+      }
+    }
+  ]
+}

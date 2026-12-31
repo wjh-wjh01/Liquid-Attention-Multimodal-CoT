@@ -1,0 +1,69 @@
+{
+  "frozen_utc": "2026-12-22T04:22:43.853355+00:00",
+  "data": "data/panel-01",
+  "train": 4726,
+  "dev": 1719,
+  "test": 2017,
+  "seeds": [
+    13,
+    21,
+    42
+  ],
+  "queue": [
+    {
+      "name": "rk4-13",
+      "method": "rk4",
+      "steps": 12,
+      "seed": 13
+    },
+    {
+      "name": "discrete-13",
+      "method": "discrete",
+      "steps": 48,
+      "seed": 13
+    },
+    {
+      "name": "rk4-21",
+      "method": "rk4",
+      "steps": 12,
+      "seed": 21
+    },
+    {
+      "name": "discrete-21",
+      "method": "discrete",
+      "steps": 48,
+      "seed": 21
+    },
+    {
+      "name": "rk4-42",
+      "method": "rk4",
+      "steps": 12,
+      "seed": 42
+    },
+    {
+      "name": "discrete-42",
+      "method": "discrete",
+      "steps": 48,
+      "seed": 42
+    }
+  ],
+  "stages": [
+    1000,
+    1000,
+    1000
+  ],
+  "batch": 64,
+  "selection": "highest validation accuracy at 2250,2500,2750,3000 with earliest tie",
+  "recompute": true,
+  "checkpoint_every": 50,
+  "bootstrap": {
+    "reps": 10000,
+    "seed": 728,
+    "unit": "RGB stimulus, fitted seeds fixed"
+  },
+  "budget": "same field calls, no equal FLOPs claim",
+  "paired_method": "code/matched_pair.py verify_seed + ctmcot.compare.compare",
+  "environment": "isolated offline runtime, CUDA 0 bound to the verified UUID",
+  "source_package_sha256": "a4a221968322f726b705815e4c0d0c9779c475e068f01c5e8dc7b4ca3ec442ce",
+  "first_update_check": "After first real update in each arm, exit cleanly and reload state into a new process. Compare every restored parameter and Adam tensor with step 1 before update 2."
+}

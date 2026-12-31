@@ -1,0 +1,738 @@
+﻿host,question_id,skill,changed_seeds,flips,both_directions,rk4_13,rk4_21,rk4_42,discrete_13,discrete_21,discrete_42
+48,42,Use Punnett squares to calculate ratios of offspring types,2,4,0,loss,loss,same,loss,loss,same
+48,46,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+48,61,Compare magnitudes of magnetic forces,2,4,0,gain,gain,same,gain,gain,same
+48,170,Compare properties of objects,1,2,0,same,same,loss,same,same,loss
+48,184,Identify properties of an object,1,2,0,gain,same,same,gain,same,same
+48,209,Use Punnett squares to calculate ratios of offspring types,2,2,0,gain,same,gain,same,same,same
+48,234,Evaluate tests of engineering-design solutions,1,2,0,same,same,gain,same,same,gain
+48,389,"Identify appeals to ethos, pathos, and logos in advertisements",1,2,0,same,same,gain,same,same,gain
+48,427,Compare strengths of magnetic forces,1,2,0,same,loss,same,same,loss,same
+48,470,Compare concentrations of solutions,1,2,0,same,same,wrong,same,same,wrong
+48,515,Compare properties of objects,1,2,0,same,same,loss,same,same,loss
+48,576,How do balanced and unbalanced forces affect motion?,2,4,0,same,loss,loss,same,loss,loss
+48,600,Use Punnett squares to calculate probabilities of offspring types,2,4,0,wrong,wrong,same,wrong,wrong,same
+48,693,Identify magnets that attract or repel,1,2,0,loss,same,same,loss,same,same
+48,751,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+48,788,Read a map: cardinal directions,2,4,0,loss,same,loss,loss,same,loss
+48,827,Compare properties of objects,2,4,0,same,wrong,loss,same,wrong,loss
+48,841,Interpret food webs II,2,4,0,same,wrong,wrong,same,wrong,wrong
+48,843,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+48,865,"Animal adaptations: beaks, mouths, and necks",1,2,0,same,loss,same,same,loss,same
+48,900,Find evidence of changes to Earth's surface,1,2,0,same,loss,same,same,loss,same
+48,926,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+48,952,Compare concentrations of solutions,1,1,0,loss,same,same,same,same,same
+48,964,Identify the experimental question,1,2,0,loss,same,same,loss,same,same
+48,1014,Compare concentrations of solutions,2,4,1,same,loss,gain,same,loss,gain
+48,1050,"Describe, classify, and compare kingdoms",3,6,1,loss,loss,gain,loss,loss,gain
+48,1228,Identify properties of an object,2,4,1,same,gain,loss,same,gain,loss
+48,1269,Compare properties of objects,1,2,0,same,gain,same,same,gain,same
+48,1503,Compare properties of objects,3,6,1,gain,loss,loss,gain,loss,loss
+48,1526,Use climate data to make predictions,1,2,0,same,gain,same,same,gain,same
+48,1672,Identify the experimental question,1,2,0,loss,same,same,loss,same,same
+48,1714,Use Punnett squares to calculate ratios of offspring types,2,4,0,loss,wrong,same,loss,wrong,same
+48,1774,Evaluate tests of engineering-design solutions,1,2,0,same,same,gain,same,same,gain
+48,1779,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+48,1857,Compare properties of objects,1,2,0,same,gain,same,same,gain,same
+48,1914,Identify the experimental question,1,2,0,gain,same,same,gain,same,same
+48,1940,Identify states of the Midwest,1,2,0,same,same,gain,same,same,gain
+48,1950,Origins of Christianity,1,2,0,same,gain,same,same,gain,same
+48,2045,"Identify appeals to ethos, pathos, and logos in advertisements",2,4,0,same,loss,loss,same,loss,loss
+48,2129,Identify magnets that attract or repel,1,2,0,loss,same,same,loss,same,same
+48,2148,"Animal adaptations: beaks, mouths, and necks",1,2,0,gain,same,same,gain,same,same
+48,2152,Evaluate tests of engineering-design solutions,1,2,0,same,same,wrong,same,same,wrong
+48,2210,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+48,2332,Identify magnets that attract or repel,2,4,0,same,gain,gain,same,gain,gain
+48,2372,Animal adaptations: skins and body coverings,1,2,0,gain,same,same,gain,same,same
+48,2391,Use Punnett squares to calculate probabilities of offspring types,1,2,0,loss,same,same,loss,same,same
+48,2479,Identify directions of forces,1,2,0,same,gain,same,same,gain,same
+48,2624,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+48,2704,Identify magnets that attract or repel,2,4,0,same,gain,gain,same,gain,gain
+48,2756,Identify properties of an object,1,2,0,same,same,gain,same,same,gain
+48,2759,Identify properties of an object,1,1,0,gain,same,same,same,same,same
+48,2788,Compare magnitudes of magnetic forces,2,4,1,gain,same,loss,gain,same,loss
+48,2789,Compare strengths of magnetic forces,1,2,0,gain,same,same,gain,same,same
+48,2792,Compare properties of objects,2,4,0,loss,same,loss,loss,same,loss
+48,2921,Compare concentrations of solutions,1,2,0,same,same,loss,same,same,loss
+48,2993,Identify states of the Midwest,1,2,0,same,same,wrong,same,same,wrong
+48,3022,Major U.S. cities,2,3,0,wrong,wrong,same,same,wrong,same
+48,3036,Identify how particle motion affects temperature and pressure,1,2,0,same,same,loss,same,same,loss
+48,3069,Identify magnets that attract or repel,2,4,0,same,gain,gain,same,gain,gain
+48,3115,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+48,3118,Compare ages of fossils in a rock sequence,1,2,0,loss,same,same,loss,same,same
+48,3144,Read a map: cardinal directions,2,4,0,same,gain,gain,same,gain,gain
+48,3147,Diffusion across membranes,1,2,0,loss,same,same,loss,same,same
+48,3153,Evaluate tests of engineering-design solutions,2,4,1,same,loss,gain,same,loss,gain
+48,3205,Compare properties of objects,1,2,0,gain,same,same,gain,same,same
+48,3233,Compare properties of objects,1,2,0,same,wrong,same,same,wrong,same
+48,3292,Cities of the Southeast,3,6,0,wrong,wrong,wrong,wrong,wrong,wrong
+48,3327,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+48,3336,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+48,3486,"Animal adaptations: beaks, mouths, and necks",1,2,0,same,loss,same,same,loss,same
+48,3505,Determine the meaning of domain-specific words with pictures,1,2,0,loss,same,same,loss,same,same
+48,3534,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+48,3567,Use Punnett squares to calculate ratios of offspring types,1,2,0,same,same,wrong,same,same,wrong
+48,3583,Identify the 50 states,1,2,0,same,same,loss,same,same,loss
+48,3609,Use scientific names to classify organisms,1,2,0,same,loss,same,same,loss,same
+48,3660,Compare properties of objects,2,3,1,loss,gain,same,same,gain,same
+48,3681,Compare strengths of magnetic forces,1,2,0,same,loss,same,same,loss,same
+48,3745,Use a letter-number grid,2,4,1,gain,same,loss,gain,same,loss
+48,3815,Compare concentrations of solutions,1,2,0,gain,same,same,gain,same,same
+48,3823,Compare concentrations of solutions,1,2,0,same,gain,same,same,gain,same
+48,3873,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+48,3988,Compare properties of objects,2,4,0,loss,loss,same,loss,loss,same
+48,4120,Identify and select countries of the Caribbean,1,2,0,same,gain,same,same,gain,same
+48,4139,Compare properties of objects,2,4,1,gain,loss,same,gain,loss,same
+48,4203,Interpret food webs II,2,4,0,same,wrong,wrong,same,wrong,wrong
+48,4205,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+48,4231,Identify the Thirteen Colonies,1,2,0,same,loss,same,same,loss,same
+48,4263,Compare concentrations of solutions,3,6,0,gain,gain,gain,gain,gain,gain
+48,4310,"Identify appeals to ethos, pathos, and logos in advertisements",3,5,0,wrong,wrong,wrong,wrong,same,wrong
+48,4351,Compare concentrations of solutions,3,6,1,gain,loss,loss,gain,loss,loss
+48,4394,Identify properties of an object,1,2,0,same,same,loss,same,same,loss
+48,4500,Analyze data to compare properties of planets,2,4,1,same,loss,gain,same,loss,gain
+48,4512,Describe ecosystems,2,4,0,loss,loss,same,loss,loss,same
+48,4645,Use Punnett squares to calculate probabilities of offspring types,1,2,0,same,same,gain,same,same,gain
+48,4690,Identify and select countries of Oceania,1,2,0,same,gain,same,same,gain,same
+48,4717,Interpret evidence from fossils in rock layers,1,1,0,same,same,same,same,gain,same
+48,4740,Diffusion across membranes,3,6,1,loss,gain,gain,loss,gain,gain
+48,4833,Analyze data to compare properties of planets,1,2,0,same,same,gain,same,same,gain
+48,4834,"Animal adaptations: beaks, mouths, and necks",1,2,0,loss,same,same,loss,same,same
+48,5052,Compare properties of objects,1,1,0,gain,same,same,same,same,same
+48,5175,Identify states of the Southeast,1,2,0,same,same,wrong,same,same,wrong
+48,5180,Identify properties of an object,2,4,0,loss,loss,same,loss,loss,same
+48,5298,"Identify appeals to ethos, pathos, and logos in advertisements",1,2,0,same,same,gain,same,same,gain
+48,5306,Use Punnett squares to calculate ratios of offspring types,1,2,0,same,wrong,same,same,wrong,same
+48,5311,Compare properties of objects,2,4,0,wrong,loss,same,wrong,loss,same
+48,5316,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+48,5474,Identify properties of an object,1,2,0,loss,same,same,loss,same,same
+48,5548,Evaluate tests of engineering-design solutions,2,4,0,loss,same,loss,loss,same,loss
+48,5573,Major U.S. cities,2,3,0,wrong,same,gain,wrong,same,same
+48,5606,Identify properties of an object,1,2,0,same,same,gain,same,same,gain
+48,5691,Compare properties of objects,2,4,0,gain,gain,same,gain,gain,same
+48,5698,Determine the meaning of domain-specific words with pictures,2,4,0,same,loss,loss,same,loss,loss
+48,5770,Compare properties of objects,2,4,0,gain,gain,same,gain,gain,same
+48,5828,Evaluate tests of engineering-design solutions,1,2,0,same,gain,same,same,gain,same
+48,5888,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+48,5956,Compare magnitudes of magnetic forces,1,2,0,gain,same,same,gain,same,same
+48,5986,Compare properties of objects,2,3,1,same,loss,gain,same,same,gain
+48,5991,Interpret food webs II,1,2,0,same,same,loss,same,same,loss
+48,6008,Identify states of the Midwest,2,3,0,same,wrong,wrong,same,wrong,same
+48,6091,Diffusion across membranes,2,4,0,same,gain,gain,same,gain,gain
+48,6129,Identify the 50 states,2,4,0,gain,same,wrong,gain,same,wrong
+48,6212,Use Punnett squares to calculate probabilities of offspring types,1,2,0,loss,same,same,loss,same,same
+48,6266,Analyze data to compare properties of planets,2,4,1,loss,gain,same,loss,gain,same
+48,6304,Compare properties of objects,1,2,0,same,same,gain,same,same,gain
+48,6329,"Animal adaptations: beaks, mouths, and necks",3,5,1,gain,gain,same,gain,gain,loss
+48,6726,Compare properties of objects,1,1,0,same,same,same,same,same,gain
+48,6739,Use scientific names to classify organisms,1,2,0,loss,same,same,loss,same,same
+48,6759,Identify magnets that attract or repel,2,4,0,same,gain,gain,same,gain,gain
+48,6786,Identify magnets that attract or repel,1,2,0,same,same,loss,same,same,loss
+48,6940,Cities of the West,3,6,1,loss,wrong,gain,loss,wrong,gain
+48,6964,"Identify appeals to ethos, pathos, and logos in advertisements",1,2,0,same,same,gain,same,same,gain
+48,7047,Weather and climate around the world,2,3,0,same,same,gain,same,gain,gain
+48,7094,Compare properties of objects,2,3,0,same,gain,same,same,gain,gain
+48,7130,Major U.S. cities,2,4,0,same,wrong,wrong,same,wrong,wrong
+48,7147,Match chemical formulas to ball-and-stick models,1,1,0,same,same,same,same,same,gain
+48,7301,Diffusion across membranes,1,2,0,same,same,gain,same,same,gain
+48,7349,The American Revolution: the Thirteen Colonies under British rule,2,4,0,loss,loss,same,loss,loss,same
+48,7373,Animal adaptations: feet and limbs,1,2,0,same,same,gain,same,same,gain
+48,7457,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+48,7483,"Animal adaptations: beaks, mouths, and necks",1,1,0,same,gain,same,same,same,same
+48,7587,Compare properties of objects,1,2,0,same,same,loss,same,same,loss
+48,7621,Compare concentrations of solutions,1,2,0,same,same,loss,same,same,loss
+48,7675,Identify the experimental question,1,1,0,loss,same,same,same,same,same
+48,7694,"Identify appeals to ethos, pathos, and logos in advertisements",1,2,0,loss,same,same,loss,same,same
+48,7709,Read graphic organizers,1,1,0,same,same,same,loss,same,same
+48,7726,Diffusion across membranes,1,2,0,same,same,gain,same,same,gain
+48,7805,Read graphic organizers,1,2,0,same,gain,same,same,gain,same
+48,7841,Compare concentrations of solutions,2,4,0,loss,loss,same,loss,loss,same
+48,7860,Determine the meaning of domain-specific words with pictures,2,4,1,gain,loss,same,gain,loss,same
+48,7914,Describe ecosystems,1,2,0,same,same,loss,same,same,loss
+48,7933,Identify how particle motion affects temperature and pressure,1,1,0,loss,same,same,same,same,same
+48,8099,Compare properties of objects,2,4,0,same,loss,wrong,same,loss,wrong
+48,8300,Identify how particle motion affects temperature and pressure,2,4,0,loss,loss,same,loss,loss,same
+48,8332,"Identify appeals to ethos, pathos, and logos in advertisements",1,2,0,same,gain,same,same,gain,same
+48,8394,"Identify appeals to ethos, pathos, and logos in advertisements",1,1,0,same,same,same,same,same,gain
+48,8403,Identify properties of an object,3,6,0,loss,loss,loss,loss,loss,loss
+48,8606,Identify how particle motion affects temperature and pressure,1,2,0,same,same,gain,same,same,gain
+48,8640,Cities of the Southeast,3,6,0,wrong,loss,wrong,wrong,loss,wrong
+48,8721,Evaluate tests of engineering-design solutions,1,2,0,same,same,gain,same,same,gain
+48,8811,Compare properties of objects,1,2,0,same,same,gain,same,same,gain
+48,8841,Identify the experimental question,1,2,0,gain,same,same,gain,same,same
+48,8847,Compare fossils to modern organisms,2,4,0,same,gain,gain,same,gain,gain
+48,8876,Read graphic organizers,1,2,0,same,gain,same,same,gain,same
+48,8917,Compare properties of objects,1,2,0,same,same,gain,same,same,gain
+48,8932,Identify magnets that attract or repel,3,6,1,loss,gain,gain,loss,gain,gain
+48,8965,Identify and select countries of the Caribbean,1,2,0,same,same,gain,same,same,gain
+48,9058,Analyze data to compare properties of planets,3,6,1,loss,gain,loss,loss,gain,loss
+48,9068,Compare properties of objects,2,4,0,gain,gain,same,gain,gain,same
+48,9093,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+48,9233,Compare properties of objects,3,6,1,loss,gain,loss,loss,gain,loss
+48,9266,Identify magnets that attract or repel,2,4,1,loss,gain,same,loss,gain,same
+48,9294,Compare properties of objects,1,2,0,same,gain,same,same,gain,same
+48,9345,Identify and select countries of the Caribbean,1,2,0,same,same,gain,same,same,gain
+48,9361,Compare magnitudes of magnetic forces,1,2,0,gain,same,same,gain,same,same
+48,9493,Interpret food webs II,2,3,0,same,same,gain,gain,same,gain
+48,9546,Diffusion across membranes,1,2,0,same,same,gain,same,same,gain
+48,9561,Evaluate tests of engineering-design solutions,1,1,0,same,same,same,same,same,gain
+48,9823,Use Punnett squares to calculate ratios of offspring types,1,2,0,same,same,wrong,same,same,wrong
+48,9946,Compare properties of objects,1,2,0,same,same,gain,same,same,gain
+48,9948,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+48,9977,Identify properties of an object,1,2,0,loss,same,same,loss,same,same
+48,9984,Analyze data to compare properties of planets,1,2,0,gain,same,same,gain,same,same
+48,10071,Analyze data to compare properties of planets,3,6,1,loss,gain,gain,loss,gain,gain
+48,10141,Use Punnett squares to calculate ratios of offspring types,1,2,0,same,loss,same,same,loss,same
+48,10244,Evaluate tests of engineering-design solutions,1,2,0,same,loss,same,same,loss,same
+48,10250,Identify the experimental question,1,2,0,same,loss,same,same,loss,same
+48,10256,Compare concentrations of solutions,1,2,0,same,same,gain,same,same,gain
+48,10335,Identify magnets that attract or repel,2,4,0,same,gain,gain,same,gain,gain
+48,10338,Identify properties of an object,1,2,0,same,same,loss,same,same,loss
+48,10434,Evaluate tests of engineering-design solutions,1,2,0,same,loss,same,same,loss,same
+48,10465,Identify the Thirteen Colonies,1,2,0,same,loss,same,same,loss,same
+48,10513,Use Punnett squares to calculate ratios of offspring types,2,4,0,same,loss,wrong,same,loss,wrong
+48,10521,Analyze data to compare properties of planets,1,2,0,gain,same,same,gain,same,same
+48,10522,Compare concentrations of solutions,2,4,1,gain,loss,same,gain,loss,same
+48,10550,Use climate data to make predictions,2,4,1,same,gain,loss,same,gain,loss
+48,10556,Identify and select countries of the Caribbean,1,2,0,same,same,gain,same,same,gain
+48,10595,Identify properties of an object,1,2,0,same,same,gain,same,same,gain
+48,10685,Identify multiple materials in objects,1,1,0,gain,same,same,same,same,same
+48,10709,Interpret food webs II,2,4,0,same,loss,loss,same,loss,loss
+48,10793,Describe ecosystems,2,4,1,gain,same,loss,gain,same,loss
+48,11022,Identify and compare air masses,2,3,0,loss,loss,same,same,loss,same
+48,11067,Identify properties of an object,1,2,0,gain,same,same,gain,same,same
+48,11073,Compare properties of objects,2,4,0,same,loss,wrong,same,loss,wrong
+48,11083,Identify the 50 states,2,4,0,wrong,same,wrong,wrong,same,wrong
+48,11201,Use Punnett squares to calculate ratios of offspring types,3,6,0,wrong,wrong,wrong,wrong,wrong,wrong
+48,11296,Compare properties of objects,2,4,0,gain,same,gain,gain,same,gain
+48,11300,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+48,11333,Identify how particle motion affects temperature and pressure,1,2,0,same,same,gain,same,same,gain
+48,11514,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+48,11532,Identify the experimental question,1,2,0,gain,same,same,gain,same,same
+48,11552,Compare concentrations of solutions,2,4,0,same,wrong,gain,same,wrong,gain
+48,11583,Use Punnett squares to calculate ratios of offspring types,1,2,0,same,same,gain,same,same,gain
+48,11609,Diffusion across membranes,1,2,0,same,same,gain,same,same,gain
+48,11690,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+48,11733,Compare properties of objects,2,3,1,gain,same,same,gain,loss,same
+48,11988,Use Punnett squares to calculate probabilities of offspring types,2,4,0,same,wrong,gain,same,wrong,gain
+48,11992,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+48,12016,Compare concentrations of solutions,1,2,0,same,gain,same,same,gain,same
+48,12031,Interpret food webs,1,2,0,same,same,loss,same,same,loss
+48,12033,Use Punnett squares to calculate probabilities of offspring types,2,4,1,gain,loss,same,gain,loss,same
+48,12083,Use climate data to make predictions,2,4,1,gain,loss,same,gain,loss,same
+48,12135,Identify states of the Midwest,2,4,0,wrong,same,wrong,wrong,same,wrong
+48,12143,Analyze data to compare properties of planets,1,2,0,same,same,gain,same,same,gain
+48,12255,Identify and select countries of the Caribbean,1,2,0,same,same,gain,same,same,gain
+48,12332,Identify magnets that attract or repel,1,2,0,same,same,loss,same,same,loss
+48,12397,Identify and select countries of the Caribbean,1,2,0,gain,same,same,gain,same,same
+48,12473,Identify and select countries of the Caribbean,1,2,0,same,wrong,same,same,wrong,same
+48,12477,Compare concentrations of solutions,2,4,0,loss,same,loss,loss,same,loss
+48,12487,Identify elementary substances and compounds using models,1,1,0,same,same,same,same,same,loss
+48,12587,Read a map: cardinal directions,1,2,0,same,same,loss,same,same,loss
+48,12645,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+48,12652,Identify pushes and pulls,1,2,0,same,gain,same,same,gain,same
+48,12712,Identify and compare air masses,2,4,1,loss,gain,same,loss,gain,same
+48,12723,Use a letter-number grid,2,4,0,wrong,same,wrong,loss,same,wrong
+48,12753,Describe ecosystems,1,2,0,same,gain,same,same,gain,same
+48,12924,Antebellum Period: slavery and politics part II,2,4,0,loss,same,loss,loss,same,loss
+48,12995,Identify the 50 states,3,6,0,wrong,wrong,wrong,wrong,wrong,wrong
+48,13072,Use Punnett squares to calculate probabilities of offspring types,1,2,0,wrong,same,same,wrong,same,same
+48,13093,Compare properties of objects,1,2,0,same,gain,same,same,gain,same
+48,13392,Identify magnets that attract or repel,1,2,0,same,gain,same,same,gain,same
+48,13413,Identify properties of an object,1,2,0,loss,same,same,loss,same,same
+48,13459,Analyze data to compare properties of planets,1,2,0,same,gain,same,same,gain,same
+48,13500,Identify properties of an object,3,6,1,loss,gain,loss,loss,gain,loss
+48,13552,Identify magnets that attract or repel,1,2,0,same,same,loss,same,same,loss
+48,13571,Interpret food webs II,1,2,0,same,same,gain,same,same,gain
+48,13574,Identify magnets that attract or repel,2,4,1,gain,same,loss,gain,same,loss
+48,13614,Compare concentrations of solutions,1,2,0,same,loss,same,same,loss,same
+48,13643,Identify properties of an object,2,4,0,gain,gain,same,gain,gain,same
+48,13837,Cities of the Midwest,1,2,0,same,same,wrong,same,same,wrong
+48,13858,Compare properties of objects,3,5,1,gain,loss,loss,gain,same,loss
+48,13953,Use Punnett squares to calculate probabilities of offspring types,1,2,0,same,gain,same,same,gain,same
+48,13960,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+48,14086,Identify magnets that attract or repel,2,4,0,same,gain,gain,same,gain,gain
+48,14106,Identify and compare air masses,2,4,0,wrong,wrong,same,wrong,wrong,same
+48,14165,Use Punnett squares to calculate ratios of offspring types,1,2,0,same,same,wrong,same,same,wrong
+48,14210,Cities of the Northeast,1,2,0,same,wrong,same,same,wrong,same
+48,14270,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+48,14341,Identify properties of an object,1,2,0,same,gain,same,same,gain,same
+48,14356,Weather and climate around the world,2,4,0,loss,same,loss,loss,same,loss
+48,14428,Use a letter-number grid,2,4,0,loss,wrong,same,loss,wrong,same
+48,14440,Compare strengths of magnetic forces,1,2,0,gain,same,same,gain,same,same
+48,14462,Diffusion across membranes,2,3,1,same,same,gain,loss,same,gain
+48,14492,Evaluate tests of engineering-design solutions,2,3,1,loss,same,same,loss,same,gain
+48,14504,Compare properties of objects,1,2,0,same,same,gain,same,same,gain
+48,14507,Use Punnett squares to calculate ratios of offspring types,2,4,0,loss,same,wrong,loss,same,wrong
+48,14572,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+48,14694,Use Punnett squares to calculate probabilities of offspring types,1,2,0,gain,same,same,gain,same,same
+48,14722,Analyze data to compare properties of planets,2,4,0,same,gain,gain,same,gain,gain
+48,14743,Compare concentrations of solutions,2,4,1,same,loss,gain,same,loss,gain
+48,14764,Compare concentrations of solutions,2,3,1,same,gain,same,same,gain,loss
+48,14881,Use Punnett squares to calculate probabilities of offspring types,1,2,0,loss,same,same,loss,same,same
+48,14971,Read a map: cardinal directions,1,2,0,same,same,loss,same,same,loss
+48,15068,Interpret food webs I,3,6,0,loss,wrong,loss,loss,wrong,loss
+48,15086,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+48,15171,Identify and select countries of the Caribbean,1,2,0,same,same,gain,same,same,gain
+48,15241,Compare magnitudes of magnetic forces,1,2,0,gain,same,same,gain,same,same
+48,15272,Identify how particle motion affects temperature and pressure,1,2,0,same,same,gain,same,same,gain
+48,15289,Identify how particle motion affects temperature and pressure,1,2,0,same,same,loss,same,same,loss
+48,15445,Use Punnett squares to calculate probabilities of offspring types,1,2,0,loss,same,same,loss,same,same
+48,15627,Identify properties of an object,1,2,0,same,same,loss,same,same,loss
+48,15662,Use a letter-number grid,3,4,0,same,loss,wrong,wrong,loss,same
+48,15749,Identify and select countries of Oceania,1,2,0,same,gain,same,same,gain,same
+48,15866,Identify properties of an object,2,4,1,same,gain,loss,same,gain,loss
+48,15885,Compare properties of objects,1,2,0,same,same,gain,same,same,gain
+48,15923,Identify states of the Midwest,2,4,0,loss,wrong,same,loss,wrong,same
+48,15983,New England colonies: religion and government,2,4,0,wrong,wrong,same,wrong,wrong,same
+48,16011,Compare ages of fossils in a rock sequence,3,5,1,gain,gain,loss,gain,same,loss
+48,16049,Identify pushes and pulls,1,2,0,same,same,gain,same,same,gain
+48,16162,Identify properties of an object,1,2,0,same,same,loss,same,same,loss
+48,16180,Compare strengths of magnetic forces,1,2,0,gain,same,same,gain,same,same
+48,16223,Use Punnett squares to calculate probabilities of offspring types,2,4,1,gain,loss,same,gain,loss,same
+48,16444,Use climate data to make predictions,1,2,0,same,loss,same,same,loss,same
+48,16456,Identify how particle motion affects temperature and pressure,1,2,0,same,same,gain,same,same,gain
+48,16510,Compare properties of objects,1,1,0,same,same,same,same,loss,same
+48,16595,Compare ages of fossils in a rock sequence,1,2,0,loss,same,same,loss,same,same
+48,16610,Compare properties of objects,1,2,0,same,same,loss,same,same,loss
+48,16629,Identify how particle motion affects temperature and pressure,2,4,0,loss,loss,same,loss,loss,same
+48,16746,Compare ages of fossils in a rock sequence,1,2,0,same,same,gain,same,same,gain
+48,16773,Identify the 50 states,2,4,0,same,wrong,wrong,same,wrong,wrong
+48,16935,Identify properties of an object,2,4,1,gain,loss,same,gain,loss,same
+48,17004,Use Punnett squares to calculate probabilities of offspring types,1,2,0,wrong,same,same,wrong,same,same
+48,17039,Compare properties of objects,3,6,1,gain,loss,gain,gain,wrong,gain
+48,17096,Use Punnett squares to calculate probabilities of offspring types,2,4,0,gain,same,wrong,gain,same,wrong
+48,17387,Identify states of the Northeast,1,2,0,same,same,wrong,same,same,wrong
+48,17438,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+48,17488,Analyze data to compare properties of planets,2,4,0,gain,same,gain,gain,same,gain
+48,17508,Use Punnett squares to calculate ratios of offspring types,2,4,0,wrong,gain,same,wrong,gain,same
+48,17523,Describe ecosystems,1,2,0,same,loss,same,same,loss,same
+48,17543,"Identify appeals to ethos, pathos, and logos in advertisements",2,4,0,same,wrong,wrong,same,wrong,wrong
+48,17553,Read a map: cardinal directions,2,4,1,same,gain,loss,same,gain,loss
+48,17665,Identify magnets that attract or repel,1,2,0,same,loss,same,same,loss,same
+48,17672,Identify magnets that attract or repel,2,4,1,same,gain,loss,same,gain,loss
+48,17727,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+48,17790,Identify magnets that attract or repel,1,2,0,same,same,loss,same,same,loss
+48,17829,Compare properties of objects,1,2,0,same,gain,same,same,gain,same
+48,17846,Identify control and experimental groups,1,2,0,loss,same,same,loss,same,same
+48,17908,Compare ages of fossils in a rock sequence,1,2,0,same,gain,same,same,gain,same
+48,17936,Identify properties of an object,3,6,0,loss,loss,loss,loss,loss,loss
+48,18152,Compare concentrations of solutions,1,2,0,same,gain,same,same,gain,same
+48,18166,"Animal adaptations: beaks, mouths, and necks",1,2,0,gain,same,same,gain,same,same
+48,18167,Describe ecosystems,1,2,0,loss,same,same,loss,same,same
+48,18196,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+48,18294,Causes of the American Revolution: the French and Indian War,1,2,0,same,loss,same,same,loss,same
+48,18344,Major U.S. cities,1,2,0,same,same,loss,same,same,loss
+48,18387,Read passages about animals,1,2,0,same,gain,same,same,gain,same
+48,18421,Compare magnitudes of magnetic forces,1,2,0,gain,same,same,gain,same,same
+48,18446,Identify and select countries of the Caribbean,2,4,0,same,gain,gain,same,gain,gain
+48,18503,Moss and fern life cycles,2,4,1,gain,loss,same,gain,loss,same
+48,18550,Use Punnett squares to calculate probabilities of offspring types,1,2,0,wrong,same,same,wrong,same,same
+48,18576,Analyze data to compare properties of planets,2,4,0,gain,same,gain,gain,same,gain
+48,18609,Analyze data to compare properties of planets,2,4,0,gain,same,gain,gain,same,gain
+48,18662,Cities of the Northeast,1,1,0,same,wrong,same,same,same,same
+48,18795,Identify properties of an object,1,2,0,same,same,loss,same,same,loss
+48,18873,Weather and climate around the world,2,4,0,gain,same,gain,gain,same,gain
+48,18885,Describe ecosystems,2,4,0,same,loss,loss,same,loss,loss
+48,18937,Compare concentrations of solutions,1,2,0,gain,same,same,gain,same,same
+48,19042,Analyze data to compare properties of planets,2,4,1,same,loss,gain,same,loss,gain
+48,19112,Identify multiple materials in objects,1,2,0,same,same,gain,same,same,gain
+48,19118,Identify the experimental question,1,1,0,same,same,same,loss,same,same
+48,19161,Compare properties of objects,1,2,0,wrong,same,same,wrong,same,same
+48,19197,Use a letter-number grid,3,6,1,gain,gain,loss,gain,gain,loss
+48,19227,Use Punnett squares to calculate ratios of offspring types,2,3,0,wrong,wrong,same,same,wrong,same
+48,19260,Describe ecosystems,1,2,0,gain,same,same,gain,same,same
+48,19375,Compare concentrations of solutions,1,2,0,gain,same,same,gain,same,same
+48,19470,Compare concentrations of solutions,3,6,1,loss,gain,gain,loss,gain,gain
+48,19479,Compare strengths of magnetic forces,1,2,0,gain,same,same,gain,same,same
+48,19558,Compare properties of objects,2,3,0,same,loss,same,same,loss,loss
+48,19756,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+48,19882,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+48,20075,Compare concentrations of solutions,1,2,0,same,loss,same,same,loss,same
+48,20145,Use Punnett squares to calculate ratios of offspring types,2,4,0,loss,wrong,same,loss,wrong,same
+48,20262,Interpret food webs II,1,2,0,same,gain,same,same,gain,same
+48,20283,Use Punnett squares to calculate probabilities of offspring types,1,2,0,loss,same,same,loss,same,same
+48,20383,Read a map: cardinal directions,3,6,1,loss,gain,loss,loss,gain,loss
+48,20470,Ancient Egypt: the Old Kingdom,1,2,0,wrong,same,same,wrong,same,same
+48,20542,Compare properties of objects,1,2,0,same,gain,same,same,gain,same
+48,20554,Use Punnett squares to calculate probabilities of offspring types,1,2,0,gain,same,same,gain,same,same
+48,20592,Identify the experimental question,1,2,0,gain,same,same,gain,same,same
+48,20722,Identify magnets that attract or repel,1,2,0,same,same,loss,same,same,loss
+48,20734,Identify states of the Southeast,2,4,0,wrong,same,wrong,wrong,same,wrong
+48,20747,Describe and construct flowering plant life cycles,3,6,1,gain,loss,loss,gain,loss,loss
+48,20758,Evaluate tests of engineering-design solutions,1,2,0,same,same,gain,same,same,gain
+48,20788,Use Punnett squares to calculate ratios of offspring types,3,6,0,wrong,wrong,wrong,wrong,wrong,wrong
+48,20950,Use climate data to make predictions,1,2,0,same,same,loss,same,same,loss
+48,21063,Identify and select countries of the Caribbean,1,1,0,same,same,same,same,same,loss
+48,21149,Identify states of the Midwest,2,4,0,wrong,wrong,same,wrong,wrong,same
+48,21189,Identify and select countries of the Caribbean,2,4,0,same,gain,gain,same,gain,gain
+56,42,Use Punnett squares to calculate ratios of offspring types,2,4,0,loss,loss,same,loss,loss,same
+56,46,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+56,61,Compare magnitudes of magnetic forces,2,4,0,gain,gain,same,gain,gain,same
+56,170,Compare properties of objects,1,2,0,same,same,loss,same,same,loss
+56,184,Identify properties of an object,1,2,0,gain,same,same,gain,same,same
+56,234,Evaluate tests of engineering-design solutions,1,2,0,same,same,gain,same,same,gain
+56,389,"Identify appeals to ethos, pathos, and logos in advertisements",1,2,0,same,same,gain,same,same,gain
+56,427,Compare strengths of magnetic forces,1,2,0,same,loss,same,same,loss,same
+56,470,Compare concentrations of solutions,1,2,0,same,same,wrong,same,same,wrong
+56,515,Compare properties of objects,1,2,0,same,same,loss,same,same,loss
+56,576,How do balanced and unbalanced forces affect motion?,2,4,0,same,loss,loss,same,loss,loss
+56,600,Use Punnett squares to calculate probabilities of offspring types,2,4,0,wrong,wrong,same,wrong,wrong,same
+56,693,Identify magnets that attract or repel,1,2,0,loss,same,same,loss,same,same
+56,751,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+56,788,Read a map: cardinal directions,2,4,0,loss,same,loss,loss,same,loss
+56,827,Compare properties of objects,2,4,0,same,wrong,loss,same,wrong,loss
+56,841,Interpret food webs II,2,4,0,same,wrong,wrong,same,wrong,wrong
+56,843,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+56,865,"Animal adaptations: beaks, mouths, and necks",1,2,0,same,loss,same,same,loss,same
+56,879,Identify how particle motion affects temperature and pressure,1,1,0,same,same,gain,same,same,same
+56,900,Find evidence of changes to Earth's surface,1,2,0,same,loss,same,same,loss,same
+56,926,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+56,952,Compare concentrations of solutions,1,2,0,loss,same,same,loss,same,same
+56,964,Identify the experimental question,1,2,0,loss,same,same,loss,same,same
+56,1014,Compare concentrations of solutions,2,4,1,same,loss,gain,same,loss,gain
+56,1050,"Describe, classify, and compare kingdoms",3,6,1,loss,loss,gain,loss,loss,gain
+56,1228,Identify properties of an object,2,4,1,same,gain,loss,same,gain,loss
+56,1269,Compare properties of objects,1,2,0,same,gain,same,same,gain,same
+56,1503,Compare properties of objects,3,6,1,gain,loss,loss,gain,loss,loss
+56,1526,Use climate data to make predictions,1,2,0,same,gain,same,same,gain,same
+56,1672,Identify the experimental question,1,2,0,loss,same,same,loss,same,same
+56,1714,Use Punnett squares to calculate ratios of offspring types,2,4,0,loss,wrong,same,loss,wrong,same
+56,1774,Evaluate tests of engineering-design solutions,1,2,0,same,same,gain,same,same,gain
+56,1779,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+56,1857,Compare properties of objects,1,2,0,same,gain,same,same,gain,same
+56,1914,Identify the experimental question,1,2,0,gain,same,same,gain,same,same
+56,1940,Identify states of the Midwest,1,2,0,same,same,gain,same,same,gain
+56,1950,Origins of Christianity,1,2,0,same,gain,same,same,gain,same
+56,2045,"Identify appeals to ethos, pathos, and logos in advertisements",2,4,0,same,loss,loss,same,loss,loss
+56,2129,Identify magnets that attract or repel,1,2,0,loss,same,same,loss,same,same
+56,2152,Evaluate tests of engineering-design solutions,1,2,0,same,same,wrong,same,same,wrong
+56,2210,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+56,2332,Identify magnets that attract or repel,2,4,0,same,gain,gain,same,gain,gain
+56,2372,Animal adaptations: skins and body coverings,1,2,0,gain,same,same,gain,same,same
+56,2391,Use Punnett squares to calculate probabilities of offspring types,1,2,0,loss,same,same,loss,same,same
+56,2479,Identify directions of forces,1,2,0,same,gain,same,same,gain,same
+56,2624,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+56,2704,Identify magnets that attract or repel,2,4,0,same,gain,gain,same,gain,gain
+56,2756,Identify properties of an object,1,2,0,same,same,gain,same,same,gain
+56,2759,Identify properties of an object,1,1,0,same,same,same,gain,same,same
+56,2788,Compare magnitudes of magnetic forces,2,4,1,gain,same,loss,gain,same,loss
+56,2789,Compare strengths of magnetic forces,1,2,0,gain,same,same,gain,same,same
+56,2792,Compare properties of objects,2,4,0,loss,same,loss,loss,same,loss
+56,2878,"Describe, classify, and compare kingdoms",1,1,0,same,same,gain,same,same,same
+56,2921,Compare concentrations of solutions,1,2,0,same,same,loss,same,same,loss
+56,2993,Identify states of the Midwest,1,2,0,same,same,wrong,same,same,wrong
+56,3022,Major U.S. cities,2,4,0,wrong,wrong,same,wrong,wrong,same
+56,3036,Identify how particle motion affects temperature and pressure,1,2,0,same,same,loss,same,same,loss
+56,3069,Identify magnets that attract or repel,2,4,0,same,gain,gain,same,gain,gain
+56,3115,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+56,3118,Compare ages of fossils in a rock sequence,1,2,0,loss,same,same,loss,same,same
+56,3144,Read a map: cardinal directions,2,4,0,same,gain,gain,same,gain,gain
+56,3147,Diffusion across membranes,1,2,0,loss,same,same,loss,same,same
+56,3153,Evaluate tests of engineering-design solutions,2,3,1,same,loss,same,same,loss,gain
+56,3205,Compare properties of objects,1,2,0,gain,same,same,gain,same,same
+56,3233,Compare properties of objects,1,2,0,same,wrong,same,same,wrong,same
+56,3292,Cities of the Southeast,3,6,0,wrong,wrong,wrong,wrong,wrong,wrong
+56,3327,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+56,3336,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+56,3486,"Animal adaptations: beaks, mouths, and necks",1,2,0,same,loss,same,same,loss,same
+56,3505,Determine the meaning of domain-specific words with pictures,1,2,0,loss,same,same,loss,same,same
+56,3534,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+56,3567,Use Punnett squares to calculate ratios of offspring types,1,2,0,same,same,wrong,same,same,wrong
+56,3583,Identify the 50 states,2,3,1,same,gain,loss,same,same,loss
+56,3609,Use scientific names to classify organisms,1,2,0,same,loss,same,same,loss,same
+56,3660,Compare properties of objects,3,5,1,gain,gain,same,gain,gain,loss
+56,3681,Compare strengths of magnetic forces,1,2,0,same,loss,same,same,loss,same
+56,3745,Use a letter-number grid,2,4,1,gain,same,loss,gain,same,loss
+56,3815,Compare concentrations of solutions,1,2,0,gain,same,same,gain,same,same
+56,3823,Compare concentrations of solutions,1,2,0,same,gain,same,same,gain,same
+56,3873,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+56,3988,Compare properties of objects,2,4,0,loss,loss,same,loss,loss,same
+56,4120,Identify and select countries of the Caribbean,1,2,0,same,gain,same,same,gain,same
+56,4139,Compare properties of objects,2,4,1,gain,loss,same,gain,loss,same
+56,4168,Identify the experimental question,1,1,0,same,same,same,same,same,loss
+56,4203,Interpret food webs II,2,4,0,same,wrong,wrong,same,wrong,wrong
+56,4205,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+56,4231,Identify the Thirteen Colonies,1,2,0,same,loss,same,same,loss,same
+56,4263,Compare concentrations of solutions,2,4,0,gain,gain,same,gain,gain,same
+56,4310,"Identify appeals to ethos, pathos, and logos in advertisements",3,6,0,wrong,wrong,wrong,wrong,wrong,wrong
+56,4351,Compare concentrations of solutions,3,6,1,gain,loss,loss,gain,loss,loss
+56,4394,Identify properties of an object,2,3,0,same,loss,loss,same,same,loss
+56,4500,Analyze data to compare properties of planets,2,4,1,same,loss,gain,same,loss,gain
+56,4512,Describe ecosystems,2,4,0,loss,loss,same,loss,loss,same
+56,4645,Use Punnett squares to calculate probabilities of offspring types,2,3,0,same,wrong,gain,same,same,gain
+56,4690,Identify and select countries of Oceania,2,4,1,loss,gain,same,loss,gain,same
+56,4717,Interpret evidence from fossils in rock layers,1,1,0,same,gain,same,same,same,same
+56,4740,Diffusion across membranes,3,6,1,loss,gain,gain,loss,gain,gain
+56,4833,Analyze data to compare properties of planets,2,3,0,same,same,gain,gain,same,gain
+56,4834,"Animal adaptations: beaks, mouths, and necks",2,4,1,loss,same,gain,loss,same,gain
+56,5052,Compare properties of objects,1,2,0,gain,same,same,gain,same,same
+56,5146,Interpret food webs II,1,2,0,same,loss,same,same,loss,same
+56,5175,Identify states of the Southeast,1,2,0,same,same,wrong,same,same,wrong
+56,5180,Identify properties of an object,2,3,0,same,loss,same,loss,loss,same
+56,5298,"Identify appeals to ethos, pathos, and logos in advertisements",1,2,0,same,same,gain,same,same,gain
+56,5306,Use Punnett squares to calculate ratios of offspring types,1,2,0,same,wrong,same,same,wrong,same
+56,5311,Compare properties of objects,2,4,0,wrong,loss,same,wrong,loss,same
+56,5316,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+56,5389,Identify states of the Northeast,1,2,0,same,loss,same,same,loss,same
+56,5474,Identify properties of an object,1,2,0,loss,same,same,loss,same,same
+56,5548,Evaluate tests of engineering-design solutions,2,4,0,loss,same,loss,loss,same,loss
+56,5573,Major U.S. cities,1,2,0,wrong,same,same,wrong,same,same
+56,5606,Identify properties of an object,1,2,0,same,same,gain,same,same,gain
+56,5691,Compare properties of objects,2,4,0,gain,gain,same,gain,gain,same
+56,5698,Determine the meaning of domain-specific words with pictures,2,4,0,same,loss,loss,same,loss,loss
+56,5770,Compare properties of objects,2,4,0,gain,gain,same,gain,gain,same
+56,5828,Evaluate tests of engineering-design solutions,1,2,0,same,gain,same,same,gain,same
+56,5888,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+56,5956,Compare magnitudes of magnetic forces,1,2,0,gain,same,same,gain,same,same
+56,5986,Compare properties of objects,1,2,0,same,same,gain,same,same,gain
+56,5991,Interpret food webs II,1,2,0,same,same,loss,same,same,loss
+56,6008,Identify states of the Midwest,1,2,0,same,wrong,same,same,wrong,same
+56,6091,Diffusion across membranes,2,4,0,same,gain,gain,same,gain,gain
+56,6129,Identify the 50 states,2,4,0,gain,same,wrong,gain,same,wrong
+56,6212,Use Punnett squares to calculate probabilities of offspring types,1,2,0,loss,same,same,loss,same,same
+56,6266,Analyze data to compare properties of planets,2,4,1,loss,gain,same,loss,gain,same
+56,6304,Compare properties of objects,1,2,0,same,same,gain,same,same,gain
+56,6329,"Animal adaptations: beaks, mouths, and necks",1,2,0,same,gain,same,same,gain,same
+56,6542,Compare properties of objects,1,1,0,same,same,loss,same,same,same
+56,6739,Use scientific names to classify organisms,1,2,0,loss,same,same,loss,same,same
+56,6759,Identify magnets that attract or repel,2,4,0,same,gain,gain,same,gain,gain
+56,6786,Identify magnets that attract or repel,1,2,0,same,same,loss,same,same,loss
+56,6940,Cities of the West,3,6,1,loss,wrong,gain,loss,wrong,gain
+56,6964,"Identify appeals to ethos, pathos, and logos in advertisements",1,2,0,same,same,gain,same,same,gain
+56,7047,Weather and climate around the world,2,4,0,same,gain,gain,same,gain,gain
+56,7094,Compare properties of objects,2,3,0,same,gain,gain,same,gain,same
+56,7130,Major U.S. cities,2,4,0,same,wrong,wrong,same,wrong,wrong
+56,7301,Diffusion across membranes,1,2,0,same,same,gain,same,same,gain
+56,7336,Identify magnets that attract or repel,1,2,0,same,gain,same,same,gain,same
+56,7349,The American Revolution: the Thirteen Colonies under British rule,2,4,0,loss,loss,same,loss,loss,same
+56,7373,Animal adaptations: feet and limbs,1,2,0,same,same,gain,same,same,gain
+56,7457,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+56,7587,Compare properties of objects,1,2,0,same,same,loss,same,same,loss
+56,7621,Compare concentrations of solutions,1,2,0,same,same,loss,same,same,loss
+56,7694,"Identify appeals to ethos, pathos, and logos in advertisements",1,2,0,loss,same,same,loss,same,same
+56,7726,Diffusion across membranes,1,2,0,same,same,gain,same,same,gain
+56,7805,Read graphic organizers,1,2,0,same,gain,same,same,gain,same
+56,7841,Compare concentrations of solutions,2,4,0,loss,loss,same,loss,loss,same
+56,7860,Determine the meaning of domain-specific words with pictures,2,4,1,gain,loss,same,gain,loss,same
+56,7914,Describe ecosystems,1,2,0,same,same,loss,same,same,loss
+56,7933,Identify how particle motion affects temperature and pressure,1,2,0,loss,same,same,loss,same,same
+56,8099,Compare properties of objects,2,4,0,same,loss,wrong,same,loss,wrong
+56,8300,Identify how particle motion affects temperature and pressure,2,4,0,loss,loss,same,loss,loss,same
+56,8332,"Identify appeals to ethos, pathos, and logos in advertisements",1,2,0,same,gain,same,same,gain,same
+56,8394,"Identify appeals to ethos, pathos, and logos in advertisements",1,2,0,same,same,gain,same,same,gain
+56,8403,Identify properties of an object,3,6,0,loss,loss,loss,loss,loss,loss
+56,8606,Identify how particle motion affects temperature and pressure,1,2,0,same,same,gain,same,same,gain
+56,8640,Cities of the Southeast,2,4,0,wrong,loss,same,wrong,loss,same
+56,8721,Evaluate tests of engineering-design solutions,1,2,0,same,same,gain,same,same,gain
+56,8811,Compare properties of objects,1,2,0,same,same,wrong,same,same,gain
+56,8847,Compare fossils to modern organisms,2,4,0,same,gain,gain,same,gain,gain
+56,8876,Read graphic organizers,1,1,0,same,gain,same,same,same,same
+56,8917,Compare properties of objects,1,2,0,same,same,gain,same,same,gain
+56,8932,Identify magnets that attract or repel,3,6,1,loss,gain,gain,loss,gain,gain
+56,8965,Identify and select countries of the Caribbean,1,2,0,same,same,gain,same,same,gain
+56,9058,Analyze data to compare properties of planets,2,3,1,same,same,loss,same,gain,loss
+56,9068,Compare properties of objects,2,4,0,gain,gain,same,gain,gain,same
+56,9093,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+56,9233,Compare properties of objects,3,5,1,loss,gain,loss,loss,gain,same
+56,9266,Identify magnets that attract or repel,2,4,1,loss,gain,same,loss,gain,same
+56,9294,Compare properties of objects,1,2,0,same,gain,same,same,gain,same
+56,9345,Identify and select countries of the Caribbean,1,2,0,same,same,gain,same,same,gain
+56,9361,Compare magnitudes of magnetic forces,1,2,0,gain,same,same,gain,same,same
+56,9493,Interpret food webs II,1,2,0,same,same,gain,same,same,gain
+56,9546,Diffusion across membranes,1,1,0,same,same,same,same,same,gain
+56,9561,Evaluate tests of engineering-design solutions,1,2,0,same,same,gain,same,same,gain
+56,9823,Use Punnett squares to calculate ratios of offspring types,1,1,0,same,same,same,same,same,wrong
+56,9946,Compare properties of objects,1,2,0,same,same,gain,same,same,gain
+56,9948,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+56,9977,Identify properties of an object,1,2,0,loss,same,same,loss,same,same
+56,9984,Analyze data to compare properties of planets,1,2,0,gain,same,same,gain,same,same
+56,10071,Analyze data to compare properties of planets,3,6,1,loss,gain,gain,loss,gain,gain
+56,10141,Use Punnett squares to calculate ratios of offspring types,1,2,0,same,loss,same,same,loss,same
+56,10244,Evaluate tests of engineering-design solutions,1,2,0,same,loss,same,same,loss,same
+56,10256,Compare concentrations of solutions,1,2,0,same,same,gain,same,same,gain
+56,10335,Identify magnets that attract or repel,2,4,0,same,gain,gain,same,gain,gain
+56,10338,Identify properties of an object,1,2,0,same,same,loss,same,same,loss
+56,10434,Evaluate tests of engineering-design solutions,1,2,0,same,loss,same,same,loss,same
+56,10465,Identify the Thirteen Colonies,1,2,0,same,loss,same,same,loss,same
+56,10513,Use Punnett squares to calculate ratios of offspring types,2,4,0,same,loss,wrong,same,loss,wrong
+56,10521,Analyze data to compare properties of planets,1,2,0,gain,same,same,gain,same,same
+56,10522,Compare concentrations of solutions,2,4,1,gain,loss,same,gain,loss,same
+56,10550,Use climate data to make predictions,2,3,0,same,gain,same,same,gain,gain
+56,10556,Identify and select countries of the Caribbean,1,2,0,same,same,gain,same,same,gain
+56,10595,Identify properties of an object,1,2,0,same,same,gain,same,same,gain
+56,10661,Compare magnitudes of magnetic forces,1,2,0,loss,same,same,loss,same,same
+56,10685,Identify multiple materials in objects,1,2,0,gain,same,same,gain,same,same
+56,10709,Interpret food webs II,2,4,0,same,loss,loss,same,loss,loss
+56,10793,Describe ecosystems,2,4,1,gain,same,loss,gain,same,loss
+56,11022,Identify and compare air masses,2,4,0,loss,loss,same,loss,loss,same
+56,11067,Identify properties of an object,1,2,0,gain,same,same,gain,same,same
+56,11073,Compare properties of objects,1,2,0,same,same,wrong,same,same,gain
+56,11083,Identify the 50 states,2,4,0,wrong,same,wrong,wrong,same,wrong
+56,11201,Use Punnett squares to calculate ratios of offspring types,3,6,0,wrong,wrong,wrong,wrong,wrong,wrong
+56,11296,Compare properties of objects,2,4,0,gain,same,gain,gain,same,gain
+56,11300,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+56,11333,Identify how particle motion affects temperature and pressure,1,2,0,same,same,gain,same,same,gain
+56,11514,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+56,11532,Identify the experimental question,1,2,0,gain,same,same,gain,same,same
+56,11552,Compare concentrations of solutions,2,4,0,same,wrong,gain,same,wrong,gain
+56,11583,Use Punnett squares to calculate ratios of offspring types,1,2,0,same,same,gain,same,same,gain
+56,11609,Diffusion across membranes,1,2,0,same,same,gain,same,same,gain
+56,11690,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+56,11715,"Describe, classify, and compare kingdoms",1,1,0,same,same,gain,same,same,same
+56,11733,Compare properties of objects,2,4,1,gain,loss,same,gain,loss,same
+56,11988,Use Punnett squares to calculate probabilities of offspring types,2,4,0,same,gain,gain,same,gain,gain
+56,11992,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+56,12016,Compare concentrations of solutions,1,2,0,same,gain,same,same,gain,same
+56,12031,Interpret food webs,1,2,0,same,same,loss,same,same,loss
+56,12033,Use Punnett squares to calculate probabilities of offspring types,2,4,1,gain,loss,same,gain,loss,same
+56,12083,Use climate data to make predictions,2,4,1,gain,loss,same,gain,loss,same
+56,12135,Identify states of the Midwest,2,4,0,wrong,same,wrong,wrong,same,wrong
+56,12143,Analyze data to compare properties of planets,1,2,0,same,same,gain,same,same,gain
+56,12255,Identify and select countries of the Caribbean,1,2,0,same,same,gain,same,same,gain
+56,12332,Identify magnets that attract or repel,1,2,0,same,same,loss,same,same,loss
+56,12397,Identify and select countries of the Caribbean,1,2,0,gain,same,same,gain,same,same
+56,12473,Identify and select countries of the Caribbean,1,2,0,same,wrong,same,same,wrong,same
+56,12477,Compare concentrations of solutions,2,4,0,loss,same,loss,loss,same,loss
+56,12587,Read a map: cardinal directions,1,2,0,same,same,loss,same,same,loss
+56,12645,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+56,12712,Identify and compare air masses,2,3,1,same,gain,same,loss,gain,same
+56,12723,Use a letter-number grid,1,2,0,same,same,wrong,same,same,wrong
+56,12753,Describe ecosystems,2,4,0,same,gain,gain,same,gain,gain
+56,12924,Antebellum Period: slavery and politics part II,2,4,0,loss,same,loss,loss,same,loss
+56,12995,Identify the 50 states,3,6,0,wrong,wrong,wrong,wrong,wrong,wrong
+56,13054,Interpret food webs I,1,2,0,loss,same,same,loss,same,same
+56,13072,Use Punnett squares to calculate probabilities of offspring types,1,2,0,wrong,same,same,wrong,same,same
+56,13093,Compare properties of objects,1,2,0,same,gain,same,same,gain,same
+56,13392,Identify magnets that attract or repel,1,2,0,same,gain,same,same,gain,same
+56,13413,Identify properties of an object,1,2,0,loss,same,same,loss,same,same
+56,13459,Analyze data to compare properties of planets,1,2,0,same,gain,same,same,gain,same
+56,13476,Oceans and continents,1,1,0,same,loss,same,same,same,same
+56,13500,Identify properties of an object,3,6,1,loss,gain,loss,loss,gain,loss
+56,13552,Identify magnets that attract or repel,1,2,0,same,same,loss,same,same,loss
+56,13571,Interpret food webs II,1,2,0,same,same,gain,same,same,gain
+56,13574,Identify magnets that attract or repel,2,4,1,gain,same,loss,gain,same,loss
+56,13614,Compare concentrations of solutions,1,2,0,same,loss,same,same,loss,same
+56,13643,Identify properties of an object,2,4,0,gain,gain,same,gain,gain,same
+56,13837,Cities of the Midwest,1,2,0,same,same,wrong,same,same,wrong
+56,13858,Compare properties of objects,2,4,1,gain,same,loss,gain,same,loss
+56,13886,"Identify appeals to ethos, pathos, and logos in advertisements",1,1,0,same,same,same,same,gain,same
+56,13953,Use Punnett squares to calculate probabilities of offspring types,1,2,0,same,gain,same,same,gain,same
+56,13960,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+56,14086,Identify magnets that attract or repel,2,4,0,same,gain,gain,same,gain,gain
+56,14106,Identify and compare air masses,2,4,0,wrong,wrong,same,wrong,wrong,same
+56,14165,Use Punnett squares to calculate ratios of offspring types,2,4,0,same,wrong,wrong,same,wrong,wrong
+56,14210,Cities of the Northeast,1,2,0,same,wrong,same,same,wrong,same
+56,14270,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+56,14341,Identify properties of an object,1,2,0,same,gain,same,same,gain,same
+56,14356,Weather and climate around the world,2,4,0,loss,same,loss,loss,same,loss
+56,14428,Use a letter-number grid,2,4,0,loss,wrong,same,loss,wrong,same
+56,14440,Compare strengths of magnetic forces,1,2,0,gain,same,same,gain,same,same
+56,14462,Diffusion across membranes,2,4,1,loss,same,gain,loss,same,gain
+56,14492,Evaluate tests of engineering-design solutions,1,2,0,loss,same,same,loss,same,same
+56,14507,Use Punnett squares to calculate ratios of offspring types,2,4,0,loss,same,wrong,loss,same,wrong
+56,14563,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+56,14572,Compare magnitudes of magnetic forces,1,2,0,same,gain,same,same,gain,same
+56,14694,Use Punnett squares to calculate probabilities of offspring types,1,2,0,gain,same,same,gain,same,same
+56,14722,Analyze data to compare properties of planets,2,4,0,same,gain,gain,same,gain,gain
+56,14743,Compare concentrations of solutions,2,4,1,same,loss,gain,same,loss,gain
+56,14764,Compare concentrations of solutions,2,3,1,same,gain,same,same,gain,loss
+56,14881,Use Punnett squares to calculate probabilities of offspring types,1,2,0,loss,same,same,loss,same,same
+56,14971,Read a map: cardinal directions,1,2,0,same,same,gain,same,same,gain
+56,15068,Interpret food webs I,3,6,0,loss,wrong,loss,loss,wrong,loss
+56,15086,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+56,15171,Identify and select countries of the Caribbean,1,2,0,same,same,gain,same,same,gain
+56,15235,Identify properties of an object,1,1,0,same,same,same,same,same,loss
+56,15241,Compare magnitudes of magnetic forces,1,2,0,gain,same,same,gain,same,same
+56,15272,Identify how particle motion affects temperature and pressure,1,2,0,same,same,gain,same,same,gain
+56,15445,Use Punnett squares to calculate probabilities of offspring types,1,2,0,loss,same,same,loss,same,same
+56,15627,Identify properties of an object,1,2,0,same,same,loss,same,same,loss
+56,15662,Use a letter-number grid,2,3,0,same,loss,same,same,loss,wrong
+56,15749,Identify and select countries of Oceania,1,2,0,same,gain,same,same,gain,same
+56,15866,Identify properties of an object,2,4,1,same,gain,loss,same,gain,loss
+56,15885,Compare properties of objects,1,2,0,same,same,gain,same,same,gain
+56,15923,Identify states of the Midwest,2,4,0,loss,wrong,same,loss,wrong,same
+56,15960,Compare concentrations of solutions,1,2,0,same,gain,same,same,gain,same
+56,15983,New England colonies: religion and government,2,4,0,wrong,wrong,same,wrong,wrong,same
+56,16011,Compare ages of fossils in a rock sequence,3,6,1,gain,gain,loss,gain,gain,loss
+56,16049,Identify pushes and pulls,1,2,0,same,same,gain,same,same,gain
+56,16162,Identify properties of an object,1,2,0,same,same,loss,same,same,loss
+56,16180,Compare strengths of magnetic forces,1,2,0,gain,same,same,gain,same,same
+56,16223,Use Punnett squares to calculate probabilities of offspring types,1,2,0,gain,same,same,gain,same,same
+56,16444,Use climate data to make predictions,1,2,0,same,loss,same,same,loss,same
+56,16456,Identify how particle motion affects temperature and pressure,1,2,0,same,same,gain,same,same,gain
+56,16510,Compare properties of objects,1,1,0,same,same,same,same,loss,same
+56,16595,Compare ages of fossils in a rock sequence,1,2,0,loss,same,same,loss,same,same
+56,16610,Compare properties of objects,1,2,0,same,same,loss,same,same,loss
+56,16629,Identify how particle motion affects temperature and pressure,2,4,0,loss,loss,same,loss,loss,same
+56,16746,Compare ages of fossils in a rock sequence,1,2,0,same,same,gain,same,same,gain
+56,16773,Identify the 50 states,2,4,0,same,wrong,wrong,same,wrong,wrong
+56,16935,Identify properties of an object,2,4,1,gain,loss,same,gain,loss,same
+56,17004,Use Punnett squares to calculate probabilities of offspring types,1,2,0,wrong,same,same,wrong,same,same
+56,17039,Compare properties of objects,3,6,0,gain,wrong,gain,gain,wrong,gain
+56,17096,Use Punnett squares to calculate probabilities of offspring types,2,4,0,gain,same,wrong,gain,same,wrong
+56,17372,Weather and climate around the world,1,2,0,same,gain,same,same,gain,same
+56,17387,Identify states of the Northeast,1,2,0,same,same,wrong,same,same,wrong
+56,17438,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+56,17488,Analyze data to compare properties of planets,1,2,0,gain,same,same,gain,same,same
+56,17508,Use Punnett squares to calculate ratios of offspring types,2,4,0,wrong,gain,same,wrong,gain,same
+56,17523,Describe ecosystems,1,2,0,same,loss,same,same,loss,same
+56,17543,"Identify appeals to ethos, pathos, and logos in advertisements",2,4,0,same,wrong,wrong,same,wrong,wrong
+56,17553,Read a map: cardinal directions,2,4,1,same,gain,loss,same,gain,loss
+56,17665,Identify magnets that attract or repel,1,2,0,same,loss,same,same,loss,same
+56,17672,Identify magnets that attract or repel,2,3,1,same,gain,loss,same,gain,same
+56,17727,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+56,17790,Identify magnets that attract or repel,1,2,0,same,same,loss,same,same,loss
+56,17829,Compare properties of objects,1,2,0,same,gain,same,same,gain,same
+56,17846,Identify control and experimental groups,1,2,0,loss,same,same,loss,same,same
+56,17908,Compare ages of fossils in a rock sequence,1,2,0,same,gain,same,same,gain,same
+56,17936,Identify properties of an object,2,4,0,same,loss,loss,same,loss,loss
+56,18152,Compare concentrations of solutions,1,2,0,same,wrong,same,same,gain,same
+56,18166,"Animal adaptations: beaks, mouths, and necks",1,2,0,gain,same,same,gain,same,same
+56,18167,Describe ecosystems,1,2,0,loss,same,same,loss,same,same
+56,18196,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+56,18294,Causes of the American Revolution: the French and Indian War,1,2,0,same,loss,same,same,loss,same
+56,18344,Major U.S. cities,1,2,0,same,same,loss,same,same,wrong
+56,18387,Read passages about animals,1,2,0,same,gain,same,same,gain,same
+56,18421,Compare magnitudes of magnetic forces,1,2,0,gain,same,same,gain,same,same
+56,18446,Identify and select countries of the Caribbean,2,4,0,same,gain,gain,same,gain,gain
+56,18503,Moss and fern life cycles,2,4,1,gain,loss,same,gain,loss,same
+56,18550,Use Punnett squares to calculate probabilities of offspring types,1,2,0,wrong,same,same,wrong,same,same
+56,18576,Analyze data to compare properties of planets,2,4,0,gain,same,gain,gain,same,gain
+56,18609,Analyze data to compare properties of planets,3,5,1,gain,same,gain,gain,loss,gain
+56,18662,Cities of the Northeast,2,2,0,wrong,wrong,same,same,same,same
+56,18795,Identify properties of an object,1,2,0,same,same,loss,same,same,loss
+56,18873,Weather and climate around the world,2,4,0,gain,same,gain,gain,same,gain
+56,18885,Describe ecosystems,3,6,1,gain,loss,loss,gain,loss,loss
+56,18937,Compare concentrations of solutions,1,2,0,gain,same,same,gain,same,same
+56,19042,Analyze data to compare properties of planets,2,4,1,same,loss,gain,same,loss,gain
+56,19112,Identify multiple materials in objects,1,2,0,same,same,gain,same,same,gain
+56,19161,Compare properties of objects,1,2,0,wrong,same,same,wrong,same,same
+56,19197,Use a letter-number grid,3,6,1,gain,gain,loss,gain,gain,loss
+56,19227,Use Punnett squares to calculate ratios of offspring types,1,2,0,same,wrong,same,same,wrong,same
+56,19260,Describe ecosystems,1,2,0,gain,same,same,gain,same,same
+56,19375,Compare concentrations of solutions,1,2,0,gain,same,same,gain,same,same
+56,19470,Compare concentrations of solutions,3,5,1,loss,same,gain,loss,gain,gain
+56,19479,Compare strengths of magnetic forces,1,2,0,gain,same,same,gain,same,same
+56,19558,Compare properties of objects,1,2,0,same,loss,same,same,loss,same
+56,19756,Identify magnets that attract or repel,1,2,0,same,same,gain,same,same,gain
+56,19882,Identify magnets that attract or repel,2,4,0,same,loss,loss,same,loss,loss
+56,20075,Compare concentrations of solutions,1,2,0,same,loss,same,same,loss,same
+56,20145,Use Punnett squares to calculate ratios of offspring types,2,4,0,loss,wrong,same,loss,wrong,same
+56,20262,Interpret food webs II,1,2,0,same,gain,same,same,gain,same
+56,20283,Use Punnett squares to calculate probabilities of offspring types,1,2,0,loss,same,same,loss,same,same
+56,20383,Read a map: cardinal directions,3,6,1,loss,gain,loss,loss,gain,loss
+56,20470,Ancient Egypt: the Old Kingdom,2,3,0,wrong,wrong,same,wrong,same,same
+56,20542,Compare properties of objects,1,2,0,same,gain,same,same,gain,same
+56,20554,Use Punnett squares to calculate probabilities of offspring types,1,2,0,gain,same,same,gain,same,same
+56,20592,Identify the experimental question,1,2,0,gain,same,same,gain,same,same
+56,20722,Identify magnets that attract or repel,1,2,0,same,same,loss,same,same,loss
+56,20734,Identify states of the Southeast,2,4,0,wrong,same,wrong,wrong,same,wrong
+56,20747,Describe and construct flowering plant life cycles,3,6,1,gain,loss,loss,gain,loss,loss
+56,20758,Evaluate tests of engineering-design solutions,1,1,0,same,same,gain,same,same,same
+56,20788,Use Punnett squares to calculate ratios of offspring types,3,6,0,wrong,wrong,wrong,wrong,wrong,wrong
+56,20820,Compare magnitudes of magnetic forces,1,1,0,same,gain,same,same,same,same
+56,20950,Use climate data to make predictions,1,2,0,same,same,loss,same,same,loss
+56,21063,Identify and select countries of the Caribbean,1,2,0,same,same,loss,same,same,loss
+56,21149,Identify states of the Midwest,2,4,0,wrong,wrong,same,wrong,wrong,same
+56,21189,Identify and select countries of the Caribbean,2,4,0,same,gain,gain,same,gain,gain

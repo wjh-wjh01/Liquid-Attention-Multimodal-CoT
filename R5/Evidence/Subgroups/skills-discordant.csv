@@ -1,0 +1,18 @@
+﻿left,right,skill,question_id,matched,correct_method,answer,left_13,left_21,left_42,right_13,right_21,right_42
+rk4,discrete,Compare concentrations of solutions,4263,1,rk4,0,0,0,0,1,2,1
+rk4,discrete,Identify properties of an object,17936,0,discrete,1,0,0,0,1,1,1
+rk4,discrete,Identify properties of an object,5180,0,discrete,0,1,1,1,0,0,0
+rk4,discrete,Identify properties of an object,8403,0,discrete,0,1,1,1,0,0,0
+rk4,mcout_multi,Compare properties of objects,46,0,mcout_multi,2,0,0,0,2,2,2
+rk4,mcout_multi,Compare properties of objects,8099,0,mcout_multi,2,0,1,0,2,2,2
+rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",389,1,rk4,1,1,1,1,0,2,2
+rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",6964,1,rk4,1,1,1,1,0,0,2
+rk4,mcout_multi,Interpret food webs II,16699,0,rk4,1,1,1,1,2,0,0
+rk4,mcout_multi,Read a map: cardinal directions,12587,0,mcout_multi,0,3,3,1,0,0,0
+discrete,mcout_multi,Compare concentrations of solutions,20075,1,discrete,1,1,1,1,2,2,2
+discrete,mcout_multi,Compare properties of objects,20542,0,mcout_multi,0,2,1,1,0,0,0
+discrete,mcout_multi,Identify magnets that attract or repel,6759,1,mcout_multi,1,0,0,0,1,1,1
+discrete,mcout_multi,Identify properties of an object,8403,0,discrete,0,0,0,0,1,1,1
+discrete,mcout_multi,Interpret food webs II,16699,0,discrete,1,1,1,1,2,0,0
+discrete,mcout_multi,Interpret food webs II,5146,0,discrete,1,1,1,1,0,0,0
+discrete,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,20283,0,discrete,0,0,0,0,1,1,1

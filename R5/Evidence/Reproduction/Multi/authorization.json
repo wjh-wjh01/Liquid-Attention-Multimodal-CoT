@@ -1,0 +1,31 @@
+{
+  "adapter_sha256": {
+    "run23.py": "1afb0ab7907cb167dd0ce295d0ee2ff329f62a94fe77a870febbb05e80ef8443",
+    "short_worker.py": "012dfd59e7112c27e1e93237db5308004ac30b6ad4a05f181cb823a7bcd6dbbd",
+    "train23.py": "29cf703f6b1ff10b0da0437b33f44ae27392a02a4883d56525f3886e4efc0164",
+    "train48.py": "e0da3e5a9fda068397d8a45ebef831d5d8863671f4ad5f3f075c429e6f85aeb5"
+  },
+  "arm": "short",
+  "baseline_steps": 100,
+  "control": "original seed 42 steps 1-100 and full dev; exclude from formal training",
+  "dev_n": 1719,
+  "equivalence_established": false,
+  "first": {
+    "13": 1,
+    "21": 1,
+    "42": 1
+  },
+  "origin": {
+    "arm": "baseline",
+    "decision_sha256": "98326eebedab7b0059a3ecec0698cabda3dbe6e5a1f03fd919a9e043b885995a",
+    "version": "activation-v1"
+  },
+  "plan": "abf14eeaf1d7436c0ef29014134cf2f1dda522d4d5df8b5d0956d1386624756d",
+  "policy": "e21f84bc03e6cec339b72c8056fa93c7dd97dad889fbeebda3f8e5b2c191b1f7",
+  "previous_passed": false,
+  "previous_sha256": "86534786365e94af1d8331ea0a4f0484092696cb164001c714de6f2fdcb2cd8a",
+  "short": "all three seeds start at 1. Paired comparison reuses first 100 formal steps for seed 42.",
+  "source": "429b739f16a408380736db549541992911254f34dd3bf12a97df47459f736ba9",
+  "user_selected": true,
+  "version": "uniform-short-v2"
+}

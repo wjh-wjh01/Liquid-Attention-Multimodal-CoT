@@ -1,0 +1,885 @@
+[
+  {
+    "attempt_sha256": "45bc64aed40bfe258bb273ff1b3f758f7d7a9c4d420b8c389efb364f94698a9a",
+    "host": "A",
+    "job": "rk4-13",
+    "first_update": 1,
+    "last_update": 1,
+    "launch_sha256": "fef7f439456c3db0b7e9e964a4ef0e6518db750f090e9946b4648ba3407f6944",
+    "command": [
+      "scripts/job.py",
+      "train",
+      "rk4-13"
+    ],
+    "utc": "2026-12-22T04:29:12.616871+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": false,
+    "activation": null,
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "bf828c6275e8907805c2f1bc07e97e1c954d1c8a5f1ac9817c64bc24a238f6f0",
+    "host": "A",
+    "job": "rk4-13",
+    "first_update": 2,
+    "last_update": 7,
+    "launch_sha256": "6963d57e20a34d8bca262b464ea5feddd0ec973d5e78f0cefc547fcd9b08b24b",
+    "command": [
+      "scripts/job.py",
+      "train",
+      "rk4-13"
+    ],
+    "utc": "2026-12-22T04:29:59.983653+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": false,
+    "activation": null,
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "322760e1b855a45d6674792cdf774fc071565bd095c8d2ac2ad1c1597af8a179",
+    "host": "A",
+    "job": "rk4-13",
+    "first_update": 8,
+    "last_update": 100,
+    "launch_sha256": "77afcca4fad733851ae94adbc8ecc73ab42c2b0ea0957715adfeed16601a2505",
+    "command": [
+      "scripts/interim.py",
+      "warmup",
+      "rk4-13"
+    ],
+    "utc": "2026-12-22T04:33:14.447288+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": null,
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "12db6d135b431719eadcbc1c51eb9c5113728964d28faf2e1b1521ba66072be7",
+    "host": "A",
+    "job": "rk4-13",
+    "first_update": 101,
+    "last_update": 480,
+    "launch_sha256": "5ce1000190301c9f154c48b6901f6ceb5c2eaf259b4fef9fa70a0f1c918bfa24",
+    "command": [
+      "scripts/job.py",
+      "train",
+      "rk4-13"
+    ],
+    "utc": "2026-12-22T09:26:33.241267+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": {
+      "original_sha256": "81d8e7fcf0d49c773247decbad6a4140da47656d1cee4f98a131dd66a7235c9e",
+      "activated_from": 101,
+      "job": "rk4-13",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": {
+      "original_sha256": "32540e48662966430de1bcde625ea3780046ab9ba958e60ce098ba19438f2b00",
+      "script_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "rk4-13"
+    }
+  },
+  {
+    "attempt_sha256": "f1db82739eec499ee395e812b55261a7823f6a308cf6b10051c13e734d875c0f",
+    "host": "A",
+    "job": "rk4-13",
+    "first_update": 481,
+    "last_update": 3000,
+    "launch_sha256": "6c0bb07bd2769889cab170f196d579dc6f669c47805f7662e3c2511eb54dafa6",
+    "command": [
+      "scripts/job.py",
+      "train",
+      "rk4-13"
+    ],
+    "utc": "2026-12-22T11:44:53.857305+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": {
+      "original_sha256": "186a097e1558df7052e3895bffe23eeb10a816c0e5e1f48869f25618cdacbd3a",
+      "activated_from": 101,
+      "job": "rk4-13",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": {
+      "original_sha256": "66e161e53199cc6a51974e09a56d2ae83a35531d3623f6b4171112b740a30ebd",
+      "script_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "rk4-13"
+    }
+  },
+  {
+    "attempt_sha256": "8b5dde4b35b5f09a36be4be4af0ae6deabc6fca8d1ea82d207106ab31973843a",
+    "host": "A",
+    "job": "discrete-13",
+    "first_update": 1,
+    "last_update": 1,
+    "launch_sha256": "3054092dde160eddb70208b7ec5f00d5470b6700f03d3a3eb3cbfda6368c9ae2",
+    "command": [
+      "scripts/interim.py",
+      "warmup",
+      "discrete-13"
+    ],
+    "utc": "2026-12-22T05:19:02.579696+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": null,
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "39b9507cc3b1dd58d850074a6734453808265323b88676eac933db25c5a3af7f",
+    "host": "A",
+    "job": "discrete-13",
+    "first_update": 2,
+    "last_update": 100,
+    "launch_sha256": "2a7dfe228b602210c4c892acf89159df0508cab52628b451f7689aa951285949",
+    "command": [
+      "scripts/interim.py",
+      "warmup",
+      "discrete-13"
+    ],
+    "utc": "2026-12-22T05:19:40.352724+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": null,
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "7406a6a3fb62e8afc9a31a7d566d4e037664765e52a2c8323eaaa7c62a55e23c",
+    "host": "A",
+    "job": "discrete-13",
+    "first_update": 101,
+    "last_update": 3000,
+    "launch_sha256": "7ffce839050ef99c16388e082d0be0daa7110f11aa43a514b9a8f7a5a41fd4fc",
+    "command": [
+      "scripts/job.py",
+      "train",
+      "discrete-13"
+    ],
+    "utc": "2026-12-22T22:41:34.855987+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": {
+      "original_sha256": "30f11ccb3f7f3daab7450dd88e53455d7d089a31bb603c3db12acd5f1791cb77",
+      "activated_from": 101,
+      "job": "discrete-13",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": {
+      "original_sha256": "363c8b02fd515851a88e53fbc05112a8a538475a377500f42468b5539d391d16",
+      "script_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "discrete-13"
+    }
+  },
+  {
+    "attempt_sha256": "409a5cfa6c05f8bd00516d2de402e10c1ee8894a023d5c31c32544b5651f3335",
+    "host": "A",
+    "job": "rk4-21",
+    "first_update": 1,
+    "last_update": 1,
+    "launch_sha256": "45b4b32b5e233ba7f025f99f66fd6ed967fa96aa60dbf0e3aafbc70de2d2e44e",
+    "command": [
+      "scripts/interim.py",
+      "warmup",
+      "rk4-21"
+    ],
+    "utc": "2026-12-22T06:09:44.157939+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": null,
+    "autosave": {
+      "original_sha256": "7635af13ce9abb89d87bba040b9d9a69f8258f182c1fa17bc0b4c43d0179b330",
+      "script_sha256": "d68710891447c7ef9df1f7995c1f55752a5ad87f8526856a27f98d9e269365c1",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "rk4-21"
+    }
+  },
+  {
+    "attempt_sha256": "e582a088ffc32d1b357d521d593d4ddc7375aa12b318553b815cc963cd852c06",
+    "host": "A",
+    "job": "rk4-21",
+    "first_update": 2,
+    "last_update": 100,
+    "launch_sha256": "ae738ab19c1952e23b162a8d22a58f530b34039685d1c20cd2c56c5c22d579b6",
+    "command": [
+      "scripts/interim.py",
+      "warmup",
+      "rk4-21"
+    ],
+    "utc": "2026-12-22T06:10:23.403963+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": null,
+    "autosave": {
+      "original_sha256": "563cdbf077f002896c1cda334f3939ca876960e45a8b290c7df763e81a55ec98",
+      "script_sha256": "d68710891447c7ef9df1f7995c1f55752a5ad87f8526856a27f98d9e269365c1",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "rk4-21"
+    }
+  },
+  {
+    "attempt_sha256": "184a0650d535d310363e39ad19e3689a29d0adb0c06ed0cd0266debc097c9806",
+    "host": "A",
+    "job": "rk4-21",
+    "first_update": 101,
+    "last_update": 3000,
+    "launch_sha256": "9b8d8a5128ad7e13fb138674f4718afe5d64052f38f554d46b2fbb2e86117dc7",
+    "command": [
+      "scripts/job.py",
+      "train",
+      "rk4-21"
+    ],
+    "utc": "2026-12-23T11:14:47.430671+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": {
+      "original_sha256": "3504739ce0b9e8d427655c66d621d1563b421d11da10f30b7a83b1d3440e625a",
+      "activated_from": 101,
+      "job": "rk4-21",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": {
+      "original_sha256": "d7d84bbdccffa899031f442a853e5607a4567e12c27a65afbe8f3d9b4593f119",
+      "script_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "rk4-21"
+    }
+  },
+  {
+    "attempt_sha256": "17fb67fa532ae180511f9c64510896ebecb234e4ee60d6d6fc6141564f3cd475",
+    "host": "A",
+    "job": "discrete-21",
+    "first_update": 1,
+    "last_update": 1,
+    "launch_sha256": "9e179b2d1e5bf18966bd2b2c0b53168e82ac090d47487e2e0e82b10fbc547a88",
+    "command": [
+      "scripts/interim.py",
+      "warmup",
+      "discrete-21"
+    ],
+    "utc": "2026-12-22T07:00:10.947326+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": null,
+    "autosave": {
+      "original_sha256": "360ea9fdba525e112b52d33ad627e0d534a63a137d6f36dd37ff69ff9bb9907f",
+      "script_sha256": "d68710891447c7ef9df1f7995c1f55752a5ad87f8526856a27f98d9e269365c1",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "discrete-21"
+    }
+  },
+  {
+    "attempt_sha256": "cc07a5a74903597effd06b4fb5fd5a8c80a65ff13574d8ddb626f88621da4579",
+    "host": "A",
+    "job": "discrete-21",
+    "first_update": 2,
+    "last_update": 100,
+    "launch_sha256": "529492179349720f4aebd9bf5b0788b182263ed1060ce6eb827425f77ce9cb9c",
+    "command": [
+      "scripts/interim.py",
+      "warmup",
+      "discrete-21"
+    ],
+    "utc": "2026-12-22T07:00:47.427209+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": null,
+    "autosave": {
+      "original_sha256": "6d9d3b6e583a13111bd77f3c454af44e25f1e1e210344c86fcb09a578d081305",
+      "script_sha256": "d68710891447c7ef9df1f7995c1f55752a5ad87f8526856a27f98d9e269365c1",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "discrete-21"
+    }
+  },
+  {
+    "attempt_sha256": "d59864a32a59aa895c17345ce0a8955fe9f995b058dab58d919d6687e74f3f81",
+    "host": "A",
+    "job": "discrete-21",
+    "first_update": 101,
+    "last_update": 3000,
+    "launch_sha256": "a2c8e3e31c0f020d48837271bba1d116ca1ff59f2bd700a4683a1e393da3d9a4",
+    "command": [
+      "scripts/job.py",
+      "train",
+      "discrete-21"
+    ],
+    "utc": "2026-12-23T23:47:43.152127+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": {
+      "original_sha256": "2c0ee0e2e909cf765040bf10b361a1b4d1894e9f62b946ce03fd6ceb4d04af26",
+      "activated_from": 101,
+      "job": "discrete-21",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": {
+      "original_sha256": "3b5ef949c6b414c372077a3861840c715d41eb58ace8ff270b9f83c7351b50c1",
+      "script_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "discrete-21"
+    }
+  },
+  {
+    "attempt_sha256": "e5ea929a87e24d0b4df1c96d93f2e8a0fbd48e9f38ec8b54e65fea855ba5d923",
+    "host": "A",
+    "job": "rk4-42",
+    "first_update": 1,
+    "last_update": 1,
+    "launch_sha256": "d8e10a1a30a8a6972b9fc01f1a53d0fabacc7030b61a5edb4ddbe2a2d84c8fb8",
+    "command": [
+      "scripts/interim.py",
+      "warmup",
+      "rk4-42"
+    ],
+    "utc": "2026-12-22T07:51:43.902514+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": null,
+    "autosave": {
+      "original_sha256": "a071ab360bb8eaf367eed90c206a04456b45639ba0ae53a5c92f50b446f71144",
+      "script_sha256": "d68710891447c7ef9df1f7995c1f55752a5ad87f8526856a27f98d9e269365c1",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "rk4-42"
+    }
+  },
+  {
+    "attempt_sha256": "f8fe037b08eac8a7e9d61c35757ba3f9ba81bb134d79cb7379e3d70f780b3eff",
+    "host": "A",
+    "job": "rk4-42",
+    "first_update": 2,
+    "last_update": 41,
+    "launch_sha256": "cda7bc6ffceedeb7ee19271eaa81c9b711e87affc06c02aeca5231b1b23b61c2",
+    "command": [
+      "scripts/interim.py",
+      "warmup",
+      "rk4-42"
+    ],
+    "utc": "2026-12-22T07:52:18.182342+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": null,
+    "autosave": {
+      "original_sha256": "92bf80953166db234830e12fc175b2143ff1cb157fcb53adda5bb95d2c300b34",
+      "script_sha256": "d68710891447c7ef9df1f7995c1f55752a5ad87f8526856a27f98d9e269365c1",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "rk4-42"
+    }
+  },
+  {
+    "attempt_sha256": "34402619b9b2b89fad436948e50a700fb978b0fdaf2c6140b7c5e9492f48cebb",
+    "host": "A",
+    "job": "rk4-42",
+    "first_update": 42,
+    "last_update": 100,
+    "launch_sha256": "cf9249895ebf62d3f794be0a5cf93580af081e7c4224a047420009f8b6e9d86f",
+    "command": [
+      "scripts/interim.py",
+      "warmup",
+      "rk4-42"
+    ],
+    "utc": "2026-12-22T08:25:43.777278+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": {
+      "original_sha256": "f220cecc538c6af40548e573bc060167384cb19af2c72c5458a7fa65f8a928b6",
+      "activated_from": 42,
+      "job": "rk4-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": {
+      "original_sha256": "0501cf18d92c9edc9548e032009f1742db6eb28c5b20d0ebcf6c72008e3cfa79",
+      "script_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "rk4-42"
+    }
+  },
+  {
+    "attempt_sha256": "3ce728b57eeae410cb39fbfb4e0bdfc2dee8b90d4353e8483ac671d8a2948e9b",
+    "host": "B",
+    "job": "rk4-42",
+    "first_update": 101,
+    "last_update": 110,
+    "launch_sha256": "b7671d1630ddb3ee4f27db4464f1d22b607684d3a01eb9d55ca28ebf9a2fcb4c",
+    "command": [
+      "worker48.py",
+      "rk4-42"
+    ],
+    "activation": {
+      "original_sha256": "93da030b367c90800e616e4e3fd17263ff27a651086e1aef374437d03d2dd675",
+      "activated_from": 42,
+      "job": "rk4-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "08c12047cb13623796520dd8a0c5a47984251a30bf78475b84efde2e79c965a9",
+    "host": "B",
+    "job": "rk4-42",
+    "first_update": 111,
+    "last_update": 130,
+    "launch_sha256": "b7671d1630ddb3ee4f27db4464f1d22b607684d3a01eb9d55ca28ebf9a2fcb4c",
+    "command": [
+      "worker48.py",
+      "rk4-42"
+    ],
+    "activation": {
+      "original_sha256": "15a2607675131f12fbd6dfa4e76b0c72140a039d39d2ed900e3338302a32c505",
+      "activated_from": 42,
+      "job": "rk4-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "40eecce17da6b0920859aef85411fc2b5f80d555ebe43341e432f93486f2be27",
+    "host": "B",
+    "job": "rk4-42",
+    "first_update": 131,
+    "last_update": 280,
+    "launch_sha256": "b7671d1630ddb3ee4f27db4464f1d22b607684d3a01eb9d55ca28ebf9a2fcb4c",
+    "command": [
+      "worker48.py",
+      "rk4-42"
+    ],
+    "activation": {
+      "original_sha256": "51d878841cba97967ccb05881506d5788ce99c5b1a7cab8cf3fea75bac7cf2ea",
+      "activated_from": 42,
+      "job": "rk4-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "b14c93d88a4d310406d4daac35e73e0ced34d6663e5cf415ec21fd79e73ef13f",
+    "host": "B",
+    "job": "rk4-42",
+    "first_update": 281,
+    "last_update": 650,
+    "launch_sha256": "b7671d1630ddb3ee4f27db4464f1d22b607684d3a01eb9d55ca28ebf9a2fcb4c",
+    "command": [
+      "worker48.py",
+      "rk4-42"
+    ],
+    "activation": {
+      "original_sha256": "d6fb5edaf12b26d08de9ee822d714b204854dc2c4d81f5ca95749aaea54a1969",
+      "activated_from": 42,
+      "job": "rk4-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "4a762f91b9e85eb3f45023b30dc2659673efa6c826bc81586c0a7dcbd0833dde",
+    "host": "A",
+    "job": "rk4-42",
+    "first_update": 651,
+    "last_update": 3000,
+    "launch_sha256": "4624db20fdea0537288603474746c5ea921c520a73fc4635b509ac18586c54bc",
+    "command": [
+      "scripts/job.py",
+      "train",
+      "rk4-42"
+    ],
+    "utc": "2026-12-24T12:29:25.386472+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": {
+      "original_sha256": "a2fca62bbf61ea9fa4d8e1e9e451e9355b2b387e869448728f24d5409d82d738",
+      "activated_from": 42,
+      "job": "rk4-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": {
+      "original_sha256": "d2afd89ad010644aa592ef8d0460ac0596116f056dfc17bc00c3de03bf838d63",
+      "script_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "rk4-42"
+    }
+  },
+  {
+    "attempt_sha256": "8d9f5c6f3caafe0a9f901d366199485c79c5099c2ed9659df7f992cd98f77604",
+    "host": "A",
+    "job": "discrete-42",
+    "first_update": 1,
+    "last_update": 1,
+    "launch_sha256": "c0ecc97ac444e7176dfacaf1712ebbd25a3fb7da4b41153d3fcea85907f32889",
+    "command": [
+      "scripts/interim.py",
+      "warmup",
+      "discrete-42"
+    ],
+    "utc": "2026-12-22T08:46:30.492133+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": {
+      "original_sha256": "fabb02edc4465f6d4ffffe7a99c23dd63e72bb7b413b805321a1aca7f6eab2fb",
+      "activated_from": 42,
+      "job": "discrete-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": {
+      "original_sha256": "97715b0a806f25ff23a59137ebe048507ee6950a5dbb7252060ccc82172d270d",
+      "script_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "discrete-42"
+    }
+  },
+  {
+    "attempt_sha256": "7e9513ba622ea59fcfbb5c4cec12f881775e91b84097583d47be344f8ed69205",
+    "host": "A",
+    "job": "discrete-42",
+    "first_update": 2,
+    "last_update": 100,
+    "launch_sha256": "30a4432c6fdbd35af487993a9df55894a68ddd6b9cd1fb09b1549acc95065780",
+    "command": [
+      "scripts/interim.py",
+      "warmup",
+      "discrete-42"
+    ],
+    "utc": "2026-12-22T08:47:06.156706+00:00",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "offline": true,
+    "omp_threads": 3,
+    "plan_contains_first_update_note": true,
+    "activation": {
+      "original_sha256": "49509f618cd1b6e90b498c03674416172d4510812b537a21e0ed387bc203c463",
+      "activated_from": 42,
+      "job": "discrete-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": {
+      "original_sha256": "20ae6804d95d08fe6f1e77b72a9aea292be4d1705943be5db938bebb2750f149",
+      "script_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "policy_sha256": "98c66457edf7c5f8eadb9fe11eb2f703cf32f67807a7090cd78d4423a04dfe51",
+      "permanent_every": 50,
+      "checkpoint_every": 10,
+      "job": "discrete-42"
+    }
+  },
+  {
+    "attempt_sha256": "e6674ba58ac3414c607e6fb895a590380c8d47072d9a212ce98f88438b314d02",
+    "host": "B",
+    "job": "discrete-42",
+    "first_update": 101,
+    "last_update": 2730,
+    "launch_sha256": "994dd150f2ea1af46bb4af33d97cd538302eda7d434118d6bc582024a8a92803",
+    "command": [
+      "worker48.py",
+      "discrete-42"
+    ],
+    "activation": {
+      "original_sha256": "dd4223f579935bb88d7153223b978fb85fbb10d01bcbc39e842adb135756de0b",
+      "activated_from": 42,
+      "job": "discrete-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "fdae4a8b6c460817043c7171112bc728c7ccb44a1e21084544b42bbfb6cf959c",
+    "host": "B",
+    "job": "discrete-42",
+    "first_update": 2731,
+    "last_update": 2750,
+    "launch_sha256": "0218efefd0c1af2f739a5ed770c0aa32f8d35fd08651156263fead538968250c",
+    "command": [
+      "worker48.py",
+      "discrete-42"
+    ],
+    "activation": {
+      "original_sha256": "bea39cc65a372849dcd07a1cf67169d7187cdfe7f546c1f8467837aeae235261",
+      "activated_from": 42,
+      "job": "discrete-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "fb2175a5ff59da07fe38143aa9195bcb4b076c72fc1c90e2be10e6cbac8effd5",
+    "host": "B",
+    "job": "discrete-42",
+    "first_update": 2751,
+    "last_update": 2820,
+    "launch_sha256": "13c8367f6651010c0c64ad375cbc1c3a71db6c7b5b1b5548b94c301f9dc7e677",
+    "command": [
+      "worker48.py",
+      "discrete-42"
+    ],
+    "activation": {
+      "original_sha256": "c995b5cf582662bea77963cb49ff36a584697090ce6c873d8bbd5d80de712968",
+      "activated_from": 42,
+      "job": "discrete-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "aa6c0bf1c1c89e3a99d73e6c2a04746064cd14324520c801cebe5c68a09cab1b",
+    "host": "B",
+    "job": "discrete-42",
+    "first_update": 2821,
+    "last_update": 2858,
+    "launch_sha256": "13c8367f6651010c0c64ad375cbc1c3a71db6c7b5b1b5548b94c301f9dc7e677",
+    "command": [
+      "worker48.py",
+      "discrete-42"
+    ],
+    "activation": {
+      "original_sha256": "8af9c8d5a3decc683163e5fa2c8cd98dc09663fcb896d83c2dddd792be5ca7c2",
+      "activated_from": 42,
+      "job": "discrete-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "e89d565c5b8fbde8c16081e3e0d4f96a0d246846713cf6ca4c7958be0605f783",
+    "host": "B",
+    "job": "discrete-42",
+    "first_update": 2859,
+    "last_update": 2860,
+    "launch_sha256": "13c8367f6651010c0c64ad375cbc1c3a71db6c7b5b1b5548b94c301f9dc7e677",
+    "command": [
+      "worker48.py",
+      "discrete-42"
+    ],
+    "activation": {
+      "original_sha256": "40852060b2359ba7b20cc89421b53d2f83db755e8470fedd4a7f30344c97f073",
+      "activated_from": 42,
+      "job": "discrete-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "faf6393a8c55095661cd16be0930f4733e53823d0c056a042fa115ce0ac66762",
+    "host": "B",
+    "job": "discrete-42",
+    "first_update": 2861,
+    "last_update": 2920,
+    "launch_sha256": "86b82a739a418ec4330660e1a029e980e44a1e9a230a65926afe452c6ebd1d55",
+    "command": [
+      "worker48.py",
+      "discrete-42"
+    ],
+    "activation": {
+      "original_sha256": "bd2cde53fee02ff319833d3a7967b9fe6fb5ed0e41606e5b439bad1528483ddb",
+      "activated_from": 42,
+      "job": "discrete-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "f1c19a2a6c36d1a7659d07642f0a9b0146a8bf6ecf796a3dafeb199d8aac64a2",
+    "host": "B",
+    "job": "discrete-42",
+    "first_update": 2921,
+    "last_update": 2980,
+    "launch_sha256": "86b82a739a418ec4330660e1a029e980e44a1e9a230a65926afe452c6ebd1d55",
+    "command": [
+      "worker48.py",
+      "discrete-42"
+    ],
+    "activation": {
+      "original_sha256": "718eb0d26171455f2fef6c4ea264b5f5526d9132095781e1b5c07242a3865c49",
+      "activated_from": 42,
+      "job": "discrete-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": null
+  },
+  {
+    "attempt_sha256": "b6064e20c97cad7ad8caa3e3a662b4a1bba27b4d3c5f5f5767f0422a75a13dc5",
+    "host": "B",
+    "job": "discrete-42",
+    "first_update": 2981,
+    "last_update": 3000,
+    "launch_sha256": "86b82a739a418ec4330660e1a029e980e44a1e9a230a65926afe452c6ebd1d55",
+    "command": [
+      "worker48.py",
+      "discrete-42"
+    ],
+    "activation": {
+      "original_sha256": "27f1070475e8c0b1f674f8a6ce88ac111565274eb507d51f16ad397b98117b4f",
+      "activated_from": 42,
+      "job": "discrete-42",
+      "version": "activation-v1",
+      "max_lm_tokens_per_item": 480,
+      "solver_recompute": false,
+      "source_sha256": "ae801176a3cb836db2367234f7b574a52122a52e44d5897e3a79f1d8f2409205",
+      "runner_sha256": "bd0218e86b4bad243185a0966a28eb1705002005f5083bee7221032daecf88a7",
+      "base_plan_sha256": "efe7e680984dd97311b130e32213c17e3dd02df2dcdf1ae0ac550f78faa984f7"
+    },
+    "autosave": null
+  }
+]

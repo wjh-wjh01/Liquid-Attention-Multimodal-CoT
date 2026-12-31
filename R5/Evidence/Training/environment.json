@@ -1,0 +1,36 @@
+{
+  "python": "3.11.13",
+  "packages": {
+    "numpy": "1.26.4",
+    "torch": "2.7.0+cu128",
+    "Pillow": "11.3.0",
+    "transformers": "4.53.3",
+    "peft": "0.16.0",
+    "accelerate": "1.9.0",
+    "safetensors": "0.5.3"
+  },
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "cuda": "12.8",
+  "world_size": 1,
+  "sources": {
+    "__init__.py": "69716f5e3071c292a70a2765262f1b9083b5cbbc13904b903ce2ccb66b0652e6",
+    "__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+    "backbones.py": "3bec9b8325498b7e0127340f8011721b393f5f3ccf3574b3c35e61add556a8d6",
+    "cli.py": "624eee4f434eb742463e8ddd6172d21a892a74c41e00ec93cac7c53c81985aa0",
+    "compare.py": "c0aa42c991c3c357eb91d7b5ac33b227e111190d3b3b4b435acdd7adbbf7bbba",
+    "config.py": "71ceb2bb4b4ffdfd1df1927e5c82eb7fd9a33d80aaa2df375531040a00a3823d",
+    "data.py": "89c192fd88213cb6e6e9c63f22d7889a733fc72224504f678f909db320c7546d",
+    "dynamics.py": "4ddbb7a2a20221c3a1ac4c89658baffd6c2bb81722cad6e2eda4a932706a7583",
+    "evaluate.py": "d1635b9cc52bde46fb3eaeb31e2dd8530ab129a16e66d9dbb5d51a9e79967150",
+    "longrun.py": "5219f921a06aa6e5e70d7415d3eafba29fc61e9472d797809f34e899506034bd",
+    "model.py": "d4b1e24a76478b7c49c4f5558b9cdbbcd9fd334ca386270c58ee308c5f513e33",
+    "objectives.py": "15c57786a5db5b29ad5668b02fb70b270fb05c3bf0e9d30e00e45b1a4ea73c33",
+    "records.py": "b4d0a732a7cf88431f4431b842af92b218ac2fb807619f2161d9fd3ba54e088c",
+    "solver.py": "a71dc9a64ad390668c29c8806989abd83ade39c51f066f7b18d0edae09c16245",
+    "train.py": "022d5882d3f918c7cfd87fcbe78c89799110e226abfc28bf2171e831e22a11d1"
+  },
+  "preparation": {
+    "pyarrow": "18.1.0"
+  },
+  "tokenizers": "0.21.4"
+}

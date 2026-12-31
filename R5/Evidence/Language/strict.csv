@@ -1,0 +1,17 @@
+﻿study,contrast,omit_three,n,left,right,net
+crossover,solver_R,False,808,711,714,-3
+crossover,solver_R,True,648,594,596,-2
+crossover,solver_D,False,815,673,676,-3
+crossover,solver_D,True,654,596,597,-1
+crossover,weights_R,False,787,701,659,42
+crossover,weights_R,True,627,584,582,2
+crossover,weights_D,False,784,702,661,41
+crossover,weights_D,True,624,584,582,2
+crossover,native,False,785,699,661,38
+crossover,native,True,625,582,582,0
+expanded,native,False,785,470,445,25
+expanded,native,True,625,439,437,2
+instant,history,False,783,699,664,35
+instant,history,True,623,582,571,11
+instant,discrete_ref,False,792,666,661,5
+instant,discrete_ref,True,631,587,568,19

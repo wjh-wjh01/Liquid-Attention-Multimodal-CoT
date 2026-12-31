@@ -1,0 +1,122 @@
+[
+  {
+    "seed": 42,
+    "trial_arm": "carry",
+    "checkpoint": 470,
+    "source": "aff77eee7a294ca39ae8bbe6857ac253f89659b84cce745b3c358b764e8306ed",
+    "base": "748d6645d5019a5bddaada51aebe830e3c0687d3b46b38702c934caf2c2565c7",
+    "raw": "c97001517e9c56b2b09a1e977a3ad84603e8844406a376b86e79815400ef4269",
+    "review": "9b4ec9e234e2890eb3d56fcb5d9c447a9a5b8d939948967a5276b69274746739",
+    "review_manifest": "9b0c017143d9f728be366945d524eca52c5491e9da63fd03d19c52a370112c21",
+    "original_decision": "evidence-check",
+    "review_passed": true,
+    "baseline_seconds": 22.077318893978372,
+    "candidate_seconds": 21.681514712050557,
+    "checks": [
+      {
+        "step": 471,
+        "samples": 64,
+        "identical": true,
+        "summary_sha256": "b1bc3ea17a1eb1b9ab7e8e98aa60691468fb75247178139400890779d48d4c95"
+      },
+      {
+        "step": 1001,
+        "samples": 3,
+        "identical": true,
+        "summary_sha256": "497d670ca094d65920efbe012fc2dbd7aec52c42c3c81775d8334793cc63c68c"
+      },
+      {
+        "step": 2001,
+        "samples": 3,
+        "identical": true,
+        "summary_sha256": "541ed64b654c78d5d3d622e353f05223dc5c1d5c4203894a9d8574ed0d54b0d9"
+      },
+      {
+        "step": 2,
+        "samples": 2,
+        "identical": true,
+        "summary_sha256": "61431b986666158f23c464c6de6870f75abce808a9145ef7dfd1831f322fe13e"
+      }
+    ]
+  },
+  {
+    "seed": 13,
+    "trial_arm": "carry",
+    "checkpoint": 70,
+    "source": "4ee1f6620fc8f0dd18d7325d600d2ea1bf1a9a0844ecbc03723534617d5a3235",
+    "base": "17c70c4d65e9b8f5467e78346d1bbca3a9d0726b479aa49e5b62caa55c4d05e6",
+    "raw": "033a9136aadcf193d4958d83c279243d065c18d9ae8ed3a287f60e3a0559e0a9",
+    "review": "87f5804dfbb38be006901b1c83feeec95a8088e0bb94e31fe0b1928fac93c5e6",
+    "review_manifest": "ee88ddfa893a98e61229b61d851478a3bfa21d10074792a3f96ecd83e34580c6",
+    "original_decision": "evidence-check",
+    "review_passed": true,
+    "baseline_seconds": 22.744884163606912,
+    "candidate_seconds": 21.473857739940286,
+    "checks": [
+      {
+        "step": 71,
+        "samples": 64,
+        "identical": true,
+        "summary_sha256": "a2b0450c156bd792f12c66435ad0ee03d650e1e87a025fe13706395effda987b"
+      },
+      {
+        "step": 1001,
+        "samples": 3,
+        "identical": true,
+        "summary_sha256": "301c588ccbdcdfdb91689dddd0d57304f5a7f0a6b47f0ae2758b945194f07eca"
+      },
+      {
+        "step": 2001,
+        "samples": 3,
+        "identical": true,
+        "summary_sha256": "4cdf1c6e9125d21f323d4d9916b61b0aaf7be6d2358db4bdb0369d37b70a953a"
+      },
+      {
+        "step": 101,
+        "samples": 2,
+        "identical": true,
+        "summary_sha256": "34c257c755dd81199d016458eca49d180e7d0982642d9a3698ae2cbfea3a7882"
+      }
+    ]
+  },
+  {
+    "seed": 21,
+    "trial_arm": "reset",
+    "checkpoint": 360,
+    "source": "17a5a0de0eb1f95ef94b294334d168446110cc8d9a95cdf0bbeeb65ce30e24e1",
+    "base": "aa1593a451c7f991f4853ced68db0ac893ec8357a355924fdcd43ef1aa50706d",
+    "raw": "a0cccc037947e1b087cbf65e6f036703629086c619edec172d7b511b34f5e5d7",
+    "review": "0674c58dfc8cbd36789e0521b39ad4e917ccee857f74eebd8f20ec320ec2b5c3",
+    "review_manifest": "2b63f769a19a65cb83f8866c480cab75c8fb38c605adb6752053f487ba324e5d",
+    "original_decision": "evidence-check",
+    "review_passed": true,
+    "baseline_seconds": 25.29816035804106,
+    "candidate_seconds": 24.819739532016683,
+    "checks": [
+      {
+        "step": 361,
+        "samples": 64,
+        "identical": true,
+        "summary_sha256": "00a21253889ff5d259b3f3487d80d8d8cfdd8fc848413b7e226394f034bb54c6"
+      },
+      {
+        "step": 1001,
+        "samples": 3,
+        "identical": true,
+        "summary_sha256": "6e343b1d407adbc97bb3d19369349e40d6e615bca8ff7b2bb1ceab48ca7940f6"
+      },
+      {
+        "step": 2001,
+        "samples": 3,
+        "identical": true,
+        "summary_sha256": "7143f19f47f2fbe36564739e415a05d743882cc16bd78d20c243719cfc5556b3"
+      },
+      {
+        "step": 2,
+        "samples": 2,
+        "identical": true,
+        "summary_sha256": "82c596a64fba72028c26e816c7e7dbd4d2e40470ae6cffd5caa5372fb9ad9905"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1563 @@
+﻿study,contrast,condition,skill,trials,lost_left,lost_right,fixed_left,fixed_right,net,common,retained_left,retained_right
+crossover,solver_R,library,Analyze data to compare properties of planets,108,12,12,5,5,0,69,57,57
+crossover,solver_R,library,Ancient Egypt: the Old Kingdom,3,0,0,0,0,0,0,0,0
+crossover,solver_R,library,Angiosperm and conifer life cycles,6,0,0,0,0,0,6,6,6
+crossover,solver_R,library,"Animal adaptations: beaks, mouths, and necks",105,2,2,1,1,0,101,99,99
+crossover,solver_R,library,Animal adaptations: feet and limbs,99,1,1,0,0,0,99,98,98
+crossover,solver_R,library,Animal adaptations: skins and body coverings,90,0,0,0,0,0,87,87,87
+crossover,solver_R,library,Antebellum Period: slavery and politics part II,3,0,0,0,0,0,1,1,1
+crossover,solver_R,library,Benefits of group behavior: African wild dogs,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,6,0,0,0,0,0,6,6,6
+crossover,solver_R,library,Causes of the American Revolution: the French and Indian War,3,0,0,1,0,1,2,2,2
+crossover,solver_R,library,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Choose the sensory details that match the picture,9,0,0,0,0,0,9,9,9
+crossover,solver_R,library,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+crossover,solver_R,library,Cities of the Northeast,6,0,0,2,2,0,0,0,0
+crossover,solver_R,library,Cities of the Southeast,9,0,0,1,1,0,0,0,0
+crossover,solver_R,library,Cities of the West,3,0,0,0,0,0,1,1,1
+crossover,solver_R,library,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Classify elementary substances and compounds using models,63,0,0,0,0,0,63,63,63
+crossover,solver_R,library,Classify fruits and vegetables as plant parts,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Classify matter as solid or liquid,18,0,0,0,0,0,18,18,18
+crossover,solver_R,library,"Classify matter as solid, liquid, or gas",42,0,0,0,0,0,42,42,42
+crossover,solver_R,library,"Classify rocks as igneous, sedimentary, or metamorphic",15,0,0,0,0,0,15,15,15
+crossover,solver_R,library,Classify symbiotic relationships,15,0,0,0,0,0,12,12,12
+crossover,solver_R,library,Compare ages of fossils in a rock sequence,30,0,0,1,1,0,17,17,17
+crossover,solver_R,library,Compare concentrations of solutions,135,7,8,5,6,0,101,94,94
+crossover,solver_R,library,Compare fossils to modern organisms,33,1,1,0,0,0,29,28,28
+crossover,solver_R,library,Compare magnitudes of magnetic forces,234,11,10,1,1,-1,231,220,221
+crossover,solver_R,library,Compare properties of objects,252,38,36,24,24,-2,170,133,135
+crossover,solver_R,library,Compare strengths of magnetic forces,126,3,2,1,1,-1,124,121,122
+crossover,solver_R,library,Compare thermal energy transfers,66,3,3,0,0,0,66,63,63
+crossover,solver_R,library,Describe and construct conifer life cycles,6,0,0,0,0,0,6,6,6
+crossover,solver_R,library,Describe and construct flowering plant life cycles,9,0,0,0,0,0,4,4,4
+crossover,solver_R,library,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+crossover,solver_R,library,Describe ecosystems,147,2,2,1,1,0,125,123,123
+crossover,solver_R,library,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+crossover,solver_R,library,Describe tectonic plate boundaries around the world,9,0,0,0,0,0,9,9,9
+crossover,solver_R,library,Describe the effects of gene mutations on organisms,6,1,1,0,0,0,6,5,5
+crossover,solver_R,library,"Describe, classify, and compare kingdoms",57,2,2,1,1,0,55,53,53
+crossover,solver_R,library,Determine the meaning of domain-specific words with pictures,27,2,3,2,1,2,12,10,9
+crossover,solver_R,library,Diffusion across membranes,27,2,1,0,0,-1,23,22,22
+crossover,solver_R,library,Evaluate tests of engineering-design solutions,165,1,1,4,3,1,157,156,156
+crossover,solver_R,library,Explore air masses,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Find evidence of changes to Earth's surface,12,0,0,0,0,0,11,11,11
+crossover,solver_R,library,"Genes, proteins, and traits: understanding the genetic code",3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,How do balanced and unbalanced forces affect motion?,3,0,0,1,1,0,1,1,1
+crossover,solver_R,library,How do plants use and change energy?,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,How do sedimentary rocks form?,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Identify and compare air masses,15,0,0,3,2,1,5,5,5
+crossover,solver_R,library,Identify and select countries of Oceania,153,21,21,0,0,0,153,132,132
+crossover,solver_R,library,Identify and select countries of the Caribbean,135,22,22,0,1,-1,133,111,111
+crossover,solver_R,library,"Identify and sort solids, liquids, and gases",24,0,0,0,0,0,24,24,24
+crossover,solver_R,library,"Identify appeals to ethos, pathos, and logos in advertisements",33,7,8,3,2,2,21,14,13
+crossover,solver_R,library,Identify common and scientific names,42,0,0,0,0,0,42,42,42
+crossover,solver_R,library,Identify control and experimental groups,21,0,0,0,0,0,20,20,20
+crossover,solver_R,library,Identify directions of forces,27,0,0,0,0,0,27,27,27
+crossover,solver_R,library,Identify elementary substances and compounds using models,42,0,0,0,1,-1,41,41,41
+crossover,solver_R,library,Identify how particle motion affects temperature and pressure,123,2,2,3,2,1,114,112,112
+crossover,solver_R,library,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+crossover,solver_R,library,Identify magnets that attract or repel,156,18,17,18,18,-1,91,73,74
+crossover,solver_R,library,"Identify mammals, birds, fish, reptiles, and amphibians",180,0,0,0,0,0,180,180,180
+crossover,solver_R,library,Identify materials in objects,30,0,0,0,0,0,30,30,30
+crossover,solver_R,library,Identify multiple materials in objects,48,0,0,1,2,-1,46,46,46
+crossover,solver_R,library,Identify oceans and continents,111,3,3,0,0,0,111,108,108
+crossover,solver_R,library,Identify properties of an object,99,10,11,7,8,0,63,53,52
+crossover,solver_R,library,Identify pushes and pulls,24,2,2,0,0,0,20,18,18
+crossover,solver_R,library,Identify rocks and minerals,69,0,0,0,0,0,69,69,69
+crossover,solver_R,library,Identify roles in food chains,18,0,0,0,0,0,18,18,18
+crossover,solver_R,library,Identify state capitals of the Midwest,192,0,0,0,0,0,192,192,192
+crossover,solver_R,library,Identify state capitals of the Northeast,177,0,0,0,0,0,177,177,177
+crossover,solver_R,library,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+crossover,solver_R,library,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+crossover,solver_R,library,Identify states of the Midwest,21,0,0,2,2,0,1,1,1
+crossover,solver_R,library,Identify states of the Northeast,6,1,1,1,1,0,1,0,0
+crossover,solver_R,library,Identify states of the Southeast,9,0,0,0,0,0,0,0,0
+crossover,solver_R,library,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+crossover,solver_R,library,Identify the 50 states,18,1,1,0,0,0,2,1,1
+crossover,solver_R,library,Identify the Thirteen Colonies,222,17,18,0,0,1,219,202,201
+crossover,solver_R,library,Identify the experimental question,177,7,7,4,4,0,169,162,162
+crossover,solver_R,library,Interpret evidence from fossils in rock layers,3,0,0,1,0,1,2,2,2
+crossover,solver_R,library,Interpret food webs,18,0,1,1,1,1,17,17,16
+crossover,solver_R,library,Interpret food webs I,27,0,0,1,1,0,20,20,20
+crossover,solver_R,library,Interpret food webs II,51,2,2,5,4,1,31,29,29
+crossover,solver_R,library,Investigate primary succession on a volcanic island,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Life as a colonist,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Major U.S. cities,15,1,0,3,3,-1,0,0,0
+crossover,solver_R,library,Match chemical formulas to ball-and-stick models,12,1,1,0,0,0,12,11,11
+crossover,solver_R,library,Mesopotamian empires,6,0,0,0,0,0,6,6,6
+crossover,solver_R,library,Middle colonies: founding and government,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Moss and fern life cycles,12,2,2,0,0,0,8,6,6
+crossover,solver_R,library,New England colonies: religion and government,3,0,0,0,0,0,0,0,0
+crossover,solver_R,library,Oceans and continents,153,26,24,0,0,-2,153,127,129
+crossover,solver_R,library,Origins of Christianity,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Origins of scientific names,12,0,0,0,0,0,12,12,12
+crossover,solver_R,library,Read a map: cardinal directions,171,0,0,5,5,0,155,155,155
+crossover,solver_R,library,Read a topographic map,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Read and understand informational passages,15,0,0,0,0,0,15,15,15
+crossover,solver_R,library,Read graphic organizers,27,1,1,1,2,-1,21,20,20
+crossover,solver_R,library,Read passages about animals,21,0,0,0,0,0,21,21,21
+crossover,solver_R,library,Seed disperser: Eurasian red squirrel,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,State and local government,6,0,0,0,0,0,6,6,6
+crossover,solver_R,library,The American Revolution: the Thirteen Colonies under British rule,3,1,1,1,1,0,1,0,0
+crossover,solver_R,library,The Civil War: war tactics and the home front,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,The Mongol Empire,6,0,0,0,0,0,6,6,6
+crossover,solver_R,library,The greenhouse effect,3,0,0,0,0,0,0,0,0
+crossover,solver_R,library,Trade and specialization,213,0,0,0,0,0,213,213,213
+crossover,solver_R,library,Understanding cells,3,0,0,0,0,0,3,3,3
+crossover,solver_R,library,Use Punnett squares to calculate probabilities of offspring types,54,8,8,6,6,0,23,15,15
+crossover,solver_R,library,Use Punnett squares to calculate ratios of offspring types,51,2,2,6,4,2,9,7,7
+crossover,solver_R,library,Use a letter-number grid,18,2,2,4,4,0,5,3,3
+crossover,solver_R,library,Use climate data to make predictions,75,5,5,0,0,0,62,57,57
+crossover,solver_R,library,Use lines of latitude and longitude,33,0,0,0,0,0,33,33,33
+crossover,solver_R,library,Use scientific names to classify organisms,180,1,1,0,0,0,178,177,177
+crossover,solver_R,library,Weather and climate around the world,81,1,1,2,1,1,74,73,73
+crossover,solver_R,rewrite,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+crossover,solver_R,rewrite,Cities of the Northeast,6,0,0,1,0,1,0,0,0
+crossover,solver_R,rewrite,Cities of the Southeast,9,0,0,1,0,1,0,0,0
+crossover,solver_R,rewrite,Cities of the West,3,0,0,0,0,0,1,1,1
+crossover,solver_R,rewrite,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+crossover,solver_R,rewrite,Compare ages of fossils in a rock sequence,30,1,1,2,2,0,17,16,16
+crossover,solver_R,rewrite,Compare properties of objects,150,13,12,11,11,-1,88,76,77
+crossover,solver_R,rewrite,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+crossover,solver_R,rewrite,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+crossover,solver_R,rewrite,Evaluate tests of engineering-design solutions,165,2,3,2,2,1,157,155,155
+crossover,solver_R,rewrite,Explore air masses,3,0,0,0,0,0,3,3,3
+crossover,solver_R,rewrite,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+crossover,solver_R,rewrite,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+crossover,solver_R,rewrite,Identify and select countries of Oceania,153,4,3,0,0,-1,153,149,150
+crossover,solver_R,rewrite,Identify and select countries of the Caribbean,135,6,5,1,1,-1,133,128,128
+crossover,solver_R,rewrite,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+crossover,solver_R,rewrite,Identify magnets that attract or repel,156,3,2,1,1,-1,91,88,89
+crossover,solver_R,rewrite,"Identify mammals, birds, fish, reptiles, and amphibians",48,0,0,0,0,0,48,48,48
+crossover,solver_R,rewrite,Identify oceans and continents,111,0,0,0,0,0,111,111,111
+crossover,solver_R,rewrite,Identify state capitals of the Midwest,192,2,2,0,0,0,192,190,190
+crossover,solver_R,rewrite,Identify state capitals of the Northeast,177,0,0,0,0,0,177,177,177
+crossover,solver_R,rewrite,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+crossover,solver_R,rewrite,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+crossover,solver_R,rewrite,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+crossover,solver_R,rewrite,Identify the Thirteen Colonies,222,8,8,0,0,0,219,211,211
+crossover,solver_R,rewrite,Interpret food webs I,27,0,0,1,1,0,20,20,20
+crossover,solver_R,rewrite,Interpret food webs II,30,2,3,2,2,1,16,14,14
+crossover,solver_R,rewrite,Major U.S. cities,15,0,0,0,1,-1,0,0,0
+crossover,solver_R,rewrite,Oceans and continents,153,1,1,0,0,0,153,152,152
+crossover,solver_R,rewrite,Read a map: cardinal directions,171,3,3,5,4,1,155,152,152
+crossover,solver_R,rewrite,Understanding cells,3,0,0,0,0,0,3,3,3
+crossover,solver_R,rewrite,Use lines of latitude and longitude,33,0,0,0,0,0,33,33,33
+crossover,solver_R,rewrite,Use scientific names to classify organisms,180,0,0,0,0,0,178,178,178
+crossover,solver_D,library,Analyze data to compare properties of planets,108,1,1,4,5,-1,56,55,55
+crossover,solver_D,library,Ancient Egypt: the Old Kingdom,3,0,0,0,0,0,0,0,0
+crossover,solver_D,library,Angiosperm and conifer life cycles,6,0,0,0,0,0,6,6,6
+crossover,solver_D,library,"Animal adaptations: beaks, mouths, and necks",105,1,2,3,2,2,99,98,98
+crossover,solver_D,library,Animal adaptations: feet and limbs,99,0,0,1,1,0,98,98,98
+crossover,solver_D,library,Animal adaptations: skins and body coverings,90,0,0,0,0,0,86,86,86
+crossover,solver_D,library,Antebellum Period: slavery and politics part II,3,2,2,0,0,0,3,1,1
+crossover,solver_D,library,Benefits of group behavior: African wild dogs,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,6,0,0,0,0,0,6,6,6
+crossover,solver_D,library,Causes of the American Revolution: the French and Indian War,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Choose the sensory details that match the picture,9,0,0,0,0,0,9,9,9
+crossover,solver_D,library,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+crossover,solver_D,library,Cities of the Northeast,6,0,0,0,0,0,0,0,0
+crossover,solver_D,library,Cities of the Southeast,9,1,1,0,0,0,1,0,0
+crossover,solver_D,library,Cities of the West,3,0,0,1,1,0,1,1,1
+crossover,solver_D,library,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Classify elementary substances and compounds using models,63,0,0,0,0,0,63,63,63
+crossover,solver_D,library,Classify fruits and vegetables as plant parts,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Classify matter as solid or liquid,18,0,0,0,0,0,18,18,18
+crossover,solver_D,library,"Classify matter as solid, liquid, or gas",42,0,0,0,0,0,42,42,42
+crossover,solver_D,library,"Classify rocks as igneous, sedimentary, or metamorphic",15,0,0,0,0,0,15,15,15
+crossover,solver_D,library,Classify symbiotic relationships,15,0,0,0,0,0,12,12,12
+crossover,solver_D,library,Compare ages of fossils in a rock sequence,30,0,1,2,3,0,16,16,16
+crossover,solver_D,library,Compare concentrations of solutions,135,10,10,3,3,0,99,89,89
+crossover,solver_D,library,Compare fossils to modern organisms,33,0,0,0,0,0,27,27,27
+crossover,solver_D,library,Compare magnitudes of magnetic forces,234,29,29,0,0,0,218,189,189
+crossover,solver_D,library,Compare properties of objects,252,44,40,18,20,-6,168,127,128
+crossover,solver_D,library,Compare strengths of magnetic forces,126,3,2,3,3,-1,122,119,120
+crossover,solver_D,library,Compare thermal energy transfers,66,4,4,0,0,0,66,62,62
+crossover,solver_D,library,Describe and construct conifer life cycles,6,0,0,0,0,0,6,6,6
+crossover,solver_D,library,Describe and construct flowering plant life cycles,9,2,2,0,0,0,5,3,3
+crossover,solver_D,library,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+crossover,solver_D,library,Describe ecosystems,147,0,0,3,3,0,130,130,130
+crossover,solver_D,library,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+crossover,solver_D,library,Describe tectonic plate boundaries around the world,9,0,0,0,0,0,9,9,9
+crossover,solver_D,library,Describe the effects of gene mutations on organisms,6,0,0,0,0,0,6,6,6
+crossover,solver_D,library,"Describe, classify, and compare kingdoms",57,1,1,0,0,0,56,55,55
+crossover,solver_D,library,Determine the meaning of domain-specific words with pictures,27,1,1,0,0,0,15,14,14
+crossover,solver_D,library,Diffusion across membranes,27,3,3,0,0,0,17,14,14
+crossover,solver_D,library,Evaluate tests of engineering-design solutions,165,5,4,2,2,-1,156,152,152
+crossover,solver_D,library,Explore air masses,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Find evidence of changes to Earth's surface,12,0,0,0,0,0,12,12,12
+crossover,solver_D,library,"Genes, proteins, and traits: understanding the genetic code",3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,How do balanced and unbalanced forces affect motion?,3,1,1,0,0,0,3,2,2
+crossover,solver_D,library,How do plants use and change energy?,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,How do sedimentary rocks form?,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Identify and compare air masses,15,0,0,0,0,0,7,7,7
+crossover,solver_D,library,Identify and select countries of Oceania,153,14,15,1,0,2,151,137,136
+crossover,solver_D,library,Identify and select countries of the Caribbean,135,27,26,5,5,-1,123,96,97
+crossover,solver_D,library,"Identify and sort solids, liquids, and gases",24,0,0,0,0,0,24,24,24
+crossover,solver_D,library,"Identify appeals to ethos, pathos, and logos in advertisements",33,8,8,6,7,-1,19,11,11
+crossover,solver_D,library,Identify common and scientific names,42,0,0,0,0,0,42,42,42
+crossover,solver_D,library,Identify control and experimental groups,21,0,0,0,0,0,21,21,21
+crossover,solver_D,library,Identify directions of forces,27,0,0,0,0,0,26,26,26
+crossover,solver_D,library,Identify elementary substances and compounds using models,42,0,0,0,0,0,42,42,42
+crossover,solver_D,library,Identify how particle motion affects temperature and pressure,123,5,4,0,0,-1,117,112,113
+crossover,solver_D,library,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+crossover,solver_D,library,Identify magnets that attract or repel,156,7,7,10,10,0,93,86,86
+crossover,solver_D,library,"Identify mammals, birds, fish, reptiles, and amphibians",180,0,0,0,0,0,180,180,180
+crossover,solver_D,library,Identify materials in objects,30,0,0,0,0,0,30,30,30
+crossover,solver_D,library,Identify multiple materials in objects,48,1,1,1,1,0,45,44,44
+crossover,solver_D,library,Identify oceans and continents,111,7,6,0,0,-1,111,104,105
+crossover,solver_D,library,Identify properties of an object,99,16,15,12,12,-1,71,55,56
+crossover,solver_D,library,Identify pushes and pulls,24,0,0,0,0,0,18,18,18
+crossover,solver_D,library,Identify rocks and minerals,69,0,0,0,0,0,69,69,69
+crossover,solver_D,library,Identify roles in food chains,18,0,0,0,0,0,18,18,18
+crossover,solver_D,library,Identify state capitals of the Midwest,192,0,0,0,0,0,192,192,192
+crossover,solver_D,library,Identify state capitals of the Northeast,177,1,1,0,0,0,177,176,176
+crossover,solver_D,library,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+crossover,solver_D,library,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+crossover,solver_D,library,Identify states of the Midwest,21,1,1,0,0,0,1,0,0
+crossover,solver_D,library,Identify states of the Northeast,6,0,0,1,1,0,1,1,1
+crossover,solver_D,library,Identify states of the Southeast,9,0,0,0,0,0,0,0,0
+crossover,solver_D,library,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+crossover,solver_D,library,Identify the 50 states,18,1,1,0,0,0,2,1,1
+crossover,solver_D,library,Identify the Thirteen Colonies,222,41,45,0,0,4,221,180,176
+crossover,solver_D,library,Identify the experimental question,177,0,0,0,0,0,170,170,170
+crossover,solver_D,library,Interpret evidence from fossils in rock layers,3,0,0,0,0,0,2,2,2
+crossover,solver_D,library,Interpret food webs,18,1,1,0,0,0,18,17,17
+crossover,solver_D,library,Interpret food webs I,27,3,3,1,1,0,22,19,19
+crossover,solver_D,library,Interpret food webs II,51,0,0,2,1,1,31,31,31
+crossover,solver_D,library,Investigate primary succession on a volcanic island,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Life as a colonist,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Major U.S. cities,15,0,0,2,2,0,1,1,1
+crossover,solver_D,library,Match chemical formulas to ball-and-stick models,12,0,0,0,1,-1,11,11,11
+crossover,solver_D,library,Mesopotamian empires,6,0,0,0,0,0,6,6,6
+crossover,solver_D,library,Middle colonies: founding and government,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Moss and fern life cycles,12,0,0,0,0,0,8,8,8
+crossover,solver_D,library,New England colonies: religion and government,3,0,0,0,0,0,0,0,0
+crossover,solver_D,library,Oceans and continents,153,18,18,0,0,0,153,135,135
+crossover,solver_D,library,Origins of Christianity,3,0,0,0,0,0,2,2,2
+crossover,solver_D,library,Origins of scientific names,12,0,0,0,0,0,12,12,12
+crossover,solver_D,library,Read a map: cardinal directions,171,4,4,3,3,0,158,154,154
+crossover,solver_D,library,Read a topographic map,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Read and understand informational passages,15,0,0,0,0,0,15,15,15
+crossover,solver_D,library,Read graphic organizers,27,0,1,1,1,1,20,20,19
+crossover,solver_D,library,Read passages about animals,21,0,0,1,1,0,20,20,20
+crossover,solver_D,library,Seed disperser: Eurasian red squirrel,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,State and local government,6,0,0,0,0,0,6,6,6
+crossover,solver_D,library,The American Revolution: the Thirteen Colonies under British rule,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,The Civil War: war tactics and the home front,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,The Mongol Empire,6,0,0,0,0,0,6,6,6
+crossover,solver_D,library,The greenhouse effect,3,0,0,0,0,0,0,0,0
+crossover,solver_D,library,Trade and specialization,213,0,0,0,0,0,213,213,213
+crossover,solver_D,library,Understanding cells,3,0,0,0,0,0,3,3,3
+crossover,solver_D,library,Use Punnett squares to calculate probabilities of offspring types,54,5,5,3,3,0,22,17,17
+crossover,solver_D,library,Use Punnett squares to calculate ratios of offspring types,51,3,4,3,2,2,12,9,9
+crossover,solver_D,library,Use a letter-number grid,18,2,3,2,2,1,6,4,4
+crossover,solver_D,library,Use climate data to make predictions,75,5,4,0,0,-1,63,58,59
+crossover,solver_D,library,Use lines of latitude and longitude,33,1,1,0,0,0,33,32,32
+crossover,solver_D,library,Use scientific names to classify organisms,180,2,2,0,0,0,180,178,178
+crossover,solver_D,library,Weather and climate around the world,81,3,3,7,7,0,73,70,70
+crossover,solver_D,rewrite,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+crossover,solver_D,rewrite,Cities of the Northeast,6,0,0,0,0,0,0,0,0
+crossover,solver_D,rewrite,Cities of the Southeast,9,0,0,0,0,0,1,1,1
+crossover,solver_D,rewrite,Cities of the West,3,0,0,0,0,0,1,1,1
+crossover,solver_D,rewrite,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+crossover,solver_D,rewrite,Compare ages of fossils in a rock sequence,30,1,1,2,2,0,16,15,16
+crossover,solver_D,rewrite,Compare properties of objects,150,13,13,17,18,-1,92,79,79
+crossover,solver_D,rewrite,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+crossover,solver_D,rewrite,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+crossover,solver_D,rewrite,Evaluate tests of engineering-design solutions,165,0,1,0,1,0,156,156,155
+crossover,solver_D,rewrite,Explore air masses,3,0,0,0,0,0,3,3,3
+crossover,solver_D,rewrite,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+crossover,solver_D,rewrite,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+crossover,solver_D,rewrite,Identify and select countries of Oceania,153,6,6,1,1,0,151,145,145
+crossover,solver_D,rewrite,Identify and select countries of the Caribbean,135,6,6,6,6,0,123,117,117
+crossover,solver_D,rewrite,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+crossover,solver_D,rewrite,Identify magnets that attract or repel,156,1,1,1,0,1,93,92,92
+crossover,solver_D,rewrite,"Identify mammals, birds, fish, reptiles, and amphibians",48,1,1,0,0,0,48,47,47
+crossover,solver_D,rewrite,Identify oceans and continents,111,7,6,0,0,-1,111,104,105
+crossover,solver_D,rewrite,Identify state capitals of the Midwest,192,1,1,0,0,0,192,191,191
+crossover,solver_D,rewrite,Identify state capitals of the Northeast,177,0,0,0,0,0,177,177,177
+crossover,solver_D,rewrite,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+crossover,solver_D,rewrite,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+crossover,solver_D,rewrite,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+crossover,solver_D,rewrite,Identify the Thirteen Colonies,222,27,28,1,1,1,221,194,193
+crossover,solver_D,rewrite,Interpret food webs I,27,2,2,0,0,0,22,20,20
+crossover,solver_D,rewrite,Interpret food webs II,30,1,1,2,2,0,14,13,13
+crossover,solver_D,rewrite,Major U.S. cities,15,0,0,0,0,0,1,1,1
+crossover,solver_D,rewrite,Oceans and continents,153,10,10,0,0,0,153,143,143
+crossover,solver_D,rewrite,Read a map: cardinal directions,171,8,8,1,1,0,158,150,150
+crossover,solver_D,rewrite,Understanding cells,3,0,0,0,0,0,3,3,3
+crossover,solver_D,rewrite,Use lines of latitude and longitude,33,0,0,0,0,0,33,33,33
+crossover,solver_D,rewrite,Use scientific names to classify organisms,180,0,0,0,0,0,180,180,180
+crossover,weights_R,library,Analyze data to compare properties of planets,108,12,1,5,4,-10,50,49,50
+crossover,weights_R,library,Ancient Egypt: the Old Kingdom,3,0,0,0,0,0,0,0,0
+crossover,weights_R,library,Angiosperm and conifer life cycles,6,0,0,0,0,0,6,6,6
+crossover,weights_R,library,"Animal adaptations: beaks, mouths, and necks",105,2,1,1,3,-3,96,96,95
+crossover,weights_R,library,Animal adaptations: feet and limbs,99,1,0,0,1,-2,98,97,98
+crossover,weights_R,library,Animal adaptations: skins and body coverings,90,0,0,0,0,0,86,86,86
+crossover,weights_R,library,Antebellum Period: slavery and politics part II,3,0,2,0,0,2,1,1,1
+crossover,weights_R,library,Benefits of group behavior: African wild dogs,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,6,0,0,0,0,0,6,6,6
+crossover,weights_R,library,Causes of the American Revolution: the French and Indian War,3,0,0,1,0,1,2,2,2
+crossover,weights_R,library,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Choose the sensory details that match the picture,9,0,0,0,0,0,9,9,9
+crossover,weights_R,library,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+crossover,weights_R,library,Cities of the Northeast,6,0,0,2,0,2,0,0,0
+crossover,weights_R,library,Cities of the Southeast,9,0,1,1,0,2,0,0,0
+crossover,weights_R,library,Cities of the West,3,0,0,0,1,-1,0,0,0
+crossover,weights_R,library,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Classify elementary substances and compounds using models,63,0,0,0,0,0,63,63,63
+crossover,weights_R,library,Classify fruits and vegetables as plant parts,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Classify matter as solid or liquid,18,0,0,0,0,0,18,18,18
+crossover,weights_R,library,"Classify matter as solid, liquid, or gas",42,0,0,0,0,0,42,42,42
+crossover,weights_R,library,"Classify rocks as igneous, sedimentary, or metamorphic",15,0,0,0,0,0,15,15,15
+crossover,weights_R,library,Classify symbiotic relationships,15,0,0,0,0,0,12,12,12
+crossover,weights_R,library,Compare ages of fossils in a rock sequence,30,0,0,1,2,-1,13,13,13
+crossover,weights_R,library,Compare concentrations of solutions,135,7,10,5,3,5,84,81,77
+crossover,weights_R,library,Compare fossils to modern organisms,33,1,0,0,0,-1,27,27,27
+crossover,weights_R,library,Compare magnitudes of magnetic forces,234,11,29,1,0,19,217,206,188
+crossover,weights_R,library,Compare properties of objects,252,38,44,24,18,12,142,118,111
+crossover,weights_R,library,Compare strengths of magnetic forces,126,3,3,1,3,-2,120,117,117
+crossover,weights_R,library,Compare thermal energy transfers,66,3,4,0,0,1,66,63,62
+crossover,weights_R,library,Describe and construct conifer life cycles,6,0,0,0,0,0,6,6,6
+crossover,weights_R,library,Describe and construct flowering plant life cycles,9,0,2,0,0,2,3,3,3
+crossover,weights_R,library,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+crossover,weights_R,library,Describe ecosystems,147,2,0,1,3,-4,122,121,122
+crossover,weights_R,library,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+crossover,weights_R,library,Describe tectonic plate boundaries around the world,9,0,0,0,0,0,9,9,9
+crossover,weights_R,library,Describe the effects of gene mutations on organisms,6,1,0,0,0,-1,6,5,6
+crossover,weights_R,library,"Describe, classify, and compare kingdoms",57,2,1,1,0,0,54,52,53
+crossover,weights_R,library,Determine the meaning of domain-specific words with pictures,27,2,1,2,0,1,11,9,11
+crossover,weights_R,library,Diffusion across membranes,27,2,3,0,0,1,15,14,13
+crossover,weights_R,library,Evaluate tests of engineering-design solutions,165,1,5,4,2,6,151,150,149
+crossover,weights_R,library,Explore air masses,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Find evidence of changes to Earth's surface,12,0,0,0,0,0,11,11,11
+crossover,weights_R,library,"Genes, proteins, and traits: understanding the genetic code",3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,How do balanced and unbalanced forces affect motion?,3,0,1,1,0,2,1,1,1
+crossover,weights_R,library,How do plants use and change energy?,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,How do sedimentary rocks form?,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Identify and compare air masses,15,0,0,3,0,3,4,4,4
+crossover,weights_R,library,Identify and select countries of Oceania,153,21,14,0,1,-8,151,131,137
+crossover,weights_R,library,Identify and select countries of the Caribbean,135,22,27,0,5,0,123,107,96
+crossover,weights_R,library,"Identify and sort solids, liquids, and gases",24,0,0,0,0,0,24,24,24
+crossover,weights_R,library,"Identify appeals to ethos, pathos, and logos in advertisements",33,7,8,3,6,-2,17,10,12
+crossover,weights_R,library,Identify common and scientific names,42,0,0,0,0,0,42,42,42
+crossover,weights_R,library,Identify control and experimental groups,21,0,0,0,0,0,20,20,20
+crossover,weights_R,library,Identify directions of forces,27,0,0,0,0,0,26,26,26
+crossover,weights_R,library,Identify elementary substances and compounds using models,42,0,0,0,0,0,42,42,42
+crossover,weights_R,library,Identify how particle motion affects temperature and pressure,123,2,5,3,0,6,110,109,106
+crossover,weights_R,library,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+crossover,weights_R,library,Identify magnets that attract or repel,156,18,7,18,10,-3,63,47,59
+crossover,weights_R,library,"Identify mammals, birds, fish, reptiles, and amphibians",180,0,0,0,0,0,180,180,180
+crossover,weights_R,library,Identify materials in objects,30,0,0,0,0,0,30,30,30
+crossover,weights_R,library,Identify multiple materials in objects,48,0,1,1,1,1,45,45,44
+crossover,weights_R,library,Identify oceans and continents,111,3,7,0,0,4,111,108,104
+crossover,weights_R,library,Identify properties of an object,99,10,16,7,12,1,50,42,43
+crossover,weights_R,library,Identify pushes and pulls,24,2,0,0,0,-2,18,17,18
+crossover,weights_R,library,Identify rocks and minerals,69,0,0,0,0,0,69,69,69
+crossover,weights_R,library,Identify roles in food chains,18,0,0,0,0,0,18,18,18
+crossover,weights_R,library,Identify state capitals of the Midwest,192,0,0,0,0,0,192,192,192
+crossover,weights_R,library,Identify state capitals of the Northeast,177,0,1,0,0,1,177,177,176
+crossover,weights_R,library,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+crossover,weights_R,library,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+crossover,weights_R,library,Identify states of the Midwest,21,0,1,2,0,3,0,0,0
+crossover,weights_R,library,Identify states of the Northeast,6,1,0,1,1,-1,1,0,1
+crossover,weights_R,library,Identify states of the Southeast,9,0,0,0,0,0,0,0,0
+crossover,weights_R,library,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+crossover,weights_R,library,Identify the 50 states,18,1,1,0,0,0,1,0,1
+crossover,weights_R,library,Identify the Thirteen Colonies,222,17,41,0,0,24,219,202,179
+crossover,weights_R,library,Identify the experimental question,177,7,0,4,0,-3,166,162,166
+crossover,weights_R,library,Interpret evidence from fossils in rock layers,3,0,0,1,0,1,2,2,2
+crossover,weights_R,library,Interpret food webs,18,0,1,1,0,2,17,17,17
+crossover,weights_R,library,Interpret food webs I,27,0,3,1,1,3,20,20,18
+crossover,weights_R,library,Interpret food webs II,51,2,0,5,2,1,28,26,28
+crossover,weights_R,library,Investigate primary succession on a volcanic island,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Life as a colonist,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Major U.S. cities,15,1,0,3,2,0,0,0,0
+crossover,weights_R,library,Match chemical formulas to ball-and-stick models,12,1,0,0,0,-1,12,11,12
+crossover,weights_R,library,Mesopotamian empires,6,0,0,0,0,0,6,6,6
+crossover,weights_R,library,Middle colonies: founding and government,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Moss and fern life cycles,12,2,0,0,0,-2,7,6,7
+crossover,weights_R,library,New England colonies: religion and government,3,0,0,0,0,0,0,0,0
+crossover,weights_R,library,Oceans and continents,153,26,18,0,0,-8,153,127,135
+crossover,weights_R,library,Origins of Christianity,3,0,0,0,0,0,2,2,2
+crossover,weights_R,library,Origins of scientific names,12,0,0,0,0,0,12,12,12
+crossover,weights_R,library,Read a map: cardinal directions,171,0,4,5,3,6,151,151,150
+crossover,weights_R,library,Read a topographic map,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Read and understand informational passages,15,0,0,0,0,0,15,15,15
+crossover,weights_R,library,Read graphic organizers,27,1,0,1,1,-1,20,19,20
+crossover,weights_R,library,Read passages about animals,21,0,0,0,1,-1,20,20,20
+crossover,weights_R,library,Seed disperser: Eurasian red squirrel,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,State and local government,6,0,0,0,0,0,6,6,6
+crossover,weights_R,library,The American Revolution: the Thirteen Colonies under British rule,3,1,0,1,0,0,1,0,1
+crossover,weights_R,library,The Civil War: war tactics and the home front,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,The Mongol Empire,6,0,0,0,0,0,6,6,6
+crossover,weights_R,library,The greenhouse effect,3,0,0,0,0,0,0,0,0
+crossover,weights_R,library,Trade and specialization,213,0,0,0,0,0,213,213,213
+crossover,weights_R,library,Understanding cells,3,0,0,0,0,0,3,3,3
+crossover,weights_R,library,Use Punnett squares to calculate probabilities of offspring types,54,8,5,6,3,0,15,9,11
+crossover,weights_R,library,Use Punnett squares to calculate ratios of offspring types,51,2,3,6,3,4,5,4,4
+crossover,weights_R,library,Use a letter-number grid,18,2,2,4,2,2,2,1,1
+crossover,weights_R,library,Use climate data to make predictions,75,5,5,0,0,0,59,55,56
+crossover,weights_R,library,Use lines of latitude and longitude,33,0,1,0,0,1,33,33,32
+crossover,weights_R,library,Use scientific names to classify organisms,180,1,2,0,0,1,178,177,176
+crossover,weights_R,library,Weather and climate around the world,81,1,3,2,7,-3,71,70,70
+crossover,weights_R,rewrite,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+crossover,weights_R,rewrite,Cities of the Northeast,6,0,0,1,0,1,0,0,0
+crossover,weights_R,rewrite,Cities of the Southeast,9,0,0,1,0,1,0,0,0
+crossover,weights_R,rewrite,Cities of the West,3,0,0,0,0,0,0,0,0
+crossover,weights_R,rewrite,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+crossover,weights_R,rewrite,Compare ages of fossils in a rock sequence,30,1,1,2,2,0,13,13,13
+crossover,weights_R,rewrite,Compare properties of objects,150,13,13,11,17,-6,74,64,66
+crossover,weights_R,rewrite,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+crossover,weights_R,rewrite,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+crossover,weights_R,rewrite,Evaluate tests of engineering-design solutions,165,2,0,2,0,0,151,150,151
+crossover,weights_R,rewrite,Explore air masses,3,0,0,0,0,0,3,3,3
+crossover,weights_R,rewrite,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+crossover,weights_R,rewrite,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+crossover,weights_R,rewrite,Identify and select countries of Oceania,153,4,6,0,1,1,151,148,145
+crossover,weights_R,rewrite,Identify and select countries of the Caribbean,135,6,6,1,6,-5,123,118,117
+crossover,weights_R,rewrite,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+crossover,weights_R,rewrite,Identify magnets that attract or repel,156,3,1,1,1,-2,63,62,63
+crossover,weights_R,rewrite,"Identify mammals, birds, fish, reptiles, and amphibians",48,0,1,0,0,1,48,48,47
+crossover,weights_R,rewrite,Identify oceans and continents,111,0,7,0,0,7,111,111,104
+crossover,weights_R,rewrite,Identify state capitals of the Midwest,192,2,1,0,0,-1,192,190,191
+crossover,weights_R,rewrite,Identify state capitals of the Northeast,177,0,0,0,0,0,177,177,177
+crossover,weights_R,rewrite,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+crossover,weights_R,rewrite,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+crossover,weights_R,rewrite,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+crossover,weights_R,rewrite,Identify the Thirteen Colonies,222,8,27,0,1,18,219,211,193
+crossover,weights_R,rewrite,Interpret food webs I,27,0,2,1,0,3,20,20,20
+crossover,weights_R,rewrite,Interpret food webs II,30,2,1,2,2,-1,13,12,12
+crossover,weights_R,rewrite,Major U.S. cities,15,0,0,0,0,0,0,0,0
+crossover,weights_R,rewrite,Oceans and continents,153,1,10,0,0,9,153,152,143
+crossover,weights_R,rewrite,Read a map: cardinal directions,171,3,8,5,1,9,151,149,146
+crossover,weights_R,rewrite,Understanding cells,3,0,0,0,0,0,3,3,3
+crossover,weights_R,rewrite,Use lines of latitude and longitude,33,0,0,0,0,0,33,33,33
+crossover,weights_R,rewrite,Use scientific names to classify organisms,180,0,0,0,0,0,178,178,178
+crossover,weights_D,library,Analyze data to compare properties of planets,108,12,1,5,5,-11,50,49,50
+crossover,weights_D,library,Ancient Egypt: the Old Kingdom,3,0,0,0,0,0,0,0,0
+crossover,weights_D,library,Angiosperm and conifer life cycles,6,0,0,0,0,0,6,6,6
+crossover,weights_D,library,"Animal adaptations: beaks, mouths, and necks",105,2,2,1,2,-1,97,97,96
+crossover,weights_D,library,Animal adaptations: feet and limbs,99,1,0,0,1,-2,98,97,98
+crossover,weights_D,library,Animal adaptations: skins and body coverings,90,0,0,0,0,0,86,86,86
+crossover,weights_D,library,Antebellum Period: slavery and politics part II,3,0,2,0,0,2,1,1,1
+crossover,weights_D,library,Benefits of group behavior: African wild dogs,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,6,0,0,0,0,0,6,6,6
+crossover,weights_D,library,Causes of the American Revolution: the French and Indian War,3,0,0,0,0,0,2,2,2
+crossover,weights_D,library,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Choose the sensory details that match the picture,9,0,0,0,0,0,9,9,9
+crossover,weights_D,library,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+crossover,weights_D,library,Cities of the Northeast,6,0,0,2,0,2,0,0,0
+crossover,weights_D,library,Cities of the Southeast,9,0,1,1,0,2,0,0,0
+crossover,weights_D,library,Cities of the West,3,0,0,0,1,-1,0,0,0
+crossover,weights_D,library,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Classify elementary substances and compounds using models,63,0,0,0,0,0,63,63,63
+crossover,weights_D,library,Classify fruits and vegetables as plant parts,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Classify matter as solid or liquid,18,0,0,0,0,0,18,18,18
+crossover,weights_D,library,"Classify matter as solid, liquid, or gas",42,0,0,0,0,0,42,42,42
+crossover,weights_D,library,"Classify rocks as igneous, sedimentary, or metamorphic",15,0,0,0,0,0,15,15,15
+crossover,weights_D,library,Classify symbiotic relationships,15,0,0,0,0,0,12,12,12
+crossover,weights_D,library,Compare ages of fossils in a rock sequence,30,0,1,1,3,-1,14,14,13
+crossover,weights_D,library,Compare concentrations of solutions,135,8,10,6,3,5,84,80,77
+crossover,weights_D,library,Compare fossils to modern organisms,33,1,0,0,0,-1,27,27,27
+crossover,weights_D,library,Compare magnitudes of magnetic forces,234,10,29,1,0,20,217,207,188
+crossover,weights_D,library,Compare properties of objects,252,36,40,24,20,8,140,119,111
+crossover,weights_D,library,Compare strengths of magnetic forces,126,2,2,1,3,-2,120,118,118
+crossover,weights_D,library,Compare thermal energy transfers,66,3,4,0,0,1,66,63,62
+crossover,weights_D,library,Describe and construct conifer life cycles,6,0,0,0,0,0,6,6,6
+crossover,weights_D,library,Describe and construct flowering plant life cycles,9,0,2,0,0,2,3,3,3
+crossover,weights_D,library,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+crossover,weights_D,library,Describe ecosystems,147,2,0,1,3,-4,122,121,122
+crossover,weights_D,library,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+crossover,weights_D,library,Describe tectonic plate boundaries around the world,9,0,0,0,0,0,9,9,9
+crossover,weights_D,library,Describe the effects of gene mutations on organisms,6,1,0,0,0,-1,6,5,6
+crossover,weights_D,library,"Describe, classify, and compare kingdoms",57,2,1,1,0,0,54,52,53
+crossover,weights_D,library,Determine the meaning of domain-specific words with pictures,27,3,1,1,0,-1,11,8,11
+crossover,weights_D,library,Diffusion across membranes,27,1,3,0,0,2,14,14,13
+crossover,weights_D,library,Evaluate tests of engineering-design solutions,165,1,4,3,2,4,150,149,148
+crossover,weights_D,library,Explore air masses,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Find evidence of changes to Earth's surface,12,0,0,0,0,0,11,11,11
+crossover,weights_D,library,"Genes, proteins, and traits: understanding the genetic code",3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,How do balanced and unbalanced forces affect motion?,3,0,1,1,0,2,1,1,1
+crossover,weights_D,library,How do plants use and change energy?,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,How do sedimentary rocks form?,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Identify and compare air masses,15,0,0,2,0,2,5,5,5
+crossover,weights_D,library,Identify and select countries of Oceania,153,21,15,0,0,-6,151,131,136
+crossover,weights_D,library,Identify and select countries of the Caribbean,135,22,26,1,5,0,122,106,97
+crossover,weights_D,library,"Identify and sort solids, liquids, and gases",24,0,0,0,0,0,24,24,24
+crossover,weights_D,library,"Identify appeals to ethos, pathos, and logos in advertisements",33,8,8,2,7,-5,16,8,11
+crossover,weights_D,library,Identify common and scientific names,42,0,0,0,0,0,42,42,42
+crossover,weights_D,library,Identify control and experimental groups,21,0,0,0,0,0,20,20,20
+crossover,weights_D,library,Identify directions of forces,27,0,0,0,0,0,26,26,26
+crossover,weights_D,library,Identify elementary substances and compounds using models,42,0,0,1,0,1,41,41,41
+crossover,weights_D,library,Identify how particle motion affects temperature and pressure,123,2,4,2,0,4,111,110,108
+crossover,weights_D,library,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+crossover,weights_D,library,Identify magnets that attract or repel,156,17,7,18,10,-2,63,48,59
+crossover,weights_D,library,"Identify mammals, birds, fish, reptiles, and amphibians",180,0,0,0,0,0,180,180,180
+crossover,weights_D,library,Identify materials in objects,30,0,0,0,0,0,30,30,30
+crossover,weights_D,library,Identify multiple materials in objects,48,0,1,2,1,2,45,45,44
+crossover,weights_D,library,Identify oceans and continents,111,3,6,0,0,3,111,108,105
+crossover,weights_D,library,Identify properties of an object,99,11,15,8,12,0,51,42,45
+crossover,weights_D,library,Identify pushes and pulls,24,2,0,0,0,-2,18,17,18
+crossover,weights_D,library,Identify rocks and minerals,69,0,0,0,0,0,69,69,69
+crossover,weights_D,library,Identify roles in food chains,18,0,0,0,0,0,18,18,18
+crossover,weights_D,library,Identify state capitals of the Midwest,192,0,0,0,0,0,192,192,192
+crossover,weights_D,library,Identify state capitals of the Northeast,177,0,1,0,0,1,177,177,176
+crossover,weights_D,library,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+crossover,weights_D,library,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+crossover,weights_D,library,Identify states of the Midwest,21,0,1,2,0,3,0,0,0
+crossover,weights_D,library,Identify states of the Northeast,6,1,0,1,1,-1,1,0,1
+crossover,weights_D,library,Identify states of the Southeast,9,0,0,0,0,0,0,0,0
+crossover,weights_D,library,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+crossover,weights_D,library,Identify the 50 states,18,1,1,0,0,0,1,0,1
+crossover,weights_D,library,Identify the Thirteen Colonies,222,18,45,0,0,27,219,201,175
+crossover,weights_D,library,Identify the experimental question,177,7,0,4,0,-3,166,162,166
+crossover,weights_D,library,Interpret evidence from fossils in rock layers,3,0,0,0,0,0,2,2,2
+crossover,weights_D,library,Interpret food webs,18,1,1,1,0,1,17,16,17
+crossover,weights_D,library,Interpret food webs I,27,0,3,1,1,3,20,20,18
+crossover,weights_D,library,Interpret food webs II,51,2,0,4,1,1,28,26,28
+crossover,weights_D,library,Investigate primary succession on a volcanic island,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Life as a colonist,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Major U.S. cities,15,0,0,3,2,1,0,0,0
+crossover,weights_D,library,Match chemical formulas to ball-and-stick models,12,1,0,0,1,-2,11,10,11
+crossover,weights_D,library,Mesopotamian empires,6,0,0,0,0,0,6,6,6
+crossover,weights_D,library,Middle colonies: founding and government,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Moss and fern life cycles,12,2,0,0,0,-2,7,6,7
+crossover,weights_D,library,New England colonies: religion and government,3,0,0,0,0,0,0,0,0
+crossover,weights_D,library,Oceans and continents,153,24,18,0,0,-6,153,129,135
+crossover,weights_D,library,Origins of Christianity,3,0,0,0,0,0,2,2,2
+crossover,weights_D,library,Origins of scientific names,12,0,0,0,0,0,12,12,12
+crossover,weights_D,library,Read a map: cardinal directions,171,0,4,5,3,6,151,151,150
+crossover,weights_D,library,Read a topographic map,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Read and understand informational passages,15,0,0,0,0,0,15,15,15
+crossover,weights_D,library,Read graphic organizers,27,1,1,2,1,1,19,18,18
+crossover,weights_D,library,Read passages about animals,21,0,0,0,1,-1,20,20,20
+crossover,weights_D,library,Seed disperser: Eurasian red squirrel,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,State and local government,6,0,0,0,0,0,6,6,6
+crossover,weights_D,library,The American Revolution: the Thirteen Colonies under British rule,3,1,0,1,0,0,1,0,1
+crossover,weights_D,library,The Civil War: war tactics and the home front,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,The Mongol Empire,6,0,0,0,0,0,6,6,6
+crossover,weights_D,library,The greenhouse effect,3,0,0,0,0,0,0,0,0
+crossover,weights_D,library,Trade and specialization,213,0,0,0,0,0,213,213,213
+crossover,weights_D,library,Understanding cells,3,0,0,0,0,0,3,3,3
+crossover,weights_D,library,Use Punnett squares to calculate probabilities of offspring types,54,8,5,6,3,0,15,9,11
+crossover,weights_D,library,Use Punnett squares to calculate ratios of offspring types,51,2,4,4,2,4,7,6,5
+crossover,weights_D,library,Use a letter-number grid,18,2,3,4,2,3,2,1,1
+crossover,weights_D,library,Use climate data to make predictions,75,5,4,0,0,-1,59,55,56
+crossover,weights_D,library,Use lines of latitude and longitude,33,0,1,0,0,1,33,33,32
+crossover,weights_D,library,Use scientific names to classify organisms,180,1,2,0,0,1,178,177,176
+crossover,weights_D,library,Weather and climate around the world,81,1,3,1,7,-4,71,70,70
+crossover,weights_D,rewrite,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+crossover,weights_D,rewrite,Cities of the Northeast,6,0,0,0,0,0,0,0,0
+crossover,weights_D,rewrite,Cities of the Southeast,9,0,0,0,0,0,0,0,0
+crossover,weights_D,rewrite,Cities of the West,3,0,0,0,0,0,0,0,0
+crossover,weights_D,rewrite,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+crossover,weights_D,rewrite,Compare ages of fossils in a rock sequence,30,1,1,2,2,0,14,14,13
+crossover,weights_D,rewrite,Compare properties of objects,150,12,13,11,18,-6,72,62,64
+crossover,weights_D,rewrite,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+crossover,weights_D,rewrite,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+crossover,weights_D,rewrite,Evaluate tests of engineering-design solutions,165,3,1,2,1,-1,150,149,149
+crossover,weights_D,rewrite,Explore air masses,3,0,0,0,0,0,3,3,3
+crossover,weights_D,rewrite,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+crossover,weights_D,rewrite,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+crossover,weights_D,rewrite,Identify and select countries of Oceania,153,3,6,0,1,2,151,148,145
+crossover,weights_D,rewrite,Identify and select countries of the Caribbean,135,5,6,1,6,-4,122,118,117
+crossover,weights_D,rewrite,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+crossover,weights_D,rewrite,Identify magnets that attract or repel,156,2,1,1,0,0,63,62,63
+crossover,weights_D,rewrite,"Identify mammals, birds, fish, reptiles, and amphibians",48,0,1,0,0,1,48,48,47
+crossover,weights_D,rewrite,Identify oceans and continents,111,0,6,0,0,6,111,111,105
+crossover,weights_D,rewrite,Identify state capitals of the Midwest,192,2,1,0,0,-1,192,190,191
+crossover,weights_D,rewrite,Identify state capitals of the Northeast,177,0,0,0,0,0,177,177,177
+crossover,weights_D,rewrite,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+crossover,weights_D,rewrite,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+crossover,weights_D,rewrite,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+crossover,weights_D,rewrite,Identify the Thirteen Colonies,222,8,28,0,1,19,219,211,193
+crossover,weights_D,rewrite,Interpret food webs I,27,0,2,1,0,3,20,20,20
+crossover,weights_D,rewrite,Interpret food webs II,30,3,1,2,2,-2,13,12,12
+crossover,weights_D,rewrite,Major U.S. cities,15,0,0,1,0,1,0,0,0
+crossover,weights_D,rewrite,Oceans and continents,153,1,10,0,0,9,153,152,143
+crossover,weights_D,rewrite,Read a map: cardinal directions,171,3,8,4,1,8,151,149,146
+crossover,weights_D,rewrite,Understanding cells,3,0,0,0,0,0,3,3,3
+crossover,weights_D,rewrite,Use lines of latitude and longitude,33,0,0,0,0,0,33,33,33
+crossover,weights_D,rewrite,Use scientific names to classify organisms,180,0,0,0,0,0,178,178,178
+crossover,native,library,Analyze data to compare properties of planets,108,12,1,5,5,-11,50,49,50
+crossover,native,library,Ancient Egypt: the Old Kingdom,3,0,0,0,0,0,0,0,0
+crossover,native,library,Angiosperm and conifer life cycles,6,0,0,0,0,0,6,6,6
+crossover,native,library,"Animal adaptations: beaks, mouths, and necks",105,2,2,1,2,-1,97,97,96
+crossover,native,library,Animal adaptations: feet and limbs,99,1,0,0,1,-2,98,97,98
+crossover,native,library,Animal adaptations: skins and body coverings,90,0,0,0,0,0,86,86,86
+crossover,native,library,Antebellum Period: slavery and politics part II,3,0,2,0,0,2,1,1,1
+crossover,native,library,Benefits of group behavior: African wild dogs,3,0,0,0,0,0,3,3,3
+crossover,native,library,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,6,0,0,0,0,0,6,6,6
+crossover,native,library,Causes of the American Revolution: the French and Indian War,3,0,0,1,0,1,2,2,2
+crossover,native,library,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,3,0,0,0,0,0,3,3,3
+crossover,native,library,Choose the sensory details that match the picture,9,0,0,0,0,0,9,9,9
+crossover,native,library,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+crossover,native,library,Cities of the Northeast,6,0,0,2,0,2,0,0,0
+crossover,native,library,Cities of the Southeast,9,0,1,1,0,2,0,0,0
+crossover,native,library,Cities of the West,3,0,0,0,1,-1,0,0,0
+crossover,native,library,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+crossover,native,library,Classify elementary substances and compounds using models,63,0,0,0,0,0,63,63,63
+crossover,native,library,Classify fruits and vegetables as plant parts,3,0,0,0,0,0,3,3,3
+crossover,native,library,Classify matter as solid or liquid,18,0,0,0,0,0,18,18,18
+crossover,native,library,"Classify matter as solid, liquid, or gas",42,0,0,0,0,0,42,42,42
+crossover,native,library,"Classify rocks as igneous, sedimentary, or metamorphic",15,0,0,0,0,0,15,15,15
+crossover,native,library,Classify symbiotic relationships,15,0,0,0,0,0,12,12,12
+crossover,native,library,Compare ages of fossils in a rock sequence,30,0,1,1,3,-1,14,14,13
+crossover,native,library,Compare concentrations of solutions,135,7,10,5,3,5,84,81,77
+crossover,native,library,Compare fossils to modern organisms,33,1,0,0,0,-1,27,27,27
+crossover,native,library,Compare magnitudes of magnetic forces,234,11,29,1,0,19,217,206,188
+crossover,native,library,Compare properties of objects,252,38,40,24,20,6,141,117,112
+crossover,native,library,Compare strengths of magnetic forces,126,3,2,1,3,-3,120,117,118
+crossover,native,library,Compare thermal energy transfers,66,3,4,0,0,1,66,63,62
+crossover,native,library,Describe and construct conifer life cycles,6,0,0,0,0,0,6,6,6
+crossover,native,library,Describe and construct flowering plant life cycles,9,0,2,0,0,2,3,3,3
+crossover,native,library,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+crossover,native,library,Describe ecosystems,147,2,0,1,3,-4,122,121,122
+crossover,native,library,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+crossover,native,library,Describe tectonic plate boundaries around the world,9,0,0,0,0,0,9,9,9
+crossover,native,library,Describe the effects of gene mutations on organisms,6,1,0,0,0,-1,6,5,6
+crossover,native,library,"Describe, classify, and compare kingdoms",57,2,1,1,0,0,54,52,53
+crossover,native,library,Determine the meaning of domain-specific words with pictures,27,2,1,2,0,1,11,9,11
+crossover,native,library,Diffusion across membranes,27,2,3,0,0,1,15,14,13
+crossover,native,library,Evaluate tests of engineering-design solutions,165,1,4,4,2,5,150,149,148
+crossover,native,library,Explore air masses,3,0,0,0,0,0,3,3,3
+crossover,native,library,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+crossover,native,library,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+crossover,native,library,Find evidence of changes to Earth's surface,12,0,0,0,0,0,11,11,11
+crossover,native,library,"Genes, proteins, and traits: understanding the genetic code",3,0,0,0,0,0,3,3,3
+crossover,native,library,How do balanced and unbalanced forces affect motion?,3,0,1,1,0,2,1,1,1
+crossover,native,library,How do plants use and change energy?,3,0,0,0,0,0,3,3,3
+crossover,native,library,How do sedimentary rocks form?,3,0,0,0,0,0,3,3,3
+crossover,native,library,Identify and compare air masses,15,0,0,3,0,3,4,4,4
+crossover,native,library,Identify and select countries of Oceania,153,21,15,0,0,-6,151,131,136
+crossover,native,library,Identify and select countries of the Caribbean,135,22,26,0,5,-1,123,107,97
+crossover,native,library,"Identify and sort solids, liquids, and gases",24,0,0,0,0,0,24,24,24
+crossover,native,library,"Identify appeals to ethos, pathos, and logos in advertisements",33,7,8,3,7,-3,16,9,11
+crossover,native,library,Identify common and scientific names,42,0,0,0,0,0,42,42,42
+crossover,native,library,Identify control and experimental groups,21,0,0,0,0,0,20,20,20
+crossover,native,library,Identify directions of forces,27,0,0,0,0,0,26,26,26
+crossover,native,library,Identify elementary substances and compounds using models,42,0,0,0,0,0,42,42,42
+crossover,native,library,Identify how particle motion affects temperature and pressure,123,2,4,3,0,5,110,109,107
+crossover,native,library,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+crossover,native,library,Identify magnets that attract or repel,156,18,7,18,10,-3,63,47,59
+crossover,native,library,"Identify mammals, birds, fish, reptiles, and amphibians",180,0,0,0,0,0,180,180,180
+crossover,native,library,Identify materials in objects,30,0,0,0,0,0,30,30,30
+crossover,native,library,Identify multiple materials in objects,48,0,1,1,1,1,45,45,44
+crossover,native,library,Identify oceans and continents,111,3,6,0,0,3,111,108,105
+crossover,native,library,Identify properties of an object,99,10,15,7,12,0,51,43,45
+crossover,native,library,Identify pushes and pulls,24,2,0,0,0,-2,18,17,18
+crossover,native,library,Identify rocks and minerals,69,0,0,0,0,0,69,69,69
+crossover,native,library,Identify roles in food chains,18,0,0,0,0,0,18,18,18
+crossover,native,library,Identify state capitals of the Midwest,192,0,0,0,0,0,192,192,192
+crossover,native,library,Identify state capitals of the Northeast,177,0,1,0,0,1,177,177,176
+crossover,native,library,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+crossover,native,library,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+crossover,native,library,Identify states of the Midwest,21,0,1,2,0,3,0,0,0
+crossover,native,library,Identify states of the Northeast,6,1,0,1,1,-1,1,0,1
+crossover,native,library,Identify states of the Southeast,9,0,0,0,0,0,0,0,0
+crossover,native,library,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+crossover,native,library,Identify the 50 states,18,1,1,0,0,0,1,0,1
+crossover,native,library,Identify the Thirteen Colonies,222,17,45,0,0,28,219,202,175
+crossover,native,library,Identify the experimental question,177,7,0,4,0,-3,166,162,166
+crossover,native,library,Interpret evidence from fossils in rock layers,3,0,0,1,0,1,2,2,2
+crossover,native,library,Interpret food webs,18,0,1,1,0,2,17,17,17
+crossover,native,library,Interpret food webs I,27,0,3,1,1,3,20,20,18
+crossover,native,library,Interpret food webs II,51,2,0,5,1,2,28,26,28
+crossover,native,library,Investigate primary succession on a volcanic island,3,0,0,0,0,0,3,3,3
+crossover,native,library,Life as a colonist,3,0,0,0,0,0,3,3,3
+crossover,native,library,Major U.S. cities,15,1,0,3,2,0,0,0,0
+crossover,native,library,Match chemical formulas to ball-and-stick models,12,1,0,0,1,-2,11,10,11
+crossover,native,library,Mesopotamian empires,6,0,0,0,0,0,6,6,6
+crossover,native,library,Middle colonies: founding and government,3,0,0,0,0,0,3,3,3
+crossover,native,library,Moss and fern life cycles,12,2,0,0,0,-2,7,6,7
+crossover,native,library,New England colonies: religion and government,3,0,0,0,0,0,0,0,0
+crossover,native,library,Oceans and continents,153,26,18,0,0,-8,153,127,135
+crossover,native,library,Origins of Christianity,3,0,0,0,0,0,2,2,2
+crossover,native,library,Origins of scientific names,12,0,0,0,0,0,12,12,12
+crossover,native,library,Read a map: cardinal directions,171,0,4,5,3,6,151,151,150
+crossover,native,library,Read a topographic map,3,0,0,0,0,0,3,3,3
+crossover,native,library,Read and understand informational passages,15,0,0,0,0,0,15,15,15
+crossover,native,library,Read graphic organizers,27,1,1,1,1,0,20,19,19
+crossover,native,library,Read passages about animals,21,0,0,0,1,-1,20,20,20
+crossover,native,library,Seed disperser: Eurasian red squirrel,3,0,0,0,0,0,3,3,3
+crossover,native,library,State and local government,6,0,0,0,0,0,6,6,6
+crossover,native,library,The American Revolution: the Thirteen Colonies under British rule,3,1,0,1,0,0,1,0,1
+crossover,native,library,The Civil War: war tactics and the home front,3,0,0,0,0,0,3,3,3
+crossover,native,library,The Mongol Empire,6,0,0,0,0,0,6,6,6
+crossover,native,library,The greenhouse effect,3,0,0,0,0,0,0,0,0
+crossover,native,library,Trade and specialization,213,0,0,0,0,0,213,213,213
+crossover,native,library,Understanding cells,3,0,0,0,0,0,3,3,3
+crossover,native,library,Use Punnett squares to calculate probabilities of offspring types,54,8,5,6,3,0,15,9,11
+crossover,native,library,Use Punnett squares to calculate ratios of offspring types,51,2,4,6,2,6,7,6,5
+crossover,native,library,Use a letter-number grid,18,2,3,4,2,3,2,1,1
+crossover,native,library,Use climate data to make predictions,75,5,4,0,0,-1,59,55,56
+crossover,native,library,Use lines of latitude and longitude,33,0,1,0,0,1,33,33,32
+crossover,native,library,Use scientific names to classify organisms,180,1,2,0,0,1,178,177,176
+crossover,native,library,Weather and climate around the world,81,1,3,2,7,-3,71,70,70
+crossover,native,rewrite,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+crossover,native,rewrite,Cities of the Northeast,6,0,0,1,0,1,0,0,0
+crossover,native,rewrite,Cities of the Southeast,9,0,0,1,0,1,0,0,0
+crossover,native,rewrite,Cities of the West,3,0,0,0,0,0,0,0,0
+crossover,native,rewrite,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+crossover,native,rewrite,Compare ages of fossils in a rock sequence,30,1,1,2,2,0,14,14,13
+crossover,native,rewrite,Compare properties of objects,150,13,13,11,18,-7,73,63,65
+crossover,native,rewrite,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+crossover,native,rewrite,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+crossover,native,rewrite,Evaluate tests of engineering-design solutions,165,2,1,2,1,0,150,149,149
+crossover,native,rewrite,Explore air masses,3,0,0,0,0,0,3,3,3
+crossover,native,rewrite,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+crossover,native,rewrite,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+crossover,native,rewrite,Identify and select countries of Oceania,153,4,6,0,1,1,151,148,145
+crossover,native,rewrite,Identify and select countries of the Caribbean,135,6,6,1,6,-5,123,118,117
+crossover,native,rewrite,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+crossover,native,rewrite,Identify magnets that attract or repel,156,3,1,1,0,-1,63,62,63
+crossover,native,rewrite,"Identify mammals, birds, fish, reptiles, and amphibians",48,0,1,0,0,1,48,48,47
+crossover,native,rewrite,Identify oceans and continents,111,0,6,0,0,6,111,111,105
+crossover,native,rewrite,Identify state capitals of the Midwest,192,2,1,0,0,-1,192,190,191
+crossover,native,rewrite,Identify state capitals of the Northeast,177,0,0,0,0,0,177,177,177
+crossover,native,rewrite,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+crossover,native,rewrite,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+crossover,native,rewrite,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+crossover,native,rewrite,Identify the Thirteen Colonies,222,8,28,0,1,19,219,211,193
+crossover,native,rewrite,Interpret food webs I,27,0,2,1,0,3,20,20,20
+crossover,native,rewrite,Interpret food webs II,30,2,1,2,2,-1,13,12,12
+crossover,native,rewrite,Major U.S. cities,15,0,0,0,0,0,0,0,0
+crossover,native,rewrite,Oceans and continents,153,1,10,0,0,9,153,152,143
+crossover,native,rewrite,Read a map: cardinal directions,171,3,8,5,1,9,151,149,146
+crossover,native,rewrite,Understanding cells,3,0,0,0,0,0,3,3,3
+crossover,native,rewrite,Use lines of latitude and longitude,33,0,0,0,0,0,33,33,33
+crossover,native,rewrite,Use scientific names to classify organisms,180,0,0,0,0,0,178,178,178
+expanded,native,short_before,Analyze data to compare properties of planets,108,13,3,5,4,-9,50,47,49
+expanded,native,short_before,Ancient Egypt: the Old Kingdom,3,0,0,0,0,0,0,0,0
+expanded,native,short_before,Angiosperm and conifer life cycles,6,0,0,0,0,0,6,6,6
+expanded,native,short_before,"Animal adaptations: beaks, mouths, and necks",105,3,3,3,3,0,97,95,95
+expanded,native,short_before,Animal adaptations: feet and limbs,99,1,0,0,1,-2,98,97,98
+expanded,native,short_before,Animal adaptations: skins and body coverings,90,0,0,2,1,1,86,86,86
+expanded,native,short_before,Antebellum Period: slavery and politics part II,3,0,3,0,0,3,1,1,0
+expanded,native,short_before,Benefits of group behavior: African wild dogs,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,6,0,0,0,0,0,6,6,6
+expanded,native,short_before,Causes of the American Revolution: the French and Indian War,3,0,0,1,0,1,2,2,2
+expanded,native,short_before,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,Choose the sensory details that match the picture,9,0,0,0,0,0,9,9,9
+expanded,native,short_before,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+expanded,native,short_before,Cities of the Northeast,6,0,0,2,2,0,0,0,0
+expanded,native,short_before,Cities of the Southeast,9,0,1,0,0,1,0,0,0
+expanded,native,short_before,Cities of the West,3,0,1,0,0,1,0,0,0
+expanded,native,short_before,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,Classify elementary substances and compounds using models,63,2,6,0,0,4,63,61,57
+expanded,native,short_before,Classify fruits and vegetables as plant parts,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,Classify matter as solid or liquid,18,0,0,0,0,0,18,18,18
+expanded,native,short_before,"Classify matter as solid, liquid, or gas",42,0,0,0,0,0,42,42,42
+expanded,native,short_before,"Classify rocks as igneous, sedimentary, or metamorphic",15,0,0,0,0,0,15,15,15
+expanded,native,short_before,Classify symbiotic relationships,15,0,0,0,0,0,12,12,12
+expanded,native,short_before,Compare ages of fossils in a rock sequence,30,1,1,4,4,0,14,13,14
+expanded,native,short_before,Compare concentrations of solutions,135,7,9,6,6,2,84,80,78
+expanded,native,short_before,Compare fossils to modern organisms,33,7,2,0,0,-5,27,22,25
+expanded,native,short_before,Compare magnitudes of magnetic forces,234,24,37,0,2,11,217,195,180
+expanded,native,short_before,Compare properties of objects,252,93,84,27,21,-3,141,69,69
+expanded,native,short_before,Compare strengths of magnetic forces,126,0,6,0,3,3,120,120,114
+expanded,native,short_before,Compare thermal energy transfers,66,8,4,0,0,-4,66,58,62
+expanded,native,short_before,Describe and construct conifer life cycles,6,0,0,0,0,0,6,6,6
+expanded,native,short_before,Describe and construct flowering plant life cycles,9,0,2,3,1,4,3,3,3
+expanded,native,short_before,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+expanded,native,short_before,Describe ecosystems,147,2,5,13,6,10,122,120,117
+expanded,native,short_before,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+expanded,native,short_before,Describe tectonic plate boundaries around the world,9,0,1,0,0,1,9,9,8
+expanded,native,short_before,Describe the effects of gene mutations on organisms,6,1,0,0,0,-1,6,5,6
+expanded,native,short_before,"Describe, classify, and compare kingdoms",57,23,24,1,0,2,54,31,31
+expanded,native,short_before,Determine the meaning of domain-specific words with pictures,27,2,3,5,2,4,11,10,9
+expanded,native,short_before,Diffusion across membranes,27,3,4,0,2,-1,15,13,12
+expanded,native,short_before,Evaluate tests of engineering-design solutions,165,28,22,5,5,-6,150,122,130
+expanded,native,short_before,Explore air masses,3,1,0,0,0,-1,3,2,3
+expanded,native,short_before,Explore chemical structure and properties: food flavors,3,1,0,0,0,-1,3,2,3
+expanded,native,short_before,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,Find evidence of changes to Earth's surface,12,0,0,0,0,0,11,11,11
+expanded,native,short_before,"Genes, proteins, and traits: understanding the genetic code",3,0,0,0,0,0,3,3,3
+expanded,native,short_before,How do balanced and unbalanced forces affect motion?,3,0,3,0,0,3,1,1,0
+expanded,native,short_before,How do plants use and change energy?,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,How do sedimentary rocks form?,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,Identify and compare air masses,15,1,2,0,0,1,4,4,4
+expanded,native,short_before,Identify and select countries of Oceania,153,51,65,0,0,14,151,102,86
+expanded,native,short_before,Identify and select countries of the Caribbean,135,54,72,0,3,15,123,75,51
+expanded,native,short_before,"Identify and sort solids, liquids, and gases",24,0,0,0,0,0,24,24,24
+expanded,native,short_before,"Identify appeals to ethos, pathos, and logos in advertisements",33,12,11,5,5,-1,16,8,7
+expanded,native,short_before,Identify common and scientific names,42,2,4,0,0,2,42,40,38
+expanded,native,short_before,Identify control and experimental groups,21,0,0,1,0,1,20,20,20
+expanded,native,short_before,Identify directions of forces,27,14,8,0,0,-6,26,13,18
+expanded,native,short_before,Identify elementary substances and compounds using models,42,2,0,0,0,-2,42,40,42
+expanded,native,short_before,Identify how particle motion affects temperature and pressure,123,3,1,2,0,0,110,107,109
+expanded,native,short_before,Identify independent and dependent variables,21,1,1,0,0,0,21,20,20
+expanded,native,short_before,Identify magnets that attract or repel,156,8,18,6,11,5,63,57,49
+expanded,native,short_before,"Identify mammals, birds, fish, reptiles, and amphibians",180,22,20,0,0,-2,180,158,160
+expanded,native,short_before,Identify materials in objects,30,1,0,0,0,-1,30,29,30
+expanded,native,short_before,Identify multiple materials in objects,48,1,1,1,3,-2,45,44,44
+expanded,native,short_before,Identify oceans and continents,111,49,67,0,0,18,111,62,44
+expanded,native,short_before,Identify properties of an object,99,16,25,16,8,17,51,38,34
+expanded,native,short_before,Identify pushes and pulls,24,0,1,1,2,0,18,18,17
+expanded,native,short_before,Identify rocks and minerals,69,13,14,0,0,1,69,56,55
+expanded,native,short_before,Identify roles in food chains,18,0,0,0,0,0,18,18,18
+expanded,native,short_before,Identify state capitals of the Midwest,192,3,5,0,0,2,192,189,187
+expanded,native,short_before,Identify state capitals of the Northeast,177,2,0,0,0,-2,177,175,177
+expanded,native,short_before,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+expanded,native,short_before,Identify state capitals of the West,192,5,3,0,0,-2,192,187,189
+expanded,native,short_before,Identify states of the Midwest,21,1,1,2,4,-2,0,0,0
+expanded,native,short_before,Identify states of the Northeast,6,1,1,1,0,1,1,0,0
+expanded,native,short_before,Identify states of the Southeast,9,0,0,0,1,-1,0,0,0
+expanded,native,short_before,Identify the 50 state capitals,171,3,0,0,0,-3,171,168,171
+expanded,native,short_before,Identify the 50 states,18,1,2,5,4,2,1,1,0
+expanded,native,short_before,Identify the Thirteen Colonies,222,35,87,3,1,54,219,184,134
+expanded,native,short_before,Identify the experimental question,177,24,16,4,1,-5,166,145,153
+expanded,native,short_before,Interpret evidence from fossils in rock layers,3,0,1,1,1,1,2,2,1
+expanded,native,short_before,Interpret food webs,18,1,0,0,0,-1,17,16,17
+expanded,native,short_before,Interpret food webs I,27,2,2,1,0,1,20,18,18
+expanded,native,short_before,Interpret food webs II,51,5,2,3,4,-4,28,24,27
+expanded,native,short_before,Investigate primary succession on a volcanic island,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,Life as a colonist,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,Major U.S. cities,15,1,1,0,1,-1,0,0,0
+expanded,native,short_before,Match chemical formulas to ball-and-stick models,12,3,0,0,0,-3,11,8,11
+expanded,native,short_before,Mesopotamian empires,6,0,0,0,0,0,6,6,6
+expanded,native,short_before,Middle colonies: founding and government,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,Moss and fern life cycles,12,0,1,0,0,1,7,7,7
+expanded,native,short_before,New England colonies: religion and government,3,0,0,0,0,0,0,0,0
+expanded,native,short_before,Oceans and continents,153,59,92,0,0,33,153,94,61
+expanded,native,short_before,Origins of Christianity,3,0,1,0,0,1,2,2,1
+expanded,native,short_before,Origins of scientific names,12,0,0,0,0,0,12,12,12
+expanded,native,short_before,Read a map: cardinal directions,171,23,24,6,3,4,151,129,130
+expanded,native,short_before,Read a topographic map,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,Read and understand informational passages,15,0,0,0,0,0,15,15,15
+expanded,native,short_before,Read graphic organizers,27,5,5,1,5,-4,20,15,15
+expanded,native,short_before,Read passages about animals,21,1,0,0,1,-2,20,19,20
+expanded,native,short_before,Seed disperser: Eurasian red squirrel,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,State and local government,6,0,0,0,0,0,6,6,6
+expanded,native,short_before,The American Revolution: the Thirteen Colonies under British rule,3,0,0,1,0,1,1,1,1
+expanded,native,short_before,The Civil War: war tactics and the home front,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,The Mongol Empire,6,1,1,0,0,0,6,5,5
+expanded,native,short_before,The greenhouse effect,3,0,0,0,0,0,0,0,0
+expanded,native,short_before,Trade and specialization,213,0,0,0,0,0,213,213,213
+expanded,native,short_before,Understanding cells,3,0,0,0,0,0,3,3,3
+expanded,native,short_before,Use Punnett squares to calculate probabilities of offspring types,54,11,4,3,8,-12,15,7,14
+expanded,native,short_before,Use Punnett squares to calculate ratios of offspring types,51,1,3,9,3,8,7,7,6
+expanded,native,short_before,Use a letter-number grid,18,2,3,7,4,4,2,1,1
+expanded,native,short_before,Use climate data to make predictions,75,6,6,0,1,-1,59,53,55
+expanded,native,short_before,Use lines of latitude and longitude,33,5,9,0,0,4,33,28,24
+expanded,native,short_before,Use scientific names to classify organisms,180,0,0,1,0,1,178,178,178
+expanded,native,short_before,Weather and climate around the world,81,15,18,4,4,3,71,56,55
+expanded,native,short_after,Analyze data to compare properties of planets,108,12,7,4,7,-8,50,49,43
+expanded,native,short_after,Ancient Egypt: the Old Kingdom,3,0,0,1,0,1,0,0,0
+expanded,native,short_after,Angiosperm and conifer life cycles,6,0,0,0,0,0,6,6,6
+expanded,native,short_after,"Animal adaptations: beaks, mouths, and necks",105,2,3,1,2,0,97,96,96
+expanded,native,short_after,Animal adaptations: feet and limbs,99,0,0,0,1,-1,98,98,98
+expanded,native,short_after,Animal adaptations: skins and body coverings,90,0,0,0,1,-1,86,86,86
+expanded,native,short_after,Antebellum Period: slavery and politics part II,3,1,2,0,0,1,1,0,1
+expanded,native,short_after,Benefits of group behavior: African wild dogs,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,6,0,0,0,0,0,6,6,6
+expanded,native,short_after,Causes of the American Revolution: the French and Indian War,3,0,0,0,0,0,2,2,2
+expanded,native,short_after,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,Choose the sensory details that match the picture,9,0,0,0,0,0,9,9,9
+expanded,native,short_after,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+expanded,native,short_after,Cities of the Northeast,6,0,0,0,0,0,0,0,0
+expanded,native,short_after,Cities of the Southeast,9,0,1,1,0,2,0,0,0
+expanded,native,short_after,Cities of the West,3,0,0,0,0,0,0,0,0
+expanded,native,short_after,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,Classify elementary substances and compounds using models,63,0,0,0,0,0,63,63,63
+expanded,native,short_after,Classify fruits and vegetables as plant parts,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,Classify matter as solid or liquid,18,0,0,0,0,0,18,18,18
+expanded,native,short_after,"Classify matter as solid, liquid, or gas",42,0,0,0,0,0,42,42,42
+expanded,native,short_after,"Classify rocks as igneous, sedimentary, or metamorphic",15,0,0,0,0,0,15,15,15
+expanded,native,short_after,Classify symbiotic relationships,15,0,0,0,0,0,12,12,12
+expanded,native,short_after,Compare ages of fossils in a rock sequence,30,0,3,2,2,3,14,14,12
+expanded,native,short_after,Compare concentrations of solutions,135,10,8,4,3,-1,84,78,78
+expanded,native,short_after,Compare fossils to modern organisms,33,0,1,0,0,1,27,27,26
+expanded,native,short_after,Compare magnitudes of magnetic forces,234,10,21,0,1,10,217,207,196
+expanded,native,short_after,Compare properties of objects,252,44,43,26,15,10,141,111,108
+expanded,native,short_after,Compare strengths of magnetic forces,126,4,1,0,3,-6,120,116,119
+expanded,native,short_after,Compare thermal energy transfers,66,0,4,0,0,4,66,66,62
+expanded,native,short_after,Describe and construct conifer life cycles,6,0,0,0,0,0,6,6,6
+expanded,native,short_after,Describe and construct flowering plant life cycles,9,0,1,0,0,1,3,3,3
+expanded,native,short_after,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+expanded,native,short_after,Describe ecosystems,147,1,0,3,4,-2,122,122,122
+expanded,native,short_after,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+expanded,native,short_after,Describe tectonic plate boundaries around the world,9,0,0,0,0,0,9,9,9
+expanded,native,short_after,Describe the effects of gene mutations on organisms,6,1,0,0,0,-1,6,5,6
+expanded,native,short_after,"Describe, classify, and compare kingdoms",57,2,1,0,0,-1,54,52,53
+expanded,native,short_after,Determine the meaning of domain-specific words with pictures,27,2,1,3,0,2,11,9,11
+expanded,native,short_after,Diffusion across membranes,27,2,3,0,1,0,15,14,13
+expanded,native,short_after,Evaluate tests of engineering-design solutions,165,3,2,3,4,-2,150,147,150
+expanded,native,short_after,Explore air masses,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,Explore chemical structure and properties: food flavors,3,1,0,0,0,-1,3,2,3
+expanded,native,short_after,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,Find evidence of changes to Earth's surface,12,0,0,1,0,1,11,11,11
+expanded,native,short_after,"Genes, proteins, and traits: understanding the genetic code",3,0,0,0,0,0,3,3,3
+expanded,native,short_after,How do balanced and unbalanced forces affect motion?,3,0,2,1,0,3,1,1,1
+expanded,native,short_after,How do plants use and change energy?,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,How do sedimentary rocks form?,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,Identify and compare air masses,15,1,0,2,0,1,4,4,4
+expanded,native,short_after,Identify and select countries of Oceania,153,23,15,0,0,-8,151,129,136
+expanded,native,short_after,Identify and select countries of the Caribbean,135,17,25,1,3,6,123,111,98
+expanded,native,short_after,"Identify and sort solids, liquids, and gases",24,0,0,0,0,0,24,24,24
+expanded,native,short_after,"Identify appeals to ethos, pathos, and logos in advertisements",33,2,13,2,7,6,16,14,6
+expanded,native,short_after,Identify common and scientific names,42,0,0,0,0,0,42,42,42
+expanded,native,short_after,Identify control and experimental groups,21,0,0,0,0,0,20,20,20
+expanded,native,short_after,Identify directions of forces,27,0,0,0,0,0,26,26,26
+expanded,native,short_after,Identify elementary substances and compounds using models,42,1,0,0,0,-1,42,41,42
+expanded,native,short_after,Identify how particle motion affects temperature and pressure,123,2,1,2,0,1,110,108,109
+expanded,native,short_after,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+expanded,native,short_after,Identify magnets that attract or repel,156,10,11,14,9,6,63,55,56
+expanded,native,short_after,"Identify mammals, birds, fish, reptiles, and amphibians",180,0,0,0,0,0,180,180,180
+expanded,native,short_after,Identify materials in objects,30,0,0,0,0,0,30,30,30
+expanded,native,short_after,Identify multiple materials in objects,48,1,0,1,0,0,45,44,45
+expanded,native,short_after,Identify oceans and continents,111,1,4,0,0,3,111,110,107
+expanded,native,short_after,Identify properties of an object,99,8,14,8,10,4,51,48,44
+expanded,native,short_after,Identify pushes and pulls,24,3,2,0,0,-1,18,17,16
+expanded,native,short_after,Identify rocks and minerals,69,0,0,0,0,0,69,69,69
+expanded,native,short_after,Identify roles in food chains,18,0,0,0,0,0,18,18,18
+expanded,native,short_after,Identify state capitals of the Midwest,192,0,0,0,0,0,192,192,192
+expanded,native,short_after,Identify state capitals of the Northeast,177,0,0,0,0,0,177,177,177
+expanded,native,short_after,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+expanded,native,short_after,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+expanded,native,short_after,Identify states of the Midwest,21,1,1,2,1,1,0,0,0
+expanded,native,short_after,Identify states of the Northeast,6,1,1,0,1,-1,1,0,0
+expanded,native,short_after,Identify states of the Southeast,9,0,0,0,0,0,0,0,0
+expanded,native,short_after,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+expanded,native,short_after,Identify the 50 states,18,2,1,0,1,-2,1,0,1
+expanded,native,short_after,Identify the Thirteen Colonies,222,17,38,0,0,21,219,202,182
+expanded,native,short_after,Identify the experimental question,177,5,1,4,0,0,166,164,165
+expanded,native,short_after,Interpret evidence from fossils in rock layers,3,0,0,1,0,1,2,2,2
+expanded,native,short_after,Interpret food webs,18,1,2,1,0,2,17,16,16
+expanded,native,short_after,Interpret food webs I,27,0,4,1,1,4,20,20,17
+expanded,native,short_after,Interpret food webs II,51,1,2,5,2,4,28,27,26
+expanded,native,short_after,Investigate primary succession on a volcanic island,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,Life as a colonist,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,Major U.S. cities,15,1,0,1,4,-4,0,0,0
+expanded,native,short_after,Match chemical formulas to ball-and-stick models,12,2,1,0,0,-1,11,9,10
+expanded,native,short_after,Mesopotamian empires,6,0,0,0,0,0,6,6,6
+expanded,native,short_after,Middle colonies: founding and government,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,Moss and fern life cycles,12,1,0,1,1,-1,7,6,7
+expanded,native,short_after,New England colonies: religion and government,3,0,0,0,0,0,0,0,0
+expanded,native,short_after,Oceans and continents,153,27,17,0,0,-10,153,126,136
+expanded,native,short_after,Origins of Christianity,3,0,0,0,0,0,2,2,2
+expanded,native,short_after,Origins of scientific names,12,0,0,0,0,0,12,12,12
+expanded,native,short_after,Read a map: cardinal directions,171,2,5,4,3,4,151,150,149
+expanded,native,short_after,Read a topographic map,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,Read and understand informational passages,15,0,0,0,0,0,15,15,15
+expanded,native,short_after,Read graphic organizers,27,1,1,1,1,0,20,19,19
+expanded,native,short_after,Read passages about animals,21,0,0,0,1,-1,20,20,20
+expanded,native,short_after,Seed disperser: Eurasian red squirrel,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,State and local government,6,0,0,0,0,0,6,6,6
+expanded,native,short_after,The American Revolution: the Thirteen Colonies under British rule,3,1,0,1,0,0,1,0,1
+expanded,native,short_after,The Civil War: war tactics and the home front,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,The Mongol Empire,6,0,1,0,0,1,6,6,5
+expanded,native,short_after,The greenhouse effect,3,0,0,0,1,-1,0,0,0
+expanded,native,short_after,Trade and specialization,213,0,0,0,0,0,213,213,213
+expanded,native,short_after,Understanding cells,3,0,0,0,0,0,3,3,3
+expanded,native,short_after,Use Punnett squares to calculate probabilities of offspring types,54,9,2,4,4,-7,15,9,13
+expanded,native,short_after,Use Punnett squares to calculate ratios of offspring types,51,2,5,4,4,3,7,6,5
+expanded,native,short_after,Use a letter-number grid,18,2,4,2,1,3,2,1,1
+expanded,native,short_after,Use climate data to make predictions,75,1,5,2,0,6,59,59,56
+expanded,native,short_after,Use lines of latitude and longitude,33,0,0,0,0,0,33,33,33
+expanded,native,short_after,Use scientific names to classify organisms,180,0,0,0,0,0,178,178,178
+expanded,native,short_after,Weather and climate around the world,81,4,4,4,6,-2,71,67,69
+expanded,native,long_before,Analyze data to compare properties of planets,108,13,3,5,8,-13,50,46,47
+expanded,native,long_before,Ancient Egypt: the Old Kingdom,3,0,0,0,0,0,0,0,0
+expanded,native,long_before,Angiosperm and conifer life cycles,6,0,0,0,0,0,6,6,6
+expanded,native,long_before,"Animal adaptations: beaks, mouths, and necks",105,9,7,4,4,-2,97,90,91
+expanded,native,long_before,Animal adaptations: feet and limbs,99,0,0,0,1,-1,98,98,98
+expanded,native,long_before,Animal adaptations: skins and body coverings,90,0,0,1,2,-1,86,86,86
+expanded,native,long_before,Antebellum Period: slavery and politics part II,3,1,2,0,0,1,1,0,0
+expanded,native,long_before,Benefits of group behavior: African wild dogs,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,6,0,0,0,0,0,6,6,6
+expanded,native,long_before,Causes of the American Revolution: the French and Indian War,3,0,0,1,0,1,2,2,2
+expanded,native,long_before,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,Choose the sensory details that match the picture,9,0,0,0,0,0,9,9,9
+expanded,native,long_before,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+expanded,native,long_before,Cities of the Northeast,6,0,0,2,0,2,0,0,0
+expanded,native,long_before,Cities of the Southeast,9,0,1,0,1,0,0,0,0
+expanded,native,long_before,Cities of the West,3,0,1,1,0,2,0,0,0
+expanded,native,long_before,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,Classify elementary substances and compounds using models,63,3,3,0,0,0,63,60,60
+expanded,native,long_before,Classify fruits and vegetables as plant parts,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,Classify matter as solid or liquid,18,0,0,0,0,0,18,18,18
+expanded,native,long_before,"Classify matter as solid, liquid, or gas",42,0,0,0,0,0,42,42,42
+expanded,native,long_before,"Classify rocks as igneous, sedimentary, or metamorphic",15,0,0,0,0,0,15,15,15
+expanded,native,long_before,Classify symbiotic relationships,15,0,0,0,0,0,12,12,12
+expanded,native,long_before,Compare ages of fossils in a rock sequence,30,2,5,5,3,5,14,13,10
+expanded,native,long_before,Compare concentrations of solutions,135,6,19,8,9,12,84,80,70
+expanded,native,long_before,Compare fossils to modern organisms,33,6,2,0,0,-4,27,23,25
+expanded,native,long_before,Compare magnitudes of magnetic forces,234,48,75,0,3,24,217,175,143
+expanded,native,long_before,Compare properties of objects,252,87,62,26,33,-32,141,74,89
+expanded,native,long_before,Compare strengths of magnetic forces,126,19,23,2,4,2,120,101,99
+expanded,native,long_before,Compare thermal energy transfers,66,8,18,0,0,10,66,58,48
+expanded,native,long_before,Describe and construct conifer life cycles,6,2,2,0,0,0,6,4,4
+expanded,native,long_before,Describe and construct flowering plant life cycles,9,1,3,0,1,1,3,3,2
+expanded,native,long_before,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+expanded,native,long_before,Describe ecosystems,147,2,2,10,7,3,122,120,121
+expanded,native,long_before,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+expanded,native,long_before,Describe tectonic plate boundaries around the world,9,0,0,0,0,0,9,9,9
+expanded,native,long_before,Describe the effects of gene mutations on organisms,6,1,1,0,0,0,6,5,5
+expanded,native,long_before,"Describe, classify, and compare kingdoms",57,12,21,0,0,9,54,43,35
+expanded,native,long_before,Determine the meaning of domain-specific words with pictures,27,3,4,5,3,3,11,9,8
+expanded,native,long_before,Diffusion across membranes,27,1,2,0,0,1,15,14,14
+expanded,native,long_before,Evaluate tests of engineering-design solutions,165,29,14,1,7,-21,150,123,139
+expanded,native,long_before,Explore air masses,3,1,0,0,0,-1,3,2,3
+expanded,native,long_before,Explore chemical structure and properties: food flavors,3,1,0,0,0,-1,3,2,3
+expanded,native,long_before,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,Find evidence of changes to Earth's surface,12,0,0,1,0,1,11,11,11
+expanded,native,long_before,"Genes, proteins, and traits: understanding the genetic code",3,0,2,0,0,2,3,3,1
+expanded,native,long_before,How do balanced and unbalanced forces affect motion?,3,0,1,0,0,1,1,1,0
+expanded,native,long_before,How do plants use and change energy?,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,How do sedimentary rocks form?,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,Identify and compare air masses,15,1,2,2,1,2,4,4,4
+expanded,native,long_before,Identify and select countries of Oceania,153,64,67,0,0,3,151,89,84
+expanded,native,long_before,Identify and select countries of the Caribbean,135,67,67,0,3,-3,123,62,56
+expanded,native,long_before,"Identify and sort solids, liquids, and gases",24,0,0,0,0,0,24,24,24
+expanded,native,long_before,"Identify appeals to ethos, pathos, and logos in advertisements",33,13,12,5,5,-1,16,8,5
+expanded,native,long_before,Identify common and scientific names,42,1,2,0,0,1,42,41,40
+expanded,native,long_before,Identify control and experimental groups,21,0,0,1,0,1,20,20,20
+expanded,native,long_before,Identify directions of forces,27,11,8,0,0,-3,26,16,18
+expanded,native,long_before,Identify elementary substances and compounds using models,42,2,0,0,0,-2,42,40,42
+expanded,native,long_before,Identify how particle motion affects temperature and pressure,123,30,10,1,3,-22,110,83,102
+expanded,native,long_before,Identify independent and dependent variables,21,2,2,0,0,0,21,19,19
+expanded,native,long_before,Identify magnets that attract or repel,156,18,33,17,15,17,63,53,35
+expanded,native,long_before,"Identify mammals, birds, fish, reptiles, and amphibians",180,26,16,0,0,-10,180,154,164
+expanded,native,long_before,Identify materials in objects,30,3,3,0,0,0,30,27,27
+expanded,native,long_before,Identify multiple materials in objects,48,2,1,0,2,-3,45,43,44
+expanded,native,long_before,Identify oceans and continents,111,33,41,0,0,8,111,78,70
+expanded,native,long_before,Identify properties of an object,99,24,25,15,15,1,51,33,34
+expanded,native,long_before,Identify pushes and pulls,24,1,3,1,2,1,18,18,15
+expanded,native,long_before,Identify rocks and minerals,69,14,14,0,0,0,69,55,55
+expanded,native,long_before,Identify roles in food chains,18,0,0,0,0,0,18,18,18
+expanded,native,long_before,Identify state capitals of the Midwest,192,4,5,0,0,1,192,188,187
+expanded,native,long_before,Identify state capitals of the Northeast,177,5,4,0,0,-1,177,172,173
+expanded,native,long_before,Identify state capitals of the Southeast,204,0,4,0,0,4,204,204,200
+expanded,native,long_before,Identify state capitals of the West,192,8,8,0,0,0,192,184,184
+expanded,native,long_before,Identify states of the Midwest,21,0,1,4,4,1,0,0,0
+expanded,native,long_before,Identify states of the Northeast,6,0,1,1,2,0,1,1,0
+expanded,native,long_before,Identify states of the Southeast,9,0,0,3,3,0,0,0,0
+expanded,native,long_before,Identify the 50 state capitals,171,3,4,0,0,1,171,168,167
+expanded,native,long_before,Identify the 50 states,18,2,2,3,3,0,1,0,0
+expanded,native,long_before,Identify the Thirteen Colonies,222,54,95,1,0,42,219,165,125
+expanded,native,long_before,Identify the experimental question,177,22,15,1,0,-6,166,145,154
+expanded,native,long_before,Interpret evidence from fossils in rock layers,3,0,1,1,0,2,2,2,1
+expanded,native,long_before,Interpret food webs,18,0,1,0,0,1,17,17,16
+expanded,native,long_before,Interpret food webs I,27,2,4,1,1,2,20,18,16
+expanded,native,long_before,Interpret food webs II,51,3,3,5,4,1,28,25,27
+expanded,native,long_before,Investigate primary succession on a volcanic island,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,Life as a colonist,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,Major U.S. cities,15,1,0,2,1,0,0,0,0
+expanded,native,long_before,Match chemical formulas to ball-and-stick models,12,3,1,0,1,-3,11,8,10
+expanded,native,long_before,Mesopotamian empires,6,0,0,0,0,0,6,6,6
+expanded,native,long_before,Middle colonies: founding and government,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,Moss and fern life cycles,12,0,0,0,0,0,7,7,7
+expanded,native,long_before,New England colonies: religion and government,3,0,0,0,0,0,0,0,0
+expanded,native,long_before,Oceans and continents,153,70,74,0,0,4,153,83,79
+expanded,native,long_before,Origins of Christianity,3,0,0,0,1,-1,2,2,2
+expanded,native,long_before,Origins of scientific names,12,0,0,0,0,0,12,12,12
+expanded,native,long_before,Read a map: cardinal directions,171,55,54,5,3,1,151,98,99
+expanded,native,long_before,Read a topographic map,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,Read and understand informational passages,15,0,0,0,0,0,15,15,15
+expanded,native,long_before,Read graphic organizers,27,3,5,0,2,0,20,17,15
+expanded,native,long_before,Read passages about animals,21,0,0,0,1,-1,20,20,20
+expanded,native,long_before,Seed disperser: Eurasian red squirrel,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,State and local government,6,0,0,0,0,0,6,6,6
+expanded,native,long_before,The American Revolution: the Thirteen Colonies under British rule,3,1,2,0,0,1,1,0,0
+expanded,native,long_before,The Civil War: war tactics and the home front,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,The Mongol Empire,6,3,1,0,0,-2,6,3,5
+expanded,native,long_before,The greenhouse effect,3,0,0,0,0,0,0,0,0
+expanded,native,long_before,Trade and specialization,213,2,1,0,0,-1,213,211,212
+expanded,native,long_before,Understanding cells,3,0,0,0,0,0,3,3,3
+expanded,native,long_before,Use Punnett squares to calculate probabilities of offspring types,54,7,6,4,8,-5,15,9,9
+expanded,native,long_before,Use Punnett squares to calculate ratios of offspring types,51,1,5,9,4,9,7,6,5
+expanded,native,long_before,Use a letter-number grid,18,1,2,3,5,-1,2,2,2
+expanded,native,long_before,Use climate data to make predictions,75,4,11,0,0,7,59,55,50
+expanded,native,long_before,Use lines of latitude and longitude,33,5,6,0,0,1,33,28,27
+expanded,native,long_before,Use scientific names to classify organisms,180,1,1,1,0,1,178,177,177
+expanded,native,long_before,Weather and climate around the world,81,16,21,4,5,4,71,55,52
+expanded,native,long_after,Analyze data to compare properties of planets,108,13,2,3,10,-18,50,49,49
+expanded,native,long_after,Ancient Egypt: the Old Kingdom,3,0,0,1,0,1,0,0,0
+expanded,native,long_after,Angiosperm and conifer life cycles,6,0,0,0,0,0,6,6,6
+expanded,native,long_after,"Animal adaptations: beaks, mouths, and necks",105,3,2,1,3,-3,97,95,97
+expanded,native,long_after,Animal adaptations: feet and limbs,99,2,0,0,0,-2,98,96,98
+expanded,native,long_after,Animal adaptations: skins and body coverings,90,0,0,1,1,0,86,86,86
+expanded,native,long_after,Antebellum Period: slavery and politics part II,3,0,1,0,0,1,1,1,1
+expanded,native,long_after,Benefits of group behavior: African wild dogs,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,6,0,0,0,0,0,6,6,6
+expanded,native,long_after,Causes of the American Revolution: the French and Indian War,3,0,0,1,0,1,2,2,2
+expanded,native,long_after,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Choose the sensory details that match the picture,9,0,0,0,0,0,9,9,9
+expanded,native,long_after,Cities of the Midwest,3,0,0,1,0,1,0,0,0
+expanded,native,long_after,Cities of the Northeast,6,0,0,0,0,0,0,0,0
+expanded,native,long_after,Cities of the Southeast,9,0,1,1,1,1,0,0,0
+expanded,native,long_after,Cities of the West,3,0,0,0,0,0,0,0,0
+expanded,native,long_after,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Classify elementary substances and compounds using models,63,0,0,0,0,0,63,63,63
+expanded,native,long_after,Classify fruits and vegetables as plant parts,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Classify matter as solid or liquid,18,0,0,0,0,0,18,18,18
+expanded,native,long_after,"Classify matter as solid, liquid, or gas",42,0,0,0,0,0,42,42,42
+expanded,native,long_after,"Classify rocks as igneous, sedimentary, or metamorphic",15,0,0,0,0,0,15,15,15
+expanded,native,long_after,Classify symbiotic relationships,15,0,0,0,0,0,12,12,12
+expanded,native,long_after,Compare ages of fossils in a rock sequence,30,1,1,2,2,0,14,14,13
+expanded,native,long_after,Compare concentrations of solutions,135,9,17,5,9,4,84,80,72
+expanded,native,long_after,Compare fossils to modern organisms,33,2,1,1,0,0,27,26,26
+expanded,native,long_after,Compare magnitudes of magnetic forces,234,49,47,0,7,-9,217,173,170
+expanded,native,long_after,Compare properties of objects,252,56,51,23,25,-7,141,102,105
+expanded,native,long_after,Compare strengths of magnetic forces,126,21,25,0,3,1,120,99,97
+expanded,native,long_after,Compare thermal energy transfers,66,16,10,0,0,-6,66,50,56
+expanded,native,long_after,Describe and construct conifer life cycles,6,0,0,0,0,0,6,6,6
+expanded,native,long_after,Describe and construct flowering plant life cycles,9,0,0,0,1,-1,3,3,3
+expanded,native,long_after,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+expanded,native,long_after,Describe ecosystems,147,3,1,6,4,0,122,120,121
+expanded,native,long_after,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+expanded,native,long_after,Describe tectonic plate boundaries around the world,9,0,0,0,0,0,9,9,9
+expanded,native,long_after,Describe the effects of gene mutations on organisms,6,1,0,0,0,-1,6,5,6
+expanded,native,long_after,"Describe, classify, and compare kingdoms",57,2,2,0,0,0,54,52,52
+expanded,native,long_after,Determine the meaning of domain-specific words with pictures,27,4,3,1,2,-2,11,7,10
+expanded,native,long_after,Diffusion across membranes,27,10,0,0,1,-11,15,11,15
+expanded,native,long_after,Evaluate tests of engineering-design solutions,165,3,3,4,3,1,150,147,149
+expanded,native,long_after,Explore air masses,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Find evidence of changes to Earth's surface,12,0,0,1,0,1,11,11,11
+expanded,native,long_after,"Genes, proteins, and traits: understanding the genetic code",3,0,0,0,0,0,3,3,3
+expanded,native,long_after,How do balanced and unbalanced forces affect motion?,3,0,1,0,0,1,1,1,0
+expanded,native,long_after,How do plants use and change energy?,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,How do sedimentary rocks form?,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Identify and compare air masses,15,1,0,3,0,2,4,4,4
+expanded,native,long_after,Identify and select countries of Oceania,153,45,40,0,1,-6,151,108,111
+expanded,native,long_after,Identify and select countries of the Caribbean,135,59,47,1,5,-16,123,72,76
+expanded,native,long_after,"Identify and sort solids, liquids, and gases",24,0,0,0,0,0,24,24,24
+expanded,native,long_after,"Identify appeals to ethos, pathos, and logos in advertisements",33,6,12,4,9,1,16,10,5
+expanded,native,long_after,Identify common and scientific names,42,0,0,0,0,0,42,42,42
+expanded,native,long_after,Identify control and experimental groups,21,0,0,0,0,0,20,20,20
+expanded,native,long_after,Identify directions of forces,27,1,1,0,1,-1,26,25,25
+expanded,native,long_after,Identify elementary substances and compounds using models,42,1,0,0,0,-1,42,41,42
+expanded,native,long_after,Identify how particle motion affects temperature and pressure,123,29,10,2,0,-17,110,83,102
+expanded,native,long_after,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+expanded,native,long_after,Identify magnets that attract or repel,156,7,22,7,12,10,63,57,46
+expanded,native,long_after,"Identify mammals, birds, fish, reptiles, and amphibians",180,0,0,0,0,0,180,180,180
+expanded,native,long_after,Identify materials in objects,30,0,0,0,0,0,30,30,30
+expanded,native,long_after,Identify multiple materials in objects,48,6,1,0,1,-6,45,41,44
+expanded,native,long_after,Identify oceans and continents,111,10,12,0,0,2,111,101,99
+expanded,native,long_after,Identify properties of an object,99,16,19,18,16,5,51,41,43
+expanded,native,long_after,Identify pushes and pulls,24,1,1,0,1,-1,18,18,17
+expanded,native,long_after,Identify rocks and minerals,69,2,0,0,0,-2,69,67,69
+expanded,native,long_after,Identify roles in food chains,18,0,0,0,0,0,18,18,18
+expanded,native,long_after,Identify state capitals of the Midwest,192,1,0,0,0,-1,192,191,192
+expanded,native,long_after,Identify state capitals of the Northeast,177,0,2,0,0,2,177,177,175
+expanded,native,long_after,Identify state capitals of the Southeast,204,1,0,0,0,-1,204,203,204
+expanded,native,long_after,Identify state capitals of the West,192,1,1,0,0,0,192,191,191
+expanded,native,long_after,Identify states of the Midwest,21,1,1,3,1,2,0,0,0
+expanded,native,long_after,Identify states of the Northeast,6,0,0,1,1,0,1,1,1
+expanded,native,long_after,Identify states of the Southeast,9,0,0,1,0,1,0,0,0
+expanded,native,long_after,Identify the 50 state capitals,171,0,2,0,0,2,171,171,169
+expanded,native,long_after,Identify the 50 states,18,1,1,0,0,0,1,1,1
+expanded,native,long_after,Identify the Thirteen Colonies,222,46,66,0,0,20,219,173,154
+expanded,native,long_after,Identify the experimental question,177,11,4,4,1,-4,166,158,162
+expanded,native,long_after,Interpret evidence from fossils in rock layers,3,1,0,1,0,0,2,1,2
+expanded,native,long_after,Interpret food webs,18,2,0,1,0,-1,17,15,17
+expanded,native,long_after,Interpret food webs I,27,1,4,0,1,2,20,19,18
+expanded,native,long_after,Interpret food webs II,51,3,5,5,2,5,28,25,23
+expanded,native,long_after,Investigate primary succession on a volcanic island,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Life as a colonist,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Major U.S. cities,15,1,0,2,1,0,0,0,0
+expanded,native,long_after,Match chemical formulas to ball-and-stick models,12,2,1,0,0,-1,11,9,10
+expanded,native,long_after,Mesopotamian empires,6,0,0,0,0,0,6,6,6
+expanded,native,long_after,Middle colonies: founding and government,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Moss and fern life cycles,12,0,0,0,1,-1,7,7,7
+expanded,native,long_after,New England colonies: religion and government,3,0,0,0,0,0,0,0,0
+expanded,native,long_after,Oceans and continents,153,41,48,0,0,7,153,112,105
+expanded,native,long_after,Origins of Christianity,3,0,0,0,1,-1,2,2,2
+expanded,native,long_after,Origins of scientific names,12,0,0,0,0,0,12,12,12
+expanded,native,long_after,Read a map: cardinal directions,171,2,5,9,3,9,151,149,148
+expanded,native,long_after,Read a topographic map,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Read and understand informational passages,15,0,0,0,0,0,15,15,15
+expanded,native,long_after,Read graphic organizers,27,0,0,1,1,0,20,20,20
+expanded,native,long_after,Read passages about animals,21,0,1,0,1,0,20,20,19
+expanded,native,long_after,Seed disperser: Eurasian red squirrel,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,State and local government,6,0,0,0,0,0,6,6,6
+expanded,native,long_after,The American Revolution: the Thirteen Colonies under British rule,3,1,0,1,0,0,1,0,1
+expanded,native,long_after,The Civil War: war tactics and the home front,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,The Mongol Empire,6,0,1,0,0,1,6,6,5
+expanded,native,long_after,The greenhouse effect,3,0,0,0,0,0,0,0,0
+expanded,native,long_after,Trade and specialization,213,0,0,0,0,0,213,213,213
+expanded,native,long_after,Understanding cells,3,0,0,0,0,0,3,3,3
+expanded,native,long_after,Use Punnett squares to calculate probabilities of offspring types,54,10,9,8,6,1,15,5,10
+expanded,native,long_after,Use Punnett squares to calculate ratios of offspring types,51,3,7,5,4,5,7,5,5
+expanded,native,long_after,Use a letter-number grid,18,2,4,2,4,0,2,2,1
+expanded,native,long_after,Use climate data to make predictions,75,4,9,2,2,5,59,56,53
+expanded,native,long_after,Use lines of latitude and longitude,33,0,1,0,0,1,33,33,32
+expanded,native,long_after,Use scientific names to classify organisms,180,1,1,1,0,1,178,177,177
+expanded,native,long_after,Weather and climate around the world,81,5,5,4,6,-2,71,66,68
+expanded,native,wording_a,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+expanded,native,wording_a,Cities of the Northeast,6,0,0,0,0,0,0,0,0
+expanded,native,wording_a,Cities of the Southeast,9,0,0,0,1,-1,0,0,0
+expanded,native,wording_a,Cities of the West,3,0,0,0,0,0,0,0,0
+expanded,native,wording_a,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+expanded,native,wording_a,Compare ages of fossils in a rock sequence,30,0,0,4,3,1,14,14,14
+expanded,native,wording_a,Compare properties of objects,150,7,12,12,9,8,73,67,65
+expanded,native,wording_a,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+expanded,native,wording_a,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+expanded,native,wording_a,Evaluate tests of engineering-design solutions,165,3,1,5,3,0,150,149,150
+expanded,native,wording_a,Explore air masses,3,0,0,0,0,0,3,3,3
+expanded,native,wording_a,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+expanded,native,wording_a,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+expanded,native,wording_a,Identify and select countries of Oceania,153,1,6,0,2,3,151,151,145
+expanded,native,wording_a,Identify and select countries of the Caribbean,135,4,7,1,3,1,123,120,116
+expanded,native,wording_a,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+expanded,native,wording_a,Identify magnets that attract or repel,156,2,15,9,12,10,63,62,48
+expanded,native,wording_a,"Identify mammals, birds, fish, reptiles, and amphibians",48,1,0,0,0,-1,48,47,48
+expanded,native,wording_a,Identify oceans and continents,111,2,1,0,0,-1,111,109,110
+expanded,native,wording_a,Identify state capitals of the Midwest,192,0,0,0,0,0,192,192,192
+expanded,native,wording_a,Identify state capitals of the Northeast,177,1,1,0,0,0,177,176,176
+expanded,native,wording_a,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+expanded,native,wording_a,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+expanded,native,wording_a,Identify the 50 state capitals,171,1,0,0,0,-1,171,170,171
+expanded,native,wording_a,Identify the Thirteen Colonies,222,8,19,1,1,11,219,211,200
+expanded,native,wording_a,Interpret food webs I,27,0,3,0,0,3,20,20,18
+expanded,native,wording_a,Interpret food webs II,30,2,2,1,2,-1,13,12,12
+expanded,native,wording_a,Major U.S. cities,15,0,0,0,0,0,0,0,0
+expanded,native,wording_a,Oceans and continents,153,0,2,0,0,2,153,153,151
+expanded,native,wording_a,Read a map: cardinal directions,171,2,1,6,4,1,151,149,150
+expanded,native,wording_a,Understanding cells,3,0,0,0,0,0,3,3,3
+expanded,native,wording_a,Use lines of latitude and longitude,33,0,0,0,0,0,33,33,33
+expanded,native,wording_a,Use scientific names to classify organisms,180,0,1,0,0,1,178,178,177
+expanded,native,wording_b,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+expanded,native,wording_b,Cities of the Northeast,6,0,0,0,0,0,0,0,0
+expanded,native,wording_b,Cities of the Southeast,9,0,0,0,1,-1,0,0,0
+expanded,native,wording_b,Cities of the West,3,0,0,0,0,0,0,0,0
+expanded,native,wording_b,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+expanded,native,wording_b,Compare ages of fossils in a rock sequence,30,1,2,3,4,0,14,14,13
+expanded,native,wording_b,Compare properties of objects,150,11,14,9,10,2,73,65,65
+expanded,native,wording_b,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+expanded,native,wording_b,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+expanded,native,wording_b,Evaluate tests of engineering-design solutions,165,5,0,5,6,-6,150,147,150
+expanded,native,wording_b,Explore air masses,3,0,0,0,0,0,3,3,3
+expanded,native,wording_b,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+expanded,native,wording_b,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+expanded,native,wording_b,Identify and select countries of Oceania,153,4,6,0,2,0,151,147,145
+expanded,native,wording_b,Identify and select countries of the Caribbean,135,8,8,0,4,-4,123,116,115
+expanded,native,wording_b,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+expanded,native,wording_b,Identify magnets that attract or repel,156,4,10,4,17,-7,63,61,57
+expanded,native,wording_b,"Identify mammals, birds, fish, reptiles, and amphibians",48,0,0,0,0,0,48,48,48
+expanded,native,wording_b,Identify oceans and continents,111,1,2,0,0,1,111,110,109
+expanded,native,wording_b,Identify state capitals of the Midwest,192,2,2,0,0,0,192,190,190
+expanded,native,wording_b,Identify state capitals of the Northeast,177,0,0,0,0,0,177,177,177
+expanded,native,wording_b,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+expanded,native,wording_b,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+expanded,native,wording_b,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+expanded,native,wording_b,Identify the Thirteen Colonies,222,13,23,0,0,10,219,206,198
+expanded,native,wording_b,Interpret food webs I,27,0,4,1,2,3,20,20,18
+expanded,native,wording_b,Interpret food webs II,30,4,1,1,2,-4,13,10,13
+expanded,native,wording_b,Major U.S. cities,15,0,0,1,1,0,0,0,0
+expanded,native,wording_b,Oceans and continents,153,2,7,0,0,5,153,151,146
+expanded,native,wording_b,Read a map: cardinal directions,171,2,1,8,4,3,151,150,150
+expanded,native,wording_b,Understanding cells,3,0,0,0,0,0,3,3,3
+expanded,native,wording_b,Use lines of latitude and longitude,33,0,0,0,0,0,33,33,33
+expanded,native,wording_b,Use scientific names to classify organisms,180,0,0,0,0,0,178,178,178
+instant,history,library,Analyze data to compare properties of planets,108,12,2,5,4,-9,53,51,52
+instant,history,library,Ancient Egypt: the Old Kingdom,3,0,0,0,1,-1,0,0,0
+instant,history,library,Angiosperm and conifer life cycles,6,0,0,0,0,0,6,6,6
+instant,history,library,"Animal adaptations: beaks, mouths, and necks",105,2,1,1,0,0,99,99,98
+instant,history,library,Animal adaptations: feet and limbs,99,1,1,0,1,-1,98,98,97
+instant,history,library,Animal adaptations: skins and body coverings,90,0,1,0,1,0,87,87,87
+instant,history,library,Antebellum Period: slavery and politics part II,3,0,0,0,0,0,0,0,0
+instant,history,library,Benefits of group behavior: African wild dogs,3,0,0,0,0,0,3,3,3
+instant,history,library,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,6,0,0,0,0,0,6,6,6
+instant,history,library,Causes of the American Revolution: the French and Indian War,3,0,0,1,1,0,1,1,1
+instant,history,library,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,3,0,0,0,0,0,3,3,3
+instant,history,library,Choose the sensory details that match the picture,9,0,0,0,0,0,9,9,9
+instant,history,library,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+instant,history,library,Cities of the Northeast,6,0,0,2,1,1,0,0,0
+instant,history,library,Cities of the Southeast,9,0,0,1,3,-2,0,0,0
+instant,history,library,Cities of the West,3,0,1,0,0,1,0,0,0
+instant,history,library,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+instant,history,library,Classify elementary substances and compounds using models,63,0,0,0,0,0,63,63,63
+instant,history,library,Classify fruits and vegetables as plant parts,3,0,0,0,0,0,3,3,3
+instant,history,library,Classify matter as solid or liquid,18,0,0,0,0,0,18,18,18
+instant,history,library,"Classify matter as solid, liquid, or gas",42,0,0,0,0,0,42,42,42
+instant,history,library,"Classify rocks as igneous, sedimentary, or metamorphic",15,0,0,0,0,0,15,15,15
+instant,history,library,Classify symbiotic relationships,15,0,0,0,0,0,12,12,12
+instant,history,library,Compare ages of fossils in a rock sequence,30,0,0,1,0,1,14,14,14
+instant,history,library,Compare concentrations of solutions,135,7,7,5,3,2,72,68,67
+instant,history,library,Compare fossils to modern organisms,33,1,1,0,0,0,26,26,26
+instant,history,library,Compare magnitudes of magnetic forces,234,11,45,1,1,34,225,214,182
+instant,history,library,Compare properties of objects,252,38,48,24,29,5,129,104,89
+instant,history,library,Compare strengths of magnetic forces,126,3,1,1,0,-1,124,121,123
+instant,history,library,Compare thermal energy transfers,66,3,1,0,0,-2,66,63,65
+instant,history,library,Describe and construct conifer life cycles,6,0,0,0,0,0,6,6,6
+instant,history,library,Describe and construct flowering plant life cycles,9,0,0,0,0,0,3,3,3
+instant,history,library,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+instant,history,library,Describe ecosystems,147,2,0,1,4,-5,122,120,122
+instant,history,library,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+instant,history,library,Describe tectonic plate boundaries around the world,9,0,0,0,0,0,9,9,9
+instant,history,library,Describe the effects of gene mutations on organisms,6,1,0,0,0,-1,6,5,6
+instant,history,library,"Describe, classify, and compare kingdoms",57,2,2,1,4,-3,50,49,48
+instant,history,library,Determine the meaning of domain-specific words with pictures,27,2,4,2,3,1,11,9,8
+instant,history,library,Diffusion across membranes,27,2,2,0,0,0,23,22,21
+instant,history,library,Evaluate tests of engineering-design solutions,165,1,1,4,4,0,149,148,149
+instant,history,library,Explore air masses,3,0,0,0,0,0,3,3,3
+instant,history,library,Explore chemical structure and properties: food flavors,3,0,1,0,0,1,3,3,2
+instant,history,library,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+instant,history,library,Find evidence of changes to Earth's surface,12,0,1,0,0,1,11,11,10
+instant,history,library,"Genes, proteins, and traits: understanding the genetic code",3,0,0,0,0,0,3,3,3
+instant,history,library,How do balanced and unbalanced forces affect motion?,3,0,0,1,0,1,1,1,1
+instant,history,library,How do plants use and change energy?,3,0,0,0,0,0,3,3,3
+instant,history,library,How do sedimentary rocks form?,3,0,0,0,0,0,3,3,3
+instant,history,library,Identify and compare air masses,15,0,0,3,2,1,5,5,5
+instant,history,library,Identify and select countries of Oceania,153,21,9,0,2,-14,151,130,142
+instant,history,library,Identify and select countries of the Caribbean,135,22,39,0,2,15,123,108,85
+instant,history,library,"Identify and sort solids, liquids, and gases",24,0,0,0,0,0,24,24,24
+instant,history,library,"Identify appeals to ethos, pathos, and logos in advertisements",33,7,8,3,6,-2,16,10,12
+instant,history,library,Identify common and scientific names,42,0,0,0,0,0,42,42,42
+instant,history,library,Identify control and experimental groups,21,0,0,0,1,-1,19,19,19
+instant,history,library,Identify directions of forces,27,0,0,0,0,0,26,26,26
+instant,history,library,Identify elementary substances and compounds using models,42,0,0,0,0,0,42,42,42
+instant,history,library,Identify how particle motion affects temperature and pressure,123,2,1,3,1,1,109,108,109
+instant,history,library,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+instant,history,library,Identify magnets that attract or repel,156,18,12,18,18,-6,49,34,41
+instant,history,library,"Identify mammals, birds, fish, reptiles, and amphibians",180,0,0,0,0,0,180,180,180
+instant,history,library,Identify materials in objects,30,0,0,0,0,0,30,30,30
+instant,history,library,Identify multiple materials in objects,48,0,1,1,1,1,45,45,45
+instant,history,library,Identify oceans and continents,111,3,4,0,0,1,111,108,107
+instant,history,library,Identify properties of an object,99,10,15,7,10,2,44,38,34
+instant,history,library,Identify pushes and pulls,24,2,1,0,0,-1,18,16,17
+instant,history,library,Identify rocks and minerals,69,0,0,0,0,0,69,69,69
+instant,history,library,Identify roles in food chains,18,0,0,0,0,0,18,18,18
+instant,history,library,Identify state capitals of the Midwest,192,0,0,0,0,0,192,192,192
+instant,history,library,Identify state capitals of the Northeast,177,0,0,0,0,0,177,177,177
+instant,history,library,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+instant,history,library,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+instant,history,library,Identify states of the Midwest,21,0,0,2,1,1,0,0,0
+instant,history,library,Identify states of the Northeast,6,1,0,1,1,-1,0,0,0
+instant,history,library,Identify states of the Southeast,9,0,0,0,0,0,0,0,0
+instant,history,library,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+instant,history,library,Identify the 50 states,18,1,0,0,2,-3,0,0,0
+instant,history,library,Identify the Thirteen Colonies,222,17,58,0,0,41,219,202,162
+instant,history,library,Identify the experimental question,177,7,4,4,8,-7,150,148,148
+instant,history,library,Interpret evidence from fossils in rock layers,3,0,0,1,0,1,2,2,2
+instant,history,library,Interpret food webs,18,0,1,1,0,2,16,16,16
+instant,history,library,Interpret food webs I,27,0,1,1,2,0,18,18,18
+instant,history,library,Interpret food webs II,51,2,2,5,2,3,25,24,24
+instant,history,library,Investigate primary succession on a volcanic island,3,0,0,0,0,0,3,3,3
+instant,history,library,Life as a colonist,3,0,0,0,0,0,3,3,3
+instant,history,library,Major U.S. cities,15,1,3,3,3,2,1,0,0
+instant,history,library,Match chemical formulas to ball-and-stick models,12,1,0,0,0,-1,11,10,11
+instant,history,library,Mesopotamian empires,6,0,0,0,0,0,6,6,6
+instant,history,library,Middle colonies: founding and government,3,0,0,0,0,0,3,3,3
+instant,history,library,Moss and fern life cycles,12,2,0,0,0,-2,8,6,8
+instant,history,library,New England colonies: religion and government,3,0,0,0,0,0,0,0,0
+instant,history,library,Oceans and continents,153,26,30,0,0,4,153,127,123
+instant,history,library,Origins of Christianity,3,0,1,0,0,1,3,3,2
+instant,history,library,Origins of scientific names,12,0,1,0,0,1,12,12,11
+instant,history,library,Read a map: cardinal directions,171,0,4,5,2,7,153,153,151
+instant,history,library,Read a topographic map,3,0,0,0,0,0,3,3,3
+instant,history,library,Read and understand informational passages,15,0,0,0,0,0,15,15,15
+instant,history,library,Read graphic organizers,27,1,0,1,0,0,22,21,22
+instant,history,library,Read passages about animals,21,0,0,0,0,0,21,21,21
+instant,history,library,Seed disperser: Eurasian red squirrel,3,0,0,0,0,0,3,3,3
+instant,history,library,State and local government,6,0,0,0,0,0,6,6,6
+instant,history,library,The American Revolution: the Thirteen Colonies under British rule,3,1,0,1,0,0,0,0,0
+instant,history,library,The Civil War: war tactics and the home front,3,0,0,0,0,0,3,3,3
+instant,history,library,The Mongol Empire,6,0,1,0,0,1,6,6,5
+instant,history,library,The greenhouse effect,3,0,0,0,0,0,0,0,0
+instant,history,library,Trade and specialization,213,0,0,0,0,0,213,213,213
+instant,history,library,Understanding cells,3,0,0,0,0,0,3,3,3
+instant,history,library,Use Punnett squares to calculate probabilities of offspring types,54,8,5,6,7,-4,11,8,7
+instant,history,library,Use Punnett squares to calculate ratios of offspring types,51,2,6,6,5,5,4,4,2
+instant,history,library,Use a letter-number grid,18,2,3,4,3,2,3,2,1
+instant,history,library,Use climate data to make predictions,75,5,6,0,5,-4,55,52,51
+instant,history,library,Use lines of latitude and longitude,33,0,1,0,0,1,33,33,32
+instant,history,library,Use scientific names to classify organisms,180,1,3,0,0,2,178,177,176
+instant,history,library,Weather and climate around the world,81,1,1,2,1,1,71,71,71
+instant,history,rewrite,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+instant,history,rewrite,Cities of the Northeast,6,0,0,1,0,1,0,0,0
+instant,history,rewrite,Cities of the Southeast,9,0,0,1,0,1,0,0,0
+instant,history,rewrite,Cities of the West,3,0,0,0,0,0,0,0,0
+instant,history,rewrite,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+instant,history,rewrite,Compare ages of fossils in a rock sequence,30,1,0,2,1,0,14,14,14
+instant,history,rewrite,Compare properties of objects,150,13,7,11,20,-15,69,58,62
+instant,history,rewrite,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+instant,history,rewrite,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+instant,history,rewrite,Evaluate tests of engineering-design solutions,165,2,2,2,3,-1,149,147,149
+instant,history,rewrite,Explore air masses,3,0,0,0,0,0,3,3,3
+instant,history,rewrite,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+instant,history,rewrite,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+instant,history,rewrite,Identify and select countries of Oceania,153,4,6,0,2,0,151,147,145
+instant,history,rewrite,Identify and select countries of the Caribbean,135,6,8,1,2,1,123,119,115
+instant,history,rewrite,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+instant,history,rewrite,Identify magnets that attract or repel,156,3,17,1,31,-16,49,48,46
+instant,history,rewrite,"Identify mammals, birds, fish, reptiles, and amphibians",48,0,0,0,0,0,48,48,48
+instant,history,rewrite,Identify oceans and continents,111,0,2,0,0,2,111,111,109
+instant,history,rewrite,Identify state capitals of the Midwest,192,2,1,0,0,-1,192,190,191
+instant,history,rewrite,Identify state capitals of the Northeast,177,0,0,0,0,0,177,177,177
+instant,history,rewrite,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+instant,history,rewrite,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+instant,history,rewrite,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+instant,history,rewrite,Identify the Thirteen Colonies,222,8,8,0,0,0,219,211,213
+instant,history,rewrite,Interpret food webs I,27,0,2,1,1,2,18,18,17
+instant,history,rewrite,Interpret food webs II,30,2,3,2,2,1,11,9,8
+instant,history,rewrite,Major U.S. cities,15,0,1,0,1,0,1,1,1
+instant,history,rewrite,Oceans and continents,153,1,0,0,0,-1,153,152,153
+instant,history,rewrite,Read a map: cardinal directions,171,3,10,5,1,11,153,150,147
+instant,history,rewrite,Understanding cells,3,0,0,0,0,0,3,3,3
+instant,history,rewrite,Use lines of latitude and longitude,33,0,0,0,0,0,33,33,33
+instant,history,rewrite,Use scientific names to classify organisms,180,0,0,0,0,0,178,178,178
+instant,discrete_ref,library,Analyze data to compare properties of planets,108,1,2,5,4,2,52,51,52
+instant,discrete_ref,library,Ancient Egypt: the Old Kingdom,3,0,0,0,1,-1,0,0,0
+instant,discrete_ref,library,Angiosperm and conifer life cycles,6,0,0,0,0,0,6,6,6
+instant,discrete_ref,library,"Animal adaptations: beaks, mouths, and necks",105,2,1,2,0,1,100,99,99
+instant,discrete_ref,library,Animal adaptations: feet and limbs,99,0,1,1,1,1,97,97,97
+instant,discrete_ref,library,Animal adaptations: skins and body coverings,90,0,1,0,1,0,86,86,86
+instant,discrete_ref,library,Antebellum Period: slavery and politics part II,3,2,0,0,0,-2,2,0,2
+instant,discrete_ref,library,Benefits of group behavior: African wild dogs,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,6,0,0,0,0,0,6,6,6
+instant,discrete_ref,library,Causes of the American Revolution: the French and Indian War,3,0,0,0,1,-1,1,1,1
+instant,discrete_ref,library,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,Choose the sensory details that match the picture,9,0,0,0,0,0,9,9,9
+instant,discrete_ref,library,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+instant,discrete_ref,library,Cities of the Northeast,6,0,0,0,1,-1,0,0,0
+instant,discrete_ref,library,Cities of the Southeast,9,1,0,0,3,-4,0,0,0
+instant,discrete_ref,library,Cities of the West,3,0,1,1,0,2,1,1,0
+instant,discrete_ref,library,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,Classify elementary substances and compounds using models,63,0,0,0,0,0,63,63,63
+instant,discrete_ref,library,Classify fruits and vegetables as plant parts,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,Classify matter as solid or liquid,18,0,0,0,0,0,18,18,18
+instant,discrete_ref,library,"Classify matter as solid, liquid, or gas",42,0,0,0,0,0,42,42,42
+instant,discrete_ref,library,"Classify rocks as igneous, sedimentary, or metamorphic",15,0,0,0,0,0,15,15,15
+instant,discrete_ref,library,Classify symbiotic relationships,15,0,0,0,0,0,12,12,12
+instant,discrete_ref,library,Compare ages of fossils in a rock sequence,30,1,0,3,0,2,14,14,14
+instant,discrete_ref,library,Compare concentrations of solutions,135,10,7,3,3,-3,70,65,63
+instant,discrete_ref,library,Compare fossils to modern organisms,33,0,1,0,0,1,26,26,26
+instant,discrete_ref,library,Compare magnitudes of magnetic forces,234,29,45,0,1,15,213,185,171
+instant,discrete_ref,library,Compare properties of objects,252,40,48,20,29,-1,126,105,93
+instant,discrete_ref,library,Compare strengths of magnetic forces,126,2,1,3,0,2,122,120,121
+instant,discrete_ref,library,Compare thermal energy transfers,66,4,1,0,0,-3,66,62,65
+instant,discrete_ref,library,Describe and construct conifer life cycles,6,0,0,0,0,0,6,6,6
+instant,discrete_ref,library,Describe and construct flowering plant life cycles,9,2,0,0,0,-2,3,3,3
+instant,discrete_ref,library,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+instant,discrete_ref,library,Describe ecosystems,147,0,0,3,4,-1,123,123,123
+instant,discrete_ref,library,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+instant,discrete_ref,library,Describe tectonic plate boundaries around the world,9,0,0,0,0,0,9,9,9
+instant,discrete_ref,library,Describe the effects of gene mutations on organisms,6,0,0,0,0,0,6,6,6
+instant,discrete_ref,library,"Describe, classify, and compare kingdoms",57,1,2,0,4,-3,51,51,49
+instant,discrete_ref,library,Determine the meaning of domain-specific words with pictures,27,1,4,0,3,0,13,13,10
+instant,discrete_ref,library,Diffusion across membranes,27,3,2,0,0,-1,17,14,16
+instant,discrete_ref,library,Evaluate tests of engineering-design solutions,165,4,1,2,4,-5,149,146,148
+instant,discrete_ref,library,Explore air masses,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,Explore chemical structure and properties: food flavors,3,0,1,0,0,1,3,3,2
+instant,discrete_ref,library,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,Find evidence of changes to Earth's surface,12,0,1,0,0,1,12,12,11
+instant,discrete_ref,library,"Genes, proteins, and traits: understanding the genetic code",3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,How do balanced and unbalanced forces affect motion?,3,1,0,0,0,-1,3,2,3
+instant,discrete_ref,library,How do plants use and change energy?,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,How do sedimentary rocks form?,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,Identify and compare air masses,15,0,0,0,2,-2,6,6,6
+instant,discrete_ref,library,Identify and select countries of Oceania,153,15,9,0,2,-8,149,134,140
+instant,discrete_ref,library,Identify and select countries of the Caribbean,135,26,39,5,2,16,116,95,81
+instant,discrete_ref,library,"Identify and sort solids, liquids, and gases",24,0,0,0,0,0,24,24,24
+instant,discrete_ref,library,"Identify appeals to ethos, pathos, and logos in advertisements",33,8,8,7,6,1,14,9,9
+instant,discrete_ref,library,Identify common and scientific names,42,0,0,0,0,0,42,42,42
+instant,discrete_ref,library,Identify control and experimental groups,21,0,0,0,1,-1,20,20,20
+instant,discrete_ref,library,Identify directions of forces,27,0,0,0,0,0,25,25,25
+instant,discrete_ref,library,Identify elementary substances and compounds using models,42,0,0,0,0,0,42,42,42
+instant,discrete_ref,library,Identify how particle motion affects temperature and pressure,123,4,1,0,1,-4,111,107,110
+instant,discrete_ref,library,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+instant,discrete_ref,library,Identify magnets that attract or repel,156,7,12,10,18,-3,68,64,59
+instant,discrete_ref,library,"Identify mammals, birds, fish, reptiles, and amphibians",180,0,0,0,0,0,180,180,180
+instant,discrete_ref,library,Identify materials in objects,30,0,0,0,0,0,30,30,30
+instant,discrete_ref,library,Identify multiple materials in objects,48,1,1,1,1,0,43,42,43
+instant,discrete_ref,library,Identify oceans and continents,111,6,4,0,0,-2,111,105,107
+instant,discrete_ref,library,Identify properties of an object,99,15,15,12,10,2,49,40,39
+instant,discrete_ref,library,Identify pushes and pulls,24,0,1,0,0,1,17,17,16
+instant,discrete_ref,library,Identify rocks and minerals,69,0,0,0,0,0,69,69,69
+instant,discrete_ref,library,Identify roles in food chains,18,0,0,0,0,0,18,18,18
+instant,discrete_ref,library,Identify state capitals of the Midwest,192,0,0,0,0,0,192,192,192
+instant,discrete_ref,library,Identify state capitals of the Northeast,177,1,0,0,0,-1,177,176,177
+instant,discrete_ref,library,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+instant,discrete_ref,library,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+instant,discrete_ref,library,Identify states of the Midwest,21,1,0,0,1,-2,0,0,0
+instant,discrete_ref,library,Identify states of the Northeast,6,0,0,1,1,0,0,0,0
+instant,discrete_ref,library,Identify states of the Southeast,9,0,0,0,0,0,0,0,0
+instant,discrete_ref,library,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+instant,discrete_ref,library,Identify the 50 states,18,1,0,0,2,-3,0,0,0
+instant,discrete_ref,library,Identify the Thirteen Colonies,222,45,58,0,0,13,221,176,163
+instant,discrete_ref,library,Identify the experimental question,177,0,4,0,8,-4,153,153,149
+instant,discrete_ref,library,Interpret evidence from fossils in rock layers,3,0,0,0,0,0,2,2,2
+instant,discrete_ref,library,Interpret food webs,18,1,1,0,0,0,17,16,16
+instant,discrete_ref,library,Interpret food webs I,27,3,1,1,2,-3,19,16,18
+instant,discrete_ref,library,Interpret food webs II,51,0,2,1,2,1,25,25,24
+instant,discrete_ref,library,Investigate primary succession on a volcanic island,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,Life as a colonist,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,Major U.S. cities,15,0,3,2,3,2,0,0,0
+instant,discrete_ref,library,Match chemical formulas to ball-and-stick models,12,0,0,1,0,1,11,11,11
+instant,discrete_ref,library,Mesopotamian empires,6,0,0,0,0,0,6,6,6
+instant,discrete_ref,library,Middle colonies: founding and government,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,Moss and fern life cycles,12,0,0,0,0,0,8,8,8
+instant,discrete_ref,library,New England colonies: religion and government,3,0,0,0,0,0,0,0,0
+instant,discrete_ref,library,Oceans and continents,153,18,30,0,0,12,153,135,123
+instant,discrete_ref,library,Origins of Christianity,3,0,1,0,0,1,2,2,1
+instant,discrete_ref,library,Origins of scientific names,12,0,1,0,0,1,12,12,11
+instant,discrete_ref,library,Read a map: cardinal directions,171,4,4,3,2,1,155,152,151
+instant,discrete_ref,library,Read a topographic map,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,Read and understand informational passages,15,0,0,0,0,0,15,15,15
+instant,discrete_ref,library,Read graphic organizers,27,1,0,1,0,0,20,19,20
+instant,discrete_ref,library,Read passages about animals,21,0,0,1,0,1,20,20,20
+instant,discrete_ref,library,Seed disperser: Eurasian red squirrel,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,State and local government,6,0,0,0,0,0,6,6,6
+instant,discrete_ref,library,The American Revolution: the Thirteen Colonies under British rule,3,0,0,0,0,0,1,1,1
+instant,discrete_ref,library,The Civil War: war tactics and the home front,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,The Mongol Empire,6,0,1,0,0,1,6,6,5
+instant,discrete_ref,library,The greenhouse effect,3,0,0,0,0,0,0,0,0
+instant,discrete_ref,library,Trade and specialization,213,0,0,0,0,0,213,213,213
+instant,discrete_ref,library,Understanding cells,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,library,Use Punnett squares to calculate probabilities of offspring types,54,5,5,3,7,-4,10,9,5
+instant,discrete_ref,library,Use Punnett squares to calculate ratios of offspring types,51,4,6,2,5,-1,9,6,6
+instant,discrete_ref,library,Use a letter-number grid,18,3,3,2,3,-1,2,2,1
+instant,discrete_ref,library,Use climate data to make predictions,75,4,6,0,5,-3,56,54,52
+instant,discrete_ref,library,Use lines of latitude and longitude,33,1,1,0,0,0,33,32,32
+instant,discrete_ref,library,Use scientific names to classify organisms,180,2,3,0,0,1,180,178,177
+instant,discrete_ref,library,Weather and climate around the world,81,3,1,7,1,4,70,69,69
+instant,discrete_ref,rewrite,Cities of the Midwest,3,0,0,0,0,0,0,0,0
+instant,discrete_ref,rewrite,Cities of the Northeast,6,0,0,0,0,0,0,0,0
+instant,discrete_ref,rewrite,Cities of the Southeast,9,0,0,0,0,0,0,0,0
+instant,discrete_ref,rewrite,Cities of the West,3,0,0,0,0,0,1,1,1
+instant,discrete_ref,rewrite,Classical Athens: geography and society,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,rewrite,Compare ages of fossils in a rock sequence,30,1,0,2,1,0,14,14,14
+instant,discrete_ref,rewrite,Compare properties of objects,150,13,7,18,20,-8,68,62,62
+instant,discrete_ref,rewrite,Describe and graph water on Earth,6,0,0,0,0,0,6,6,6
+instant,discrete_ref,rewrite,"Describe populations, communities, and ecosystems",12,0,0,0,0,0,6,6,6
+instant,discrete_ref,rewrite,Evaluate tests of engineering-design solutions,165,1,2,1,3,-1,149,148,147
+instant,discrete_ref,rewrite,Explore air masses,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,rewrite,Explore chemical structure and properties: food flavors,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,rewrite,Explore energy transformations: roller coaster ride,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,rewrite,Identify and select countries of Oceania,153,6,6,1,2,-1,149,143,144
+instant,discrete_ref,rewrite,Identify and select countries of the Caribbean,135,6,8,6,2,6,116,113,108
+instant,discrete_ref,rewrite,Identify independent and dependent variables,21,0,0,0,0,0,21,21,21
+instant,discrete_ref,rewrite,Identify magnets that attract or repel,156,1,17,0,31,-15,68,68,54
+instant,discrete_ref,rewrite,"Identify mammals, birds, fish, reptiles, and amphibians",48,1,0,0,0,-1,48,47,48
+instant,discrete_ref,rewrite,Identify oceans and continents,111,6,2,0,0,-4,111,105,109
+instant,discrete_ref,rewrite,Identify state capitals of the Midwest,192,1,1,0,0,0,192,191,191
+instant,discrete_ref,rewrite,Identify state capitals of the Northeast,177,0,0,0,0,0,177,177,177
+instant,discrete_ref,rewrite,Identify state capitals of the Southeast,204,0,0,0,0,0,204,204,204
+instant,discrete_ref,rewrite,Identify state capitals of the West,192,0,0,0,0,0,192,192,192
+instant,discrete_ref,rewrite,Identify the 50 state capitals,171,0,0,0,0,0,171,171,171
+instant,discrete_ref,rewrite,Identify the Thirteen Colonies,222,28,8,1,0,-19,221,193,213
+instant,discrete_ref,rewrite,Interpret food webs I,27,2,2,0,1,-1,19,18,17
+instant,discrete_ref,rewrite,Interpret food webs II,30,1,3,2,2,2,9,8,8
+instant,discrete_ref,rewrite,Major U.S. cities,15,0,1,0,1,0,0,0,0
+instant,discrete_ref,rewrite,Oceans and continents,153,10,0,0,0,-10,153,143,153
+instant,discrete_ref,rewrite,Read a map: cardinal directions,171,8,10,1,1,2,155,149,150
+instant,discrete_ref,rewrite,Understanding cells,3,0,0,0,0,0,3,3,3
+instant,discrete_ref,rewrite,Use lines of latitude and longitude,33,0,0,0,0,0,33,33,33
+instant,discrete_ref,rewrite,Use scientific names to classify organisms,180,0,0,0,0,0,180,180,180

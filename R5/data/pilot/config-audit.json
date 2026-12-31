@@ -1,0 +1,101 @@
+{
+  "original_historical_command": null,
+  "new_verification": true,
+  "reference_readme_command": "torchrun --nproc_per_node 1 evaluate.py --cfg-path eval_configs/evaluate_image.yaml --eval-dataset image_val",
+  "method": "Upstream Config and Registry, only default config path lookups bound from pinned model and builder class declarations. No model instantiation. Overrides are configuration checks only.",
+  "configs": {
+    "readme-default": {
+      "config_path": "eval_configs/evaluate_image.yaml",
+      "sha256": "c640a488ff14bf7327ad74a17027f319b8e054d4a620d1b329ab640c2ed436d5",
+      "options": [],
+      "merged": {
+        "ckpt": "OmniMod/ImageFuse/NormalMMMU/20250812203/checkpoint_29.pth",
+        "use_coconut": false,
+        "use_multimodal_coconut": false,
+        "num_latent_thoughts": 1,
+        "language_model": "meta-llama/Llama-3.2-1B-Instruct",
+        "bits": 8
+      },
+      "instance_flags": null,
+      "generate_completed": false,
+      "calls": null,
+      "output": null
+    },
+    "named-mix-eval": {
+      "config_path": "eval_configs/evaluate_image+latent+mix.yaml",
+      "sha256": "0bc7075f55268c3fa7866f1a2d5a5a6ecf29eb5abef7f26d14e75baa5a639dea",
+      "options": [],
+      "merged": {
+        "ckpt": "OmniMod/ImageFuse/LatentMMMUMix/20250814155/checkpoint_9.pth",
+        "use_coconut": false,
+        "use_multimodal_coconut": false,
+        "num_latent_thoughts": 5,
+        "language_model": "meta-llama/Llama-3.2-1B-Instruct",
+        "bits": 8
+      },
+      "instance_flags": null,
+      "generate_completed": false,
+      "calls": null,
+      "output": null
+    },
+    "multi-train-example": {
+      "config_path": "train_configs/train_image+latent+mix.yaml",
+      "sha256": "870f3d7aed0a52a40f8736d19cb77cacafcea73483c1f0aa6b54ee56792abaf8",
+      "options": [],
+      "merged": {
+        "ckpt": "OmniMod/ImageFuse/NormalVQAv2/20250807212/checkpoint_1.pth",
+        "use_coconut": true,
+        "use_multimodal_coconut": true,
+        "num_latent_thoughts": 10,
+        "language_model": "meta-llama/Llama-3.2-1B-Instruct",
+        "bits": 8
+      },
+      "instance_flags": null,
+      "generate_completed": false,
+      "calls": null,
+      "output": null
+    },
+    "base-override": {
+      "config_path": "eval_configs/evaluate_image.yaml",
+      "sha256": "c640a488ff14bf7327ad74a17027f319b8e054d4a620d1b329ab640c2ed436d5",
+      "options": [
+        "model.use_coconut=true",
+        "model.use_multimodal_coconut=false",
+        "model.num_latent_thoughts=5"
+      ],
+      "merged": {
+        "ckpt": "OmniMod/ImageFuse/NormalMMMU/20250812203/checkpoint_29.pth",
+        "use_coconut": true,
+        "use_multimodal_coconut": false,
+        "num_latent_thoughts": 5,
+        "language_model": "meta-llama/Llama-3.2-1B-Instruct",
+        "bits": 8
+      },
+      "instance_flags": null,
+      "generate_completed": false,
+      "calls": null,
+      "output": null
+    },
+    "multi-override": {
+      "config_path": "eval_configs/evaluate_image.yaml",
+      "sha256": "c640a488ff14bf7327ad74a17027f319b8e054d4a620d1b329ab640c2ed436d5",
+      "options": [
+        "model.use_coconut=true",
+        "model.use_multimodal_coconut=true",
+        "model.num_latent_thoughts=10"
+      ],
+      "merged": {
+        "ckpt": "OmniMod/ImageFuse/NormalMMMU/20250812203/checkpoint_29.pth",
+        "use_coconut": true,
+        "use_multimodal_coconut": true,
+        "num_latent_thoughts": 10,
+        "language_model": "meta-llama/Llama-3.2-1B-Instruct",
+        "bits": 8
+      },
+      "instance_flags": null,
+      "generate_completed": false,
+      "calls": null,
+      "output": null
+    }
+  }
+}

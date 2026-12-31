@@ -1,0 +1,27 @@
+"""Historical Host B adapter excerpt. For inspection only.
+The site-specific lease, paths and identities were removed. Use replay.py for a portable run.
+"""
+def config(j):
+    c=Config.read('config.toml')
+    c.method=j.split('-')[0];c.seed=42;c.steps=48 if c.method=='discrete' else 12;c.__post_init__()
+    return c
+def resolve(c):
+    for k,f in [('language','qwen'),('vision','clip')]:
+        check(getattr(c,k)=='ORIGINAL_ROOT/models/'+f,'unrecognized snapshot')
+    return dataclasses.replace(c,language=str(ROOT/'models/qwen'),vision=str(ROOT/'models/clip'))
+from ctmcot import longrun as lr
+import checkpoint_policy
+orig=backbones.Transformers.__init__
+def local_paths(self,c,device,allow=False):
+    return orig(self,resolve(c),device,False)
+backbones.Transformers.__init__=local_paths
+def device_check(device):
+    if block(name) or GPU().sample(os.getpid())['reason']:raise SystemExit(75)
+    check(device.type=='cuda' and torch.cuda.device_count()==1 and torch.cuda.is_bf16_supported(including_emulation=False),'bf16')
+    dev=torch.cuda.get_device_properties(device)
+    check(str(dev.uuid).removeprefix('GPU-')==CARD[4:] and '5090' in dev.name,'device')
+    torch.cuda.synchronize(device);torch.cuda.reset_peak_memory_stats(device)
+    lr.event('device',name=dev.name,uuid=str(dev.uuid),free_total_bytes=torch.cuda.mem_get_info(device))
+lr.check_gpu=device_check
+check((P('runs')/name/'step-000100/checkpoint.json').is_file(),'never start from scratch')
+checkpoint_policy.train(config(name),P('data/panel-01/train.jsonl'),P('data/panel-01/dev.jsonl'),P('runs')/name,torch.device('cuda'))

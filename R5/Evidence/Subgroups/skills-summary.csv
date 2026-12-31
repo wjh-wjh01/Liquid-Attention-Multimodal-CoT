@@ -1,0 +1,4 @@
+﻿left,right,higher_all,higher_tied,all_tied,lower_tied,lower_all,mixed,mean_higher,mean_tied,mean_lower,perfect,under_ten,min_holm_pair,below_05_pair,min_holm_all,below_05_all
+rk4,discrete,2,12,61,17,0,23,22,70,23,51,69,0.224609375,0,0.669921875,0
+rk4,mcout_multi,5,9,57,19,2,23,19,66,30,52,69,1.7136335372924805e-06,1,5.140900611877441e-06,1
+discrete,mcout_multi,2,13,62,14,2,22,23,65,27,53,69,0.0005894899368286133,1,0.0017633438110351562,1

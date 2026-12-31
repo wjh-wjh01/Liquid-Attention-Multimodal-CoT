@@ -1,0 +1,24 @@
+\label{tab:3}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+Method & 13 & 21 & 42 & Mean $\pm$ SD & Gap [95\% interval] \\ \midrule
+\textbf{CT-MCoT (RK4-12)} & 88.89 & 89.09 & 89.54 & $89.18\pm0.33$ & Reference \\
+Discrete-48 & 88.94 & 88.99 & 88.60 & $88.84\pm0.22$ & $+0.33\;[-0.40, 1.03]$ \\
+MCOUT-Multi (adapted) & 88.45 & 88.84 & 88.30 & $88.53\pm0.28$ & $+0.64\;[-0.17, 1.44]$ \\
+Instantaneous RK4 & 87.95 & 87.56 & 88.50 & $88.00\pm0.47$ & $+1.17\;[0.36, 1.98]$ \\
+\bottomrule\end{tabular*}
+\label{tab:4}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}\toprule
+RTX & Training & RK4 test & Discrete test & RK4 $-$ Discrete (pp) \\ \midrule
+5090 & RK4-12 & 89.18 & 89.16 & $+0.02\;[-0.13, 0.17]$ \\
+5090 & Discrete-48 & 88.80 & 88.81 & $-0.02\;[-0.15, 0.10]$ \\
+4090 & RK4-12 & 89.16 & 89.16 & $0.00\;[-0.13, 0.14]$ \\
+4090 & Discrete-48 & 88.71 & 88.71 & $0.00\;[-0.13, 0.13]$ \\
+\bottomrule\end{tabular*}
+\label{tab:5}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}\toprule
+Seed & Carry (\%) & Reset (\%) & Gains & Losses & Net & Gap (pp) \\ \midrule
+13 & 1798 (89.14) & 1719 (85.23) & 146 & 67 & +79 & +3.92 \\
+21 & 1807 (89.59) & 1729 (85.72) & 137 & 59 & +78 & +3.87 \\
+42 & 1797 (89.09) & 1746 (86.56) & 115 & 64 & +51 & +2.53 \\
+\midrule \textbf{Pooled} & 5,402 (89.27) & 5,194 (85.84) & 398 & 190 & +208 & +3.44 \\
+\bottomrule\end{tabular*}

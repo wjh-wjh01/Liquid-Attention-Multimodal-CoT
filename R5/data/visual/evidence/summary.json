@@ -1,0 +1,47 @@
+{
+  "tau_grid": [
+    0.1,
+    0.5,
+    1.5
+  ],
+  "dev_hit_fraction": [
+    0.8271028037383178,
+    0.8271028037383178,
+    0.8177570093457944
+  ],
+  "tau_selected": 0.1,
+  "n": 776,
+  "groups": 194,
+  "early": 623,
+  "instant": 655,
+  "persistent": 655,
+  "corrected": 47,
+  "lost": 15,
+  "still_wrong": 106,
+  "persistent_vs_early_pp": [
+    4.123711340206185,
+    2.1907216494845363,
+    6.056701030927835
+  ],
+  "persistent_vs_instant_pp": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "delta_top": 0.13705555400444627,
+  "delta_uniform": 0.036196361522022845,
+  "difference": [
+    0.1008591924824234,
+    0.09534867404474792,
+    0.10616259840123903
+  ],
+  "rk4_vs_exact_labels": 0,
+  "discrete_vs_exact_labels": 0,
+  "rk4_max_diff": 2.757123194530031e-06,
+  "discrete_max_diff": 2.220446049250313e-16,
+  "test_correct_by_tau": [
+    655,
+    654,
+    647
+  ]
+}

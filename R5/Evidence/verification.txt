@@ -1,0 +1,36 @@
+rk4 - discrete pp and 95% interval [0.3305238803503553, -0.4018053139370914, 1.0307564422277637]
+rk4 - mcout_multi pp and 95% interval [0.6445215666831929, -0.1682748631050351, 1.437782119954245]
+discrete - mcout_multi pp and 95% interval [0.31399768633283753, -0.4980141715152345, 1.1239866365345879]
+Verified predictions, errors, all seed accuracies and paired intervals.
+Verified 36 validation summaries, 18000 committed updates, 1330 wrong answers on 426 questions in the six primary runs, paired counts and ridge examples.
+NumPy 1.21.5 / resampling via default_rng and percentile
+Verified six runs, 32 segments, 18,000 commits, 576,000 paired ordered draws and 6 first-step reload receipts.
+Draw hashes by seed (13,21,42) ['08ac842c05898bc75c89c512f4b6751b3c41f03fd8f246a23cecfe9c8bb8e7ad', '45047dce2ce8e57ab9c0aa1ce2418723899b3cd81dba81e0650babed555b0e2f', 'ccbecb01b110dd6127330dfc9d0f6f07fcb8350eb1c0d344450aab02fd41540e']
+Verified 61,884 individual predictions across 36 validation panels.
+Exploratory fixed-seed sensitivity, percentage points. 1,587 components, 10,000 draws, seed 728.
+Match 2.1505376344086025 -0.8130081300813009 4.964597717345357
+No match -0.03977724741447892 -0.7718891716278673 0.7366620103276057
+Match minus no match 2.1903148818230815 -0.8843865942840188 5.103057766312073
+Overall 0.3305238803503553 -0.455773845996732 1.1305478016103194
+Verified 115 official test skills, 99 validation skills, pairwise seed counts, exact sign flips and Holm families. 345 test contrasts.
+Verified paired stability on 87 and 85 skills, unchanged IDs, seed contrasts and clustered intervals. 3 method pair(s).
+Verified full-test weighting contributions for all 115 skills, 28 singleton IDs, three size bands and three seeds. 3 method pair(s).
+Verified post hoc 46-skill subset, 1790 questions, eight cutoffs, both weighting schemes and paired intervals. 3 method pair(s).
+Verified frozen template and skill groups, selected predictions, four validation panels per fit, all paired contrasts and static controls. ['rk4', 'discrete', 'mcout_multi'] {'test': {'questions': 2017, 'templates': 1804, 'components': 1587, 'shared_skills': 13, 'groups': 307}, 'dev': {'questions': 1719, 'templates': 1471, 'components': 1404, 'shared_skills': 12, 'groups': 273}}
+Verified training times, active parameters and accuracy for 9 completed runs and 9 early windows. Warm-up validation excluded from test and selection.
+Verified 60,510 additional predictions, 36 earlier grid batches, six formal references, all repeat contrasts and nine paired 10,000-draw intervals.
+PASS: 24 paired batches, 48 field calls per answer, 48408 predictions, 1799 clusters, 10000 draws
+PASS: post hoc changes by solver and by training weights, 24 seed contrasts and four descriptive summaries
+PASS: 48,408 predictions, 2,091 changed pairs, 24 seed-pair references, 115 skills, image/template blocks and 10,000 grouped draws
+PASS: 6,051 held-out question-seed pairs, 3 omissions, 6 permutations, 48,408 crossover predictions
+PASS: template strata, linked intervals, static magnetic pairs and unique training modes
+PASS: option counts, 115 skills, joint denominators, image and linked-template intervals
+PASS: paired order outcomes, 10000 image-group draws and shared-correct denominators
+PASS: 115 skills, 6051 held-out comparisons, 18 diffusion items, 24204 verified order predictions, 677 binary items per fit, second device: True
+Verified 42 source journals, 6 selected fits, R5 tables and all 5580 switch traces
+Verified all 42 journals and 5,580 traces. Template and image resampling matched. 0a8e55813c241a45bd087e456022d7af6aad786af5fa652d06a30ddbaaeca242
+Verified 8841 paired outcomes, 783 shared successes, both grouping schemes f25401acea2f4772984ac39005451a24ab628344f85b61ebe91aeeb3e08caf2e
+Verified O8a and O8b. 28 single-skill omissions, fixed-sample seed omissions, training templates and 10000 paired draws. 8b0365cf76d0c09a9061b319d36cba0b3a17e7db22a93c12e2df147ebce90f6b
+Verified 3 instantaneous models, 6051 predictions, 48 stages, 1799 image groups and 10000 draws.
+Verified comparison skills, all 115 skills, 3 seeds, 6051 test and 20628 validation decisions per method.
+Verified paired text controls 134028

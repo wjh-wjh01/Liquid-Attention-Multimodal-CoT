@@ -1,0 +1,1927 @@
+﻿split,left,right,skill,seed,n,left_correct,right_correct,left_only,right_only,net,gap_pp
+test,rk4,discrete,Analyze data to compare properties of planets,13,36,23,20,6,3,3,8.333333333333334
+test,rk4,discrete,Analyze data to compare properties of planets,21,36,22,19,5,2,3,8.333333333333334
+test,rk4,discrete,Analyze data to compare properties of planets,42,36,25,18,8,1,7,19.444444444444443
+test,rk4,discrete,Ancient Egypt: the Old Kingdom,13,1,0,0,0,0,0,0.0
+test,rk4,discrete,Ancient Egypt: the Old Kingdom,21,1,0,0,0,0,0,0.0
+test,rk4,discrete,Ancient Egypt: the Old Kingdom,42,1,0,0,0,0,0,0.0
+test,rk4,discrete,Angiosperm and conifer life cycles,13,2,2,2,0,0,0,0.0
+test,rk4,discrete,Angiosperm and conifer life cycles,21,2,2,2,0,0,0,0.0
+test,rk4,discrete,Angiosperm and conifer life cycles,42,2,2,2,0,0,0,0.0
+test,rk4,discrete,"Animal adaptations: beaks, mouths, and necks",13,35,34,32,3,1,2,5.714285714285714
+test,rk4,discrete,"Animal adaptations: beaks, mouths, and necks",21,35,33,34,1,2,-1,-2.857142857142857
+test,rk4,discrete,"Animal adaptations: beaks, mouths, and necks",42,35,34,35,0,1,-1,-2.857142857142857
+test,rk4,discrete,Animal adaptations: feet and limbs,13,33,33,33,0,0,0,0.0
+test,rk4,discrete,Animal adaptations: feet and limbs,21,33,33,33,0,0,0,0.0
+test,rk4,discrete,Animal adaptations: feet and limbs,42,33,33,32,1,0,1,3.0303030303030303
+test,rk4,discrete,Animal adaptations: skins and body coverings,13,30,29,28,1,0,1,3.3333333333333335
+test,rk4,discrete,Animal adaptations: skins and body coverings,21,30,29,29,0,0,0,0.0
+test,rk4,discrete,Animal adaptations: skins and body coverings,42,30,29,29,0,0,0,0.0
+test,rk4,discrete,Antebellum Period: slavery and politics part II,13,1,0,1,0,1,-1,-100.0
+test,rk4,discrete,Antebellum Period: slavery and politics part II,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Antebellum Period: slavery and politics part II,42,1,0,1,0,1,-1,-100.0
+test,rk4,discrete,Benefits of group behavior: African wild dogs,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Benefits of group behavior: African wild dogs,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Benefits of group behavior: African wild dogs,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,13,2,2,2,0,0,0,0.0
+test,rk4,discrete,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,21,2,2,2,0,0,0,0.0
+test,rk4,discrete,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,42,2,2,2,0,0,0,0.0
+test,rk4,discrete,Causes of the American Revolution: the French and Indian War,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Causes of the American Revolution: the French and Indian War,21,1,0,1,0,1,-1,-100.0
+test,rk4,discrete,Causes of the American Revolution: the French and Indian War,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Choose the sensory details that match the picture,13,3,3,3,0,0,0,0.0
+test,rk4,discrete,Choose the sensory details that match the picture,21,3,3,3,0,0,0,0.0
+test,rk4,discrete,Choose the sensory details that match the picture,42,3,3,3,0,0,0,0.0
+test,rk4,discrete,Cities of the Midwest,13,1,0,0,0,0,0,0.0
+test,rk4,discrete,Cities of the Midwest,21,1,0,0,0,0,0,0.0
+test,rk4,discrete,Cities of the Midwest,42,1,0,0,0,0,0,0.0
+test,rk4,discrete,Cities of the Northeast,13,2,0,0,0,0,0,0.0
+test,rk4,discrete,Cities of the Northeast,21,2,0,0,0,0,0,0.0
+test,rk4,discrete,Cities of the Northeast,42,2,0,0,0,0,0,0.0
+test,rk4,discrete,Cities of the Southeast,13,3,0,0,0,0,0,0.0
+test,rk4,discrete,Cities of the Southeast,21,3,0,1,0,1,-1,-33.333333333333336
+test,rk4,discrete,Cities of the Southeast,42,3,0,0,0,0,0,0.0
+test,rk4,discrete,Cities of the West,13,1,0,1,0,1,-1,-100.0
+test,rk4,discrete,Cities of the West,21,1,0,0,0,0,0,0.0
+test,rk4,discrete,Cities of the West,42,1,1,0,1,0,1,100.0
+test,rk4,discrete,Classical Athens: geography and society,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Classical Athens: geography and society,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Classical Athens: geography and society,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Classify elementary substances and compounds using models,13,21,21,21,0,0,0,0.0
+test,rk4,discrete,Classify elementary substances and compounds using models,21,21,21,21,0,0,0,0.0
+test,rk4,discrete,Classify elementary substances and compounds using models,42,21,21,21,0,0,0,0.0
+test,rk4,discrete,Classify fruits and vegetables as plant parts,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Classify fruits and vegetables as plant parts,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Classify fruits and vegetables as plant parts,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Classify matter as solid or liquid,13,6,6,6,0,0,0,0.0
+test,rk4,discrete,Classify matter as solid or liquid,21,6,6,6,0,0,0,0.0
+test,rk4,discrete,Classify matter as solid or liquid,42,6,6,6,0,0,0,0.0
+test,rk4,discrete,"Classify matter as solid, liquid, or gas",13,14,14,14,0,0,0,0.0
+test,rk4,discrete,"Classify matter as solid, liquid, or gas",21,14,14,14,0,0,0,0.0
+test,rk4,discrete,"Classify matter as solid, liquid, or gas",42,14,14,14,0,0,0,0.0
+test,rk4,discrete,"Classify rocks as igneous, sedimentary, or metamorphic",13,5,5,5,0,0,0,0.0
+test,rk4,discrete,"Classify rocks as igneous, sedimentary, or metamorphic",21,5,5,5,0,0,0,0.0
+test,rk4,discrete,"Classify rocks as igneous, sedimentary, or metamorphic",42,5,5,5,0,0,0,0.0
+test,rk4,discrete,Classify symbiotic relationships,13,5,4,4,0,0,0,0.0
+test,rk4,discrete,Classify symbiotic relationships,21,5,4,4,0,0,0,0.0
+test,rk4,discrete,Classify symbiotic relationships,42,5,4,4,0,0,0,0.0
+test,rk4,discrete,Compare ages of fossils in a rock sequence,13,10,5,6,1,2,-1,-10.0
+test,rk4,discrete,Compare ages of fossils in a rock sequence,21,10,6,5,1,0,1,10.0
+test,rk4,discrete,Compare ages of fossils in a rock sequence,42,10,6,6,1,1,0,0.0
+test,rk4,discrete,Compare concentrations of solutions,13,45,36,34,6,4,2,4.444444444444445
+test,rk4,discrete,Compare concentrations of solutions,21,45,31,32,6,7,-1,-2.2222222222222223
+test,rk4,discrete,Compare concentrations of solutions,42,45,35,33,6,4,2,4.444444444444445
+test,rk4,discrete,Compare fossils to modern organisms,13,11,9,9,0,0,0,0.0
+test,rk4,discrete,Compare fossils to modern organisms,21,11,10,9,1,0,1,9.090909090909092
+test,rk4,discrete,Compare fossils to modern organisms,42,11,10,9,1,0,1,9.090909090909092
+test,rk4,discrete,Compare magnitudes of magnetic forces,13,78,78,72,6,0,6,7.6923076923076925
+test,rk4,discrete,Compare magnitudes of magnetic forces,21,78,76,68,8,0,8,10.256410256410257
+test,rk4,discrete,Compare magnitudes of magnetic forces,42,78,77,78,0,1,-1,-1.2820512820512822
+test,rk4,discrete,Compare properties of objects,13,84,62,55,11,4,7,8.333333333333334
+test,rk4,discrete,Compare properties of objects,21,84,58,58,12,12,0,0.0
+test,rk4,discrete,Compare properties of objects,42,84,55,54,10,9,1,1.1904761904761905
+test,rk4,discrete,Compare strengths of magnetic forces,13,42,42,38,4,0,4,9.523809523809524
+test,rk4,discrete,Compare strengths of magnetic forces,21,42,40,42,0,2,-2,-4.761904761904762
+test,rk4,discrete,Compare strengths of magnetic forces,42,42,42,42,0,0,0,0.0
+test,rk4,discrete,Compare thermal energy transfers,13,22,22,22,0,0,0,0.0
+test,rk4,discrete,Compare thermal energy transfers,21,22,22,22,0,0,0,0.0
+test,rk4,discrete,Compare thermal energy transfers,42,22,22,22,0,0,0,0.0
+test,rk4,discrete,Describe and construct conifer life cycles,13,2,2,2,0,0,0,0.0
+test,rk4,discrete,Describe and construct conifer life cycles,21,2,2,2,0,0,0,0.0
+test,rk4,discrete,Describe and construct conifer life cycles,42,2,2,2,0,0,0,0.0
+test,rk4,discrete,Describe and construct flowering plant life cycles,13,3,2,1,1,0,1,33.333333333333336
+test,rk4,discrete,Describe and construct flowering plant life cycles,21,3,1,2,0,1,-1,-33.333333333333336
+test,rk4,discrete,Describe and construct flowering plant life cycles,42,3,1,2,0,1,-1,-33.333333333333336
+test,rk4,discrete,Describe and graph water on Earth,13,2,2,2,0,0,0,0.0
+test,rk4,discrete,Describe and graph water on Earth,21,2,2,2,0,0,0,0.0
+test,rk4,discrete,Describe and graph water on Earth,42,2,2,2,0,0,0,0.0
+test,rk4,discrete,Describe ecosystems,13,49,41,41,2,2,0,0.0
+test,rk4,discrete,Describe ecosystems,21,49,42,44,1,3,-2,-4.081632653061225
+test,rk4,discrete,Describe ecosystems,42,49,42,45,0,3,-3,-6.122448979591836
+test,rk4,discrete,"Describe populations, communities, and ecosystems",13,4,2,2,0,0,0,0.0
+test,rk4,discrete,"Describe populations, communities, and ecosystems",21,4,2,2,0,0,0,0.0
+test,rk4,discrete,"Describe populations, communities, and ecosystems",42,4,2,2,0,0,0,0.0
+test,rk4,discrete,Describe tectonic plate boundaries around the world,13,3,3,3,0,0,0,0.0
+test,rk4,discrete,Describe tectonic plate boundaries around the world,21,3,3,3,0,0,0,0.0
+test,rk4,discrete,Describe tectonic plate boundaries around the world,42,3,3,3,0,0,0,0.0
+test,rk4,discrete,Describe the effects of gene mutations on organisms,13,2,2,2,0,0,0,0.0
+test,rk4,discrete,Describe the effects of gene mutations on organisms,21,2,2,2,0,0,0,0.0
+test,rk4,discrete,Describe the effects of gene mutations on organisms,42,2,2,2,0,0,0,0.0
+test,rk4,discrete,"Describe, classify, and compare kingdoms",13,19,18,19,0,1,-1,-5.2631578947368425
+test,rk4,discrete,"Describe, classify, and compare kingdoms",21,19,18,19,0,1,-1,-5.2631578947368425
+test,rk4,discrete,"Describe, classify, and compare kingdoms",42,19,19,17,2,0,2,10.526315789473685
+test,rk4,discrete,Determine the meaning of domain-specific words with pictures,13,9,5,5,1,1,0,0.0
+test,rk4,discrete,Determine the meaning of domain-specific words with pictures,21,9,3,5,0,2,-2,-22.22222222222222
+test,rk4,discrete,Determine the meaning of domain-specific words with pictures,42,9,4,5,0,1,-1,-11.11111111111111
+test,rk4,discrete,Diffusion across membranes,13,9,5,8,0,3,-3,-33.333333333333336
+test,rk4,discrete,Diffusion across membranes,21,9,9,7,2,0,2,22.22222222222222
+test,rk4,discrete,Diffusion across membranes,42,9,9,2,7,0,7,77.77777777777777
+test,rk4,discrete,Evaluate tests of engineering-design solutions,13,55,53,55,0,2,-2,-3.6363636363636362
+test,rk4,discrete,Evaluate tests of engineering-design solutions,21,55,52,54,1,3,-2,-3.6363636363636362
+test,rk4,discrete,Evaluate tests of engineering-design solutions,42,55,52,48,5,1,4,7.2727272727272725
+test,rk4,discrete,Explore air masses,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Explore air masses,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Explore air masses,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Explore chemical structure and properties: food flavors,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Explore chemical structure and properties: food flavors,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Explore chemical structure and properties: food flavors,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Explore energy transformations: roller coaster ride,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Explore energy transformations: roller coaster ride,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Explore energy transformations: roller coaster ride,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Find evidence of changes to Earth's surface,13,4,4,4,0,0,0,0.0
+test,rk4,discrete,Find evidence of changes to Earth's surface,21,4,3,4,0,1,-1,-25.0
+test,rk4,discrete,Find evidence of changes to Earth's surface,42,4,4,4,0,0,0,0.0
+test,rk4,discrete,"Genes, proteins, and traits: understanding the genetic code",13,1,1,1,0,0,0,0.0
+test,rk4,discrete,"Genes, proteins, and traits: understanding the genetic code",21,1,1,1,0,0,0,0.0
+test,rk4,discrete,"Genes, proteins, and traits: understanding the genetic code",42,1,1,1,0,0,0,0.0
+test,rk4,discrete,How do balanced and unbalanced forces affect motion?,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,How do balanced and unbalanced forces affect motion?,21,1,0,1,0,1,-1,-100.0
+test,rk4,discrete,How do balanced and unbalanced forces affect motion?,42,1,0,1,0,1,-1,-100.0
+test,rk4,discrete,How do plants use and change energy?,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,How do plants use and change energy?,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,How do plants use and change energy?,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,How do sedimentary rocks form?,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,How do sedimentary rocks form?,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,How do sedimentary rocks form?,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Identify and compare air masses,13,5,1,3,0,2,-2,-40.0
+test,rk4,discrete,Identify and compare air masses,21,5,2,2,1,1,0,0.0
+test,rk4,discrete,Identify and compare air masses,42,5,2,2,0,0,0,0.0
+test,rk4,discrete,Identify and select countries of Oceania,13,51,50,51,0,1,-1,-1.9607843137254901
+test,rk4,discrete,Identify and select countries of Oceania,21,51,51,49,2,0,2,3.9215686274509802
+test,rk4,discrete,Identify and select countries of Oceania,42,51,51,51,0,0,0,0.0
+test,rk4,discrete,Identify and select countries of the Caribbean,13,45,45,44,1,0,1,2.2222222222222223
+test,rk4,discrete,Identify and select countries of the Caribbean,21,45,44,41,3,0,3,6.666666666666667
+test,rk4,discrete,Identify and select countries of the Caribbean,42,45,45,38,7,0,7,15.555555555555555
+test,rk4,discrete,"Identify and sort solids, liquids, and gases",13,8,8,8,0,0,0,0.0
+test,rk4,discrete,"Identify and sort solids, liquids, and gases",21,8,8,8,0,0,0,0.0
+test,rk4,discrete,"Identify and sort solids, liquids, and gases",42,8,8,8,0,0,0,0.0
+test,rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",13,11,6,7,0,1,-1,-9.090909090909092
+test,rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",21,11,8,8,1,1,0,0.0
+test,rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",42,11,7,4,4,1,3,27.272727272727273
+test,rk4,discrete,Identify common and scientific names,13,14,14,14,0,0,0,0.0
+test,rk4,discrete,Identify common and scientific names,21,14,14,14,0,0,0,0.0
+test,rk4,discrete,Identify common and scientific names,42,14,14,14,0,0,0,0.0
+test,rk4,discrete,Identify control and experimental groups,13,7,6,7,0,1,-1,-14.285714285714286
+test,rk4,discrete,Identify control and experimental groups,21,7,7,7,0,0,0,0.0
+test,rk4,discrete,Identify control and experimental groups,42,7,7,7,0,0,0,0.0
+test,rk4,discrete,Identify directions of forces,13,9,9,9,0,0,0,0.0
+test,rk4,discrete,Identify directions of forces,21,9,9,8,1,0,1,11.11111111111111
+test,rk4,discrete,Identify directions of forces,42,9,9,9,0,0,0,0.0
+test,rk4,discrete,Identify elementary substances and compounds using models,13,14,14,14,0,0,0,0.0
+test,rk4,discrete,Identify elementary substances and compounds using models,21,14,14,14,0,0,0,0.0
+test,rk4,discrete,Identify elementary substances and compounds using models,42,14,14,14,0,0,0,0.0
+test,rk4,discrete,Identify how particle motion affects temperature and pressure,13,41,37,40,0,3,-3,-7.317073170731708
+test,rk4,discrete,Identify how particle motion affects temperature and pressure,21,41,38,40,0,2,-2,-4.878048780487805
+test,rk4,discrete,Identify how particle motion affects temperature and pressure,42,41,39,37,4,2,2,4.878048780487805
+test,rk4,discrete,Identify independent and dependent variables,13,7,7,7,0,0,0,0.0
+test,rk4,discrete,Identify independent and dependent variables,21,7,7,7,0,0,0,0.0
+test,rk4,discrete,Identify independent and dependent variables,42,7,7,7,0,0,0,0.0
+test,rk4,discrete,Identify magnets that attract or repel,13,52,27,30,1,4,-3,-5.769230769230769
+test,rk4,discrete,Identify magnets that attract or repel,21,52,34,34,10,10,0,0.0
+test,rk4,discrete,Identify magnets that attract or repel,42,52,31,29,18,16,2,3.8461538461538463
+test,rk4,discrete,"Identify mammals, birds, fish, reptiles, and amphibians",13,60,60,60,0,0,0,0.0
+test,rk4,discrete,"Identify mammals, birds, fish, reptiles, and amphibians",21,60,60,60,0,0,0,0.0
+test,rk4,discrete,"Identify mammals, birds, fish, reptiles, and amphibians",42,60,60,60,0,0,0,0.0
+test,rk4,discrete,Identify materials in objects,13,10,10,10,0,0,0,0.0
+test,rk4,discrete,Identify materials in objects,21,10,10,10,0,0,0,0.0
+test,rk4,discrete,Identify materials in objects,42,10,10,10,0,0,0,0.0
+test,rk4,discrete,Identify multiple materials in objects,13,16,15,14,1,0,1,6.25
+test,rk4,discrete,Identify multiple materials in objects,21,16,16,16,0,0,0,0.0
+test,rk4,discrete,Identify multiple materials in objects,42,16,16,15,1,0,1,6.25
+test,rk4,discrete,Identify oceans and continents,13,37,37,37,0,0,0,0.0
+test,rk4,discrete,Identify oceans and continents,21,37,37,37,0,0,0,0.0
+test,rk4,discrete,Identify oceans and continents,42,37,37,37,0,0,0,0.0
+test,rk4,discrete,Identify properties of an object,13,33,19,21,5,7,-2,-6.0606060606060606
+test,rk4,discrete,Identify properties of an object,21,33,25,25,4,4,0,0.0
+test,rk4,discrete,Identify properties of an object,42,33,18,26,3,11,-8,-24.242424242424242
+test,rk4,discrete,Identify pushes and pulls,13,8,7,7,0,0,0,0.0
+test,rk4,discrete,Identify pushes and pulls,21,8,6,5,1,0,1,12.5
+test,rk4,discrete,Identify pushes and pulls,42,8,7,6,1,0,1,12.5
+test,rk4,discrete,Identify rocks and minerals,13,23,23,23,0,0,0,0.0
+test,rk4,discrete,Identify rocks and minerals,21,23,23,23,0,0,0,0.0
+test,rk4,discrete,Identify rocks and minerals,42,23,23,23,0,0,0,0.0
+test,rk4,discrete,Identify roles in food chains,13,6,6,6,0,0,0,0.0
+test,rk4,discrete,Identify roles in food chains,21,6,6,6,0,0,0,0.0
+test,rk4,discrete,Identify roles in food chains,42,6,6,6,0,0,0,0.0
+test,rk4,discrete,Identify state capitals of the Midwest,13,64,64,64,0,0,0,0.0
+test,rk4,discrete,Identify state capitals of the Midwest,21,64,64,64,0,0,0,0.0
+test,rk4,discrete,Identify state capitals of the Midwest,42,64,64,64,0,0,0,0.0
+test,rk4,discrete,Identify state capitals of the Northeast,13,59,59,59,0,0,0,0.0
+test,rk4,discrete,Identify state capitals of the Northeast,21,59,59,59,0,0,0,0.0
+test,rk4,discrete,Identify state capitals of the Northeast,42,59,59,59,0,0,0,0.0
+test,rk4,discrete,Identify state capitals of the Southeast,13,68,68,68,0,0,0,0.0
+test,rk4,discrete,Identify state capitals of the Southeast,21,68,68,68,0,0,0,0.0
+test,rk4,discrete,Identify state capitals of the Southeast,42,68,68,68,0,0,0,0.0
+test,rk4,discrete,Identify state capitals of the West,13,64,64,64,0,0,0,0.0
+test,rk4,discrete,Identify state capitals of the West,21,64,64,64,0,0,0,0.0
+test,rk4,discrete,Identify state capitals of the West,42,64,64,64,0,0,0,0.0
+test,rk4,discrete,Identify states of the Midwest,13,7,0,1,0,1,-1,-14.285714285714286
+test,rk4,discrete,Identify states of the Midwest,21,7,0,0,0,0,0,0.0
+test,rk4,discrete,Identify states of the Midwest,42,7,1,0,1,0,1,14.285714285714286
+test,rk4,discrete,Identify states of the Northeast,13,2,0,0,0,0,0,0.0
+test,rk4,discrete,Identify states of the Northeast,21,2,1,1,0,0,0,0.0
+test,rk4,discrete,Identify states of the Northeast,42,2,0,0,0,0,0,0.0
+test,rk4,discrete,Identify states of the Southeast,13,3,0,0,0,0,0,0.0
+test,rk4,discrete,Identify states of the Southeast,21,3,0,0,0,0,0,0.0
+test,rk4,discrete,Identify states of the Southeast,42,3,0,0,0,0,0,0.0
+test,rk4,discrete,Identify the 50 state capitals,13,57,57,57,0,0,0,0.0
+test,rk4,discrete,Identify the 50 state capitals,21,57,57,57,0,0,0,0.0
+test,rk4,discrete,Identify the 50 state capitals,42,57,57,57,0,0,0,0.0
+test,rk4,discrete,Identify the 50 states,13,6,1,0,1,0,1,16.666666666666668
+test,rk4,discrete,Identify the 50 states,21,6,1,1,0,0,0,0.0
+test,rk4,discrete,Identify the 50 states,42,6,0,1,0,1,-1,-16.666666666666668
+test,rk4,discrete,Identify the Thirteen Colonies,13,74,74,74,0,0,0,0.0
+test,rk4,discrete,Identify the Thirteen Colonies,21,74,72,74,0,2,-2,-2.7027027027027026
+test,rk4,discrete,Identify the Thirteen Colonies,42,74,73,73,0,0,0,0.0
+test,rk4,discrete,Identify the experimental question,13,59,56,55,4,3,1,1.694915254237288
+test,rk4,discrete,Identify the experimental question,21,59,55,56,0,1,-1,-1.694915254237288
+test,rk4,discrete,Identify the experimental question,42,59,59,59,0,0,0,0.0
+test,rk4,discrete,Interpret evidence from fossils in rock layers,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Interpret evidence from fossils in rock layers,21,1,0,0,0,0,0,0.0
+test,rk4,discrete,Interpret evidence from fossils in rock layers,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Interpret food webs,13,6,6,6,0,0,0,0.0
+test,rk4,discrete,Interpret food webs,21,6,6,6,0,0,0,0.0
+test,rk4,discrete,Interpret food webs,42,6,5,6,0,1,-1,-16.666666666666668
+test,rk4,discrete,Interpret food webs I,13,9,6,7,0,1,-1,-11.11111111111111
+test,rk4,discrete,Interpret food webs I,21,9,7,7,0,0,0,0.0
+test,rk4,discrete,Interpret food webs I,42,9,7,8,0,1,-1,-11.11111111111111
+test,rk4,discrete,Interpret food webs II,13,17,11,11,0,0,0,0.0
+test,rk4,discrete,Interpret food webs II,21,17,10,11,1,2,-1,-5.882352941176471
+test,rk4,discrete,Interpret food webs II,42,17,10,11,1,2,-1,-5.882352941176471
+test,rk4,discrete,Investigate primary succession on a volcanic island,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Investigate primary succession on a volcanic island,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Investigate primary succession on a volcanic island,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Life as a colonist,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Life as a colonist,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Life as a colonist,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Major U.S. cities,13,5,0,0,0,0,0,0.0
+test,rk4,discrete,Major U.S. cities,21,5,1,0,1,0,1,20.0
+test,rk4,discrete,Major U.S. cities,42,5,1,1,1,1,0,0.0
+test,rk4,discrete,Match chemical formulas to ball-and-stick models,13,4,4,4,0,0,0,0.0
+test,rk4,discrete,Match chemical formulas to ball-and-stick models,21,4,4,4,0,0,0,0.0
+test,rk4,discrete,Match chemical formulas to ball-and-stick models,42,4,4,3,1,0,1,25.0
+test,rk4,discrete,Mesopotamian empires,13,2,2,2,0,0,0,0.0
+test,rk4,discrete,Mesopotamian empires,21,2,2,2,0,0,0,0.0
+test,rk4,discrete,Mesopotamian empires,42,2,2,2,0,0,0,0.0
+test,rk4,discrete,Middle colonies: founding and government,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Middle colonies: founding and government,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Middle colonies: founding and government,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Moss and fern life cycles,13,4,3,2,1,0,1,25.0
+test,rk4,discrete,Moss and fern life cycles,21,4,2,3,0,1,-1,-25.0
+test,rk4,discrete,Moss and fern life cycles,42,4,3,3,0,0,0,0.0
+test,rk4,discrete,New England colonies: religion and government,13,1,0,0,0,0,0,0.0
+test,rk4,discrete,New England colonies: religion and government,21,1,0,0,0,0,0,0.0
+test,rk4,discrete,New England colonies: religion and government,42,1,0,0,0,0,0,0.0
+test,rk4,discrete,Oceans and continents,13,51,51,51,0,0,0,0.0
+test,rk4,discrete,Oceans and continents,21,51,51,51,0,0,0,0.0
+test,rk4,discrete,Oceans and continents,42,51,51,51,0,0,0,0.0
+test,rk4,discrete,Origins of Christianity,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Origins of Christianity,21,1,1,0,1,0,1,100.0
+test,rk4,discrete,Origins of Christianity,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Origins of scientific names,13,4,4,4,0,0,0,0.0
+test,rk4,discrete,Origins of scientific names,21,4,4,4,0,0,0,0.0
+test,rk4,discrete,Origins of scientific names,42,4,4,4,0,0,0,0.0
+test,rk4,discrete,Read a map: cardinal directions,13,57,51,53,0,2,-2,-3.508771929824561
+test,rk4,discrete,Read a map: cardinal directions,21,57,54,51,3,0,3,5.2631578947368425
+test,rk4,discrete,Read a map: cardinal directions,42,57,50,54,1,5,-4,-7.017543859649122
+test,rk4,discrete,Read a topographic map,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Read a topographic map,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Read a topographic map,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Read and understand informational passages,13,5,5,5,0,0,0,0.0
+test,rk4,discrete,Read and understand informational passages,21,5,5,5,0,0,0,0.0
+test,rk4,discrete,Read and understand informational passages,42,5,5,5,0,0,0,0.0
+test,rk4,discrete,Read graphic organizers,13,9,7,8,0,1,-1,-11.11111111111111
+test,rk4,discrete,Read graphic organizers,21,9,7,5,2,0,2,22.22222222222222
+test,rk4,discrete,Read graphic organizers,42,9,7,7,0,0,0,0.0
+test,rk4,discrete,Read passages about animals,13,7,7,7,0,0,0,0.0
+test,rk4,discrete,Read passages about animals,21,7,7,6,1,0,1,14.285714285714286
+test,rk4,discrete,Read passages about animals,42,7,7,7,0,0,0,0.0
+test,rk4,discrete,Seed disperser: Eurasian red squirrel,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Seed disperser: Eurasian red squirrel,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Seed disperser: Eurasian red squirrel,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,State and local government,13,2,2,2,0,0,0,0.0
+test,rk4,discrete,State and local government,21,2,2,2,0,0,0,0.0
+test,rk4,discrete,State and local government,42,2,2,2,0,0,0,0.0
+test,rk4,discrete,The American Revolution: the Thirteen Colonies under British rule,13,1,0,1,0,1,-1,-100.0
+test,rk4,discrete,The American Revolution: the Thirteen Colonies under British rule,21,1,0,1,0,1,-1,-100.0
+test,rk4,discrete,The American Revolution: the Thirteen Colonies under British rule,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,The Civil War: war tactics and the home front,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,The Civil War: war tactics and the home front,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,The Civil War: war tactics and the home front,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,The Mongol Empire,13,2,2,2,0,0,0,0.0
+test,rk4,discrete,The Mongol Empire,21,2,2,2,0,0,0,0.0
+test,rk4,discrete,The Mongol Empire,42,2,2,2,0,0,0,0.0
+test,rk4,discrete,The greenhouse effect,13,1,0,0,0,0,0,0.0
+test,rk4,discrete,The greenhouse effect,21,1,0,0,0,0,0,0.0
+test,rk4,discrete,The greenhouse effect,42,1,0,0,0,0,0,0.0
+test,rk4,discrete,Trade and specialization,13,71,71,71,0,0,0,0.0
+test,rk4,discrete,Trade and specialization,21,71,71,71,0,0,0,0.0
+test,rk4,discrete,Trade and specialization,42,71,71,71,0,0,0,0.0
+test,rk4,discrete,Understanding cells,13,1,1,1,0,0,0,0.0
+test,rk4,discrete,Understanding cells,21,1,1,1,0,0,0,0.0
+test,rk4,discrete,Understanding cells,42,1,1,1,0,0,0,0.0
+test,rk4,discrete,Use Punnett squares to calculate probabilities of offspring types,13,18,7,7,5,5,0,0.0
+test,rk4,discrete,Use Punnett squares to calculate probabilities of offspring types,21,18,7,8,1,2,-1,-5.555555555555555
+test,rk4,discrete,Use Punnett squares to calculate probabilities of offspring types,42,18,9,7,2,0,2,11.11111111111111
+test,rk4,discrete,Use Punnett squares to calculate ratios of offspring types,13,17,3,7,0,4,-4,-23.529411764705884
+test,rk4,discrete,Use Punnett squares to calculate ratios of offspring types,21,17,2,4,1,3,-2,-11.764705882352942
+test,rk4,discrete,Use Punnett squares to calculate ratios of offspring types,42,17,4,3,1,0,1,5.882352941176471
+test,rk4,discrete,Use a letter-number grid,13,6,3,3,2,2,0,0.0
+test,rk4,discrete,Use a letter-number grid,21,6,2,2,1,1,0,0.0
+test,rk4,discrete,Use a letter-number grid,42,6,0,2,0,2,-2,-33.333333333333336
+test,rk4,discrete,Use climate data to make predictions,13,25,21,20,1,0,1,4.0
+test,rk4,discrete,Use climate data to make predictions,21,25,21,21,2,2,0,0.0
+test,rk4,discrete,Use climate data to make predictions,42,25,20,22,0,2,-2,-8.0
+test,rk4,discrete,Use lines of latitude and longitude,13,11,11,11,0,0,0,0.0
+test,rk4,discrete,Use lines of latitude and longitude,21,11,11,11,0,0,0,0.0
+test,rk4,discrete,Use lines of latitude and longitude,42,11,11,11,0,0,0,0.0
+test,rk4,discrete,Use scientific names to classify organisms,13,60,59,60,0,1,-1,-1.6666666666666667
+test,rk4,discrete,Use scientific names to classify organisms,21,60,59,60,0,1,-1,-1.6666666666666667
+test,rk4,discrete,Use scientific names to classify organisms,42,60,60,60,0,0,0,0.0
+test,rk4,discrete,Weather and climate around the world,13,27,23,23,1,1,0,0.0
+test,rk4,discrete,Weather and climate around the world,21,27,25,25,0,0,0,0.0
+test,rk4,discrete,Weather and climate around the world,42,27,26,25,1,0,1,3.7037037037037037
+test,rk4,mcout_multi,Analyze data to compare properties of planets,13,36,23,19,5,1,4,11.11111111111111
+test,rk4,mcout_multi,Analyze data to compare properties of planets,21,36,22,18,5,1,4,11.11111111111111
+test,rk4,mcout_multi,Analyze data to compare properties of planets,42,36,25,24,5,4,1,2.7777777777777777
+test,rk4,mcout_multi,Ancient Egypt: the Old Kingdom,13,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Ancient Egypt: the Old Kingdom,21,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Ancient Egypt: the Old Kingdom,42,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Angiosperm and conifer life cycles,13,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Angiosperm and conifer life cycles,21,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Angiosperm and conifer life cycles,42,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,"Animal adaptations: beaks, mouths, and necks",13,35,34,34,1,1,0,0.0
+test,rk4,mcout_multi,"Animal adaptations: beaks, mouths, and necks",21,35,33,34,1,2,-1,-2.857142857142857
+test,rk4,mcout_multi,"Animal adaptations: beaks, mouths, and necks",42,35,34,33,1,0,1,2.857142857142857
+test,rk4,mcout_multi,Animal adaptations: feet and limbs,13,33,33,33,0,0,0,0.0
+test,rk4,mcout_multi,Animal adaptations: feet and limbs,21,33,33,33,0,0,0,0.0
+test,rk4,mcout_multi,Animal adaptations: feet and limbs,42,33,33,32,1,0,1,3.0303030303030303
+test,rk4,mcout_multi,Animal adaptations: skins and body coverings,13,30,29,30,0,1,-1,-3.3333333333333335
+test,rk4,mcout_multi,Animal adaptations: skins and body coverings,21,30,29,28,1,0,1,3.3333333333333335
+test,rk4,mcout_multi,Animal adaptations: skins and body coverings,42,30,29,29,0,0,0,0.0
+test,rk4,mcout_multi,Antebellum Period: slavery and politics part II,13,1,0,1,0,1,-1,-100.0
+test,rk4,mcout_multi,Antebellum Period: slavery and politics part II,21,1,1,0,1,0,1,100.0
+test,rk4,mcout_multi,Antebellum Period: slavery and politics part II,42,1,0,1,0,1,-1,-100.0
+test,rk4,mcout_multi,Benefits of group behavior: African wild dogs,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Benefits of group behavior: African wild dogs,21,1,1,0,1,0,1,100.0
+test,rk4,mcout_multi,Benefits of group behavior: African wild dogs,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,13,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,21,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,42,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Causes of the American Revolution: the French and Indian War,13,1,1,0,1,0,1,100.0
+test,rk4,mcout_multi,Causes of the American Revolution: the French and Indian War,21,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Causes of the American Revolution: the French and Indian War,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Choose the sensory details that match the picture,13,3,3,3,0,0,0,0.0
+test,rk4,mcout_multi,Choose the sensory details that match the picture,21,3,3,3,0,0,0,0.0
+test,rk4,mcout_multi,Choose the sensory details that match the picture,42,3,3,3,0,0,0,0.0
+test,rk4,mcout_multi,Cities of the Midwest,13,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Cities of the Midwest,21,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Cities of the Midwest,42,1,0,1,0,1,-1,-100.0
+test,rk4,mcout_multi,Cities of the Northeast,13,2,0,1,0,1,-1,-50.0
+test,rk4,mcout_multi,Cities of the Northeast,21,2,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Cities of the Northeast,42,2,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Cities of the Southeast,13,3,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Cities of the Southeast,21,3,0,1,0,1,-1,-33.333333333333336
+test,rk4,mcout_multi,Cities of the Southeast,42,3,0,1,0,1,-1,-33.333333333333336
+test,rk4,mcout_multi,Cities of the West,13,1,0,1,0,1,-1,-100.0
+test,rk4,mcout_multi,Cities of the West,21,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Cities of the West,42,1,1,0,1,0,1,100.0
+test,rk4,mcout_multi,Classical Athens: geography and society,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Classical Athens: geography and society,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Classical Athens: geography and society,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Classify elementary substances and compounds using models,13,21,21,21,0,0,0,0.0
+test,rk4,mcout_multi,Classify elementary substances and compounds using models,21,21,21,21,0,0,0,0.0
+test,rk4,mcout_multi,Classify elementary substances and compounds using models,42,21,21,21,0,0,0,0.0
+test,rk4,mcout_multi,Classify fruits and vegetables as plant parts,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Classify fruits and vegetables as plant parts,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Classify fruits and vegetables as plant parts,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Classify matter as solid or liquid,13,6,6,6,0,0,0,0.0
+test,rk4,mcout_multi,Classify matter as solid or liquid,21,6,6,6,0,0,0,0.0
+test,rk4,mcout_multi,Classify matter as solid or liquid,42,6,6,6,0,0,0,0.0
+test,rk4,mcout_multi,"Classify matter as solid, liquid, or gas",13,14,14,14,0,0,0,0.0
+test,rk4,mcout_multi,"Classify matter as solid, liquid, or gas",21,14,14,14,0,0,0,0.0
+test,rk4,mcout_multi,"Classify matter as solid, liquid, or gas",42,14,14,14,0,0,0,0.0
+test,rk4,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",13,5,5,5,0,0,0,0.0
+test,rk4,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",21,5,5,5,0,0,0,0.0
+test,rk4,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",42,5,5,5,0,0,0,0.0
+test,rk4,mcout_multi,Classify symbiotic relationships,13,5,4,4,0,0,0,0.0
+test,rk4,mcout_multi,Classify symbiotic relationships,21,5,4,4,0,0,0,0.0
+test,rk4,mcout_multi,Classify symbiotic relationships,42,5,4,4,0,0,0,0.0
+test,rk4,mcout_multi,Compare ages of fossils in a rock sequence,13,10,5,5,1,1,0,0.0
+test,rk4,mcout_multi,Compare ages of fossils in a rock sequence,21,10,6,7,1,2,-1,-10.0
+test,rk4,mcout_multi,Compare ages of fossils in a rock sequence,42,10,6,6,1,1,0,0.0
+test,rk4,mcout_multi,Compare concentrations of solutions,13,45,36,31,10,5,5,11.11111111111111
+test,rk4,mcout_multi,Compare concentrations of solutions,21,45,31,33,4,6,-2,-4.444444444444445
+test,rk4,mcout_multi,Compare concentrations of solutions,42,45,35,31,7,3,4,8.88888888888889
+test,rk4,mcout_multi,Compare fossils to modern organisms,13,11,9,9,0,0,0,0.0
+test,rk4,mcout_multi,Compare fossils to modern organisms,21,11,10,9,1,0,1,9.090909090909092
+test,rk4,mcout_multi,Compare fossils to modern organisms,42,11,10,9,1,0,1,9.090909090909092
+test,rk4,mcout_multi,Compare magnitudes of magnetic forces,13,78,78,47,31,0,31,39.743589743589745
+test,rk4,mcout_multi,Compare magnitudes of magnetic forces,21,78,76,74,3,1,2,2.5641025641025643
+test,rk4,mcout_multi,Compare magnitudes of magnetic forces,42,78,77,52,26,1,25,32.05128205128205
+test,rk4,mcout_multi,Compare properties of objects,13,84,62,71,6,15,-9,-10.714285714285714
+test,rk4,mcout_multi,Compare properties of objects,21,84,58,59,13,14,-1,-1.1904761904761905
+test,rk4,mcout_multi,Compare properties of objects,42,84,55,59,14,18,-4,-4.761904761904762
+test,rk4,mcout_multi,Compare strengths of magnetic forces,13,42,42,41,1,0,1,2.380952380952381
+test,rk4,mcout_multi,Compare strengths of magnetic forces,21,42,40,42,0,2,-2,-4.761904761904762
+test,rk4,mcout_multi,Compare strengths of magnetic forces,42,42,42,38,4,0,4,9.523809523809524
+test,rk4,mcout_multi,Compare thermal energy transfers,13,22,22,22,0,0,0,0.0
+test,rk4,mcout_multi,Compare thermal energy transfers,21,22,22,22,0,0,0,0.0
+test,rk4,mcout_multi,Compare thermal energy transfers,42,22,22,22,0,0,0,0.0
+test,rk4,mcout_multi,Describe and construct conifer life cycles,13,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Describe and construct conifer life cycles,21,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Describe and construct conifer life cycles,42,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Describe and construct flowering plant life cycles,13,3,2,2,1,1,0,0.0
+test,rk4,mcout_multi,Describe and construct flowering plant life cycles,21,3,1,3,0,2,-2,-66.66666666666667
+test,rk4,mcout_multi,Describe and construct flowering plant life cycles,42,3,1,1,1,1,0,0.0
+test,rk4,mcout_multi,Describe and graph water on Earth,13,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Describe and graph water on Earth,21,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Describe and graph water on Earth,42,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Describe ecosystems,13,49,41,43,1,3,-2,-4.081632653061225
+test,rk4,mcout_multi,Describe ecosystems,21,49,42,41,2,1,1,2.0408163265306123
+test,rk4,mcout_multi,Describe ecosystems,42,49,42,45,1,4,-3,-6.122448979591836
+test,rk4,mcout_multi,"Describe populations, communities, and ecosystems",13,4,2,2,0,0,0,0.0
+test,rk4,mcout_multi,"Describe populations, communities, and ecosystems",21,4,2,2,0,0,0,0.0
+test,rk4,mcout_multi,"Describe populations, communities, and ecosystems",42,4,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Describe tectonic plate boundaries around the world,13,3,3,3,0,0,0,0.0
+test,rk4,mcout_multi,Describe tectonic plate boundaries around the world,21,3,3,3,0,0,0,0.0
+test,rk4,mcout_multi,Describe tectonic plate boundaries around the world,42,3,3,3,0,0,0,0.0
+test,rk4,mcout_multi,Describe the effects of gene mutations on organisms,13,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Describe the effects of gene mutations on organisms,21,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Describe the effects of gene mutations on organisms,42,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,"Describe, classify, and compare kingdoms",13,19,18,19,0,1,-1,-5.2631578947368425
+test,rk4,mcout_multi,"Describe, classify, and compare kingdoms",21,19,18,19,0,1,-1,-5.2631578947368425
+test,rk4,mcout_multi,"Describe, classify, and compare kingdoms",42,19,19,19,0,0,0,0.0
+test,rk4,mcout_multi,Determine the meaning of domain-specific words with pictures,13,9,5,5,1,1,0,0.0
+test,rk4,mcout_multi,Determine the meaning of domain-specific words with pictures,21,9,3,6,0,3,-3,-33.333333333333336
+test,rk4,mcout_multi,Determine the meaning of domain-specific words with pictures,42,9,4,4,1,1,0,0.0
+test,rk4,mcout_multi,Diffusion across membranes,13,9,5,6,1,2,-1,-11.11111111111111
+test,rk4,mcout_multi,Diffusion across membranes,21,9,9,8,1,0,1,11.11111111111111
+test,rk4,mcout_multi,Diffusion across membranes,42,9,9,7,2,0,2,22.22222222222222
+test,rk4,mcout_multi,Evaluate tests of engineering-design solutions,13,55,53,52,3,2,1,1.8181818181818181
+test,rk4,mcout_multi,Evaluate tests of engineering-design solutions,21,55,52,54,1,3,-2,-3.6363636363636362
+test,rk4,mcout_multi,Evaluate tests of engineering-design solutions,42,55,52,54,1,3,-2,-3.6363636363636362
+test,rk4,mcout_multi,Explore air masses,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Explore air masses,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Explore air masses,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Explore chemical structure and properties: food flavors,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Explore chemical structure and properties: food flavors,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Explore chemical structure and properties: food flavors,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Explore energy transformations: roller coaster ride,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Explore energy transformations: roller coaster ride,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Explore energy transformations: roller coaster ride,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Find evidence of changes to Earth's surface,13,4,4,4,0,0,0,0.0
+test,rk4,mcout_multi,Find evidence of changes to Earth's surface,21,4,3,4,0,1,-1,-25.0
+test,rk4,mcout_multi,Find evidence of changes to Earth's surface,42,4,4,4,0,0,0,0.0
+test,rk4,mcout_multi,"Genes, proteins, and traits: understanding the genetic code",13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,"Genes, proteins, and traits: understanding the genetic code",21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,"Genes, proteins, and traits: understanding the genetic code",42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,How do balanced and unbalanced forces affect motion?,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,How do balanced and unbalanced forces affect motion?,21,1,0,1,0,1,-1,-100.0
+test,rk4,mcout_multi,How do balanced and unbalanced forces affect motion?,42,1,0,1,0,1,-1,-100.0
+test,rk4,mcout_multi,How do plants use and change energy?,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,How do plants use and change energy?,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,How do plants use and change energy?,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,How do sedimentary rocks form?,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,How do sedimentary rocks form?,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,How do sedimentary rocks form?,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Identify and compare air masses,13,5,1,2,0,1,-1,-20.0
+test,rk4,mcout_multi,Identify and compare air masses,21,5,2,2,1,1,0,0.0
+test,rk4,mcout_multi,Identify and compare air masses,42,5,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Identify and select countries of Oceania,13,51,50,51,0,1,-1,-1.9607843137254901
+test,rk4,mcout_multi,Identify and select countries of Oceania,21,51,51,51,0,0,0,0.0
+test,rk4,mcout_multi,Identify and select countries of Oceania,42,51,51,51,0,0,0,0.0
+test,rk4,mcout_multi,Identify and select countries of the Caribbean,13,45,45,45,0,0,0,0.0
+test,rk4,mcout_multi,Identify and select countries of the Caribbean,21,45,44,45,0,1,-1,-2.2222222222222223
+test,rk4,mcout_multi,Identify and select countries of the Caribbean,42,45,45,43,2,0,2,4.444444444444445
+test,rk4,mcout_multi,"Identify and sort solids, liquids, and gases",13,8,8,8,0,0,0,0.0
+test,rk4,mcout_multi,"Identify and sort solids, liquids, and gases",21,8,8,8,0,0,0,0.0
+test,rk4,mcout_multi,"Identify and sort solids, liquids, and gases",42,8,8,7,1,0,1,12.5
+test,rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",13,11,6,3,4,1,3,27.272727272727273
+test,rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",21,11,8,6,4,2,2,18.181818181818183
+test,rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",42,11,7,5,4,2,2,18.181818181818183
+test,rk4,mcout_multi,Identify common and scientific names,13,14,14,14,0,0,0,0.0
+test,rk4,mcout_multi,Identify common and scientific names,21,14,14,14,0,0,0,0.0
+test,rk4,mcout_multi,Identify common and scientific names,42,14,14,14,0,0,0,0.0
+test,rk4,mcout_multi,Identify control and experimental groups,13,7,6,7,0,1,-1,-14.285714285714286
+test,rk4,mcout_multi,Identify control and experimental groups,21,7,7,7,0,0,0,0.0
+test,rk4,mcout_multi,Identify control and experimental groups,42,7,7,7,0,0,0,0.0
+test,rk4,mcout_multi,Identify directions of forces,13,9,9,9,0,0,0,0.0
+test,rk4,mcout_multi,Identify directions of forces,21,9,9,8,1,0,1,11.11111111111111
+test,rk4,mcout_multi,Identify directions of forces,42,9,9,8,1,0,1,11.11111111111111
+test,rk4,mcout_multi,Identify elementary substances and compounds using models,13,14,14,14,0,0,0,0.0
+test,rk4,mcout_multi,Identify elementary substances and compounds using models,21,14,14,14,0,0,0,0.0
+test,rk4,mcout_multi,Identify elementary substances and compounds using models,42,14,14,14,0,0,0,0.0
+test,rk4,mcout_multi,Identify how particle motion affects temperature and pressure,13,41,37,40,0,3,-3,-7.317073170731708
+test,rk4,mcout_multi,Identify how particle motion affects temperature and pressure,21,41,38,40,0,2,-2,-4.878048780487805
+test,rk4,mcout_multi,Identify how particle motion affects temperature and pressure,42,41,39,39,1,1,0,0.0
+test,rk4,mcout_multi,Identify independent and dependent variables,13,7,7,7,0,0,0,0.0
+test,rk4,mcout_multi,Identify independent and dependent variables,21,7,7,7,0,0,0,0.0
+test,rk4,mcout_multi,Identify independent and dependent variables,42,7,7,7,0,0,0,0.0
+test,rk4,mcout_multi,Identify magnets that attract or repel,13,52,27,38,6,17,-11,-21.153846153846153
+test,rk4,mcout_multi,Identify magnets that attract or repel,21,52,34,34,2,2,0,0.0
+test,rk4,mcout_multi,Identify magnets that attract or repel,42,52,31,30,15,14,1,1.9230769230769231
+test,rk4,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",13,60,60,60,0,0,0,0.0
+test,rk4,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",21,60,60,60,0,0,0,0.0
+test,rk4,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",42,60,60,60,0,0,0,0.0
+test,rk4,mcout_multi,Identify materials in objects,13,10,10,10,0,0,0,0.0
+test,rk4,mcout_multi,Identify materials in objects,21,10,10,10,0,0,0,0.0
+test,rk4,mcout_multi,Identify materials in objects,42,10,10,10,0,0,0,0.0
+test,rk4,mcout_multi,Identify multiple materials in objects,13,16,15,16,0,1,-1,-6.25
+test,rk4,mcout_multi,Identify multiple materials in objects,21,16,16,15,1,0,1,6.25
+test,rk4,mcout_multi,Identify multiple materials in objects,42,16,16,15,1,0,1,6.25
+test,rk4,mcout_multi,Identify oceans and continents,13,37,37,37,0,0,0,0.0
+test,rk4,mcout_multi,Identify oceans and continents,21,37,37,37,0,0,0,0.0
+test,rk4,mcout_multi,Identify oceans and continents,42,37,37,37,0,0,0,0.0
+test,rk4,mcout_multi,Identify properties of an object,13,33,19,24,5,10,-5,-15.151515151515152
+test,rk4,mcout_multi,Identify properties of an object,21,33,25,19,8,2,6,18.181818181818183
+test,rk4,mcout_multi,Identify properties of an object,42,33,18,23,2,7,-5,-15.151515151515152
+test,rk4,mcout_multi,Identify pushes and pulls,13,8,7,6,1,0,1,12.5
+test,rk4,mcout_multi,Identify pushes and pulls,21,8,6,7,0,1,-1,-12.5
+test,rk4,mcout_multi,Identify pushes and pulls,42,8,7,7,0,0,0,0.0
+test,rk4,mcout_multi,Identify rocks and minerals,13,23,23,23,0,0,0,0.0
+test,rk4,mcout_multi,Identify rocks and minerals,21,23,23,23,0,0,0,0.0
+test,rk4,mcout_multi,Identify rocks and minerals,42,23,23,23,0,0,0,0.0
+test,rk4,mcout_multi,Identify roles in food chains,13,6,6,6,0,0,0,0.0
+test,rk4,mcout_multi,Identify roles in food chains,21,6,6,6,0,0,0,0.0
+test,rk4,mcout_multi,Identify roles in food chains,42,6,6,6,0,0,0,0.0
+test,rk4,mcout_multi,Identify state capitals of the Midwest,13,64,64,64,0,0,0,0.0
+test,rk4,mcout_multi,Identify state capitals of the Midwest,21,64,64,64,0,0,0,0.0
+test,rk4,mcout_multi,Identify state capitals of the Midwest,42,64,64,64,0,0,0,0.0
+test,rk4,mcout_multi,Identify state capitals of the Northeast,13,59,59,59,0,0,0,0.0
+test,rk4,mcout_multi,Identify state capitals of the Northeast,21,59,59,59,0,0,0,0.0
+test,rk4,mcout_multi,Identify state capitals of the Northeast,42,59,59,59,0,0,0,0.0
+test,rk4,mcout_multi,Identify state capitals of the Southeast,13,68,68,68,0,0,0,0.0
+test,rk4,mcout_multi,Identify state capitals of the Southeast,21,68,68,68,0,0,0,0.0
+test,rk4,mcout_multi,Identify state capitals of the Southeast,42,68,68,68,0,0,0,0.0
+test,rk4,mcout_multi,Identify state capitals of the West,13,64,64,64,0,0,0,0.0
+test,rk4,mcout_multi,Identify state capitals of the West,21,64,64,64,0,0,0,0.0
+test,rk4,mcout_multi,Identify state capitals of the West,42,64,64,64,0,0,0,0.0
+test,rk4,mcout_multi,Identify states of the Midwest,13,7,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Identify states of the Midwest,21,7,0,1,0,1,-1,-14.285714285714286
+test,rk4,mcout_multi,Identify states of the Midwest,42,7,1,2,1,2,-1,-14.285714285714286
+test,rk4,mcout_multi,Identify states of the Northeast,13,2,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Identify states of the Northeast,21,2,1,0,1,0,1,50.0
+test,rk4,mcout_multi,Identify states of the Northeast,42,2,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Identify states of the Southeast,13,3,0,1,0,1,-1,-33.333333333333336
+test,rk4,mcout_multi,Identify states of the Southeast,21,3,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Identify states of the Southeast,42,3,0,2,0,2,-2,-66.66666666666667
+test,rk4,mcout_multi,Identify the 50 state capitals,13,57,57,57,0,0,0,0.0
+test,rk4,mcout_multi,Identify the 50 state capitals,21,57,57,57,0,0,0,0.0
+test,rk4,mcout_multi,Identify the 50 state capitals,42,57,57,57,0,0,0,0.0
+test,rk4,mcout_multi,Identify the 50 states,13,6,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Identify the 50 states,21,6,1,0,1,0,1,16.666666666666668
+test,rk4,mcout_multi,Identify the 50 states,42,6,0,1,0,1,-1,-16.666666666666668
+test,rk4,mcout_multi,Identify the Thirteen Colonies,13,74,74,74,0,0,0,0.0
+test,rk4,mcout_multi,Identify the Thirteen Colonies,21,74,72,74,0,2,-2,-2.7027027027027026
+test,rk4,mcout_multi,Identify the Thirteen Colonies,42,74,73,74,0,1,-1,-1.3513513513513513
+test,rk4,mcout_multi,Identify the experimental question,13,59,56,55,4,3,1,1.694915254237288
+test,rk4,mcout_multi,Identify the experimental question,21,59,55,56,0,1,-1,-1.694915254237288
+test,rk4,mcout_multi,Identify the experimental question,42,59,59,59,0,0,0,0.0
+test,rk4,mcout_multi,Interpret evidence from fossils in rock layers,13,1,1,0,1,0,1,100.0
+test,rk4,mcout_multi,Interpret evidence from fossils in rock layers,21,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Interpret evidence from fossils in rock layers,42,1,1,0,1,0,1,100.0
+test,rk4,mcout_multi,Interpret food webs,13,6,6,6,0,0,0,0.0
+test,rk4,mcout_multi,Interpret food webs,21,6,6,6,0,0,0,0.0
+test,rk4,mcout_multi,Interpret food webs,42,6,5,5,0,0,0,0.0
+test,rk4,mcout_multi,Interpret food webs I,13,9,6,7,0,1,-1,-11.11111111111111
+test,rk4,mcout_multi,Interpret food webs I,21,9,7,6,2,1,1,11.11111111111111
+test,rk4,mcout_multi,Interpret food webs I,42,9,7,8,0,1,-1,-11.11111111111111
+test,rk4,mcout_multi,Interpret food webs II,13,17,11,7,6,2,4,23.529411764705884
+test,rk4,mcout_multi,Interpret food webs II,21,17,10,4,7,1,6,35.294117647058826
+test,rk4,mcout_multi,Interpret food webs II,42,17,10,8,3,1,2,11.764705882352942
+test,rk4,mcout_multi,Investigate primary succession on a volcanic island,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Investigate primary succession on a volcanic island,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Investigate primary succession on a volcanic island,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Life as a colonist,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Life as a colonist,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Life as a colonist,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Major U.S. cities,13,5,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Major U.S. cities,21,5,1,2,1,2,-1,-20.0
+test,rk4,mcout_multi,Major U.S. cities,42,5,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Match chemical formulas to ball-and-stick models,13,4,4,4,0,0,0,0.0
+test,rk4,mcout_multi,Match chemical formulas to ball-and-stick models,21,4,4,4,0,0,0,0.0
+test,rk4,mcout_multi,Match chemical formulas to ball-and-stick models,42,4,4,4,0,0,0,0.0
+test,rk4,mcout_multi,Mesopotamian empires,13,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Mesopotamian empires,21,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Mesopotamian empires,42,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Middle colonies: founding and government,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Middle colonies: founding and government,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Middle colonies: founding and government,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Moss and fern life cycles,13,4,3,2,1,0,1,25.0
+test,rk4,mcout_multi,Moss and fern life cycles,21,4,2,3,0,1,-1,-25.0
+test,rk4,mcout_multi,Moss and fern life cycles,42,4,3,3,0,0,0,0.0
+test,rk4,mcout_multi,New England colonies: religion and government,13,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,New England colonies: religion and government,21,1,0,1,0,1,-1,-100.0
+test,rk4,mcout_multi,New England colonies: religion and government,42,1,0,1,0,1,-1,-100.0
+test,rk4,mcout_multi,Oceans and continents,13,51,51,51,0,0,0,0.0
+test,rk4,mcout_multi,Oceans and continents,21,51,51,51,0,0,0,0.0
+test,rk4,mcout_multi,Oceans and continents,42,51,51,51,0,0,0,0.0
+test,rk4,mcout_multi,Origins of Christianity,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Origins of Christianity,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Origins of Christianity,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Origins of scientific names,13,4,4,4,0,0,0,0.0
+test,rk4,mcout_multi,Origins of scientific names,21,4,4,4,0,0,0,0.0
+test,rk4,mcout_multi,Origins of scientific names,42,4,4,4,0,0,0,0.0
+test,rk4,mcout_multi,Read a map: cardinal directions,13,57,51,55,1,5,-4,-7.017543859649122
+test,rk4,mcout_multi,Read a map: cardinal directions,21,57,54,52,3,1,2,3.508771929824561
+test,rk4,mcout_multi,Read a map: cardinal directions,42,57,50,53,2,5,-3,-5.2631578947368425
+test,rk4,mcout_multi,Read a topographic map,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Read a topographic map,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Read a topographic map,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Read and understand informational passages,13,5,5,5,0,0,0,0.0
+test,rk4,mcout_multi,Read and understand informational passages,21,5,5,5,0,0,0,0.0
+test,rk4,mcout_multi,Read and understand informational passages,42,5,5,5,0,0,0,0.0
+test,rk4,mcout_multi,Read graphic organizers,13,9,7,8,0,1,-1,-11.11111111111111
+test,rk4,mcout_multi,Read graphic organizers,21,9,7,8,0,1,-1,-11.11111111111111
+test,rk4,mcout_multi,Read graphic organizers,42,9,7,6,1,0,1,11.11111111111111
+test,rk4,mcout_multi,Read passages about animals,13,7,7,7,0,0,0,0.0
+test,rk4,mcout_multi,Read passages about animals,21,7,7,7,0,0,0,0.0
+test,rk4,mcout_multi,Read passages about animals,42,7,7,7,0,0,0,0.0
+test,rk4,mcout_multi,Seed disperser: Eurasian red squirrel,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Seed disperser: Eurasian red squirrel,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Seed disperser: Eurasian red squirrel,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,State and local government,13,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,State and local government,21,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,State and local government,42,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,The American Revolution: the Thirteen Colonies under British rule,13,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,The American Revolution: the Thirteen Colonies under British rule,21,1,0,1,0,1,-1,-100.0
+test,rk4,mcout_multi,The American Revolution: the Thirteen Colonies under British rule,42,1,1,0,1,0,1,100.0
+test,rk4,mcout_multi,The Civil War: war tactics and the home front,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,The Civil War: war tactics and the home front,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,The Civil War: war tactics and the home front,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,The Mongol Empire,13,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,The Mongol Empire,21,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,The Mongol Empire,42,2,2,2,0,0,0,0.0
+test,rk4,mcout_multi,The greenhouse effect,13,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,The greenhouse effect,21,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,The greenhouse effect,42,1,0,0,0,0,0,0.0
+test,rk4,mcout_multi,Trade and specialization,13,71,71,71,0,0,0,0.0
+test,rk4,mcout_multi,Trade and specialization,21,71,71,71,0,0,0,0.0
+test,rk4,mcout_multi,Trade and specialization,42,71,71,71,0,0,0,0.0
+test,rk4,mcout_multi,Understanding cells,13,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Understanding cells,21,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Understanding cells,42,1,1,1,0,0,0,0.0
+test,rk4,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,13,18,7,5,5,3,2,11.11111111111111
+test,rk4,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,21,18,7,4,5,2,3,16.666666666666668
+test,rk4,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,42,18,9,5,5,1,4,22.22222222222222
+test,rk4,mcout_multi,Use Punnett squares to calculate ratios of offspring types,13,17,3,5,1,3,-2,-11.764705882352942
+test,rk4,mcout_multi,Use Punnett squares to calculate ratios of offspring types,21,17,2,3,1,2,-1,-5.882352941176471
+test,rk4,mcout_multi,Use Punnett squares to calculate ratios of offspring types,42,17,4,5,2,3,-1,-5.882352941176471
+test,rk4,mcout_multi,Use a letter-number grid,13,6,3,2,1,0,1,16.666666666666668
+test,rk4,mcout_multi,Use a letter-number grid,21,6,2,2,0,0,0,0.0
+test,rk4,mcout_multi,Use a letter-number grid,42,6,0,2,0,2,-2,-33.333333333333336
+test,rk4,mcout_multi,Use climate data to make predictions,13,25,21,19,2,0,2,8.0
+test,rk4,mcout_multi,Use climate data to make predictions,21,25,21,20,1,0,1,4.0
+test,rk4,mcout_multi,Use climate data to make predictions,42,25,20,23,2,5,-3,-12.0
+test,rk4,mcout_multi,Use lines of latitude and longitude,13,11,11,11,0,0,0,0.0
+test,rk4,mcout_multi,Use lines of latitude and longitude,21,11,11,11,0,0,0,0.0
+test,rk4,mcout_multi,Use lines of latitude and longitude,42,11,11,11,0,0,0,0.0
+test,rk4,mcout_multi,Use scientific names to classify organisms,13,60,59,60,0,1,-1,-1.6666666666666667
+test,rk4,mcout_multi,Use scientific names to classify organisms,21,60,59,60,0,1,-1,-1.6666666666666667
+test,rk4,mcout_multi,Use scientific names to classify organisms,42,60,60,60,0,0,0,0.0
+test,rk4,mcout_multi,Weather and climate around the world,13,27,23,23,0,0,0,0.0
+test,rk4,mcout_multi,Weather and climate around the world,21,27,25,24,1,0,1,3.7037037037037037
+test,rk4,mcout_multi,Weather and climate around the world,42,27,26,24,2,0,2,7.407407407407407
+test,discrete,mcout_multi,Analyze data to compare properties of planets,13,36,20,19,4,3,1,2.7777777777777777
+test,discrete,mcout_multi,Analyze data to compare properties of planets,21,36,19,18,2,1,1,2.7777777777777777
+test,discrete,mcout_multi,Analyze data to compare properties of planets,42,36,18,24,0,6,-6,-16.666666666666668
+test,discrete,mcout_multi,Ancient Egypt: the Old Kingdom,13,1,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Ancient Egypt: the Old Kingdom,21,1,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Ancient Egypt: the Old Kingdom,42,1,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Angiosperm and conifer life cycles,13,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Angiosperm and conifer life cycles,21,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Angiosperm and conifer life cycles,42,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,"Animal adaptations: beaks, mouths, and necks",13,35,32,34,0,2,-2,-5.714285714285714
+test,discrete,mcout_multi,"Animal adaptations: beaks, mouths, and necks",21,35,34,34,0,0,0,0.0
+test,discrete,mcout_multi,"Animal adaptations: beaks, mouths, and necks",42,35,35,33,2,0,2,5.714285714285714
+test,discrete,mcout_multi,Animal adaptations: feet and limbs,13,33,33,33,0,0,0,0.0
+test,discrete,mcout_multi,Animal adaptations: feet and limbs,21,33,33,33,0,0,0,0.0
+test,discrete,mcout_multi,Animal adaptations: feet and limbs,42,33,32,32,0,0,0,0.0
+test,discrete,mcout_multi,Animal adaptations: skins and body coverings,13,30,28,30,0,2,-2,-6.666666666666667
+test,discrete,mcout_multi,Animal adaptations: skins and body coverings,21,30,29,28,1,0,1,3.3333333333333335
+test,discrete,mcout_multi,Animal adaptations: skins and body coverings,42,30,29,29,0,0,0,0.0
+test,discrete,mcout_multi,Antebellum Period: slavery and politics part II,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Antebellum Period: slavery and politics part II,21,1,1,0,1,0,1,100.0
+test,discrete,mcout_multi,Antebellum Period: slavery and politics part II,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Benefits of group behavior: African wild dogs,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Benefits of group behavior: African wild dogs,21,1,1,0,1,0,1,100.0
+test,discrete,mcout_multi,Benefits of group behavior: African wild dogs,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,13,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,21,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Causes of the American Revolution: introduction to mercantilism and the Navigation Acts,42,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Causes of the American Revolution: the French and Indian War,13,1,1,0,1,0,1,100.0
+test,discrete,mcout_multi,Causes of the American Revolution: the French and Indian War,21,1,1,0,1,0,1,100.0
+test,discrete,mcout_multi,Causes of the American Revolution: the French and Indian War,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Choose the sensory details that match the picture,13,3,3,3,0,0,0,0.0
+test,discrete,mcout_multi,Choose the sensory details that match the picture,21,3,3,3,0,0,0,0.0
+test,discrete,mcout_multi,Choose the sensory details that match the picture,42,3,3,3,0,0,0,0.0
+test,discrete,mcout_multi,Cities of the Midwest,13,1,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Cities of the Midwest,21,1,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Cities of the Midwest,42,1,0,1,0,1,-1,-100.0
+test,discrete,mcout_multi,Cities of the Northeast,13,2,0,1,0,1,-1,-50.0
+test,discrete,mcout_multi,Cities of the Northeast,21,2,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Cities of the Northeast,42,2,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Cities of the Southeast,13,3,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Cities of the Southeast,21,3,1,1,1,1,0,0.0
+test,discrete,mcout_multi,Cities of the Southeast,42,3,0,1,0,1,-1,-33.333333333333336
+test,discrete,mcout_multi,Cities of the West,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Cities of the West,21,1,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Cities of the West,42,1,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Classical Athens: geography and society,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Classical Athens: geography and society,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Classical Athens: geography and society,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Classify elementary substances and compounds using models,13,21,21,21,0,0,0,0.0
+test,discrete,mcout_multi,Classify elementary substances and compounds using models,21,21,21,21,0,0,0,0.0
+test,discrete,mcout_multi,Classify elementary substances and compounds using models,42,21,21,21,0,0,0,0.0
+test,discrete,mcout_multi,Classify fruits and vegetables as plant parts,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Classify fruits and vegetables as plant parts,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Classify fruits and vegetables as plant parts,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Classify matter as solid or liquid,13,6,6,6,0,0,0,0.0
+test,discrete,mcout_multi,Classify matter as solid or liquid,21,6,6,6,0,0,0,0.0
+test,discrete,mcout_multi,Classify matter as solid or liquid,42,6,6,6,0,0,0,0.0
+test,discrete,mcout_multi,"Classify matter as solid, liquid, or gas",13,14,14,14,0,0,0,0.0
+test,discrete,mcout_multi,"Classify matter as solid, liquid, or gas",21,14,14,14,0,0,0,0.0
+test,discrete,mcout_multi,"Classify matter as solid, liquid, or gas",42,14,14,14,0,0,0,0.0
+test,discrete,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",13,5,5,5,0,0,0,0.0
+test,discrete,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",21,5,5,5,0,0,0,0.0
+test,discrete,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",42,5,5,5,0,0,0,0.0
+test,discrete,mcout_multi,Classify symbiotic relationships,13,5,4,4,0,0,0,0.0
+test,discrete,mcout_multi,Classify symbiotic relationships,21,5,4,4,0,0,0,0.0
+test,discrete,mcout_multi,Classify symbiotic relationships,42,5,4,4,0,0,0,0.0
+test,discrete,mcout_multi,Compare ages of fossils in a rock sequence,13,10,6,5,1,0,1,10.0
+test,discrete,mcout_multi,Compare ages of fossils in a rock sequence,21,10,5,7,0,2,-2,-20.0
+test,discrete,mcout_multi,Compare ages of fossils in a rock sequence,42,10,6,6,1,1,0,0.0
+test,discrete,mcout_multi,Compare concentrations of solutions,13,45,34,31,8,5,3,6.666666666666667
+test,discrete,mcout_multi,Compare concentrations of solutions,21,45,32,33,7,8,-1,-2.2222222222222223
+test,discrete,mcout_multi,Compare concentrations of solutions,42,45,33,31,8,6,2,4.444444444444445
+test,discrete,mcout_multi,Compare fossils to modern organisms,13,11,9,9,0,0,0,0.0
+test,discrete,mcout_multi,Compare fossils to modern organisms,21,11,9,9,0,0,0,0.0
+test,discrete,mcout_multi,Compare fossils to modern organisms,42,11,9,9,0,0,0,0.0
+test,discrete,mcout_multi,Compare magnitudes of magnetic forces,13,78,72,47,27,2,25,32.05128205128205
+test,discrete,mcout_multi,Compare magnitudes of magnetic forces,21,78,68,74,1,7,-6,-7.6923076923076925
+test,discrete,mcout_multi,Compare magnitudes of magnetic forces,42,78,78,52,26,0,26,33.333333333333336
+test,discrete,mcout_multi,Compare properties of objects,13,84,55,71,4,20,-16,-19.047619047619047
+test,discrete,mcout_multi,Compare properties of objects,21,84,58,59,10,11,-1,-1.1904761904761905
+test,discrete,mcout_multi,Compare properties of objects,42,84,54,59,10,15,-5,-5.9523809523809526
+test,discrete,mcout_multi,Compare strengths of magnetic forces,13,42,38,41,1,4,-3,-7.142857142857143
+test,discrete,mcout_multi,Compare strengths of magnetic forces,21,42,42,42,0,0,0,0.0
+test,discrete,mcout_multi,Compare strengths of magnetic forces,42,42,42,38,4,0,4,9.523809523809524
+test,discrete,mcout_multi,Compare thermal energy transfers,13,22,22,22,0,0,0,0.0
+test,discrete,mcout_multi,Compare thermal energy transfers,21,22,22,22,0,0,0,0.0
+test,discrete,mcout_multi,Compare thermal energy transfers,42,22,22,22,0,0,0,0.0
+test,discrete,mcout_multi,Describe and construct conifer life cycles,13,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Describe and construct conifer life cycles,21,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Describe and construct conifer life cycles,42,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Describe and construct flowering plant life cycles,13,3,1,2,0,1,-1,-33.333333333333336
+test,discrete,mcout_multi,Describe and construct flowering plant life cycles,21,3,2,3,0,1,-1,-33.333333333333336
+test,discrete,mcout_multi,Describe and construct flowering plant life cycles,42,3,2,1,1,0,1,33.333333333333336
+test,discrete,mcout_multi,Describe and graph water on Earth,13,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Describe and graph water on Earth,21,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Describe and graph water on Earth,42,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Describe ecosystems,13,49,41,43,1,3,-2,-4.081632653061225
+test,discrete,mcout_multi,Describe ecosystems,21,49,44,41,3,0,3,6.122448979591836
+test,discrete,mcout_multi,Describe ecosystems,42,49,45,45,1,1,0,0.0
+test,discrete,mcout_multi,"Describe populations, communities, and ecosystems",13,4,2,2,0,0,0,0.0
+test,discrete,mcout_multi,"Describe populations, communities, and ecosystems",21,4,2,2,0,0,0,0.0
+test,discrete,mcout_multi,"Describe populations, communities, and ecosystems",42,4,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Describe tectonic plate boundaries around the world,13,3,3,3,0,0,0,0.0
+test,discrete,mcout_multi,Describe tectonic plate boundaries around the world,21,3,3,3,0,0,0,0.0
+test,discrete,mcout_multi,Describe tectonic plate boundaries around the world,42,3,3,3,0,0,0,0.0
+test,discrete,mcout_multi,Describe the effects of gene mutations on organisms,13,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Describe the effects of gene mutations on organisms,21,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Describe the effects of gene mutations on organisms,42,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,"Describe, classify, and compare kingdoms",13,19,19,19,0,0,0,0.0
+test,discrete,mcout_multi,"Describe, classify, and compare kingdoms",21,19,19,19,0,0,0,0.0
+test,discrete,mcout_multi,"Describe, classify, and compare kingdoms",42,19,17,19,0,2,-2,-10.526315789473685
+test,discrete,mcout_multi,Determine the meaning of domain-specific words with pictures,13,9,5,5,0,0,0,0.0
+test,discrete,mcout_multi,Determine the meaning of domain-specific words with pictures,21,9,5,6,0,1,-1,-11.11111111111111
+test,discrete,mcout_multi,Determine the meaning of domain-specific words with pictures,42,9,5,4,1,0,1,11.11111111111111
+test,discrete,mcout_multi,Diffusion across membranes,13,9,8,6,3,1,2,22.22222222222222
+test,discrete,mcout_multi,Diffusion across membranes,21,9,7,8,0,1,-1,-11.11111111111111
+test,discrete,mcout_multi,Diffusion across membranes,42,9,2,7,0,5,-5,-55.55555555555556
+test,discrete,mcout_multi,Evaluate tests of engineering-design solutions,13,55,55,52,3,0,3,5.454545454545454
+test,discrete,mcout_multi,Evaluate tests of engineering-design solutions,21,55,54,54,0,0,0,0.0
+test,discrete,mcout_multi,Evaluate tests of engineering-design solutions,42,55,48,54,0,6,-6,-10.909090909090908
+test,discrete,mcout_multi,Explore air masses,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Explore air masses,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Explore air masses,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Explore chemical structure and properties: food flavors,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Explore chemical structure and properties: food flavors,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Explore chemical structure and properties: food flavors,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Explore energy transformations: roller coaster ride,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Explore energy transformations: roller coaster ride,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Explore energy transformations: roller coaster ride,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Find evidence of changes to Earth's surface,13,4,4,4,0,0,0,0.0
+test,discrete,mcout_multi,Find evidence of changes to Earth's surface,21,4,4,4,0,0,0,0.0
+test,discrete,mcout_multi,Find evidence of changes to Earth's surface,42,4,4,4,0,0,0,0.0
+test,discrete,mcout_multi,"Genes, proteins, and traits: understanding the genetic code",13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,"Genes, proteins, and traits: understanding the genetic code",21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,"Genes, proteins, and traits: understanding the genetic code",42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,How do balanced and unbalanced forces affect motion?,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,How do balanced and unbalanced forces affect motion?,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,How do balanced and unbalanced forces affect motion?,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,How do plants use and change energy?,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,How do plants use and change energy?,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,How do plants use and change energy?,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,How do sedimentary rocks form?,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,How do sedimentary rocks form?,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,How do sedimentary rocks form?,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Identify and compare air masses,13,5,3,2,1,0,1,20.0
+test,discrete,mcout_multi,Identify and compare air masses,21,5,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Identify and compare air masses,42,5,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Identify and select countries of Oceania,13,51,51,51,0,0,0,0.0
+test,discrete,mcout_multi,Identify and select countries of Oceania,21,51,49,51,0,2,-2,-3.9215686274509802
+test,discrete,mcout_multi,Identify and select countries of Oceania,42,51,51,51,0,0,0,0.0
+test,discrete,mcout_multi,Identify and select countries of the Caribbean,13,45,44,45,0,1,-1,-2.2222222222222223
+test,discrete,mcout_multi,Identify and select countries of the Caribbean,21,45,41,45,0,4,-4,-8.88888888888889
+test,discrete,mcout_multi,Identify and select countries of the Caribbean,42,45,38,43,1,6,-5,-11.11111111111111
+test,discrete,mcout_multi,"Identify and sort solids, liquids, and gases",13,8,8,8,0,0,0,0.0
+test,discrete,mcout_multi,"Identify and sort solids, liquids, and gases",21,8,8,8,0,0,0,0.0
+test,discrete,mcout_multi,"Identify and sort solids, liquids, and gases",42,8,8,7,1,0,1,12.5
+test,discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",13,11,7,3,4,0,4,36.36363636363637
+test,discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",21,11,8,6,3,1,2,18.181818181818183
+test,discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",42,11,4,5,1,2,-1,-9.090909090909092
+test,discrete,mcout_multi,Identify common and scientific names,13,14,14,14,0,0,0,0.0
+test,discrete,mcout_multi,Identify common and scientific names,21,14,14,14,0,0,0,0.0
+test,discrete,mcout_multi,Identify common and scientific names,42,14,14,14,0,0,0,0.0
+test,discrete,mcout_multi,Identify control and experimental groups,13,7,7,7,0,0,0,0.0
+test,discrete,mcout_multi,Identify control and experimental groups,21,7,7,7,0,0,0,0.0
+test,discrete,mcout_multi,Identify control and experimental groups,42,7,7,7,0,0,0,0.0
+test,discrete,mcout_multi,Identify directions of forces,13,9,9,9,0,0,0,0.0
+test,discrete,mcout_multi,Identify directions of forces,21,9,8,8,0,0,0,0.0
+test,discrete,mcout_multi,Identify directions of forces,42,9,9,8,1,0,1,11.11111111111111
+test,discrete,mcout_multi,Identify elementary substances and compounds using models,13,14,14,14,0,0,0,0.0
+test,discrete,mcout_multi,Identify elementary substances and compounds using models,21,14,14,14,0,0,0,0.0
+test,discrete,mcout_multi,Identify elementary substances and compounds using models,42,14,14,14,0,0,0,0.0
+test,discrete,mcout_multi,Identify how particle motion affects temperature and pressure,13,41,40,40,1,1,0,0.0
+test,discrete,mcout_multi,Identify how particle motion affects temperature and pressure,21,41,40,40,1,1,0,0.0
+test,discrete,mcout_multi,Identify how particle motion affects temperature and pressure,42,41,37,39,1,3,-2,-4.878048780487805
+test,discrete,mcout_multi,Identify independent and dependent variables,13,7,7,7,0,0,0,0.0
+test,discrete,mcout_multi,Identify independent and dependent variables,21,7,7,7,0,0,0,0.0
+test,discrete,mcout_multi,Identify independent and dependent variables,42,7,7,7,0,0,0,0.0
+test,discrete,mcout_multi,Identify magnets that attract or repel,13,52,30,38,6,14,-8,-15.384615384615385
+test,discrete,mcout_multi,Identify magnets that attract or repel,21,52,34,34,11,11,0,0.0
+test,discrete,mcout_multi,Identify magnets that attract or repel,42,52,29,30,4,5,-1,-1.9230769230769231
+test,discrete,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",13,60,60,60,0,0,0,0.0
+test,discrete,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",21,60,60,60,0,0,0,0.0
+test,discrete,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",42,60,60,60,0,0,0,0.0
+test,discrete,mcout_multi,Identify materials in objects,13,10,10,10,0,0,0,0.0
+test,discrete,mcout_multi,Identify materials in objects,21,10,10,10,0,0,0,0.0
+test,discrete,mcout_multi,Identify materials in objects,42,10,10,10,0,0,0,0.0
+test,discrete,mcout_multi,Identify multiple materials in objects,13,16,14,16,0,2,-2,-12.5
+test,discrete,mcout_multi,Identify multiple materials in objects,21,16,16,15,1,0,1,6.25
+test,discrete,mcout_multi,Identify multiple materials in objects,42,16,15,15,0,0,0,0.0
+test,discrete,mcout_multi,Identify oceans and continents,13,37,37,37,0,0,0,0.0
+test,discrete,mcout_multi,Identify oceans and continents,21,37,37,37,0,0,0,0.0
+test,discrete,mcout_multi,Identify oceans and continents,42,37,37,37,0,0,0,0.0
+test,discrete,mcout_multi,Identify properties of an object,13,33,21,24,5,8,-3,-9.090909090909092
+test,discrete,mcout_multi,Identify properties of an object,21,33,25,19,9,3,6,18.181818181818183
+test,discrete,mcout_multi,Identify properties of an object,42,33,26,23,7,4,3,9.090909090909092
+test,discrete,mcout_multi,Identify pushes and pulls,13,8,7,6,1,0,1,12.5
+test,discrete,mcout_multi,Identify pushes and pulls,21,8,5,7,0,2,-2,-25.0
+test,discrete,mcout_multi,Identify pushes and pulls,42,8,6,7,0,1,-1,-12.5
+test,discrete,mcout_multi,Identify rocks and minerals,13,23,23,23,0,0,0,0.0
+test,discrete,mcout_multi,Identify rocks and minerals,21,23,23,23,0,0,0,0.0
+test,discrete,mcout_multi,Identify rocks and minerals,42,23,23,23,0,0,0,0.0
+test,discrete,mcout_multi,Identify roles in food chains,13,6,6,6,0,0,0,0.0
+test,discrete,mcout_multi,Identify roles in food chains,21,6,6,6,0,0,0,0.0
+test,discrete,mcout_multi,Identify roles in food chains,42,6,6,6,0,0,0,0.0
+test,discrete,mcout_multi,Identify state capitals of the Midwest,13,64,64,64,0,0,0,0.0
+test,discrete,mcout_multi,Identify state capitals of the Midwest,21,64,64,64,0,0,0,0.0
+test,discrete,mcout_multi,Identify state capitals of the Midwest,42,64,64,64,0,0,0,0.0
+test,discrete,mcout_multi,Identify state capitals of the Northeast,13,59,59,59,0,0,0,0.0
+test,discrete,mcout_multi,Identify state capitals of the Northeast,21,59,59,59,0,0,0,0.0
+test,discrete,mcout_multi,Identify state capitals of the Northeast,42,59,59,59,0,0,0,0.0
+test,discrete,mcout_multi,Identify state capitals of the Southeast,13,68,68,68,0,0,0,0.0
+test,discrete,mcout_multi,Identify state capitals of the Southeast,21,68,68,68,0,0,0,0.0
+test,discrete,mcout_multi,Identify state capitals of the Southeast,42,68,68,68,0,0,0,0.0
+test,discrete,mcout_multi,Identify state capitals of the West,13,64,64,64,0,0,0,0.0
+test,discrete,mcout_multi,Identify state capitals of the West,21,64,64,64,0,0,0,0.0
+test,discrete,mcout_multi,Identify state capitals of the West,42,64,64,64,0,0,0,0.0
+test,discrete,mcout_multi,Identify states of the Midwest,13,7,1,0,1,0,1,14.285714285714286
+test,discrete,mcout_multi,Identify states of the Midwest,21,7,0,1,0,1,-1,-14.285714285714286
+test,discrete,mcout_multi,Identify states of the Midwest,42,7,0,2,0,2,-2,-28.571428571428573
+test,discrete,mcout_multi,Identify states of the Northeast,13,2,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Identify states of the Northeast,21,2,1,0,1,0,1,50.0
+test,discrete,mcout_multi,Identify states of the Northeast,42,2,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Identify states of the Southeast,13,3,0,1,0,1,-1,-33.333333333333336
+test,discrete,mcout_multi,Identify states of the Southeast,21,3,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Identify states of the Southeast,42,3,0,2,0,2,-2,-66.66666666666667
+test,discrete,mcout_multi,Identify the 50 state capitals,13,57,57,57,0,0,0,0.0
+test,discrete,mcout_multi,Identify the 50 state capitals,21,57,57,57,0,0,0,0.0
+test,discrete,mcout_multi,Identify the 50 state capitals,42,57,57,57,0,0,0,0.0
+test,discrete,mcout_multi,Identify the 50 states,13,6,0,1,0,1,-1,-16.666666666666668
+test,discrete,mcout_multi,Identify the 50 states,21,6,1,0,1,0,1,16.666666666666668
+test,discrete,mcout_multi,Identify the 50 states,42,6,1,1,1,1,0,0.0
+test,discrete,mcout_multi,Identify the Thirteen Colonies,13,74,74,74,0,0,0,0.0
+test,discrete,mcout_multi,Identify the Thirteen Colonies,21,74,74,74,0,0,0,0.0
+test,discrete,mcout_multi,Identify the Thirteen Colonies,42,74,73,74,0,1,-1,-1.3513513513513513
+test,discrete,mcout_multi,Identify the experimental question,13,59,55,55,1,1,0,0.0
+test,discrete,mcout_multi,Identify the experimental question,21,59,56,56,0,0,0,0.0
+test,discrete,mcout_multi,Identify the experimental question,42,59,59,59,0,0,0,0.0
+test,discrete,mcout_multi,Interpret evidence from fossils in rock layers,13,1,1,0,1,0,1,100.0
+test,discrete,mcout_multi,Interpret evidence from fossils in rock layers,21,1,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Interpret evidence from fossils in rock layers,42,1,1,0,1,0,1,100.0
+test,discrete,mcout_multi,Interpret food webs,13,6,6,6,0,0,0,0.0
+test,discrete,mcout_multi,Interpret food webs,21,6,6,6,0,0,0,0.0
+test,discrete,mcout_multi,Interpret food webs,42,6,6,5,1,0,1,16.666666666666668
+test,discrete,mcout_multi,Interpret food webs I,13,9,7,7,1,1,0,0.0
+test,discrete,mcout_multi,Interpret food webs I,21,9,7,6,2,1,1,11.11111111111111
+test,discrete,mcout_multi,Interpret food webs I,42,9,8,8,0,0,0,0.0
+test,discrete,mcout_multi,Interpret food webs II,13,17,11,7,6,2,4,23.529411764705884
+test,discrete,mcout_multi,Interpret food webs II,21,17,11,4,8,1,7,41.1764705882353
+test,discrete,mcout_multi,Interpret food webs II,42,17,11,8,4,1,3,17.647058823529413
+test,discrete,mcout_multi,Investigate primary succession on a volcanic island,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Investigate primary succession on a volcanic island,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Investigate primary succession on a volcanic island,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Life as a colonist,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Life as a colonist,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Life as a colonist,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Major U.S. cities,13,5,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Major U.S. cities,21,5,0,2,0,2,-2,-40.0
+test,discrete,mcout_multi,Major U.S. cities,42,5,1,1,1,1,0,0.0
+test,discrete,mcout_multi,Match chemical formulas to ball-and-stick models,13,4,4,4,0,0,0,0.0
+test,discrete,mcout_multi,Match chemical formulas to ball-and-stick models,21,4,4,4,0,0,0,0.0
+test,discrete,mcout_multi,Match chemical formulas to ball-and-stick models,42,4,3,4,0,1,-1,-25.0
+test,discrete,mcout_multi,Mesopotamian empires,13,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Mesopotamian empires,21,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Mesopotamian empires,42,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Middle colonies: founding and government,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Middle colonies: founding and government,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Middle colonies: founding and government,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Moss and fern life cycles,13,4,2,2,0,0,0,0.0
+test,discrete,mcout_multi,Moss and fern life cycles,21,4,3,3,0,0,0,0.0
+test,discrete,mcout_multi,Moss and fern life cycles,42,4,3,3,0,0,0,0.0
+test,discrete,mcout_multi,New England colonies: religion and government,13,1,0,0,0,0,0,0.0
+test,discrete,mcout_multi,New England colonies: religion and government,21,1,0,1,0,1,-1,-100.0
+test,discrete,mcout_multi,New England colonies: religion and government,42,1,0,1,0,1,-1,-100.0
+test,discrete,mcout_multi,Oceans and continents,13,51,51,51,0,0,0,0.0
+test,discrete,mcout_multi,Oceans and continents,21,51,51,51,0,0,0,0.0
+test,discrete,mcout_multi,Oceans and continents,42,51,51,51,0,0,0,0.0
+test,discrete,mcout_multi,Origins of Christianity,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Origins of Christianity,21,1,0,1,0,1,-1,-100.0
+test,discrete,mcout_multi,Origins of Christianity,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Origins of scientific names,13,4,4,4,0,0,0,0.0
+test,discrete,mcout_multi,Origins of scientific names,21,4,4,4,0,0,0,0.0
+test,discrete,mcout_multi,Origins of scientific names,42,4,4,4,0,0,0,0.0
+test,discrete,mcout_multi,Read a map: cardinal directions,13,57,53,55,1,3,-2,-3.508771929824561
+test,discrete,mcout_multi,Read a map: cardinal directions,21,57,51,52,3,4,-1,-1.7543859649122806
+test,discrete,mcout_multi,Read a map: cardinal directions,42,57,54,53,2,1,1,1.7543859649122806
+test,discrete,mcout_multi,Read a topographic map,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Read a topographic map,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Read a topographic map,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Read and understand informational passages,13,5,5,5,0,0,0,0.0
+test,discrete,mcout_multi,Read and understand informational passages,21,5,5,5,0,0,0,0.0
+test,discrete,mcout_multi,Read and understand informational passages,42,5,5,5,0,0,0,0.0
+test,discrete,mcout_multi,Read graphic organizers,13,9,8,8,0,0,0,0.0
+test,discrete,mcout_multi,Read graphic organizers,21,9,5,8,0,3,-3,-33.333333333333336
+test,discrete,mcout_multi,Read graphic organizers,42,9,7,6,1,0,1,11.11111111111111
+test,discrete,mcout_multi,Read passages about animals,13,7,7,7,0,0,0,0.0
+test,discrete,mcout_multi,Read passages about animals,21,7,6,7,0,1,-1,-14.285714285714286
+test,discrete,mcout_multi,Read passages about animals,42,7,7,7,0,0,0,0.0
+test,discrete,mcout_multi,Seed disperser: Eurasian red squirrel,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Seed disperser: Eurasian red squirrel,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Seed disperser: Eurasian red squirrel,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,State and local government,13,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,State and local government,21,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,State and local government,42,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,The American Revolution: the Thirteen Colonies under British rule,13,1,1,0,1,0,1,100.0
+test,discrete,mcout_multi,The American Revolution: the Thirteen Colonies under British rule,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,The American Revolution: the Thirteen Colonies under British rule,42,1,1,0,1,0,1,100.0
+test,discrete,mcout_multi,The Civil War: war tactics and the home front,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,The Civil War: war tactics and the home front,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,The Civil War: war tactics and the home front,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,The Mongol Empire,13,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,The Mongol Empire,21,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,The Mongol Empire,42,2,2,2,0,0,0,0.0
+test,discrete,mcout_multi,The greenhouse effect,13,1,0,0,0,0,0,0.0
+test,discrete,mcout_multi,The greenhouse effect,21,1,0,0,0,0,0,0.0
+test,discrete,mcout_multi,The greenhouse effect,42,1,0,0,0,0,0,0.0
+test,discrete,mcout_multi,Trade and specialization,13,71,71,71,0,0,0,0.0
+test,discrete,mcout_multi,Trade and specialization,21,71,71,71,0,0,0,0.0
+test,discrete,mcout_multi,Trade and specialization,42,71,71,71,0,0,0,0.0
+test,discrete,mcout_multi,Understanding cells,13,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Understanding cells,21,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Understanding cells,42,1,1,1,0,0,0,0.0
+test,discrete,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,13,18,7,5,4,2,2,11.11111111111111
+test,discrete,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,21,18,8,4,5,1,4,22.22222222222222
+test,discrete,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,42,18,7,5,3,1,2,11.11111111111111
+test,discrete,mcout_multi,Use Punnett squares to calculate ratios of offspring types,13,17,7,5,2,0,2,11.764705882352942
+test,discrete,mcout_multi,Use Punnett squares to calculate ratios of offspring types,21,17,4,3,2,1,1,5.882352941176471
+test,discrete,mcout_multi,Use Punnett squares to calculate ratios of offspring types,42,17,3,5,1,3,-2,-11.764705882352942
+test,discrete,mcout_multi,Use a letter-number grid,13,6,3,2,3,2,1,16.666666666666668
+test,discrete,mcout_multi,Use a letter-number grid,21,6,2,2,1,1,0,0.0
+test,discrete,mcout_multi,Use a letter-number grid,42,6,2,2,1,1,0,0.0
+test,discrete,mcout_multi,Use climate data to make predictions,13,25,20,19,2,1,1,4.0
+test,discrete,mcout_multi,Use climate data to make predictions,21,25,21,20,3,2,1,4.0
+test,discrete,mcout_multi,Use climate data to make predictions,42,25,22,23,2,3,-1,-4.0
+test,discrete,mcout_multi,Use lines of latitude and longitude,13,11,11,11,0,0,0,0.0
+test,discrete,mcout_multi,Use lines of latitude and longitude,21,11,11,11,0,0,0,0.0
+test,discrete,mcout_multi,Use lines of latitude and longitude,42,11,11,11,0,0,0,0.0
+test,discrete,mcout_multi,Use scientific names to classify organisms,13,60,60,60,0,0,0,0.0
+test,discrete,mcout_multi,Use scientific names to classify organisms,21,60,60,60,0,0,0,0.0
+test,discrete,mcout_multi,Use scientific names to classify organisms,42,60,60,60,0,0,0,0.0
+test,discrete,mcout_multi,Weather and climate around the world,13,27,23,23,1,1,0,0.0
+test,discrete,mcout_multi,Weather and climate around the world,21,27,25,24,1,0,1,3.7037037037037037
+test,discrete,mcout_multi,Weather and climate around the world,42,27,25,24,1,0,1,3.7037037037037037
+dev,rk4,discrete,Analyze data to compare properties of planets,13,4,4,3,1,0,1,25.0
+dev,rk4,discrete,Analyze data to compare properties of planets,21,4,3,3,1,1,0,0.0
+dev,rk4,discrete,Analyze data to compare properties of planets,42,4,3,3,1,1,0,0.0
+dev,rk4,discrete,Ancient Egyptian religion,13,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Ancient Egyptian religion,21,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Ancient Egyptian religion,42,1,0,0,0,0,0,0.0
+dev,rk4,discrete,"Animal adaptations: beaks, mouths, and necks",13,25,23,23,1,1,0,0.0
+dev,rk4,discrete,"Animal adaptations: beaks, mouths, and necks",21,25,23,22,1,0,1,4.0
+dev,rk4,discrete,"Animal adaptations: beaks, mouths, and necks",42,25,23,23,0,0,0,0.0
+dev,rk4,discrete,Animal adaptations: feet and limbs,13,20,20,18,2,0,2,10.0
+dev,rk4,discrete,Animal adaptations: feet and limbs,21,20,19,19,0,0,0,0.0
+dev,rk4,discrete,Animal adaptations: feet and limbs,42,20,19,18,1,0,1,5.0
+dev,rk4,discrete,Animal adaptations: skins and body coverings,13,19,18,18,0,0,0,0.0
+dev,rk4,discrete,Animal adaptations: skins and body coverings,21,19,17,18,0,1,-1,-5.2631578947368425
+dev,rk4,discrete,Animal adaptations: skins and body coverings,42,19,17,17,0,0,0,0.0
+dev,rk4,discrete,Antebellum Period: slavery and politics part I,13,1,1,0,1,0,1,100.0
+dev,rk4,discrete,Antebellum Period: slavery and politics part I,21,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Antebellum Period: slavery and politics part I,42,1,0,1,0,1,-1,-100.0
+dev,rk4,discrete,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,13,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,21,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,42,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Choose the sensory details that match the picture,13,3,3,3,0,0,0,0.0
+dev,rk4,discrete,Choose the sensory details that match the picture,21,3,3,3,0,0,0,0.0
+dev,rk4,discrete,Choose the sensory details that match the picture,42,3,3,3,0,0,0,0.0
+dev,rk4,discrete,Cities of the Midwest,13,3,1,0,1,0,1,33.333333333333336
+dev,rk4,discrete,Cities of the Midwest,21,3,0,0,0,0,0,0.0
+dev,rk4,discrete,Cities of the Midwest,42,3,0,0,0,0,0,0.0
+dev,rk4,discrete,Cities of the Northeast,13,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Cities of the Northeast,21,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Cities of the Northeast,42,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Cities of the Southeast,13,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Cities of the Southeast,21,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Cities of the Southeast,42,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Cities of the West,13,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Cities of the West,21,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Cities of the West,42,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Classify elementary substances and compounds using models,13,18,16,17,0,1,-1,-5.555555555555555
+dev,rk4,discrete,Classify elementary substances and compounds using models,21,18,17,17,0,0,0,0.0
+dev,rk4,discrete,Classify elementary substances and compounds using models,42,18,18,18,0,0,0,0.0
+dev,rk4,discrete,Classify fruits and vegetables as plant parts,13,5,5,5,0,0,0,0.0
+dev,rk4,discrete,Classify fruits and vegetables as plant parts,21,5,5,5,0,0,0,0.0
+dev,rk4,discrete,Classify fruits and vegetables as plant parts,42,5,5,5,0,0,0,0.0
+dev,rk4,discrete,Classify matter as solid or liquid,13,10,10,10,0,0,0,0.0
+dev,rk4,discrete,Classify matter as solid or liquid,21,10,10,10,0,0,0,0.0
+dev,rk4,discrete,Classify matter as solid or liquid,42,10,10,10,0,0,0,0.0
+dev,rk4,discrete,"Classify matter as solid, liquid, or gas",13,12,12,12,0,0,0,0.0
+dev,rk4,discrete,"Classify matter as solid, liquid, or gas",21,12,12,12,0,0,0,0.0
+dev,rk4,discrete,"Classify matter as solid, liquid, or gas",42,12,12,12,0,0,0,0.0
+dev,rk4,discrete,"Classify rocks as igneous, sedimentary, or metamorphic",13,9,9,9,0,0,0,0.0
+dev,rk4,discrete,"Classify rocks as igneous, sedimentary, or metamorphic",21,9,9,9,0,0,0,0.0
+dev,rk4,discrete,"Classify rocks as igneous, sedimentary, or metamorphic",42,9,9,9,0,0,0,0.0
+dev,rk4,discrete,Classify symbiotic relationships,13,4,4,4,0,0,0,0.0
+dev,rk4,discrete,Classify symbiotic relationships,21,4,4,4,0,0,0,0.0
+dev,rk4,discrete,Classify symbiotic relationships,42,4,4,4,0,0,0,0.0
+dev,rk4,discrete,Compare ages of fossils in a rock sequence,13,6,2,2,1,1,0,0.0
+dev,rk4,discrete,Compare ages of fossils in a rock sequence,21,6,2,2,1,1,0,0.0
+dev,rk4,discrete,Compare ages of fossils in a rock sequence,42,6,3,2,1,0,1,16.666666666666668
+dev,rk4,discrete,Compare concentrations of solutions,13,58,43,40,7,4,3,5.172413793103448
+dev,rk4,discrete,Compare concentrations of solutions,21,58,40,40,6,6,0,0.0
+dev,rk4,discrete,Compare concentrations of solutions,42,58,44,43,4,3,1,1.7241379310344827
+dev,rk4,discrete,Compare fossils to modern organisms,13,4,3,3,0,0,0,0.0
+dev,rk4,discrete,Compare fossils to modern organisms,21,4,3,3,0,0,0,0.0
+dev,rk4,discrete,Compare fossils to modern organisms,42,4,3,3,0,0,0,0.0
+dev,rk4,discrete,Compare magnitudes of magnetic forces,13,70,69,59,11,1,10,14.285714285714286
+dev,rk4,discrete,Compare magnitudes of magnetic forces,21,70,69,56,13,0,13,18.571428571428573
+dev,rk4,discrete,Compare magnitudes of magnetic forces,42,70,69,70,0,1,-1,-1.4285714285714286
+dev,rk4,discrete,Compare properties of objects,13,73,51,53,9,11,-2,-2.73972602739726
+dev,rk4,discrete,Compare properties of objects,21,73,49,54,12,17,-5,-6.8493150684931505
+dev,rk4,discrete,Compare properties of objects,42,73,52,53,11,12,-1,-1.36986301369863
+dev,rk4,discrete,Compare strengths of magnetic forces,13,44,44,44,0,0,0,0.0
+dev,rk4,discrete,Compare strengths of magnetic forces,21,44,42,44,0,2,-2,-4.545454545454546
+dev,rk4,discrete,Compare strengths of magnetic forces,42,44,44,44,0,0,0,0.0
+dev,rk4,discrete,Compare thermal energy transfers,13,18,18,18,0,0,0,0.0
+dev,rk4,discrete,Compare thermal energy transfers,21,18,18,18,0,0,0,0.0
+dev,rk4,discrete,Compare thermal energy transfers,42,18,18,18,0,0,0,0.0
+dev,rk4,discrete,Describe and construct conifer life cycles,13,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Describe and construct conifer life cycles,21,2,1,2,0,1,-1,-50.0
+dev,rk4,discrete,Describe and construct conifer life cycles,42,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Describe and construct flowering plant life cycles,13,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Describe and construct flowering plant life cycles,21,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Describe and construct flowering plant life cycles,42,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Describe ecosystems,13,27,22,24,0,2,-2,-7.407407407407407
+dev,rk4,discrete,Describe ecosystems,21,27,22,23,0,1,-1,-3.7037037037037037
+dev,rk4,discrete,Describe ecosystems,42,27,24,23,1,0,1,3.7037037037037037
+dev,rk4,discrete,"Describe populations, communities, and ecosystems",13,8,7,7,0,0,0,0.0
+dev,rk4,discrete,"Describe populations, communities, and ecosystems",21,8,7,7,0,0,0,0.0
+dev,rk4,discrete,"Describe populations, communities, and ecosystems",42,8,7,7,0,0,0,0.0
+dev,rk4,discrete,Describe tectonic plate boundaries around the world,13,4,4,4,0,0,0,0.0
+dev,rk4,discrete,Describe tectonic plate boundaries around the world,21,4,4,4,0,0,0,0.0
+dev,rk4,discrete,Describe tectonic plate boundaries around the world,42,4,4,4,0,0,0,0.0
+dev,rk4,discrete,Describe the effects of gene mutations on organisms,13,3,3,3,0,0,0,0.0
+dev,rk4,discrete,Describe the effects of gene mutations on organisms,21,3,3,3,0,0,0,0.0
+dev,rk4,discrete,Describe the effects of gene mutations on organisms,42,3,3,3,0,0,0,0.0
+dev,rk4,discrete,"Describe, classify, and compare kingdoms",13,17,15,17,0,2,-2,-11.764705882352942
+dev,rk4,discrete,"Describe, classify, and compare kingdoms",21,17,16,17,0,1,-1,-5.882352941176471
+dev,rk4,discrete,"Describe, classify, and compare kingdoms",42,17,15,16,1,2,-1,-5.882352941176471
+dev,rk4,discrete,Determine the meaning of domain-specific words with pictures,13,10,3,4,0,1,-1,-10.0
+dev,rk4,discrete,Determine the meaning of domain-specific words with pictures,21,10,4,4,2,2,0,0.0
+dev,rk4,discrete,Determine the meaning of domain-specific words with pictures,42,10,4,5,1,2,-1,-10.0
+dev,rk4,discrete,Diffusion across membranes,13,9,6,8,1,3,-2,-22.22222222222222
+dev,rk4,discrete,Diffusion across membranes,21,9,9,9,0,0,0,0.0
+dev,rk4,discrete,Diffusion across membranes,42,9,8,7,2,1,1,11.11111111111111
+dev,rk4,discrete,Early Roman society and politics,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Early Roman society and politics,21,1,1,0,1,0,1,100.0
+dev,rk4,discrete,Early Roman society and politics,42,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Evaluate claims about natural resource use: fossil fuels,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Evaluate claims about natural resource use: fossil fuels,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Evaluate claims about natural resource use: fossil fuels,42,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Evaluate claims about natural resource use: groundwater,13,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Evaluate claims about natural resource use: groundwater,21,1,0,1,0,1,-1,-100.0
+dev,rk4,discrete,Evaluate claims about natural resource use: groundwater,42,1,1,0,1,0,1,100.0
+dev,rk4,discrete,Evaluate multiple design solutions to prevent flooding,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Evaluate multiple design solutions to prevent flooding,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Evaluate multiple design solutions to prevent flooding,42,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Find evidence of changes to Earth's surface,13,4,4,4,0,0,0,0.0
+dev,rk4,discrete,Find evidence of changes to Earth's surface,21,4,4,4,0,0,0,0.0
+dev,rk4,discrete,Find evidence of changes to Earth's surface,42,4,4,4,0,0,0,0.0
+dev,rk4,discrete,Foundations of Aztec civilization,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Foundations of Aztec civilization,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Foundations of Aztec civilization,42,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Foundations of Inca civilization,13,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Foundations of Inca civilization,21,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Foundations of Inca civilization,42,1,1,0,1,0,1,100.0
+dev,rk4,discrete,French and English expeditions: part I,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,French and English expeditions: part I,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,French and English expeditions: part I,42,1,1,1,0,0,0,0.0
+dev,rk4,discrete,How can animal behaviors affect reproductive success? Identify evidence to support a claim,13,2,2,2,0,0,0,0.0
+dev,rk4,discrete,How can animal behaviors affect reproductive success? Identify evidence to support a claim,21,2,2,2,0,0,0,0.0
+dev,rk4,discrete,How can animal behaviors affect reproductive success? Identify evidence to support a claim,42,2,2,2,0,0,0,0.0
+dev,rk4,discrete,How do rock layers form?,13,1,0,0,0,0,0,0.0
+dev,rk4,discrete,How do rock layers form?,21,1,1,0,1,0,1,100.0
+dev,rk4,discrete,How do rock layers form?,42,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Identify and compare air masses,13,9,5,5,1,1,0,0.0
+dev,rk4,discrete,Identify and compare air masses,21,9,1,7,0,6,-6,-66.66666666666667
+dev,rk4,discrete,Identify and compare air masses,42,9,6,5,1,0,1,11.11111111111111
+dev,rk4,discrete,Identify and select countries of Oceania,13,47,47,46,1,0,1,2.127659574468085
+dev,rk4,discrete,Identify and select countries of Oceania,21,47,46,46,1,1,0,0.0
+dev,rk4,discrete,Identify and select countries of Oceania,42,47,46,44,2,0,2,4.25531914893617
+dev,rk4,discrete,Identify and select countries of the Caribbean,13,30,29,30,0,1,-1,-3.3333333333333335
+dev,rk4,discrete,Identify and select countries of the Caribbean,21,30,30,29,1,0,1,3.3333333333333335
+dev,rk4,discrete,Identify and select countries of the Caribbean,42,30,30,25,5,0,5,16.666666666666668
+dev,rk4,discrete,"Identify and sort solids, liquids, and gases",13,14,12,12,0,0,0,0.0
+dev,rk4,discrete,"Identify and sort solids, liquids, and gases",21,14,13,12,1,0,1,7.142857142857143
+dev,rk4,discrete,"Identify and sort solids, liquids, and gases",42,14,12,13,0,1,-1,-7.142857142857143
+dev,rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",13,15,8,9,3,4,-1,-6.666666666666667
+dev,rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",21,15,9,8,1,0,1,6.666666666666667
+dev,rk4,discrete,"Identify appeals to ethos, pathos, and logos in advertisements",42,15,7,10,2,5,-3,-20.0
+dev,rk4,discrete,Identify chemical formulas for ball-and-stick models,13,2,1,1,0,0,0,0.0
+dev,rk4,discrete,Identify chemical formulas for ball-and-stick models,21,2,1,1,0,0,0,0.0
+dev,rk4,discrete,Identify chemical formulas for ball-and-stick models,42,2,1,1,0,0,0,0.0
+dev,rk4,discrete,Identify common and scientific names,13,12,12,12,0,0,0,0.0
+dev,rk4,discrete,Identify common and scientific names,21,12,12,12,0,0,0,0.0
+dev,rk4,discrete,Identify common and scientific names,42,12,12,12,0,0,0,0.0
+dev,rk4,discrete,Identify control and experimental groups,13,7,7,7,0,0,0,0.0
+dev,rk4,discrete,Identify control and experimental groups,21,7,7,7,0,0,0,0.0
+dev,rk4,discrete,Identify control and experimental groups,42,7,7,7,0,0,0,0.0
+dev,rk4,discrete,Identify directions of forces,13,9,9,9,0,0,0,0.0
+dev,rk4,discrete,Identify directions of forces,21,9,9,9,0,0,0,0.0
+dev,rk4,discrete,Identify directions of forces,42,9,9,8,1,0,1,11.11111111111111
+dev,rk4,discrete,Identify elementary substances and compounds using models,13,18,18,18,0,0,0,0.0
+dev,rk4,discrete,Identify elementary substances and compounds using models,21,18,18,18,0,0,0,0.0
+dev,rk4,discrete,Identify elementary substances and compounds using models,42,18,17,18,0,1,-1,-5.555555555555555
+dev,rk4,discrete,Identify how particle motion affects temperature and pressure,13,68,60,58,5,3,2,2.9411764705882355
+dev,rk4,discrete,Identify how particle motion affects temperature and pressure,21,68,60,61,1,2,-1,-1.4705882352941178
+dev,rk4,discrete,Identify how particle motion affects temperature and pressure,42,68,62,55,8,1,7,10.294117647058824
+dev,rk4,discrete,Identify independent and dependent variables,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Identify independent and dependent variables,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Identify independent and dependent variables,42,1,0,1,0,1,-1,-100.0
+dev,rk4,discrete,Identify magnets that attract or repel,13,70,46,45,5,4,1,1.4285714285714286
+dev,rk4,discrete,Identify magnets that attract or repel,21,70,42,36,16,10,6,8.571428571428571
+dev,rk4,discrete,Identify magnets that attract or repel,42,70,43,42,21,20,1,1.4285714285714286
+dev,rk4,discrete,"Identify mammals, birds, fish, reptiles, and amphibians",13,31,31,31,0,0,0,0.0
+dev,rk4,discrete,"Identify mammals, birds, fish, reptiles, and amphibians",21,31,30,31,0,1,-1,-3.225806451612903
+dev,rk4,discrete,"Identify mammals, birds, fish, reptiles, and amphibians",42,31,31,31,0,0,0,0.0
+dev,rk4,discrete,Identify materials in objects,13,10,10,10,0,0,0,0.0
+dev,rk4,discrete,Identify materials in objects,21,10,10,10,0,0,0,0.0
+dev,rk4,discrete,Identify materials in objects,42,10,10,10,0,0,0,0.0
+dev,rk4,discrete,Identify multiple materials in objects,13,5,5,5,0,0,0,0.0
+dev,rk4,discrete,Identify multiple materials in objects,21,5,5,5,0,0,0,0.0
+dev,rk4,discrete,Identify multiple materials in objects,42,5,5,5,0,0,0,0.0
+dev,rk4,discrete,Identify oceans and continents,13,22,22,22,0,0,0,0.0
+dev,rk4,discrete,Identify oceans and continents,21,22,22,22,0,0,0,0.0
+dev,rk4,discrete,Identify oceans and continents,42,22,22,22,0,0,0,0.0
+dev,rk4,discrete,Identify properties of an object,13,18,14,12,4,2,2,11.11111111111111
+dev,rk4,discrete,Identify properties of an object,21,18,11,12,2,3,-1,-5.555555555555555
+dev,rk4,discrete,Identify properties of an object,42,18,13,8,6,1,5,27.77777777777778
+dev,rk4,discrete,Identify pushes and pulls,13,14,10,13,0,3,-3,-21.428571428571427
+dev,rk4,discrete,Identify pushes and pulls,21,14,13,12,1,0,1,7.142857142857143
+dev,rk4,discrete,Identify pushes and pulls,42,14,14,14,0,0,0,0.0
+dev,rk4,discrete,Identify rocks and minerals,13,29,28,29,0,1,-1,-3.4482758620689653
+dev,rk4,discrete,Identify rocks and minerals,21,29,29,29,0,0,0,0.0
+dev,rk4,discrete,Identify rocks and minerals,42,29,29,29,0,0,0,0.0
+dev,rk4,discrete,Identify roles in food chains,13,7,7,7,0,0,0,0.0
+dev,rk4,discrete,Identify roles in food chains,21,7,7,7,0,0,0,0.0
+dev,rk4,discrete,Identify roles in food chains,42,7,7,7,0,0,0,0.0
+dev,rk4,discrete,Identify state capitals of the Midwest,13,70,70,69,1,0,1,1.4285714285714286
+dev,rk4,discrete,Identify state capitals of the Midwest,21,70,70,69,1,0,1,1.4285714285714286
+dev,rk4,discrete,Identify state capitals of the Midwest,42,70,69,69,0,0,0,0.0
+dev,rk4,discrete,Identify state capitals of the Northeast,13,62,62,62,0,0,0,0.0
+dev,rk4,discrete,Identify state capitals of the Northeast,21,62,62,62,0,0,0,0.0
+dev,rk4,discrete,Identify state capitals of the Northeast,42,62,62,62,0,0,0,0.0
+dev,rk4,discrete,Identify state capitals of the Southeast,13,47,47,47,0,0,0,0.0
+dev,rk4,discrete,Identify state capitals of the Southeast,21,47,47,47,0,0,0,0.0
+dev,rk4,discrete,Identify state capitals of the Southeast,42,47,47,47,0,0,0,0.0
+dev,rk4,discrete,Identify state capitals of the West,13,76,76,76,0,0,0,0.0
+dev,rk4,discrete,Identify state capitals of the West,21,76,76,76,0,0,0,0.0
+dev,rk4,discrete,Identify state capitals of the West,42,76,76,76,0,0,0,0.0
+dev,rk4,discrete,Identify states of the Northeast,13,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Identify states of the Northeast,21,1,0,0,0,0,0,0.0
+dev,rk4,discrete,Identify states of the Northeast,42,1,1,0,1,0,1,100.0
+dev,rk4,discrete,Identify states of the Southeast,13,2,0,0,0,0,0,0.0
+dev,rk4,discrete,Identify states of the Southeast,21,2,0,1,0,1,-1,-50.0
+dev,rk4,discrete,Identify states of the Southeast,42,2,1,0,1,0,1,50.0
+dev,rk4,discrete,Identify the 50 state capitals,13,63,63,63,0,0,0,0.0
+dev,rk4,discrete,Identify the 50 state capitals,21,63,63,63,0,0,0,0.0
+dev,rk4,discrete,Identify the 50 state capitals,42,63,63,63,0,0,0,0.0
+dev,rk4,discrete,Identify the Thirteen Colonies,13,71,70,71,0,1,-1,-1.408450704225352
+dev,rk4,discrete,Identify the Thirteen Colonies,21,71,71,71,0,0,0,0.0
+dev,rk4,discrete,Identify the Thirteen Colonies,42,71,71,70,1,0,1,1.408450704225352
+dev,rk4,discrete,Identify the experimental question,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Identify the experimental question,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Identify the experimental question,42,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Major U.S. cities,13,2,1,1,0,0,0,0.0
+dev,rk4,discrete,Major U.S. cities,21,2,1,1,0,0,0,0.0
+dev,rk4,discrete,Major U.S. cities,42,2,1,1,0,0,0,0.0
+dev,rk4,discrete,Match chemical formulas to ball-and-stick models,13,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Match chemical formulas to ball-and-stick models,21,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Match chemical formulas to ball-and-stick models,42,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Mesopotamian empires,13,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Mesopotamian empires,21,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Mesopotamian empires,42,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Oceans and continents,13,43,43,43,0,0,0,0.0
+dev,rk4,discrete,Oceans and continents,21,43,43,43,0,0,0,0.0
+dev,rk4,discrete,Oceans and continents,42,43,43,43,0,0,0,0.0
+dev,rk4,discrete,Origins of Buddhism,13,3,2,2,0,0,0,0.0
+dev,rk4,discrete,Origins of Buddhism,21,3,3,2,1,0,1,33.333333333333336
+dev,rk4,discrete,Origins of Buddhism,42,3,0,2,0,2,-2,-66.66666666666667
+dev,rk4,discrete,Origins of scientific names,13,5,4,4,0,0,0,0.0
+dev,rk4,discrete,Origins of scientific names,21,5,4,4,0,0,0,0.0
+dev,rk4,discrete,Origins of scientific names,42,5,4,5,0,1,-1,-20.0
+dev,rk4,discrete,Read a map: cardinal directions,13,93,85,87,1,3,-2,-2.150537634408602
+dev,rk4,discrete,Read a map: cardinal directions,21,93,85,86,0,1,-1,-1.075268817204301
+dev,rk4,discrete,Read a map: cardinal directions,42,93,88,87,3,2,1,1.075268817204301
+dev,rk4,discrete,Read and understand informational passages,13,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Read and understand informational passages,21,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Read and understand informational passages,42,2,2,2,0,0,0,0.0
+dev,rk4,discrete,Read graphic organizers,13,8,7,6,1,0,1,12.5
+dev,rk4,discrete,Read graphic organizers,21,8,5,5,1,1,0,0.0
+dev,rk4,discrete,Read graphic organizers,42,8,6,7,0,1,-1,-12.5
+dev,rk4,discrete,Read passages about animals,13,6,4,6,0,2,-2,-33.333333333333336
+dev,rk4,discrete,Read passages about animals,21,6,5,5,1,1,0,0.0
+dev,rk4,discrete,Read passages about animals,42,6,6,5,1,0,1,16.666666666666668
+dev,rk4,discrete,Seed disperser: common ostrich,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Seed disperser: common ostrich,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Seed disperser: common ostrich,42,1,1,1,0,0,0,0.0
+dev,rk4,discrete,State and local government,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,State and local government,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,State and local government,42,1,1,1,0,0,0,0.0
+dev,rk4,discrete,The American Revolution: struggle for independence,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,The American Revolution: struggle for independence,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,The American Revolution: struggle for independence,42,1,1,1,0,0,0,0.0
+dev,rk4,discrete,The Civil War: the end of the war,13,1,0,1,0,1,-1,-100.0
+dev,rk4,discrete,The Civil War: the end of the war,21,1,0,0,0,0,0,0.0
+dev,rk4,discrete,The Civil War: the end of the war,42,1,0,0,0,0,0,0.0
+dev,rk4,discrete,The abolitionists,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,The abolitionists,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,The abolitionists,42,1,1,1,0,0,0,0.0
+dev,rk4,discrete,The ancient Silk Road: geography and transportation,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,The ancient Silk Road: geography and transportation,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,The ancient Silk Road: geography and transportation,42,1,1,1,0,0,0,0.0
+dev,rk4,discrete,The fall of the Western Roman Empire,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,The fall of the Western Roman Empire,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,The fall of the Western Roman Empire,42,1,1,1,0,0,0,0.0
+dev,rk4,discrete,Trade and specialization,13,64,64,64,0,0,0,0.0
+dev,rk4,discrete,Trade and specialization,21,64,64,64,0,0,0,0.0
+dev,rk4,discrete,Trade and specialization,42,64,64,64,0,0,0,0.0
+dev,rk4,discrete,Use Punnett squares to calculate probabilities of offspring types,13,11,3,3,2,2,0,0.0
+dev,rk4,discrete,Use Punnett squares to calculate probabilities of offspring types,21,11,4,3,2,1,1,9.090909090909092
+dev,rk4,discrete,Use Punnett squares to calculate probabilities of offspring types,42,11,2,3,0,1,-1,-9.090909090909092
+dev,rk4,discrete,Use Punnett squares to calculate ratios of offspring types,13,13,3,6,0,3,-3,-23.076923076923077
+dev,rk4,discrete,Use Punnett squares to calculate ratios of offspring types,21,13,5,4,4,3,1,7.6923076923076925
+dev,rk4,discrete,Use Punnett squares to calculate ratios of offspring types,42,13,4,5,0,1,-1,-7.6923076923076925
+dev,rk4,discrete,Use climate data to make predictions,13,20,19,18,1,0,1,5.0
+dev,rk4,discrete,Use climate data to make predictions,21,20,18,20,0,2,-2,-10.0
+dev,rk4,discrete,Use climate data to make predictions,42,20,18,18,0,0,0,0.0
+dev,rk4,discrete,Use lines of latitude and longitude,13,12,12,12,0,0,0,0.0
+dev,rk4,discrete,Use lines of latitude and longitude,21,12,12,12,0,0,0,0.0
+dev,rk4,discrete,Use lines of latitude and longitude,42,12,12,12,0,0,0,0.0
+dev,rk4,discrete,Use scientific names to classify organisms,13,59,58,59,0,1,-1,-1.694915254237288
+dev,rk4,discrete,Use scientific names to classify organisms,21,59,56,58,0,2,-2,-3.389830508474576
+dev,rk4,discrete,Use scientific names to classify organisms,42,59,59,59,0,0,0,0.0
+dev,rk4,discrete,Weather and climate around the world,13,27,27,26,1,0,1,3.7037037037037037
+dev,rk4,discrete,Weather and climate around the world,21,27,27,27,0,0,0,0.0
+dev,rk4,discrete,Weather and climate around the world,42,27,26,26,1,1,0,0.0
+dev,rk4,discrete,What are atoms and chemical elements?,13,1,1,1,0,0,0,0.0
+dev,rk4,discrete,What are atoms and chemical elements?,21,1,1,1,0,0,0,0.0
+dev,rk4,discrete,What are atoms and chemical elements?,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Analyze data to compare properties of planets,13,4,4,4,0,0,0,0.0
+dev,rk4,mcout_multi,Analyze data to compare properties of planets,21,4,3,3,1,1,0,0.0
+dev,rk4,mcout_multi,Analyze data to compare properties of planets,42,4,3,4,0,1,-1,-25.0
+dev,rk4,mcout_multi,Ancient Egyptian religion,13,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Ancient Egyptian religion,21,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Ancient Egyptian religion,42,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,"Animal adaptations: beaks, mouths, and necks",13,25,23,23,1,1,0,0.0
+dev,rk4,mcout_multi,"Animal adaptations: beaks, mouths, and necks",21,25,23,22,1,0,1,4.0
+dev,rk4,mcout_multi,"Animal adaptations: beaks, mouths, and necks",42,25,23,23,0,0,0,0.0
+dev,rk4,mcout_multi,Animal adaptations: feet and limbs,13,20,20,18,2,0,2,10.0
+dev,rk4,mcout_multi,Animal adaptations: feet and limbs,21,20,19,18,1,0,1,5.0
+dev,rk4,mcout_multi,Animal adaptations: feet and limbs,42,20,19,17,2,0,2,10.0
+dev,rk4,mcout_multi,Animal adaptations: skins and body coverings,13,19,18,18,0,0,0,0.0
+dev,rk4,mcout_multi,Animal adaptations: skins and body coverings,21,19,17,19,0,2,-2,-10.526315789473685
+dev,rk4,mcout_multi,Animal adaptations: skins and body coverings,42,19,17,18,1,2,-1,-5.2631578947368425
+dev,rk4,mcout_multi,Antebellum Period: slavery and politics part I,13,1,1,0,1,0,1,100.0
+dev,rk4,mcout_multi,Antebellum Period: slavery and politics part I,21,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Antebellum Period: slavery and politics part I,42,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,13,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,21,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,42,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Choose the sensory details that match the picture,13,3,3,3,0,0,0,0.0
+dev,rk4,mcout_multi,Choose the sensory details that match the picture,21,3,3,3,0,0,0,0.0
+dev,rk4,mcout_multi,Choose the sensory details that match the picture,42,3,3,3,0,0,0,0.0
+dev,rk4,mcout_multi,Cities of the Midwest,13,3,1,0,1,0,1,33.333333333333336
+dev,rk4,mcout_multi,Cities of the Midwest,21,3,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Cities of the Midwest,42,3,0,1,0,1,-1,-33.333333333333336
+dev,rk4,mcout_multi,Cities of the Northeast,13,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Cities of the Northeast,21,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Cities of the Northeast,42,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Cities of the Southeast,13,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Cities of the Southeast,21,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Cities of the Southeast,42,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Cities of the West,13,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Cities of the West,21,1,0,1,0,1,-1,-100.0
+dev,rk4,mcout_multi,Cities of the West,42,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Classify elementary substances and compounds using models,13,18,16,17,0,1,-1,-5.555555555555555
+dev,rk4,mcout_multi,Classify elementary substances and compounds using models,21,18,17,17,0,0,0,0.0
+dev,rk4,mcout_multi,Classify elementary substances and compounds using models,42,18,18,17,1,0,1,5.555555555555555
+dev,rk4,mcout_multi,Classify fruits and vegetables as plant parts,13,5,5,5,0,0,0,0.0
+dev,rk4,mcout_multi,Classify fruits and vegetables as plant parts,21,5,5,5,0,0,0,0.0
+dev,rk4,mcout_multi,Classify fruits and vegetables as plant parts,42,5,5,5,0,0,0,0.0
+dev,rk4,mcout_multi,Classify matter as solid or liquid,13,10,10,10,0,0,0,0.0
+dev,rk4,mcout_multi,Classify matter as solid or liquid,21,10,10,10,0,0,0,0.0
+dev,rk4,mcout_multi,Classify matter as solid or liquid,42,10,10,10,0,0,0,0.0
+dev,rk4,mcout_multi,"Classify matter as solid, liquid, or gas",13,12,12,12,0,0,0,0.0
+dev,rk4,mcout_multi,"Classify matter as solid, liquid, or gas",21,12,12,12,0,0,0,0.0
+dev,rk4,mcout_multi,"Classify matter as solid, liquid, or gas",42,12,12,12,0,0,0,0.0
+dev,rk4,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",13,9,9,9,0,0,0,0.0
+dev,rk4,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",21,9,9,9,0,0,0,0.0
+dev,rk4,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",42,9,9,9,0,0,0,0.0
+dev,rk4,mcout_multi,Classify symbiotic relationships,13,4,4,4,0,0,0,0.0
+dev,rk4,mcout_multi,Classify symbiotic relationships,21,4,4,4,0,0,0,0.0
+dev,rk4,mcout_multi,Classify symbiotic relationships,42,4,4,4,0,0,0,0.0
+dev,rk4,mcout_multi,Compare ages of fossils in a rock sequence,13,6,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Compare ages of fossils in a rock sequence,21,6,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Compare ages of fossils in a rock sequence,42,6,3,2,1,0,1,16.666666666666668
+dev,rk4,mcout_multi,Compare concentrations of solutions,13,58,43,40,10,7,3,5.172413793103448
+dev,rk4,mcout_multi,Compare concentrations of solutions,21,58,40,31,14,5,9,15.517241379310345
+dev,rk4,mcout_multi,Compare concentrations of solutions,42,58,44,36,12,4,8,13.793103448275861
+dev,rk4,mcout_multi,Compare fossils to modern organisms,13,4,3,3,0,0,0,0.0
+dev,rk4,mcout_multi,Compare fossils to modern organisms,21,4,3,3,0,0,0,0.0
+dev,rk4,mcout_multi,Compare fossils to modern organisms,42,4,3,3,0,0,0,0.0
+dev,rk4,mcout_multi,Compare magnitudes of magnetic forces,13,70,69,44,26,1,25,35.714285714285715
+dev,rk4,mcout_multi,Compare magnitudes of magnetic forces,21,70,69,64,6,1,5,7.142857142857143
+dev,rk4,mcout_multi,Compare magnitudes of magnetic forces,42,70,69,47,22,0,22,31.428571428571427
+dev,rk4,mcout_multi,Compare properties of objects,13,73,51,56,12,17,-5,-6.8493150684931505
+dev,rk4,mcout_multi,Compare properties of objects,21,73,49,52,12,15,-3,-4.109589041095891
+dev,rk4,mcout_multi,Compare properties of objects,42,73,52,46,16,10,6,8.219178082191782
+dev,rk4,mcout_multi,Compare strengths of magnetic forces,13,44,44,39,5,0,5,11.363636363636363
+dev,rk4,mcout_multi,Compare strengths of magnetic forces,21,44,42,43,1,2,-1,-2.272727272727273
+dev,rk4,mcout_multi,Compare strengths of magnetic forces,42,44,44,37,7,0,7,15.909090909090908
+dev,rk4,mcout_multi,Compare thermal energy transfers,13,18,18,18,0,0,0,0.0
+dev,rk4,mcout_multi,Compare thermal energy transfers,21,18,18,18,0,0,0,0.0
+dev,rk4,mcout_multi,Compare thermal energy transfers,42,18,18,18,0,0,0,0.0
+dev,rk4,mcout_multi,Describe and construct conifer life cycles,13,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Describe and construct conifer life cycles,21,2,1,2,0,1,-1,-50.0
+dev,rk4,mcout_multi,Describe and construct conifer life cycles,42,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Describe and construct flowering plant life cycles,13,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Describe and construct flowering plant life cycles,21,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Describe and construct flowering plant life cycles,42,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Describe ecosystems,13,27,22,23,0,1,-1,-3.7037037037037037
+dev,rk4,mcout_multi,Describe ecosystems,21,27,22,23,1,2,-1,-3.7037037037037037
+dev,rk4,mcout_multi,Describe ecosystems,42,27,24,23,2,1,1,3.7037037037037037
+dev,rk4,mcout_multi,"Describe populations, communities, and ecosystems",13,8,7,7,0,0,0,0.0
+dev,rk4,mcout_multi,"Describe populations, communities, and ecosystems",21,8,7,6,1,0,1,12.5
+dev,rk4,mcout_multi,"Describe populations, communities, and ecosystems",42,8,7,6,1,0,1,12.5
+dev,rk4,mcout_multi,Describe tectonic plate boundaries around the world,13,4,4,4,0,0,0,0.0
+dev,rk4,mcout_multi,Describe tectonic plate boundaries around the world,21,4,4,4,0,0,0,0.0
+dev,rk4,mcout_multi,Describe tectonic plate boundaries around the world,42,4,4,4,0,0,0,0.0
+dev,rk4,mcout_multi,Describe the effects of gene mutations on organisms,13,3,3,3,0,0,0,0.0
+dev,rk4,mcout_multi,Describe the effects of gene mutations on organisms,21,3,3,3,0,0,0,0.0
+dev,rk4,mcout_multi,Describe the effects of gene mutations on organisms,42,3,3,3,0,0,0,0.0
+dev,rk4,mcout_multi,"Describe, classify, and compare kingdoms",13,17,15,17,0,2,-2,-11.764705882352942
+dev,rk4,mcout_multi,"Describe, classify, and compare kingdoms",21,17,16,17,0,1,-1,-5.882352941176471
+dev,rk4,mcout_multi,"Describe, classify, and compare kingdoms",42,17,15,17,0,2,-2,-11.764705882352942
+dev,rk4,mcout_multi,Determine the meaning of domain-specific words with pictures,13,10,3,6,1,4,-3,-30.0
+dev,rk4,mcout_multi,Determine the meaning of domain-specific words with pictures,21,10,4,6,1,3,-2,-20.0
+dev,rk4,mcout_multi,Determine the meaning of domain-specific words with pictures,42,10,4,4,2,2,0,0.0
+dev,rk4,mcout_multi,Diffusion across membranes,13,9,6,5,2,1,1,11.11111111111111
+dev,rk4,mcout_multi,Diffusion across membranes,21,9,9,9,0,0,0,0.0
+dev,rk4,mcout_multi,Diffusion across membranes,42,9,8,7,2,1,1,11.11111111111111
+dev,rk4,mcout_multi,Early Roman society and politics,13,1,1,0,1,0,1,100.0
+dev,rk4,mcout_multi,Early Roman society and politics,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Early Roman society and politics,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Evaluate claims about natural resource use: fossil fuels,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Evaluate claims about natural resource use: fossil fuels,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Evaluate claims about natural resource use: fossil fuels,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Evaluate claims about natural resource use: groundwater,13,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Evaluate claims about natural resource use: groundwater,21,1,0,1,0,1,-1,-100.0
+dev,rk4,mcout_multi,Evaluate claims about natural resource use: groundwater,42,1,1,0,1,0,1,100.0
+dev,rk4,mcout_multi,Evaluate multiple design solutions to prevent flooding,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Evaluate multiple design solutions to prevent flooding,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Evaluate multiple design solutions to prevent flooding,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Find evidence of changes to Earth's surface,13,4,4,4,0,0,0,0.0
+dev,rk4,mcout_multi,Find evidence of changes to Earth's surface,21,4,4,4,0,0,0,0.0
+dev,rk4,mcout_multi,Find evidence of changes to Earth's surface,42,4,4,4,0,0,0,0.0
+dev,rk4,mcout_multi,Foundations of Aztec civilization,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Foundations of Aztec civilization,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Foundations of Aztec civilization,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Foundations of Inca civilization,13,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Foundations of Inca civilization,21,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Foundations of Inca civilization,42,1,1,0,1,0,1,100.0
+dev,rk4,mcout_multi,French and English expeditions: part I,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,French and English expeditions: part I,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,French and English expeditions: part I,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,How can animal behaviors affect reproductive success? Identify evidence to support a claim,13,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,How can animal behaviors affect reproductive success? Identify evidence to support a claim,21,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,How can animal behaviors affect reproductive success? Identify evidence to support a claim,42,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,How do rock layers form?,13,1,0,1,0,1,-1,-100.0
+dev,rk4,mcout_multi,How do rock layers form?,21,1,1,0,1,0,1,100.0
+dev,rk4,mcout_multi,How do rock layers form?,42,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Identify and compare air masses,13,9,5,5,0,0,0,0.0
+dev,rk4,mcout_multi,Identify and compare air masses,21,9,1,4,1,4,-3,-33.333333333333336
+dev,rk4,mcout_multi,Identify and compare air masses,42,9,6,6,0,0,0,0.0
+dev,rk4,mcout_multi,Identify and select countries of Oceania,13,47,47,47,0,0,0,0.0
+dev,rk4,mcout_multi,Identify and select countries of Oceania,21,47,46,47,0,1,-1,-2.127659574468085
+dev,rk4,mcout_multi,Identify and select countries of Oceania,42,47,46,47,0,1,-1,-2.127659574468085
+dev,rk4,mcout_multi,Identify and select countries of the Caribbean,13,30,29,30,0,1,-1,-3.3333333333333335
+dev,rk4,mcout_multi,Identify and select countries of the Caribbean,21,30,30,30,0,0,0,0.0
+dev,rk4,mcout_multi,Identify and select countries of the Caribbean,42,30,30,29,1,0,1,3.3333333333333335
+dev,rk4,mcout_multi,"Identify and sort solids, liquids, and gases",13,14,12,12,0,0,0,0.0
+dev,rk4,mcout_multi,"Identify and sort solids, liquids, and gases",21,14,13,10,3,0,3,21.428571428571427
+dev,rk4,mcout_multi,"Identify and sort solids, liquids, and gases",42,14,12,11,1,0,1,7.142857142857143
+dev,rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",13,15,8,7,3,2,1,6.666666666666667
+dev,rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",21,15,9,7,5,3,2,13.333333333333334
+dev,rk4,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",42,15,7,8,3,4,-1,-6.666666666666667
+dev,rk4,mcout_multi,Identify chemical formulas for ball-and-stick models,13,2,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Identify chemical formulas for ball-and-stick models,21,2,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Identify chemical formulas for ball-and-stick models,42,2,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Identify common and scientific names,13,12,12,12,0,0,0,0.0
+dev,rk4,mcout_multi,Identify common and scientific names,21,12,12,12,0,0,0,0.0
+dev,rk4,mcout_multi,Identify common and scientific names,42,12,12,12,0,0,0,0.0
+dev,rk4,mcout_multi,Identify control and experimental groups,13,7,7,7,0,0,0,0.0
+dev,rk4,mcout_multi,Identify control and experimental groups,21,7,7,7,0,0,0,0.0
+dev,rk4,mcout_multi,Identify control and experimental groups,42,7,7,7,0,0,0,0.0
+dev,rk4,mcout_multi,Identify directions of forces,13,9,9,8,1,0,1,11.11111111111111
+dev,rk4,mcout_multi,Identify directions of forces,21,9,9,8,1,0,1,11.11111111111111
+dev,rk4,mcout_multi,Identify directions of forces,42,9,9,9,0,0,0,0.0
+dev,rk4,mcout_multi,Identify elementary substances and compounds using models,13,18,18,18,0,0,0,0.0
+dev,rk4,mcout_multi,Identify elementary substances and compounds using models,21,18,18,18,0,0,0,0.0
+dev,rk4,mcout_multi,Identify elementary substances and compounds using models,42,18,17,18,0,1,-1,-5.555555555555555
+dev,rk4,mcout_multi,Identify how particle motion affects temperature and pressure,13,68,60,64,0,4,-4,-5.882352941176471
+dev,rk4,mcout_multi,Identify how particle motion affects temperature and pressure,21,68,60,62,1,3,-2,-2.9411764705882355
+dev,rk4,mcout_multi,Identify how particle motion affects temperature and pressure,42,68,62,62,3,3,0,0.0
+dev,rk4,mcout_multi,Identify independent and dependent variables,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Identify independent and dependent variables,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Identify independent and dependent variables,42,1,0,1,0,1,-1,-100.0
+dev,rk4,mcout_multi,Identify magnets that attract or repel,13,70,46,45,10,9,1,1.4285714285714286
+dev,rk4,mcout_multi,Identify magnets that attract or repel,21,70,42,46,2,6,-4,-5.714285714285714
+dev,rk4,mcout_multi,Identify magnets that attract or repel,42,70,43,45,18,20,-2,-2.857142857142857
+dev,rk4,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",13,31,31,31,0,0,0,0.0
+dev,rk4,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",21,31,30,31,0,1,-1,-3.225806451612903
+dev,rk4,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",42,31,31,29,2,0,2,6.451612903225806
+dev,rk4,mcout_multi,Identify materials in objects,13,10,10,10,0,0,0,0.0
+dev,rk4,mcout_multi,Identify materials in objects,21,10,10,10,0,0,0,0.0
+dev,rk4,mcout_multi,Identify materials in objects,42,10,10,10,0,0,0,0.0
+dev,rk4,mcout_multi,Identify multiple materials in objects,13,5,5,3,2,0,2,40.0
+dev,rk4,mcout_multi,Identify multiple materials in objects,21,5,5,4,1,0,1,20.0
+dev,rk4,mcout_multi,Identify multiple materials in objects,42,5,5,4,1,0,1,20.0
+dev,rk4,mcout_multi,Identify oceans and continents,13,22,22,21,1,0,1,4.545454545454546
+dev,rk4,mcout_multi,Identify oceans and continents,21,22,22,22,0,0,0,0.0
+dev,rk4,mcout_multi,Identify oceans and continents,42,22,22,22,0,0,0,0.0
+dev,rk4,mcout_multi,Identify properties of an object,13,18,14,15,3,4,-1,-5.555555555555555
+dev,rk4,mcout_multi,Identify properties of an object,21,18,11,13,2,4,-2,-11.11111111111111
+dev,rk4,mcout_multi,Identify properties of an object,42,18,13,15,1,3,-2,-11.11111111111111
+dev,rk4,mcout_multi,Identify pushes and pulls,13,14,10,12,1,3,-2,-14.285714285714286
+dev,rk4,mcout_multi,Identify pushes and pulls,21,14,13,12,2,1,1,7.142857142857143
+dev,rk4,mcout_multi,Identify pushes and pulls,42,14,14,12,2,0,2,14.285714285714286
+dev,rk4,mcout_multi,Identify rocks and minerals,13,29,28,29,0,1,-1,-3.4482758620689653
+dev,rk4,mcout_multi,Identify rocks and minerals,21,29,29,29,0,0,0,0.0
+dev,rk4,mcout_multi,Identify rocks and minerals,42,29,29,29,0,0,0,0.0
+dev,rk4,mcout_multi,Identify roles in food chains,13,7,7,7,0,0,0,0.0
+dev,rk4,mcout_multi,Identify roles in food chains,21,7,7,7,0,0,0,0.0
+dev,rk4,mcout_multi,Identify roles in food chains,42,7,7,7,0,0,0,0.0
+dev,rk4,mcout_multi,Identify state capitals of the Midwest,13,70,70,70,0,0,0,0.0
+dev,rk4,mcout_multi,Identify state capitals of the Midwest,21,70,70,69,1,0,1,1.4285714285714286
+dev,rk4,mcout_multi,Identify state capitals of the Midwest,42,70,69,68,1,0,1,1.4285714285714286
+dev,rk4,mcout_multi,Identify state capitals of the Northeast,13,62,62,62,0,0,0,0.0
+dev,rk4,mcout_multi,Identify state capitals of the Northeast,21,62,62,62,0,0,0,0.0
+dev,rk4,mcout_multi,Identify state capitals of the Northeast,42,62,62,62,0,0,0,0.0
+dev,rk4,mcout_multi,Identify state capitals of the Southeast,13,47,47,47,0,0,0,0.0
+dev,rk4,mcout_multi,Identify state capitals of the Southeast,21,47,47,47,0,0,0,0.0
+dev,rk4,mcout_multi,Identify state capitals of the Southeast,42,47,47,47,0,0,0,0.0
+dev,rk4,mcout_multi,Identify state capitals of the West,13,76,76,76,0,0,0,0.0
+dev,rk4,mcout_multi,Identify state capitals of the West,21,76,76,76,0,0,0,0.0
+dev,rk4,mcout_multi,Identify state capitals of the West,42,76,76,76,0,0,0,0.0
+dev,rk4,mcout_multi,Identify states of the Northeast,13,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Identify states of the Northeast,21,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,Identify states of the Northeast,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Identify states of the Southeast,13,2,0,1,0,1,-1,-50.0
+dev,rk4,mcout_multi,Identify states of the Southeast,21,2,0,1,0,1,-1,-50.0
+dev,rk4,mcout_multi,Identify states of the Southeast,42,2,1,0,1,0,1,50.0
+dev,rk4,mcout_multi,Identify the 50 state capitals,13,63,63,63,0,0,0,0.0
+dev,rk4,mcout_multi,Identify the 50 state capitals,21,63,63,63,0,0,0,0.0
+dev,rk4,mcout_multi,Identify the 50 state capitals,42,63,63,63,0,0,0,0.0
+dev,rk4,mcout_multi,Identify the Thirteen Colonies,13,71,70,71,0,1,-1,-1.408450704225352
+dev,rk4,mcout_multi,Identify the Thirteen Colonies,21,71,71,71,0,0,0,0.0
+dev,rk4,mcout_multi,Identify the Thirteen Colonies,42,71,71,71,0,0,0,0.0
+dev,rk4,mcout_multi,Identify the experimental question,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Identify the experimental question,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Identify the experimental question,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Major U.S. cities,13,2,1,0,1,0,1,50.0
+dev,rk4,mcout_multi,Major U.S. cities,21,2,1,2,0,1,-1,-50.0
+dev,rk4,mcout_multi,Major U.S. cities,42,2,1,1,1,1,0,0.0
+dev,rk4,mcout_multi,Match chemical formulas to ball-and-stick models,13,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Match chemical formulas to ball-and-stick models,21,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Match chemical formulas to ball-and-stick models,42,2,2,1,1,0,1,50.0
+dev,rk4,mcout_multi,Mesopotamian empires,13,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Mesopotamian empires,21,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Mesopotamian empires,42,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Oceans and continents,13,43,43,43,0,0,0,0.0
+dev,rk4,mcout_multi,Oceans and continents,21,43,43,43,0,0,0,0.0
+dev,rk4,mcout_multi,Oceans and continents,42,43,43,43,0,0,0,0.0
+dev,rk4,mcout_multi,Origins of Buddhism,13,3,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Origins of Buddhism,21,3,3,2,1,0,1,33.333333333333336
+dev,rk4,mcout_multi,Origins of Buddhism,42,3,0,2,0,2,-2,-66.66666666666667
+dev,rk4,mcout_multi,Origins of scientific names,13,5,4,5,0,1,-1,-20.0
+dev,rk4,mcout_multi,Origins of scientific names,21,5,4,5,0,1,-1,-20.0
+dev,rk4,mcout_multi,Origins of scientific names,42,5,4,5,0,1,-1,-20.0
+dev,rk4,mcout_multi,Read a map: cardinal directions,13,93,85,88,2,5,-3,-3.225806451612903
+dev,rk4,mcout_multi,Read a map: cardinal directions,21,93,85,86,3,4,-1,-1.075268817204301
+dev,rk4,mcout_multi,Read a map: cardinal directions,42,93,88,89,1,2,-1,-1.075268817204301
+dev,rk4,mcout_multi,Read and understand informational passages,13,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Read and understand informational passages,21,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Read and understand informational passages,42,2,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Read graphic organizers,13,8,7,6,1,0,1,12.5
+dev,rk4,mcout_multi,Read graphic organizers,21,8,5,7,0,2,-2,-25.0
+dev,rk4,mcout_multi,Read graphic organizers,42,8,6,7,0,1,-1,-12.5
+dev,rk4,mcout_multi,Read passages about animals,13,6,4,5,0,1,-1,-16.666666666666668
+dev,rk4,mcout_multi,Read passages about animals,21,6,5,4,1,0,1,16.666666666666668
+dev,rk4,mcout_multi,Read passages about animals,42,6,6,3,3,0,3,50.0
+dev,rk4,mcout_multi,Seed disperser: common ostrich,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Seed disperser: common ostrich,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Seed disperser: common ostrich,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,State and local government,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,State and local government,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,State and local government,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,The American Revolution: struggle for independence,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,The American Revolution: struggle for independence,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,The American Revolution: struggle for independence,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,The Civil War: the end of the war,13,1,0,1,0,1,-1,-100.0
+dev,rk4,mcout_multi,The Civil War: the end of the war,21,1,0,0,0,0,0,0.0
+dev,rk4,mcout_multi,The Civil War: the end of the war,42,1,0,1,0,1,-1,-100.0
+dev,rk4,mcout_multi,The abolitionists,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,The abolitionists,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,The abolitionists,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,The ancient Silk Road: geography and transportation,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,The ancient Silk Road: geography and transportation,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,The ancient Silk Road: geography and transportation,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,The fall of the Western Roman Empire,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,The fall of the Western Roman Empire,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,The fall of the Western Roman Empire,42,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,Trade and specialization,13,64,64,64,0,0,0,0.0
+dev,rk4,mcout_multi,Trade and specialization,21,64,64,64,0,0,0,0.0
+dev,rk4,mcout_multi,Trade and specialization,42,64,64,64,0,0,0,0.0
+dev,rk4,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,13,11,3,3,0,0,0,0.0
+dev,rk4,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,21,11,4,4,1,1,0,0.0
+dev,rk4,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,42,11,2,2,0,0,0,0.0
+dev,rk4,mcout_multi,Use Punnett squares to calculate ratios of offspring types,13,13,3,5,0,2,-2,-15.384615384615385
+dev,rk4,mcout_multi,Use Punnett squares to calculate ratios of offspring types,21,13,5,5,4,4,0,0.0
+dev,rk4,mcout_multi,Use Punnett squares to calculate ratios of offspring types,42,13,4,3,1,0,1,7.6923076923076925
+dev,rk4,mcout_multi,Use climate data to make predictions,13,20,19,18,1,0,1,5.0
+dev,rk4,mcout_multi,Use climate data to make predictions,21,20,18,18,0,0,0,0.0
+dev,rk4,mcout_multi,Use climate data to make predictions,42,20,18,20,0,2,-2,-10.0
+dev,rk4,mcout_multi,Use lines of latitude and longitude,13,12,12,12,0,0,0,0.0
+dev,rk4,mcout_multi,Use lines of latitude and longitude,21,12,12,12,0,0,0,0.0
+dev,rk4,mcout_multi,Use lines of latitude and longitude,42,12,12,12,0,0,0,0.0
+dev,rk4,mcout_multi,Use scientific names to classify organisms,13,59,58,59,0,1,-1,-1.694915254237288
+dev,rk4,mcout_multi,Use scientific names to classify organisms,21,59,56,58,1,3,-2,-3.389830508474576
+dev,rk4,mcout_multi,Use scientific names to classify organisms,42,59,59,58,1,0,1,1.694915254237288
+dev,rk4,mcout_multi,Weather and climate around the world,13,27,27,26,1,0,1,3.7037037037037037
+dev,rk4,mcout_multi,Weather and climate around the world,21,27,27,27,0,0,0,0.0
+dev,rk4,mcout_multi,Weather and climate around the world,42,27,26,26,1,1,0,0.0
+dev,rk4,mcout_multi,What are atoms and chemical elements?,13,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,What are atoms and chemical elements?,21,1,1,1,0,0,0,0.0
+dev,rk4,mcout_multi,What are atoms and chemical elements?,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Analyze data to compare properties of planets,13,4,3,4,0,1,-1,-25.0
+dev,discrete,mcout_multi,Analyze data to compare properties of planets,21,4,3,3,0,0,0,0.0
+dev,discrete,mcout_multi,Analyze data to compare properties of planets,42,4,3,4,0,1,-1,-25.0
+dev,discrete,mcout_multi,Ancient Egyptian religion,13,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Ancient Egyptian religion,21,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Ancient Egyptian religion,42,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,"Animal adaptations: beaks, mouths, and necks",13,25,23,23,0,0,0,0.0
+dev,discrete,mcout_multi,"Animal adaptations: beaks, mouths, and necks",21,25,22,22,0,0,0,0.0
+dev,discrete,mcout_multi,"Animal adaptations: beaks, mouths, and necks",42,25,23,23,0,0,0,0.0
+dev,discrete,mcout_multi,Animal adaptations: feet and limbs,13,20,18,18,0,0,0,0.0
+dev,discrete,mcout_multi,Animal adaptations: feet and limbs,21,20,19,18,1,0,1,5.0
+dev,discrete,mcout_multi,Animal adaptations: feet and limbs,42,20,18,17,1,0,1,5.0
+dev,discrete,mcout_multi,Animal adaptations: skins and body coverings,13,19,18,18,0,0,0,0.0
+dev,discrete,mcout_multi,Animal adaptations: skins and body coverings,21,19,18,19,0,1,-1,-5.2631578947368425
+dev,discrete,mcout_multi,Animal adaptations: skins and body coverings,42,19,17,18,1,2,-1,-5.2631578947368425
+dev,discrete,mcout_multi,Antebellum Period: slavery and politics part I,13,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Antebellum Period: slavery and politics part I,21,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Antebellum Period: slavery and politics part I,42,1,1,0,1,0,1,100.0
+dev,discrete,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,13,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,21,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Causes of the Civil War: Missouri Compromise to Bleeding Kansas,42,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Choose the sensory details that match the picture,13,3,3,3,0,0,0,0.0
+dev,discrete,mcout_multi,Choose the sensory details that match the picture,21,3,3,3,0,0,0,0.0
+dev,discrete,mcout_multi,Choose the sensory details that match the picture,42,3,3,3,0,0,0,0.0
+dev,discrete,mcout_multi,Cities of the Midwest,13,3,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Cities of the Midwest,21,3,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Cities of the Midwest,42,3,0,1,0,1,-1,-33.333333333333336
+dev,discrete,mcout_multi,Cities of the Northeast,13,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Cities of the Northeast,21,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Cities of the Northeast,42,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Cities of the Southeast,13,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Cities of the Southeast,21,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Cities of the Southeast,42,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Cities of the West,13,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Cities of the West,21,1,0,1,0,1,-1,-100.0
+dev,discrete,mcout_multi,Cities of the West,42,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Classify elementary substances and compounds using models,13,18,17,17,0,0,0,0.0
+dev,discrete,mcout_multi,Classify elementary substances and compounds using models,21,18,17,17,0,0,0,0.0
+dev,discrete,mcout_multi,Classify elementary substances and compounds using models,42,18,18,17,1,0,1,5.555555555555555
+dev,discrete,mcout_multi,Classify fruits and vegetables as plant parts,13,5,5,5,0,0,0,0.0
+dev,discrete,mcout_multi,Classify fruits and vegetables as plant parts,21,5,5,5,0,0,0,0.0
+dev,discrete,mcout_multi,Classify fruits and vegetables as plant parts,42,5,5,5,0,0,0,0.0
+dev,discrete,mcout_multi,Classify matter as solid or liquid,13,10,10,10,0,0,0,0.0
+dev,discrete,mcout_multi,Classify matter as solid or liquid,21,10,10,10,0,0,0,0.0
+dev,discrete,mcout_multi,Classify matter as solid or liquid,42,10,10,10,0,0,0,0.0
+dev,discrete,mcout_multi,"Classify matter as solid, liquid, or gas",13,12,12,12,0,0,0,0.0
+dev,discrete,mcout_multi,"Classify matter as solid, liquid, or gas",21,12,12,12,0,0,0,0.0
+dev,discrete,mcout_multi,"Classify matter as solid, liquid, or gas",42,12,12,12,0,0,0,0.0
+dev,discrete,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",13,9,9,9,0,0,0,0.0
+dev,discrete,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",21,9,9,9,0,0,0,0.0
+dev,discrete,mcout_multi,"Classify rocks as igneous, sedimentary, or metamorphic",42,9,9,9,0,0,0,0.0
+dev,discrete,mcout_multi,Classify symbiotic relationships,13,4,4,4,0,0,0,0.0
+dev,discrete,mcout_multi,Classify symbiotic relationships,21,4,4,4,0,0,0,0.0
+dev,discrete,mcout_multi,Classify symbiotic relationships,42,4,4,4,0,0,0,0.0
+dev,discrete,mcout_multi,Compare ages of fossils in a rock sequence,13,6,2,2,1,1,0,0.0
+dev,discrete,mcout_multi,Compare ages of fossils in a rock sequence,21,6,2,2,1,1,0,0.0
+dev,discrete,mcout_multi,Compare ages of fossils in a rock sequence,42,6,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Compare concentrations of solutions,13,58,40,40,8,8,0,0.0
+dev,discrete,mcout_multi,Compare concentrations of solutions,21,58,40,31,15,6,9,15.517241379310345
+dev,discrete,mcout_multi,Compare concentrations of solutions,42,58,43,36,13,6,7,12.068965517241379
+dev,discrete,mcout_multi,Compare fossils to modern organisms,13,4,3,3,0,0,0,0.0
+dev,discrete,mcout_multi,Compare fossils to modern organisms,21,4,3,3,0,0,0,0.0
+dev,discrete,mcout_multi,Compare fossils to modern organisms,42,4,3,3,0,0,0,0.0
+dev,discrete,mcout_multi,Compare magnitudes of magnetic forces,13,70,59,44,18,3,15,21.428571428571427
+dev,discrete,mcout_multi,Compare magnitudes of magnetic forces,21,70,56,64,4,12,-8,-11.428571428571429
+dev,discrete,mcout_multi,Compare magnitudes of magnetic forces,42,70,70,47,23,0,23,32.857142857142854
+dev,discrete,mcout_multi,Compare properties of objects,13,73,53,56,9,12,-3,-4.109589041095891
+dev,discrete,mcout_multi,Compare properties of objects,21,73,54,52,13,11,2,2.73972602739726
+dev,discrete,mcout_multi,Compare properties of objects,42,73,53,46,18,11,7,9.58904109589041
+dev,discrete,mcout_multi,Compare strengths of magnetic forces,13,44,44,39,5,0,5,11.363636363636363
+dev,discrete,mcout_multi,Compare strengths of magnetic forces,21,44,44,43,1,0,1,2.272727272727273
+dev,discrete,mcout_multi,Compare strengths of magnetic forces,42,44,44,37,7,0,7,15.909090909090908
+dev,discrete,mcout_multi,Compare thermal energy transfers,13,18,18,18,0,0,0,0.0
+dev,discrete,mcout_multi,Compare thermal energy transfers,21,18,18,18,0,0,0,0.0
+dev,discrete,mcout_multi,Compare thermal energy transfers,42,18,18,18,0,0,0,0.0
+dev,discrete,mcout_multi,Describe and construct conifer life cycles,13,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Describe and construct conifer life cycles,21,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Describe and construct conifer life cycles,42,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Describe and construct flowering plant life cycles,13,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Describe and construct flowering plant life cycles,21,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Describe and construct flowering plant life cycles,42,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Describe ecosystems,13,27,24,23,1,0,1,3.7037037037037037
+dev,discrete,mcout_multi,Describe ecosystems,21,27,23,23,1,1,0,0.0
+dev,discrete,mcout_multi,Describe ecosystems,42,27,23,23,2,2,0,0.0
+dev,discrete,mcout_multi,"Describe populations, communities, and ecosystems",13,8,7,7,0,0,0,0.0
+dev,discrete,mcout_multi,"Describe populations, communities, and ecosystems",21,8,7,6,1,0,1,12.5
+dev,discrete,mcout_multi,"Describe populations, communities, and ecosystems",42,8,7,6,1,0,1,12.5
+dev,discrete,mcout_multi,Describe tectonic plate boundaries around the world,13,4,4,4,0,0,0,0.0
+dev,discrete,mcout_multi,Describe tectonic plate boundaries around the world,21,4,4,4,0,0,0,0.0
+dev,discrete,mcout_multi,Describe tectonic plate boundaries around the world,42,4,4,4,0,0,0,0.0
+dev,discrete,mcout_multi,Describe the effects of gene mutations on organisms,13,3,3,3,0,0,0,0.0
+dev,discrete,mcout_multi,Describe the effects of gene mutations on organisms,21,3,3,3,0,0,0,0.0
+dev,discrete,mcout_multi,Describe the effects of gene mutations on organisms,42,3,3,3,0,0,0,0.0
+dev,discrete,mcout_multi,"Describe, classify, and compare kingdoms",13,17,17,17,0,0,0,0.0
+dev,discrete,mcout_multi,"Describe, classify, and compare kingdoms",21,17,17,17,0,0,0,0.0
+dev,discrete,mcout_multi,"Describe, classify, and compare kingdoms",42,17,16,17,0,1,-1,-5.882352941176471
+dev,discrete,mcout_multi,Determine the meaning of domain-specific words with pictures,13,10,4,6,2,4,-2,-20.0
+dev,discrete,mcout_multi,Determine the meaning of domain-specific words with pictures,21,10,4,6,1,3,-2,-20.0
+dev,discrete,mcout_multi,Determine the meaning of domain-specific words with pictures,42,10,5,4,3,2,1,10.0
+dev,discrete,mcout_multi,Diffusion across membranes,13,9,8,5,4,1,3,33.333333333333336
+dev,discrete,mcout_multi,Diffusion across membranes,21,9,9,9,0,0,0,0.0
+dev,discrete,mcout_multi,Diffusion across membranes,42,9,7,7,2,2,0,0.0
+dev,discrete,mcout_multi,Early Roman society and politics,13,1,1,0,1,0,1,100.0
+dev,discrete,mcout_multi,Early Roman society and politics,21,1,0,1,0,1,-1,-100.0
+dev,discrete,mcout_multi,Early Roman society and politics,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Evaluate claims about natural resource use: fossil fuels,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Evaluate claims about natural resource use: fossil fuels,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Evaluate claims about natural resource use: fossil fuels,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Evaluate claims about natural resource use: groundwater,13,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Evaluate claims about natural resource use: groundwater,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Evaluate claims about natural resource use: groundwater,42,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Evaluate multiple design solutions to prevent flooding,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Evaluate multiple design solutions to prevent flooding,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Evaluate multiple design solutions to prevent flooding,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Find evidence of changes to Earth's surface,13,4,4,4,0,0,0,0.0
+dev,discrete,mcout_multi,Find evidence of changes to Earth's surface,21,4,4,4,0,0,0,0.0
+dev,discrete,mcout_multi,Find evidence of changes to Earth's surface,42,4,4,4,0,0,0,0.0
+dev,discrete,mcout_multi,Foundations of Aztec civilization,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Foundations of Aztec civilization,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Foundations of Aztec civilization,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Foundations of Inca civilization,13,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Foundations of Inca civilization,21,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Foundations of Inca civilization,42,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,French and English expeditions: part I,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,French and English expeditions: part I,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,French and English expeditions: part I,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,How can animal behaviors affect reproductive success? Identify evidence to support a claim,13,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,How can animal behaviors affect reproductive success? Identify evidence to support a claim,21,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,How can animal behaviors affect reproductive success? Identify evidence to support a claim,42,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,How do rock layers form?,13,1,0,1,0,1,-1,-100.0
+dev,discrete,mcout_multi,How do rock layers form?,21,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,How do rock layers form?,42,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Identify and compare air masses,13,9,5,5,1,1,0,0.0
+dev,discrete,mcout_multi,Identify and compare air masses,21,9,7,4,3,0,3,33.333333333333336
+dev,discrete,mcout_multi,Identify and compare air masses,42,9,5,6,0,1,-1,-11.11111111111111
+dev,discrete,mcout_multi,Identify and select countries of Oceania,13,47,46,47,0,1,-1,-2.127659574468085
+dev,discrete,mcout_multi,Identify and select countries of Oceania,21,47,46,47,0,1,-1,-2.127659574468085
+dev,discrete,mcout_multi,Identify and select countries of Oceania,42,47,44,47,0,3,-3,-6.382978723404255
+dev,discrete,mcout_multi,Identify and select countries of the Caribbean,13,30,30,30,0,0,0,0.0
+dev,discrete,mcout_multi,Identify and select countries of the Caribbean,21,30,29,30,0,1,-1,-3.3333333333333335
+dev,discrete,mcout_multi,Identify and select countries of the Caribbean,42,30,25,29,1,5,-4,-13.333333333333334
+dev,discrete,mcout_multi,"Identify and sort solids, liquids, and gases",13,14,12,12,0,0,0,0.0
+dev,discrete,mcout_multi,"Identify and sort solids, liquids, and gases",21,14,12,10,2,0,2,14.285714285714286
+dev,discrete,mcout_multi,"Identify and sort solids, liquids, and gases",42,14,13,11,2,0,2,14.285714285714286
+dev,discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",13,15,9,7,4,2,2,13.333333333333334
+dev,discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",21,15,8,7,4,3,1,6.666666666666667
+dev,discrete,mcout_multi,"Identify appeals to ethos, pathos, and logos in advertisements",42,15,10,8,4,2,2,13.333333333333334
+dev,discrete,mcout_multi,Identify chemical formulas for ball-and-stick models,13,2,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Identify chemical formulas for ball-and-stick models,21,2,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Identify chemical formulas for ball-and-stick models,42,2,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Identify common and scientific names,13,12,12,12,0,0,0,0.0
+dev,discrete,mcout_multi,Identify common and scientific names,21,12,12,12,0,0,0,0.0
+dev,discrete,mcout_multi,Identify common and scientific names,42,12,12,12,0,0,0,0.0
+dev,discrete,mcout_multi,Identify control and experimental groups,13,7,7,7,0,0,0,0.0
+dev,discrete,mcout_multi,Identify control and experimental groups,21,7,7,7,0,0,0,0.0
+dev,discrete,mcout_multi,Identify control and experimental groups,42,7,7,7,0,0,0,0.0
+dev,discrete,mcout_multi,Identify directions of forces,13,9,9,8,1,0,1,11.11111111111111
+dev,discrete,mcout_multi,Identify directions of forces,21,9,9,8,1,0,1,11.11111111111111
+dev,discrete,mcout_multi,Identify directions of forces,42,9,8,9,0,1,-1,-11.11111111111111
+dev,discrete,mcout_multi,Identify elementary substances and compounds using models,13,18,18,18,0,0,0,0.0
+dev,discrete,mcout_multi,Identify elementary substances and compounds using models,21,18,18,18,0,0,0,0.0
+dev,discrete,mcout_multi,Identify elementary substances and compounds using models,42,18,18,18,0,0,0,0.0
+dev,discrete,mcout_multi,Identify how particle motion affects temperature and pressure,13,68,58,64,0,6,-6,-8.823529411764707
+dev,discrete,mcout_multi,Identify how particle motion affects temperature and pressure,21,68,61,62,1,2,-1,-1.4705882352941178
+dev,discrete,mcout_multi,Identify how particle motion affects temperature and pressure,42,68,55,62,1,8,-7,-10.294117647058824
+dev,discrete,mcout_multi,Identify independent and dependent variables,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Identify independent and dependent variables,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Identify independent and dependent variables,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Identify magnets that attract or repel,13,70,45,45,9,9,0,0.0
+dev,discrete,mcout_multi,Identify magnets that attract or repel,21,70,36,46,12,22,-10,-14.285714285714286
+dev,discrete,mcout_multi,Identify magnets that attract or repel,42,70,42,45,6,9,-3,-4.285714285714286
+dev,discrete,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",13,31,31,31,0,0,0,0.0
+dev,discrete,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",21,31,31,31,0,0,0,0.0
+dev,discrete,mcout_multi,"Identify mammals, birds, fish, reptiles, and amphibians",42,31,31,29,2,0,2,6.451612903225806
+dev,discrete,mcout_multi,Identify materials in objects,13,10,10,10,0,0,0,0.0
+dev,discrete,mcout_multi,Identify materials in objects,21,10,10,10,0,0,0,0.0
+dev,discrete,mcout_multi,Identify materials in objects,42,10,10,10,0,0,0,0.0
+dev,discrete,mcout_multi,Identify multiple materials in objects,13,5,5,3,2,0,2,40.0
+dev,discrete,mcout_multi,Identify multiple materials in objects,21,5,5,4,1,0,1,20.0
+dev,discrete,mcout_multi,Identify multiple materials in objects,42,5,5,4,1,0,1,20.0
+dev,discrete,mcout_multi,Identify oceans and continents,13,22,22,21,1,0,1,4.545454545454546
+dev,discrete,mcout_multi,Identify oceans and continents,21,22,22,22,0,0,0,0.0
+dev,discrete,mcout_multi,Identify oceans and continents,42,22,22,22,0,0,0,0.0
+dev,discrete,mcout_multi,Identify properties of an object,13,18,12,15,1,4,-3,-16.666666666666668
+dev,discrete,mcout_multi,Identify properties of an object,21,18,12,13,2,3,-1,-5.555555555555555
+dev,discrete,mcout_multi,Identify properties of an object,42,18,8,15,0,7,-7,-38.888888888888886
+dev,discrete,mcout_multi,Identify pushes and pulls,13,14,13,12,2,1,1,7.142857142857143
+dev,discrete,mcout_multi,Identify pushes and pulls,21,14,12,12,1,1,0,0.0
+dev,discrete,mcout_multi,Identify pushes and pulls,42,14,14,12,2,0,2,14.285714285714286
+dev,discrete,mcout_multi,Identify rocks and minerals,13,29,29,29,0,0,0,0.0
+dev,discrete,mcout_multi,Identify rocks and minerals,21,29,29,29,0,0,0,0.0
+dev,discrete,mcout_multi,Identify rocks and minerals,42,29,29,29,0,0,0,0.0
+dev,discrete,mcout_multi,Identify roles in food chains,13,7,7,7,0,0,0,0.0
+dev,discrete,mcout_multi,Identify roles in food chains,21,7,7,7,0,0,0,0.0
+dev,discrete,mcout_multi,Identify roles in food chains,42,7,7,7,0,0,0,0.0
+dev,discrete,mcout_multi,Identify state capitals of the Midwest,13,70,69,70,0,1,-1,-1.4285714285714286
+dev,discrete,mcout_multi,Identify state capitals of the Midwest,21,70,69,69,0,0,0,0.0
+dev,discrete,mcout_multi,Identify state capitals of the Midwest,42,70,69,68,1,0,1,1.4285714285714286
+dev,discrete,mcout_multi,Identify state capitals of the Northeast,13,62,62,62,0,0,0,0.0
+dev,discrete,mcout_multi,Identify state capitals of the Northeast,21,62,62,62,0,0,0,0.0
+dev,discrete,mcout_multi,Identify state capitals of the Northeast,42,62,62,62,0,0,0,0.0
+dev,discrete,mcout_multi,Identify state capitals of the Southeast,13,47,47,47,0,0,0,0.0
+dev,discrete,mcout_multi,Identify state capitals of the Southeast,21,47,47,47,0,0,0,0.0
+dev,discrete,mcout_multi,Identify state capitals of the Southeast,42,47,47,47,0,0,0,0.0
+dev,discrete,mcout_multi,Identify state capitals of the West,13,76,76,76,0,0,0,0.0
+dev,discrete,mcout_multi,Identify state capitals of the West,21,76,76,76,0,0,0,0.0
+dev,discrete,mcout_multi,Identify state capitals of the West,42,76,76,76,0,0,0,0.0
+dev,discrete,mcout_multi,Identify states of the Northeast,13,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Identify states of the Northeast,21,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Identify states of the Northeast,42,1,0,1,0,1,-1,-100.0
+dev,discrete,mcout_multi,Identify states of the Southeast,13,2,0,1,0,1,-1,-50.0
+dev,discrete,mcout_multi,Identify states of the Southeast,21,2,1,1,1,1,0,0.0
+dev,discrete,mcout_multi,Identify states of the Southeast,42,2,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,Identify the 50 state capitals,13,63,63,63,0,0,0,0.0
+dev,discrete,mcout_multi,Identify the 50 state capitals,21,63,63,63,0,0,0,0.0
+dev,discrete,mcout_multi,Identify the 50 state capitals,42,63,63,63,0,0,0,0.0
+dev,discrete,mcout_multi,Identify the Thirteen Colonies,13,71,71,71,0,0,0,0.0
+dev,discrete,mcout_multi,Identify the Thirteen Colonies,21,71,71,71,0,0,0,0.0
+dev,discrete,mcout_multi,Identify the Thirteen Colonies,42,71,70,71,0,1,-1,-1.408450704225352
+dev,discrete,mcout_multi,Identify the experimental question,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Identify the experimental question,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Identify the experimental question,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Major U.S. cities,13,2,1,0,1,0,1,50.0
+dev,discrete,mcout_multi,Major U.S. cities,21,2,1,2,0,1,-1,-50.0
+dev,discrete,mcout_multi,Major U.S. cities,42,2,1,1,1,1,0,0.0
+dev,discrete,mcout_multi,Match chemical formulas to ball-and-stick models,13,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Match chemical formulas to ball-and-stick models,21,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Match chemical formulas to ball-and-stick models,42,2,2,1,1,0,1,50.0
+dev,discrete,mcout_multi,Mesopotamian empires,13,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Mesopotamian empires,21,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Mesopotamian empires,42,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Oceans and continents,13,43,43,43,0,0,0,0.0
+dev,discrete,mcout_multi,Oceans and continents,21,43,43,43,0,0,0,0.0
+dev,discrete,mcout_multi,Oceans and continents,42,43,43,43,0,0,0,0.0
+dev,discrete,mcout_multi,Origins of Buddhism,13,3,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Origins of Buddhism,21,3,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Origins of Buddhism,42,3,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Origins of scientific names,13,5,4,5,0,1,-1,-20.0
+dev,discrete,mcout_multi,Origins of scientific names,21,5,4,5,0,1,-1,-20.0
+dev,discrete,mcout_multi,Origins of scientific names,42,5,5,5,0,0,0,0.0
+dev,discrete,mcout_multi,Read a map: cardinal directions,13,93,87,88,2,3,-1,-1.075268817204301
+dev,discrete,mcout_multi,Read a map: cardinal directions,21,93,86,86,4,4,0,0.0
+dev,discrete,mcout_multi,Read a map: cardinal directions,42,93,87,89,1,3,-2,-2.150537634408602
+dev,discrete,mcout_multi,Read and understand informational passages,13,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Read and understand informational passages,21,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Read and understand informational passages,42,2,2,2,0,0,0,0.0
+dev,discrete,mcout_multi,Read graphic organizers,13,8,6,6,1,1,0,0.0
+dev,discrete,mcout_multi,Read graphic organizers,21,8,5,7,0,2,-2,-25.0
+dev,discrete,mcout_multi,Read graphic organizers,42,8,7,7,0,0,0,0.0
+dev,discrete,mcout_multi,Read passages about animals,13,6,6,5,1,0,1,16.666666666666668
+dev,discrete,mcout_multi,Read passages about animals,21,6,5,4,1,0,1,16.666666666666668
+dev,discrete,mcout_multi,Read passages about animals,42,6,5,3,2,0,2,33.333333333333336
+dev,discrete,mcout_multi,Seed disperser: common ostrich,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Seed disperser: common ostrich,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Seed disperser: common ostrich,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,State and local government,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,State and local government,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,State and local government,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The American Revolution: struggle for independence,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The American Revolution: struggle for independence,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The American Revolution: struggle for independence,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The Civil War: the end of the war,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The Civil War: the end of the war,21,1,0,0,0,0,0,0.0
+dev,discrete,mcout_multi,The Civil War: the end of the war,42,1,0,1,0,1,-1,-100.0
+dev,discrete,mcout_multi,The abolitionists,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The abolitionists,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The abolitionists,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The ancient Silk Road: geography and transportation,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The ancient Silk Road: geography and transportation,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The ancient Silk Road: geography and transportation,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The fall of the Western Roman Empire,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The fall of the Western Roman Empire,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,The fall of the Western Roman Empire,42,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,Trade and specialization,13,64,64,64,0,0,0,0.0
+dev,discrete,mcout_multi,Trade and specialization,21,64,64,64,0,0,0,0.0
+dev,discrete,mcout_multi,Trade and specialization,42,64,64,64,0,0,0,0.0
+dev,discrete,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,13,11,3,3,2,2,0,0.0
+dev,discrete,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,21,11,3,4,0,1,-1,-9.090909090909092
+dev,discrete,mcout_multi,Use Punnett squares to calculate probabilities of offspring types,42,11,3,2,1,0,1,9.090909090909092
+dev,discrete,mcout_multi,Use Punnett squares to calculate ratios of offspring types,13,13,6,5,1,0,1,7.6923076923076925
+dev,discrete,mcout_multi,Use Punnett squares to calculate ratios of offspring types,21,13,4,5,2,3,-1,-7.6923076923076925
+dev,discrete,mcout_multi,Use Punnett squares to calculate ratios of offspring types,42,13,5,3,2,0,2,15.384615384615385
+dev,discrete,mcout_multi,Use climate data to make predictions,13,20,18,18,0,0,0,0.0
+dev,discrete,mcout_multi,Use climate data to make predictions,21,20,20,18,2,0,2,10.0
+dev,discrete,mcout_multi,Use climate data to make predictions,42,20,18,20,0,2,-2,-10.0
+dev,discrete,mcout_multi,Use lines of latitude and longitude,13,12,12,12,0,0,0,0.0
+dev,discrete,mcout_multi,Use lines of latitude and longitude,21,12,12,12,0,0,0,0.0
+dev,discrete,mcout_multi,Use lines of latitude and longitude,42,12,12,12,0,0,0,0.0
+dev,discrete,mcout_multi,Use scientific names to classify organisms,13,59,59,59,0,0,0,0.0
+dev,discrete,mcout_multi,Use scientific names to classify organisms,21,59,58,58,1,1,0,0.0
+dev,discrete,mcout_multi,Use scientific names to classify organisms,42,59,59,58,1,0,1,1.694915254237288
+dev,discrete,mcout_multi,Weather and climate around the world,13,27,26,26,1,1,0,0.0
+dev,discrete,mcout_multi,Weather and climate around the world,21,27,27,27,0,0,0,0.0
+dev,discrete,mcout_multi,Weather and climate around the world,42,27,26,26,0,0,0,0.0
+dev,discrete,mcout_multi,What are atoms and chemical elements?,13,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,What are atoms and chemical elements?,21,1,1,1,0,0,0,0.0
+dev,discrete,mcout_multi,What are atoms and chemical elements?,42,1,1,1,0,0,0,0.0

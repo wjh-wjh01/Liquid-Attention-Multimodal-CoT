@@ -1,0 +1,13 @@
+{
+  "formal_seed": 42,
+  "formal_step": {
+    "step": 100,
+    "run_id": "5b9ef6ce61140d3e52857bbbb6b4f07bb52309edd7359448815ce4e4a049e1da",
+    "sha256": "7c2c1c145a91f430f8dca8bf96e9515b4db1c53f7fef08e59737e004437bcd57",
+    "bytes": 1036391405,
+    "utc": "2026-12-24T18:28:25.484277+00:00"
+  },
+  "same_run_and_checkpoint": true,
+  "independent_replicate": false,
+  "selection_eligible": false
+}

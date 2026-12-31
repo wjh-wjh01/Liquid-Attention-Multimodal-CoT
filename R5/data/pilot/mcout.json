@@ -1,0 +1,179 @@
+{
+  "utc": "2026-12-22T03:04:58.647397+00:00",
+  "protocol": "New independent 1B checks. No historical evaluation command or output provided.",
+  "upstream": {
+    "url": "https://github.com/Hanhpt23/OmniMod.git",
+    "commit": "516b860108d80c27f56c642700f518d62943a046",
+    "local_changes": "",
+    "diff": "",
+    "timestamp": "2026-12-22T03:04:55.562085+00:00",
+    "files": {
+      "README.md": "b3a846d63134fe6ce05c4c84c4208b47a04c1fa101bde178c3e464d96dca0f4b",
+      "OmniMod/common/config.py": "f5dfdbb2bdbb1c278b33ac374b964e304c93fa713484c10f19101669331f5be0",
+      "OmniMod/models/OmniMod.py": "dcb5c2d586a9b96ca352d67c87d0d4685e0beed02b84acf7d2c1e99d6e792e43",
+      "OmniMod/models/OmniMod_base.py": "3422ed8b71910751eaaa64b9d79230041ca65af8f0e325a345b5f18bb8491273",
+      "evaluate.py": "84976cce8da0725ffb0628236118cba60479b50c59042392dc30b3b1e1a03819"
+    }
+  },
+  "schema_source": "Pinned MultimodalLatentAttention class, hidden and mixed dimensions 2048, 8 heads. Test load restricted to the attention submodule, strict=False. No complete model instance.",
+  "weight_sources": "Author README links. SHA-256 computed locally. No publisher SHA-256 supplied. Verified byte ranges, full archive CRC, metadata, and restricted torch.load(weights_only=True, mmap=True).",
+  "candidates": [
+    {
+      "candidate": "VQAv2",
+      "upstream_commit": "516b860108d80c27f56c642700f518d62943a046",
+      "author_link": "https://drive.google.com/file/d/1NJxCNBiqLBcE5dUgCHiwfF05w35SAsBQ/view",
+      "drive_filename": "VQAv2_checkpoint_1.pth",
+      "last_modified": "Tue, 23 Sep 2025 22:32:10 GMT",
+      "bytes": 765218684,
+      "sha256": "786749cf222a39278698b0b3a2007bf25b336279ff5be07d3244805d6f2301ce",
+      "zip_crc_verified": true,
+      "weights_only": true,
+      "epoch": 1,
+      "embedded_language_model": "meta-llama/Llama-3.2-1B",
+      "embedded_use_coconut": false,
+      "embedded_use_multimodal_coconut": false,
+      "embedded_num_latent_thoughts": 1,
+      "checkpoint_model_keys": 303,
+      "attention_expected": 12,
+      "attention_present": 0,
+      "attention_missing": 12,
+      "attention_unexpected": 0,
+      "matched_attention_values": null,
+      "package_key_guard_passed": false,
+      "attention_fully_loaded": false,
+      "trained_multi_verified": false,
+      "full_model_missing_keys": null,
+      "full_model_unexpected_keys": null,
+      "instance_use_coconut": null,
+      "instance_use_multimodal_coconut": null,
+      "instance_num_latent_thoughts": null,
+      "generate_hook_calls": null,
+      "accuracy": null
+    },
+    {
+      "candidate": "ScienceQA",
+      "upstream_commit": "516b860108d80c27f56c642700f518d62943a046",
+      "author_link": "https://drive.google.com/file/d/1lI04-tlMkGTAa9aYpRPJEQMYcYG_VqQ4/view",
+      "drive_filename": "ScienceQA.pth",
+      "last_modified": "Tue, 23 Sep 2025 22:30:35 GMT",
+      "bytes": 1814937863,
+      "sha256": "071a00a2d8a9f51f06b19d794068a35614e971128c4b8bd112a8806e7b7dbbe8",
+      "zip_crc_verified": true,
+      "weights_only": true,
+      "epoch": 9,
+      "embedded_language_model": "meta-llama/Llama-3.2-1B-Instruct",
+      "embedded_use_coconut": true,
+      "embedded_use_multimodal_coconut": false,
+      "embedded_num_latent_thoughts": 5,
+      "checkpoint_model_keys": 504,
+      "attention_expected": 12,
+      "attention_present": 0,
+      "attention_missing": 12,
+      "attention_unexpected": 0,
+      "matched_attention_values": null,
+      "package_key_guard_passed": false,
+      "attention_fully_loaded": false,
+      "trained_multi_verified": false,
+      "full_model_missing_keys": null,
+      "full_model_unexpected_keys": null,
+      "instance_use_coconut": null,
+      "instance_use_multimodal_coconut": null,
+      "instance_num_latent_thoughts": null,
+      "generate_hook_calls": null,
+      "accuracy": null
+    },
+    {
+      "candidate": "MMMU",
+      "upstream_commit": "516b860108d80c27f56c642700f518d62943a046",
+      "author_link": "https://drive.google.com/file/d/1LiFRlN_fFcI778j-wWqDQkkt1b5A19Iq/view",
+      "drive_filename": "MMMU.pth",
+      "last_modified": "Tue, 23 Sep 2025 22:27:42 GMT",
+      "bytes": 765218748,
+      "sha256": "6940955102e6ed677da3962e7863cb68550b87f89cedb13c3b9f106e1d38c2ec",
+      "zip_crc_verified": true,
+      "weights_only": true,
+      "epoch": 9,
+      "embedded_language_model": "meta-llama/Llama-3.2-1B-Instruct",
+      "embedded_use_coconut": true,
+      "embedded_use_multimodal_coconut": false,
+      "embedded_num_latent_thoughts": 5,
+      "checkpoint_model_keys": 303,
+      "attention_expected": 12,
+      "attention_present": 0,
+      "attention_missing": 12,
+      "attention_unexpected": 0,
+      "matched_attention_values": null,
+      "package_key_guard_passed": false,
+      "attention_fully_loaded": false,
+      "trained_multi_verified": false,
+      "full_model_missing_keys": null,
+      "full_model_unexpected_keys": null,
+      "instance_use_coconut": null,
+      "instance_use_multimodal_coconut": null,
+      "instance_num_latent_thoughts": null,
+      "generate_hook_calls": null,
+      "accuracy": null
+    }
+  ],
+  "guard": {
+    "VQAv2": {
+      "passed": false,
+      "message": "checkpoint missing multimodal latent attention keys"
+    },
+    "ScienceQA": {
+      "passed": false,
+      "message": "checkpoint missing multimodal latent attention keys"
+    },
+    "MMMU": {
+      "passed": false,
+      "message": "checkpoint missing multimodal latent attention keys"
+    }
+  },
+  "branch_observations": {
+    "item_ids": [
+      "11",
+      "42",
+      "46",
+      "61",
+      "62",
+      "78",
+      "85",
+      "86"
+    ],
+    "validated_annotation_records": 8,
+    "protocol": "New independent ScienceQA test subset. No original command or verified Multi checkpoint.",
+    "branches": {
+      "ordinary": {
+        "instance_flags": null,
+        "output_status": "blocked_before_instantiation",
+        "hook_calls": null,
+        "generated_outputs": null,
+        "batch_observations": null,
+        "accuracy": null
+      },
+      "Base": {
+        "instance_flags": null,
+        "output_status": "blocked_before_instantiation",
+        "hook_calls": null,
+        "generated_outputs": null,
+        "batch_observations": null,
+        "accuracy": null
+      },
+      "Multi": {
+        "instance_flags": null,
+        "output_status": "blocked_before_instantiation",
+        "hook_calls": null,
+        "generated_outputs": null,
+        "batch_observations": null,
+        "accuracy": null
+      }
+    }
+  },
+  "blocked_by": [
+    "No authorized meta-llama/Llama-3.2-1B-Instruct available. Official configuration endpoint returned HTTP 401.",
+    "No verified trained Multi attention tensors in the linked candidate files."
+  ],
+  "full_model_loaded": false,
+  "generate_attempted": false,
+  "hook_installed": false
+}

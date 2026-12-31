@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "cpu": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "os": "Windows",
+  "seeds": [
+    13,
+    21,
+    42
+  ]
+}

@@ -1,0 +1,13 @@
+﻿host,trained,seed,flips,net
+48,rk4,13,0,0
+48,rk4,21,0,0
+48,rk4,42,0,0
+48,discrete,13,0,0
+48,discrete,21,0,0
+48,discrete,42,0,0
+56,rk4,13,0,0
+56,rk4,21,0,0
+56,rk4,42,0,0
+56,discrete,13,0,0
+56,discrete,21,0,0
+56,discrete,42,0,0
